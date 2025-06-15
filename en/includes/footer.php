@@ -36,3 +36,7 @@
             }
         });
     </script>
+    <!-- Google Tag Manager Events -->
+<script src="/en/js/gtm-events.js"></script>
+</body>
+</html>

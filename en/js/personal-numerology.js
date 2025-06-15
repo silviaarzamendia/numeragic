@@ -42,6 +42,12 @@ function calculatePersonalNumerology() {
     document.getElementById('personalMeaningContent').innerHTML = getPersonalMeaning(finalNumber);
     document.getElementById('personalResult').style.display = 'block';
     
+    gtag('event', 'calculator_used', {
+        'calculator_type': 'compatibility',
+        'page_location': 'en_compatibility',  // 👈 DIFERENTE
+        'person1_type': person1Type,
+        'person2_type': person2Type
+    });
     // Scroll to result
     document.getElementById('personalResult').scrollIntoView({ behavior: 'smooth' });
 }

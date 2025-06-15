@@ -98,6 +98,13 @@ function calculateCompatibility() {
     document.getElementById('compatibilityMeaningContent').innerHTML = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
     document.getElementById('compatibilityResult').style.display = 'block';
     
+
+    gtag('event', 'calculator_used', {
+        'calculator_type': 'compatibility',
+        'page_location': 'en_compatibility',  // 👈 DIFERENTE
+        'person1_type': person1Type,
+        'person2_type': person2Type
+    });
     // Scroll to result
     document.getElementById('compatibilityResult').scrollIntoView({ behavior: 'smooth' });
 }

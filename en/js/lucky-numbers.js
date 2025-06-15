@@ -49,6 +49,12 @@ function calculateLuckyNumbers() {
     document.getElementById('luckyMeaningContent').innerHTML = getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber);
     document.getElementById('luckyResult').style.display = 'block';
     
+    gtag('event', 'calculator_used', {
+        'calculator_type': 'lucky_numbers',
+        'page_location': 'en_home',  // 👈 DIFERENTE
+        'user_name_length': name.length,
+        'birth_year': year
+    });
     // Scroll to result
     document.getElementById('luckyResult').scrollIntoView({ behavior: 'smooth' });
 }

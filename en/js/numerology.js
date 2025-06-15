@@ -39,6 +39,12 @@ function calculateNumerology() {
     document.getElementById('meaningContent').innerHTML = getMeaning(finalNumber);
     document.getElementById('result').style.display = 'block';
     
+    gtag('event', 'calculator_used', {
+        'calculator_type': 'business',
+        'page_location': 'en_business',  // 👈 DIFERENTE
+        'company_name_length': companyName.length,
+        'result_number': finalNumber
+    });
     // Scroll to result
     document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
 }
