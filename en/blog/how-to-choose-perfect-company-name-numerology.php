@@ -63,7 +63,7 @@ include '../includes/header.php';
                 <h3>🧮 Automatic calculator</h3>
                 <p>Want to save time? Use our automatic calculator to get the result instantly.</p>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Calculate business numerology</a>
+                    <a href="../business" class="calculator-link">🏢 Calculate business numerology</a>
                 </div>
             </div>
 
@@ -160,9 +160,9 @@ include '../includes/header.php';
             <div class="related-calculators">
                 <h3>🎯 Tools that will help you</h3>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Business calculator</a>
+                    <a href="../business" class="calculator-link">🏢 Business calculator</a>
                     <a href="../personal-names" class="calculator-link">🎯 Your destiny number</a>
-                    <a href="../lucky-numbers" class="calculator-link">🍀 Lucky numbers</a>
+                    <a href="../" class="calculator-link">🍀 Lucky numbers</a>
                 </div>
             </div>
 
@@ -199,7 +199,7 @@ include '../includes/header.php';
             <div class="related-calculators">
                 <h3>🚀 Take the next step</h3>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Calculate your company's numerology</a>
+                    <a href="../business" class="calculator-link">🏢 Calculate your company's numerology</a>
                     <a href="../compatibility" class="calculator-link">💕 Compatibility with partners</a>
                     <a href="what-is-numerology-complete-guide" class="calculator-link">📖 Basic numerology guide</a>
                 </div>

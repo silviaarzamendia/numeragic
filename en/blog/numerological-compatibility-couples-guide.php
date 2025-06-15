@@ -270,7 +270,7 @@ include '../includes/header.php';
                 <h3>💝 Explore more about relationships</h3>
                 <div class="calculator-links">
                     <a href="../compatibility" class="calculator-link">💕 Calculate your compatibility</a>
-                    <a href="../lucky-numbers" class="calculator-link">🍀 Lucky numbers in love</a>
+                    <a href="../" class="calculator-link">🍀 Lucky numbers in love</a>
                     <a href="what-is-numerology-complete-guide" class="calculator-link">📖 Introduction to numerology</a>
                 </div>
             </div>

@@ -121,7 +121,7 @@ include '../includes/header.php';
                 <h3>🧮 Analyze your company</h3>
                 <p>Want to know what numerological energy your company or business idea has?</p>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Calculate business numerology</a>
+                    <a href="../business" class="calculator-link">🏢 Calculate business numerology</a>
                 </div>
             </div>
 
@@ -247,7 +247,7 @@ include '../includes/header.php';
             <div class="related-calculators">
                 <h3>🎯 Apply these discoveries</h3>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Analyze your company</a>
+                    <a href="../business" class="calculator-link">🏢 Analyze your company</a>
                     <a href="how-to-choose-perfect-company-name-numerology" class="calculator-link">📖 Choose business name</a>
                 </div>
             </div>
@@ -374,7 +374,7 @@ include '../includes/header.php';
             <div class="related-calculators">
                 <h3>🚀 Apply this knowledge</h3>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Analyze your current company</a>
+                    <a href="../business" class="calculator-link">🏢 Analyze your current company</a>
                     <a href="how-to-choose-perfect-company-name-numerology" class="calculator-link">📖 Guide to choosing name</a>
                     <a href="../lucky-numbers" class="calculator-link">🍀 Favorable timing for launches</a>
                 </div>

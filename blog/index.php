@@ -135,7 +135,7 @@ include '../includes/header.php';
             <a href="../numero-vida" class="calculator-link">🛤️ Número de vida</a>
             <a href="../numero-personalidad" class="calculator-link">👁️ Personalidad</a>
             <a href="../compatibilidad" class="calculator-link">💕 Compatibilidad</a>
-            <a href="../numeros-suerte" class="calculator-link">🍀 Números de suerte</a>
+            <a href="../" class="calculator-link">🍀 Números de suerte</a>
         </div>
     </div>
 </div>

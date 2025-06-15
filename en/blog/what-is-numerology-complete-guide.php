@@ -93,7 +93,7 @@ include '../includes/header.php';
                 <h3>💼 Numerology for businesses</h3>
                 <p>Are you starting a business? Discover what numerological energy your company will have.</p>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Calculate business numerology</a>
+                    <a href="../business" class="calculator-link">🏢 Calculate business numerology</a>
                 </div>
             </div>
 
@@ -119,7 +119,7 @@ include '../includes/header.php';
                 <h3>🔮 Continue exploring</h3>
                 <div class="calculator-links">
                     <a href="../compatibility" class="calculator-link">💕 Numerological compatibility</a>
-                    <a href="../lucky-numbers" class="calculator-link">🍀 Lucky numbers</a>
+                    <a href="../" class="calculator-link">🍀 Lucky numbers</a>
                     <a href="how-to-calculate-life-path-number-step-by-step" class="calculator-link">📖 How to calculate your life path number</a>
                 </div>
             </div>
