@@ -1,61 +1,115 @@
 <?php
-$page_title = "Business Numerology | Free Commercial Name Calculator";
-$page_description = "Discover the numerological energy of your business with our free calculator. Analyze commercial names and find the perfect number for your company.";
-$page_keywords = "business numerology, commercial name numerology, numerology calculator, company numbers, brand energy, business numerology, company name numerology";
-$current_page = "home";
+$page_title = "Lucky Numbers | Personal Fortune Numbers Calculator";
+$page_description = "Discover your personalized lucky numbers based on your numerology. Numbers for lottery, important decisions and special moments.";
+$page_keywords = "lucky numbers, personal numbers, fortune numerology, lottery numbers, special numbers, personal luck numerology";
+$current_page = "lucky-numbers";
 
 include 'includes/header.php';
 ?>
 
 <header class="header">
-    <h1>✨ Business Numerology ✨</h1>
-    <p>Discover the numerological energy of your brand and its success potential</p>
+    <h1>✨ Lucky Numbers ✨</h1>
+    <p>Discover your personal numbers of fortune and positive energy</p>
 </header>
 
 <main class="card">
     <section class="input-section">
-        <h2>Calculate Your Company's Numerology</h2>
+        <h2>Calculate Your Lucky Numbers</h2>
+        
         <div class="input-group">
-            <label for="companyName">Your Company or Brand Name:</label>
-            <input type="text" id="companyName" placeholder="e.g. Apple, Microsoft, Tesla..." maxlength="50" aria-describedby="company-help">
-            <small id="company-help" style="color: #666; font-size: 0.9em; margin-top: 5px; display: block;">
-                Enter your company's full name as it appears officially
-            </small>
+            <label for="luckyName">Full name:</label>
+            <input type="text" id="luckyName" placeholder="e.g. John Michael Smith Johnson" maxlength="60">
         </div>
-        <button class="btn" onclick="calculateNumerology()" type="button" aria-label="Calculate business name numerology">
-            Calculate Numerology
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px;">
+            <div class="input-group">
+                <label for="luckyDay">Birth day:</label>
+                <input type="number" id="luckyDay" min="1" max="31" placeholder="15">
+            </div>
+            <div class="input-group">
+                <label for="luckyMonth">Month:</label>
+                <select id="luckyMonth">
+                    <option value="">Month</option>
+                    <option value="1">January</option>
+                    <option value="2">February</option>
+                    <option value="3">March</option>
+                    <option value="4">April</option>
+                    <option value="5">May</option>
+                    <option value="6">June</option>
+                    <option value="7">July</option>
+                    <option value="8">August</option>
+                    <option value="9">September</option>
+                    <option value="10">October</option>
+                    <option value="11">November</option>
+                    <option value="12">December</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="luckyYear">Year:</label>
+                <input type="number" id="luckyYear" min="1900" max="2025" placeholder="1990">
+            </div>
+        </div>
+
+        <small style="color: #666; font-size: 0.9em; margin-bottom: 20px; display: block; text-align: center;">
+            Your lucky numbers are calculated based on your complete personal numerology
+        </small>
+        
+        <button class="btn" onclick="calculateLuckyNumbers()" type="button" aria-label="Calculate lucky numbers">
+            Generate My Lucky Numbers
         </button>
     </section>
 
-    <section id="result" class="result" aria-live="polite">
-        <h2>Result for: <span id="resultName"></span></h2>
-        <div class="number-display" id="numerologyNumber" role="img" aria-label="Numerological number"></div>
-        <div class="meaning" id="meaningContent">
+    <section id="luckyResult" class="result" aria-live="polite">
+        <h2>Lucky Numbers for: <span id="luckyResultName"></span></h2>
+        
+        <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 25px; border-radius: 15px; margin: 20px 0; color: white; text-align: center;">
+            <h3 style="margin-bottom: 15px; color: white;">🍀 Your Main Lucky Numbers</h3>
+            <div id="mainLuckyNumbers" style="font-size: 2em; font-weight: bold; margin: 15px 0;"></div>
+            <p style="opacity: 0.9; font-size: 1.1em;">Use them for important decisions, lottery, and special moments</p>
+        </div>
+
+        <div class="meaning" id="luckyMeaningContent">
             <!-- Content will be generated dynamically -->
         </div>
     </section>
 </main>
 
 <aside class="card info-section">
-    <h3>Why is numerology important in business?</h3>
-    <p>Business numerology has been used by successful entrepreneurs for decades to make strategic decisions about commercial names, launch dates, and brand strategies.</p>
+    <h3>How do Lucky Numbers work?</h3>
+    <p>Lucky numbers are calculated by combining multiple aspects of your personal numerology: your destiny number, life path number, and unique energetic patterns from your birth date and full name.</p>
     
-    <h4>Benefits of knowing your company's numerology:</h4>
+    <h4>What to use your lucky numbers for?</h4>
     <ul>
-        <li><strong>Brand energy:</strong> Each number vibrates with specific energy that can influence your company's success and recognition</li>
-        <li><strong>Customer attraction:</strong> Numbers can resonate with different types of audiences and target markets</li>
-        <li><strong>Strategic decisions:</strong> Many successful entrepreneurs consider numerology for timing and strategy</li>
-        <li><strong>Competitive differentiation:</strong> A name with good numerological energy can stand out in saturated markets</li>
-        <li><strong>Founder confidence:</strong> Believing in your brand's positive energy generates more confidence and determination</li>
-        <li><strong>Energetic coherence:</strong> Aligning name, mission, and values with numerology for greater impact</li>
+        <li><strong>Lottery and games:</strong> Use your main numbers to increase your chances</li>
+        <li><strong>Important decisions:</strong> Dates for signing contracts, moving, starting projects</li>
+        <li><strong>Address selection:</strong> House, office, or apartment numbers</li>
+        <li><strong>Codes and passwords:</strong> Numbers that resonate with your personal energy</li>
+        <li><strong>Special dates:</strong> Days for important events like weddings or launches</li>
+        <li><strong>Investments:</strong> Amounts that align with your numerological vibration</li>
     </ul>
     
-    <h4>Examples of famous companies and their numerology:</h4>
-    <p>Many successful companies have numbers that match their industry and business focus. Numerology can explain why certain names resonate so strongly with the public.</p>
+    <h4>Types of numbers you'll receive:</h4>
+    <ul>
+        <li><strong>🎯 Main Numbers:</strong> Your 5 most powerful numbers for general use</li>
+        <li><strong>🎲 Power Number:</strong> Your strongest number for crucial decisions</li>
+        <li><strong>💰 Abundance Numbers:</strong> Special for financial and material matters</li>
+        <li><strong>❤️ Harmony Numbers:</strong> For relationships and heart matters</li>
+        <li><strong>🚀 Action Numbers:</strong> For new beginnings and initiatives</li>
+        <li><strong>📅 Favorable Days:</strong> Days of the month that are especially lucky for you</li>
+    </ul>
+    
+    <h4>Calculate your complete numerology:</h4>
+    <p><strong>Destiny Number:</strong> Your life purpose. <a href="personal-names" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
+    <p><strong>Life Path Number:</strong> Your life path. <a href="life-path" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
+    <p><strong>Personality Number:</strong> Your outer image. <a href="personality-number" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
+    <p><strong>Compatibility:</strong> With other people. <a href="compatibility" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
+    
+    <h4>💡 Important tip:</h4>
+    <p>Lucky numbers are most effective when you use them with positive intention and confidence. Numerology enhances your natural energy, but always combined with conscious action and good decisions.</p>
 </aside>
 
 <?php include 'includes/footer.php'; ?>
 
-<script src="js/numerology.js"></script>
+<script src="js/lucky-numbers.js"></script>
 </body>
 </html>

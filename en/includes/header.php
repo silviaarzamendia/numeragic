@@ -115,6 +115,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <div class="nav-menu" id="navMenu">
                 <a href="/en/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🍀</span>
+                    <span class="nav-text">Lucky Numbers</span>
+                </a>
+                <a href="/en/business" class="nav-link <?php echo ($current_page == 'business') ? 'active' : ''; ?>">
                     <span class="nav-icon">🏢</span>
                     <span class="nav-text">Business</span>
                 </a>
@@ -134,10 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <span class="nav-icon">💕</span>
                     <span class="nav-text">Compatibility</span>
                 </a>
-                <a href="/en/lucky-numbers" class="nav-link <?php echo ($current_page == 'lucky-numbers') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🍀</span>
-                    <span class="nav-text">Lucky</span>
-                </a>
+                
                 
                 <a href="/en/blog" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
                     <span class="nav-icon">📚</span>
@@ -184,6 +185,7 @@ function getCurrentPageEnglishUrl() {
         '/numero-personalidad' => '/en/personality-number',
         '/compatibilidad' => '/en/compatibility',
         '/numeros-suerte' => '/en/lucky-numbers',
+        '/empresas' => '/en/business',
         '/blog' => '/en/blog',
         '/blog/' => '/en/blog/',
         // Specific blog posts
