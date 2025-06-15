@@ -121,7 +121,7 @@ include '../includes/header.php';
                 <h3>🧮 Analiza tu empresa</h3>
                 <p>¿Quieres saber qué energía numerológica tiene tu empresa o idea de negocio?</p>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Calcular numerología empresarial</a>
+                    <a href="../empresas" class="calculator-link">🏢 Calcular numerología empresarial</a>
                 </div>
             </div>
 
@@ -247,7 +247,7 @@ include '../includes/header.php';
             <div class="related-calculators">
                 <h3>🎯 Aplica estos descubrimientos</h3>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Analiza tu empresa</a>
+                    <a href="../empresas" class="calculator-link">🏢 Analiza tu empresa</a>
                     <a href="como-elegir-nombre-empresa-numerologia" class="calculator-link">📖 Elegir nombre empresarial</a>
                 </div>
             </div>
@@ -374,9 +374,9 @@ include '../includes/header.php';
             <div class="related-calculators">
                 <h3>🚀 Aplica estos conocimientos</h3>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Analiza tu empresa actual</a>
+                    <a href="../empresas" class="calculator-link">🏢 Analiza tu empresa actual</a>
                     <a href="como-elegir-nombre-empresa-numerologia" class="calculator-link">📖 Guía para elegir nombre</a>
-                    <a href="../numeros-suerte" class="calculator-link">🍀 Timing favorable para lanzamientos</a>
+                    <a href="../" class="calculator-link">🍀 Timing favorable para lanzamientos</a>
                 </div>
             </div>
         </div>

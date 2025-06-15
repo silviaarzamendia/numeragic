@@ -119,7 +119,7 @@ include '../includes/header.php';
                 <h3>🔮 Continúa explorando</h3>
                 <div class="calculator-links">
                     <a href="../compatibilidad" class="calculator-link">💕 Compatibilidad numerológica</a>
-                    <a href="../numeros-suerte" class="calculator-link">🍀 Números de la suerte</a>
+                    <a href="../" class="calculator-link">🍀 Números de la suerte</a>
                     <a href="como-calcular-numero-vida-paso-paso" class="calculator-link">📖 Cómo calcular tu número de vida</a>
                 </div>
             </div>

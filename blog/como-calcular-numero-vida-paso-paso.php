@@ -210,7 +210,7 @@ include '../includes/header.php';
                 <div class="calculator-links">
                     <a href="../nombres-personales" class="calculator-link">🎯 Número de destino</a>
                     <a href="../numero-personalidad" class="calculator-link">👁️ Número de personalidad</a>
-                    <a href="../numeros-suerte" class="calculator-link">🍀 Números de la suerte</a>
+                    <a href="../" class="calculator-link">🍀 Números de la suerte</a>
                 </div>
             </div>
 
