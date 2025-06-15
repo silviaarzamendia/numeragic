@@ -160,7 +160,7 @@ include 'includes/header.php';
     <p><strong>Número de Destino:</strong> Tu propósito de vida (nombre completo). <a href="nombres-personales" style="color: #667eea; text-decoration: underline;">→ Calcular aquí</a></p>
     <p><strong>Número de Vida:</strong> Tu camino de vida (fecha de nacimiento). <a href="numero-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aquí</a></p>
     <p><strong>Número de Personalidad:</strong> Tu imagen exterior (consonantes del nombre). <a href="numero-personalidad" style="color: #667eea; text-decoration: underline;">→ Calcular aquí</a></p>
-    <p><strong>Numerología Empresarial:</strong> Energía de marcas y empresas. <a href="index" style="color: #667eea; text-decoration: underline;">→ Calcular aquí</a></p>
+    <p><strong>Numerología Empresarial:</strong> Energía de marcas y empresas. <a href="empresas" style="color: #667eea; text-decoration: underline;">→ Calcular aquí</a></p>
 </aside>
 
 <?php include 'includes/footer.php'; ?>

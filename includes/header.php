@@ -108,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="nav-logo">
                 <a href="/" title="Ir a la página principal de Numeragic - Calculadora de numerología">
                     <img src="/images/numeragic.svg" 
-                         alt="Numeragic - Calculadora de numerología para nombres de empresa y números de la suerte" 
+                         alt="Numeragic - Números de la Suerte y Calculadoras de Numerología" 
                          class="logo">
                 </a>
             </div>

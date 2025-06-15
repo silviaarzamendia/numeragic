@@ -93,7 +93,7 @@ include '../includes/header.php';
                 <h3>💼 Numerología para empresas</h3>
                 <p>¿Estás empezando un negocio? Descubre qué energía numerológica tendrá tu empresa.</p>
                 <div class="calculator-links">
-                    <a href="../index" class="calculator-link">🏢 Calcular numerología empresarial</a>
+                    <a href="../empresas" class="calculator-link">🏢 Calcular numerología empresarial</a>
                 </div>
             </div>
 
