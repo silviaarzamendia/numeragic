@@ -1,0 +1,97 @@
+# Permitir bots de redes sociales
+<IfModule mod_rewrite.c>
+    RewriteCond %{HTTP_USER_AGENT} facebookexternalhit [NC,OR]
+    RewriteCond %{HTTP_USER_AGENT} Twitterbot [NC,OR]
+    RewriteCond %{HTTP_USER_AGENT} LinkedInBot [NC,OR]
+    RewriteCond %{HTTP_USER_AGENT} Googlebot [NC]
+    RewriteRule .* - [E=SOCIAL_BOT:1]
+</IfModule>
+
+# Activar rewrite engine
+RewriteEngine On
+
+# ========== NUEVOS REDIRECTS PARA GOOGLE SEARCH CONSOLE ==========
+# 1. HTTPS y www redirects (siempre primero)
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://numeragic.com/$1 [R=301,L]
+
+# 2. Redirect /en sin slash a /en/ 
+RewriteRule ^en$ /en/ [R=301,L]
+
+# 3. Blog redirects
+RewriteRule ^blog/index\.php$ /blog/ [R=301,L]
+RewriteRule ^blog$ /blog/ [R=301,L]
+
+# 4. Index.php redirects (español e inglés)
+RewriteRule ^index\.php$ / [R=301,L]
+RewriteRule ^en/index\.php$ /en/ [R=301,L]
+# ========== FIN NUEVOS REDIRECTS ==========
+
+# Remover la extensión .php de las URLs
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+# Redireccionar URLs con .php a versión sin extensión (para evitar contenido duplicado)
+RewriteCond %{THE_REQUEST} /([^.]+)\.php [NC]
+RewriteRule ^ /%1 [NC,L,R=301]
+
+# Configuraciones de seguridad y performance
+# Ocultar información del servidor
+ServerSignature Off
+
+# Prevenir acceso a archivos sensibles
+<Files ~ "^\.">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Headers de seguridad optimizados para bots sociales
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # X-Frame-Options condicional - más permisivo para bots sociales
+    SetEnvIf User-Agent "facebookexternalhit|Twitterbot|LinkedInBot|Googlebot" social_bot
+    Header always set X-Frame-Options "SAMEORIGIN" env=!social_bot
+    Header always unset X-Frame-Options env=social_bot
+</IfModule>
+
+# Configurar compresión (mejora velocidad)
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/xml
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/x-javascript
+</IfModule>
+
+# Configurar cache para archivos estáticos
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/jpg "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/gif "access plus 1 month"
+    ExpiresByType image/ico "access plus 1 month"
+    ExpiresByType image/icon "access plus 1 month"
+    ExpiresByType text/x-icon "access plus 1 month"
+    ExpiresByType image/x-icon "access plus 1 month"
+    ExpiresByType application/pdf "access plus 1 month"
+    ExpiresByType audio/x-wav "access plus 1 month"
+    ExpiresByType audio/mpeg "access plus 1 month"
+    ExpiresByType video/mpeg "access plus 1 month"
+    ExpiresByType video/mp4 "access plus 1 month"
+    ExpiresByType video/quicktime "access plus 1 month"
+    ExpiresByType video/x-ms-wmv "access plus 1 month"
+    ExpiresByType application/x-shockwave-flash "access plus 1 month"
+    ExpiresByType text/x-cross-domain-policy "access plus 1 week"
+</IfModule>
