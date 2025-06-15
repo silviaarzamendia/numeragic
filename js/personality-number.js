@@ -49,6 +49,13 @@ function calculatePersonalityNumber() {
     document.getElementById('personalityMeaningContent').innerHTML = getPersonalityMeaning(finalNumber, consonantsUsed);
     document.getElementById('personalityResult').style.display = 'block';
     
+    // 🎯 AGREGAR AQUÍ - Evento para GTM
+    gtag('event', 'calculator_used', {
+        'calculator_type': 'personality',
+        'page_location': 'numero-personalidad', 
+        'consonants_count': consonantsUsed.length,
+        'result_number': finalNumber
+    });
     // Scroll al resultado
     document.getElementById('personalityResult').scrollIntoView({ behavior: 'smooth' });
 }

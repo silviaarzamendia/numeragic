@@ -42,6 +42,13 @@ function calculatePersonalNumerology() {
     document.getElementById('personalMeaningContent').innerHTML = getPersonalMeaning(finalNumber);
     document.getElementById('personalResult').style.display = 'block';
     
+    // 🎯 AGREGAR AQUÍ - Evento para GTM  
+    gtag('event', 'calculator_used', {
+        'calculator_type': 'personal_destiny',
+        'page_location': 'nombres-personales',
+        'name_length': fullName.length,
+        'result_number': finalNumber
+    });
     // Scroll al resultado
     document.getElementById('personalResult').scrollIntoView({ behavior: 'smooth' });
 }

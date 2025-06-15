@@ -98,6 +98,15 @@ function calculateCompatibility() {
     document.getElementById('compatibilityMeaningContent').innerHTML = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
     document.getElementById('compatibilityResult').style.display = 'block';
     
+    // 🎯 AGREGAR AQUÍ - Evento para GTM
+    gtag('event', 'calculator_used', {
+        'calculator_type': 'compatibility',
+        'page_location': 'compatibilidad',
+        'person1_type': person1Type,
+        'person2_type': person2Type,
+        'number1_result': number1,
+        'number2_result': number2
+    });
     // Scroll al resultado
     document.getElementById('compatibilityResult').scrollIntoView({ behavior: 'smooth' });
 }

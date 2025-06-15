@@ -38,6 +38,14 @@ function calculateNumerology() {
     document.getElementById('numerologyNumber').textContent = finalNumber;
     document.getElementById('meaningContent').innerHTML = getMeaning(finalNumber);
     document.getElementById('result').style.display = 'block';
+
+    // 🎯 AGREGAR AQUÍ - Evento para GTM
+    gtag('event', 'calculator_used', {
+        'calculator_type': 'business',
+        'page_location': 'empresas',
+        'company_name_length': companyName.length,
+        'result_number': finalNumber
+    });
     
     // Scroll al resultado
     document.getElementById('result').scrollIntoView({ behavior: 'smooth' });

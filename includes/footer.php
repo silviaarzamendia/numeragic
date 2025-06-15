@@ -41,3 +41,4 @@
         });
     </script>
     <script src="js/cookie-banner.js"></script>
+    <script src="js/gtm-events.js"></script>

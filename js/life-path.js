@@ -40,6 +40,14 @@ function calculateLifePath() {
     document.getElementById('lifePathMeaningContent').innerHTML = getLifePathMeaning(finalNumber);
     document.getElementById('lifePathResult').style.display = 'block';
     
+    // 🎯 AGREGAR AQUÍ - Evento para GTM
+    gtag('event', 'calculator_used', {
+        'calculator_type': 'life_path',
+        'page_location': 'numero-vida',
+        'birth_year': year,
+        'birth_month': month,
+        'result_number': finalNumber
+    });
     // Scroll al resultado
     document.getElementById('lifePathResult').scrollIntoView({ behavior: 'smooth' });
 }
