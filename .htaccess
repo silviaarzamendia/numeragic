@@ -28,6 +28,44 @@ RewriteRule ^index\.php$ / [R=301,L]
 RewriteRule ^en/index\.php$ /en/ [R=301,L]
 # ========== FIN NUEVOS REDIRECTS ==========
 
+# ========== REDIRECTS DE SEGURIDAD ANTI-BOTS ==========
+# Redireccionar intentos de acceso a rutas WordPress (nuestro sitio no usa WordPress)
+RewriteRule ^wp-admin/setup-config(.php)?$ / [R=301,L]
+RewriteRule ^wordpress/wp-admin/setup-config(.php)?$ / [R=301,L] 
+RewriteRule ^wp-admin/setup-config$ / [R=301,L]
+RewriteRule ^wordpress/wp-admin/setup-config$ / [R=301,L]
+
+# Redireccionar intentos de acceso a archivos WordPress comunes
+RewriteRule ^wp-admin/?.*$ / [R=301,L]
+RewriteRule ^wordpress/?.*$ / [R=301,L]
+RewriteRule ^wp-content/?.*$ / [R=301,L]
+RewriteRule ^wp-includes/?.*$ / [R=301,L]
+RewriteRule ^wp-login\.php$ / [R=301,L]
+RewriteRule ^wp-config\.php$ / [R=301,L]
+RewriteRule ^xmlrpc\.php$ / [R=301,L]
+
+# Redireccionar intentos específicos de los logs
+RewriteRule ^wp1/?.*$ / [R=301,L]
+RewriteRule ^site/?.*$ / [R=301,L]
+RewriteRule ^.*wlwmanifest\.xml$ / [R=301,L]
+
+# Redireccionar otros intentos comunes de bots
+RewriteRule ^admin/?.*$ / [R=301,L]
+RewriteRule ^administrator/?.*$ / [R=301,L]
+RewriteRule ^phpmyadmin/?.*$ / [R=301,L]
+RewriteRule ^backup/?.*$ / [R=301,L]
+# ========== FIN REDIRECTS DE SEGURIDAD ==========
+
+# Remover la extensión .php de las URLs
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+# Redireccionar URLs con .php a versión sin extensión (para evitar contenido duplicado)
+RewriteCond %{THE_REQUEST} /([^.]+)\.php [NC]
+RewriteRule ^ /%1 [NC,L,R=301]
+
+
 # Remover la extensión .php de las URLs
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
