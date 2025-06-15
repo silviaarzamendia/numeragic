@@ -1,8 +1,8 @@
 <?php
-$page_title = "Números de la Suerte | Calculadora de Números Personales de Fortuna";
-$page_description = "Descubre tus números de la suerte personalizados basados en tu numerología. Números para lotería, decisiones importantes y momentos especiales.";
-$page_keywords = "números de la suerte, números personales, fortuna numerología, números lotería, números especiales, suerte personal numerología";
-$current_page = "numeros-suerte";
+$page_title = "Números de la Suerte | Calculadora Gratuita Personal - Numeragic";
+$page_description = "Descubre tus números de la suerte personalizados con tu nombre y fecha de nacimiento. Calculadora gratuita para encontrar tu código de la fortuna.";
+$page_keywords = "numeros de la suerte, calculadora suerte personal, numeros fortuna, numeros loteria, suerte numerologia, codigo fortuna";
+$current_page = "home";
 
 include 'includes/header.php';
 ?>

@@ -1,8 +1,8 @@
 <?php
-$page_title = "Lucky Numbers | Personal Fortune Numbers Calculator";
-$page_description = "Discover your personalized lucky numbers based on your numerology. Numbers for lottery, important decisions and special moments.";
-$page_keywords = "lucky numbers, personal numbers, fortune numerology, lottery numbers, special numbers, personal luck numerology";
-$current_page = "lucky-numbers";
+$page_title = "Lucky Numbers | Free Personal Fortune Calculator - Numeragic";
+$page_description = "Discover your personalized lucky numbers with your name and birth date. Free calculator to find your fortune code and personal lucky numbers.";
+$page_keywords = "lucky numbers, personal lucky numbers calculator, fortune numbers, lottery numbers, numerology luck, fortune code, personal luck calculator";
+$current_page = "home";
 
 include 'includes/header.php';
 ?>
