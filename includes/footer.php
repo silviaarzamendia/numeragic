@@ -3,6 +3,10 @@
     <footer class="footer" style="padding-bottom: 20px">
         <p>© <?php echo date('Y'); ?> - Numeragic | Calculadora gratuita</p>
         <p><small>Herramienta de entretenimiento y autoconocimiento basada en numerología tradicional.<br>Los resultados no constituyen asesoramiento profesional ni garantizan resultados específicos. Para decisiones importantes, consulte profesionales calificados.</small></p>
+        <a href="/politica-privacidad">Política de Privacidad</a>
+        <a href="/politica-cookies">Cookies</a>  
+        <a href="/terminos-uso">Términos de Uso</a>
+        <a href="/aviso-legal">Aviso Legal</a>
     </footer>
 
     <script>
@@ -36,3 +40,4 @@
             }
         });
     </script>
+    <script src="js/cookie-banner.js"></script>

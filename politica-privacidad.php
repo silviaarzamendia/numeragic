@@ -123,7 +123,8 @@ include 'includes/header.php';
             <p>Algunos datos pueden ser procesados en servidores fuera de Paraguay:</p>
             <ul>
                 <li><strong>Google (Analytics/AdSense):</strong> EE.UU. bajo Marco de Privacidad UE-EE.UU.</li>
-                <li><strong>Hostinger:</strong> Servidores en Europa con protecciones GDPR</li>
+                <li><strong>Hostinger:</strong> Servidores en Brasil (Sudamérica) con protecciones de seguridad estándar</li>
+                <li><strong>Cloudflare (DNS):</strong> Red global de servidores con protecciones de privacidad</li>
             </ul>
         </div>
 

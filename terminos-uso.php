@@ -93,10 +93,10 @@ include 'includes/header.php';
             
             <h3>6.1 Nuestro contenido:</h3>
             <ul>
-                <li>El diseño, código y contenido original son de Numeragic Team</li>
-                <li>Los algoritmos de cálculo son de nuestra autoría</li>
-                <li>Los artículos del blog están protegidos por derechos de autor</li>
-                <li>El nombre "Numeragic" es de nuestro uso</li>
+                <li>El diseño, código y contenido original son desarrollados para Numeragic Team</li>
+                <li>Los algoritmos de cálculo están adaptados para nuestro uso específico</li>
+                <li>Los artículos del blog y contenido textual son de nuestra autoría</li>
+                <li>El nombre "Numeragic" es nuestra marca comercial</li>
             </ul>
 
             <h3>6.2 Tu uso permitido:</h3>
@@ -108,7 +108,7 @@ include 'includes/header.php';
 
             <h3>6.3 Restricciones:</h3>
             <ul>
-                <li>No copies ni republiques nuestro contenido</li>
+                <li>No copies ni republiques nuestro contenido sin mencionarnos como fuente</li>
                 <li>No uses nuestro nombre o logo sin permiso</li>
                 <li>No crees sitios similares copiando nuestro diseño</li>
             </ul>
@@ -131,7 +131,7 @@ include 'includes/header.php';
                 <h3>Numeragic Team NO se hace responsable de:</h3>
                 <ul>
                     <li>Decisiones tomadas basándose en resultados numerológicos</li>
-                    <li>Pérdidas económicas derivadas del uso del sitio</li>
+                    <li>Pérdidas económicas por decisiones de inversión, lotería o apuestas basadas en nuestros cálculos</li>
                     <li>Problemas personales o relacionales</li>
                     <li>Interrupciones del servicio</li>
                     <li>Errores en los cálculos (aunque nos esforzamos por la precisión)</li>
@@ -157,8 +157,9 @@ include 'includes/header.php';
             <h2>10. Contenido Generado por Usuarios</h2>
             <p>Si en el futuro permitimos comentarios o contenido de usuarios:</p>
             <ul>
+                <li>Al enviar tu comentario, automáticamente nos das permiso para publicarlo en el sitio</li>
+                <li>Solo publicamos comentarios enviados específicamente para ese fin (no otros datos personales)</li>
                 <li>Mantienes la propiedad de tu contenido</li>
-                <li>Nos otorgas licencia para mostrarlo en el sitio</li>
                 <li>Debe cumplir nuestras normas de comunidad</li>
                 <li>Podemos moderar o eliminar contenido inapropiado</li>
                 <li>No somos responsables del contenido de terceros</li>

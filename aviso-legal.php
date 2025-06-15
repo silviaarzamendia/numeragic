@@ -21,7 +21,7 @@ include 'includes/header.php';
                     <li><strong>Email de contacto:</strong> hola@numeragic.com</li>
                     <li><strong>Ubicación:</strong> San Lorenzo, Paraguay</li>
                     <li><strong>Naturaleza:</strong> Persona física - Freelancer</li>
-                    <li><strong>Actividad:</strong> Desarrollo y operación de herramientas numerológicas online</li>
+                    <li><strong>Actividad:</strong> Desarrollo de herramientas digitales para autoconocimiento y entretenimiento</li>
                 </ul>
             </div>
         </div>
@@ -31,7 +31,7 @@ include 'includes/header.php';
             <p><strong>Numeragic</strong> es una plataforma digital que ofrece:</p>
             <ul>
                 <li><strong>Calculadoras numerológicas gratuitas</strong> para entretenimiento y autoconocimiento</li>
-                <li><strong>Contenido educativo</strong> sobre numerología y temas relacionados</li>
+                
                 <li><strong>Herramientas de análisis</strong> basadas en principios numerológicos tradicionales</li>
                 <li><strong>Blog informativo</strong> con artículos sobre numerología</li>
             </ul>
@@ -51,13 +51,13 @@ include 'includes/header.php';
                 <li>Uso personal y no comercial de las herramientas</li>
                 <li>Consulta de contenido para entretenimiento</li>
                 <li>Lectura y compartir enlaces del blog</li>
-                <li>Contacto para consultas legítimas</li>
+                <li>Contacto para consultas técnicas y feedback (no ofrecemos consultas numerológicas personales)</li>
             </ul>
 
             <h3>3.2 Uso Prohibido:</h3>
             <ul>
                 <li>Uso comercial sin autorización</li>
-                <li>Copia o reproducción del contenido</li>
+                <li>Copia o reproducción del contenido  sin mencionarnos como fuente</li>
                 <li>Actividades que dañen el funcionamiento del sitio</li>
                 <li>Uso automatizado excesivo (bots, scrapers)</li>
             </ul>
@@ -79,7 +79,8 @@ include 'includes/header.php';
             <ul>
                 <li><strong>Google Analytics:</strong> Propiedad de Google LLC</li>
                 <li><strong>Google AdSense:</strong> Propiedad de Google LLC</li>
-                <li><strong>Hosting:</strong> Servicios proporcionados por Hostinger</li>
+                <li><strong>Hosting:</strong> Servicios proporcionados por Hostinger (Brasil)</li>
+                <li><strong>DNS:</strong> Cloudflare</li>
             </ul>
 
             <h3>4.3 Derechos Reservados:</h3>
@@ -182,7 +183,7 @@ include 'includes/header.php';
             <ul>
                 <li>Enlaces informativos y de referencia</li>
                 <li>Políticas de Google (Analytics, AdSense)</li>
-                <li>Recursos educativos sobre numerología</li>
+                <li>Sitios de referencia sobre numerología</li>
             </ul>
 
             <h3>9.2 Descargo de responsabilidad:</h3>
@@ -207,7 +208,7 @@ include 'includes/header.php';
 
             <h3>10.2 Notificación:</h3>
             <ul>
-                <li>Cambios importantes se notificarán en el sitio</li>
+                <li>Cambios importantes en términos, privacidad o funcionalidad se notificarán en el sitio</li>
                 <li>Cambios en políticas se indicarán con fecha de actualización</li>
                 <li>El uso continuado implica aceptación de cambios</li>
             </ul>
