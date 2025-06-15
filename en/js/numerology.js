@@ -1,0 +1,212 @@
+function letterToNumber(letter) {
+    const values = {
+        'A': 1, 'B': 2, 'C': 3, 'D': 4, 'E': 5, 'F': 6, 'G': 7, 'H': 8, 'I': 9,
+        'J': 1, 'K': 2, 'L': 3, 'M': 4, 'N': 5, 'O': 6, 'P': 7, 'Q': 8, 'R': 9,
+        'S': 1, 'T': 2, 'U': 3, 'V': 4, 'W': 5, 'X': 6, 'Y': 7, 'Z': 8
+    };
+    return values[letter.toUpperCase()] || 0;
+}
+
+function reduceToSingleDigit(number) {
+    while (number > 9 && number !== 11 && number !== 22 && number !== 33) {
+        number = number.toString().split('').reduce((sum, digit) => sum + parseInt(digit), 0);
+    }
+    return number;
+}
+
+function calculateNumerology() {
+    const name = document.getElementById('companyName').value.trim();
+    
+    if (!name) {
+        alert('Please enter your company name');
+        return;
+    }
+
+    // Calculate the sum of all letters
+    let sum = 0;
+    for (let char of name) {
+        if (char.match(/[A-Za-z]/)) {
+            sum += letterToNumber(char);
+        }
+    }
+
+    // Reduce to a single digit (except master numbers)
+    const finalNumber = reduceToSingleDigit(sum);
+
+    // Show result
+    document.getElementById('resultName').textContent = name;
+    document.getElementById('numerologyNumber').textContent = finalNumber;
+    document.getElementById('meaningContent').innerHTML = getMeaning(finalNumber);
+    document.getElementById('result').style.display = 'block';
+    
+    // Scroll to result
+    document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
+}
+
+function getMeaning(number) {
+    const meanings = {
+        1: {
+            title: "The Innovative Leader",
+            description: "Your company has the energy of leadership and innovation. It's perfect for being a pioneer in its industry.",
+            characteristics: [
+                { label: "Strengths", value: "Leadership, innovation, independence" },
+                { label: "Business type", value: "Startups, technology, consulting" },
+                { label: "Energy", value: "Dynamic and entrepreneurial" },
+                { label: "Potential", value: "Very high for market leadership" }
+            ],
+            advice: "This company is destined to be number one in its field. Focus on innovation and don't be afraid to take calculated risks."
+        },
+        2: {
+            title: "The Diplomatic Collaborator",
+            description: "Your company vibrates with energy of cooperation and diplomacy. Excellent for businesses that require teamwork.",
+            characteristics: [
+                { label: "Strengths", value: "Cooperation, diplomacy, sensitivity" },
+                { label: "Business type", value: "Services, mediation, partnerships" },
+                { label: "Energy", value: "Harmonious and collaborative" },
+                { label: "Potential", value: "Excellent for strategic alliances" }
+            ],
+            advice: "Leverage the collaborative energy. Partnerships and joint ventures will be key to your success."
+        },
+        3: {
+            title: "The Creative Communicator",
+            description: "Your company has extraordinary creative and communicative energy. Perfect for creative industries.",
+            characteristics: [
+                { label: "Strengths", value: "Creativity, communication, optimism" },
+                { label: "Business type", value: "Marketing, arts, entertainment" },
+                { label: "Energy", value: "Joyful and expressive" },
+                { label: "Potential", value: "High in creative industries" }
+            ],
+            advice: "Your company will shine in marketing and communication. Creativity will be your key differentiator."
+        },
+        4: {
+            title: "The Stable Builder",
+            description: "Your company emanates stability and reliability. Ideal for businesses that require solidity and trust.",
+            characteristics: [
+                { label: "Strengths", value: "Stability, organization, reliability" },
+                { label: "Business type", value: "Construction, finance, manufacturing" },
+                { label: "Energy", value: "Solid and trustworthy" },
+                { label: "Potential", value: "Excellent for sustained growth" }
+            ],
+            advice: "Build on solid foundations. Trust and quality will be your best marketing tools."
+        },
+        5: {
+            title: "The Dynamic Adventurer",
+            description: "Your company vibrates with energy of freedom and change. Perfect for dynamic and evolving industries.",
+            characteristics: [
+                { label: "Strengths", value: "Adaptability, freedom, dynamism" },
+                { label: "Business type", value: "Travel, technology, commerce" },
+                { label: "Energy", value: "Versatile and adaptable" },
+                { label: "Potential", value: "High in changing markets" }
+            ],
+            advice: "Stay flexible and adaptable. Market changes will be opportunities for you."
+        },
+        6: {
+            title: "The Responsible Caregiver",
+            description: "Your company has energy of service and responsibility. Excellent for businesses focused on wellbeing.",
+            characteristics: [
+                { label: "Strengths", value: "Responsibility, care, service" },
+                { label: "Business type", value: "Health, education, family" },
+                { label: "Energy", value: "Nurturing and protective" },
+                { label: "Potential", value: "Very high in human services" }
+            ],
+            advice: "Focus on customer service and social responsibility. Your company can make a real difference."
+        },
+        7: {
+            title: "The Specialized Analyst",
+            description: "Your company vibrates with energy of analysis and specialization. Ideal for specific niches and technical expertise.",
+            characteristics: [
+                { label: "Strengths", value: "Analysis, specialization, precision" },
+                { label: "Business type", value: "Research, technology, consulting" },
+                { label: "Energy", value: "Analytical and specialized" },
+                { label: "Potential", value: "Excellent in specific niches" }
+            ],
+            advice: "Become the expert in your industry. Deep specialization will be your competitive advantage."
+        },
+        8: {
+            title: "The Success Magnate",
+            description: "Your company has energy of material success and achievements. Perfect for generating abundance and recognition.",
+            characteristics: [
+                { label: "Strengths", value: "Material success, authority, achievements" },
+                { label: "Business type", value: "Finance, real estate, corporate" },
+                { label: "Energy", value: "Powerful and ambitious" },
+                { label: "Potential", value: "Very high for great achievements" }
+            ],
+            advice: "Think big. Your company has potential for significant material achievements and recognition."
+        },
+        9: {
+            title: "The Humanitarian Visionary",
+            description: "Your company vibrates with energy of universal service and broad vision. Ideal for positive social impact.",
+            characteristics: [
+                { label: "Strengths", value: "Universal vision, service, compassion" },
+                { label: "Business type", value: "NGOs, social impact, global" },
+                { label: "Energy", value: "Inspiring and universal" },
+                { label: "Potential", value: "High for global impact" }
+            ],
+            advice: "Your company can have a positive impact on the world. Focus on long-term vision and common good."
+        },
+        11: {
+            title: "The Inspiring Master (Master Number)",
+            description: "Master number! Your company has energy of inspiration and spiritual mastery. Potential for visionary leadership.",
+            characteristics: [
+                { label: "Strengths", value: "Inspiration, intuition, spiritual leadership" },
+                { label: "Business type", value: "Coaching, spirituality, innovation" },
+                { label: "Energy", value: "Inspirational and visionary" },
+                { label: "Potential", value: "Extraordinary for inspiring changes" }
+            ],
+            advice: "Your company can inspire and transform entire industries. Trust your intuition and unique vision."
+        },
+        22: {
+            title: "The Master Builder (Master Number)",
+            description: "Master number! Your company combines vision with materialization ability. Potential to build something lasting.",
+            characteristics: [
+                { label: "Strengths", value: "Practical vision, construction, materialization" },
+                { label: "Business type", value: "Large projects, infrastructure" },
+                { label: "Energy", value: "Visionary and practical" },
+                { label: "Potential", value: "Extraordinary for great achievements" }
+            ],
+            advice: "Your company can build something that endures over time. Combine your vision with practical action."
+        },
+        33: {
+            title: "The Master Healer (Master Number)",
+            description: "Master number! Your company has energy of healing and universal service. Potential for transformative impact.",
+            characteristics: [
+                { label: "Strengths", value: "Healing, universal service, compassion" },
+                { label: "Business type", value: "Health, wellness, transformation" },
+                { label: "Energy", value: "Healing and transformative" },
+                { label: "Potential", value: "Extraordinary for positive change" }
+            ],
+            advice: "Your company can heal and transform lives. Selfless service will be your path to success."
+        }
+    };
+
+    const meaning = meanings[number];
+    
+    let html = `
+        <h3>${meaning.title}</h3>
+        <p><strong>Description:</strong> ${meaning.description}</p>
+        <div class="characteristics">
+    `;
+    
+    meaning.characteristics.forEach(char => {
+        html += `
+            <div class="char-item">
+                <strong>${char.label}</strong>
+                <span>${char.value}</span>
+            </div>
+        `;
+    });
+    
+    html += `
+        </div>
+        <p style="margin-top: 20px; font-style: italic; color: #667eea;"><strong>Advice:</strong> ${meaning.advice}</p>
+    `;
+    
+    return html;
+}
+
+// Allow calculating with Enter
+document.getElementById('companyName').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+        calculateNumerology();
+    }
+});

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7X77S413P2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-7X77S413P2');
+    </script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-W9W5GXHD');</script>
+    <!-- End Google Tag Manager -->
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?php echo isset($page_title) ? $page_title : 'Calculadora de Numerología Gratis | Nombre, Empresa, Pareja - Numeragic'; ?></title>
+    <meta name="description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerología para nombres, empresas y compatibilidad de pareja. Descubre tu energía numerológica al instante.'; ?>">
+    <meta name="keywords" content="<?php echo isset($page_keywords) ? $page_keywords : 'numerología gratis, calculadora numerológica, numerología empresarial, compatibilidad pareja, números suerte'; ?>">
+    <meta name="author" content="Numeragic">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+    <link rel="shortcut icon" href="/images/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Numeragic" />
+    <link rel="manifest" href="/images/site.webmanifest" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="<?php echo isset($page_title) ? $page_title : 'Calculadora de Numerología Gratis | Nombre, Empresa, Pareja - Numeragic'; ?>">
+    <meta property="og:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerología para nombres, empresas y compatibilidad de pareja. Descubre tu energía numerológica al instante.'; ?>">
+    <meta property="og:url" content="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
+    <meta property="og:site_name" content="Numeragic">
+    <meta property="og:image" content="https://numeragic.com/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="es_ES">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<?php echo isset($page_title) ? $page_title : 'Calculadora de Numerología Gratis | Nombre, Empresa, Pareja - Numeragic'; ?>">
+    <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerología para nombres, empresas y compatibilidad de pareja. Descubre tu energía numerológica al instante.'; ?>">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:image" content="https://numeragic.com/images/og-image.jpg">
+    
+    <!-- Alternate language versions - CORREGIDO -->
+    <link rel="alternate" hreflang="es" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
+    <link rel="alternate" hreflang="en" href="<?php echo getCurrentPageEnglishUrl(); ?>">
+    <link rel="alternate" hreflang="x-default" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Numeragic - Calculadora de Numerología",
+      "description": "Herramienta gratuita para calcular la numerología de nombres, empresas y compatibilidad de pareja. Descubre tu energía numerológica.",
+      "url": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>",
+      "applicationCategory": "EntertainmentApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Cálculo de numerología de nombres",
+        "Numerología empresarial",
+        "Compatibilidad de pareja",
+        "Números de la suerte",
+        "Camino de vida"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Numeragic",
+        "url": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>",
+        "logo": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>/images/numeragic.svg"
+      }
+    }
+    </script>
+    
+    <link rel="canonical" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
+    
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css?v=1.1">
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W9W5GXHD"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <!-- Menú de Navegación -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="/" title="Ir a la página principal de Numeragic - Calculadora de numerología">
+                    <img src="/images/numeragic.svg" 
+                         alt="Numeragic - Calculadora de numerología para nombres de empresa y números de la suerte" 
+                         class="logo">
+                </a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🏢</span>
+                    <span class="nav-text">Empresas</span>
+                </a>
+                <a href="/nombres-personales" class="nav-link <?php echo ($current_page == 'nombres-personales') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🎯</span>
+                    <span class="nav-text">Destino</span>
+                </a>
+                <a href="/numero-vida" class="nav-link <?php echo ($current_page == 'numero-vida') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🛤️</span>
+                    <span class="nav-text">Camino</span>
+                </a>
+                <a href="/numero-personalidad" class="nav-link <?php echo ($current_page == 'numero-personalidad') ? 'active' : ''; ?>">
+                    <span class="nav-icon">👁️</span>
+                    <span class="nav-text">Personalidad</span>
+                </a>
+                <a href="/compatibilidad" class="nav-link <?php echo ($current_page == 'compatibilidad') ? 'active' : ''; ?>">
+                    <span class="nav-icon">💕</span>
+                    <span class="nav-text">Compatibilidad</span>
+                </a>
+                <a href="/numeros-suerte" class="nav-link <?php echo ($current_page == 'numeros-suerte') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🍀</span>
+                    <span class="nav-text">Suerte</span>
+                </a>
+                
+                <a href="/blog" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
+                    <span class="nav-icon">📚</span>
+                    <span class="nav-text">Blog</span>
+                </a>
+                
+                <!-- Selector de idiomas -->
+                <div class="language-selector">
+                    <a href="<?php echo getCurrentPageEnglishUrl(); ?>" class="language-link" title="English version">
+                        <span class="flag-icon">🇺🇸</span>
+                        <span class="lang-text">EN</span>
+                    </a>
+                    <a href="<?php echo getCurrentPageSpanishUrl(); ?>" class="language-link active" title="Versión en español">
+                        <span class="flag-icon">🇪🇸</span>
+                        <span class="lang-text">ES</span>
+                    </a>
+                </div>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+<?php
+// Función para obtener la URL en inglés de la página actual
+function getCurrentPageEnglishUrl() {
+    $currentPath = $_SERVER['REQUEST_URI'];
+    
+    // Mapeo de páginas español -> inglés
+    $pageMapping = [
+        '/' => '/en/',
+        '/nombres-personales' => '/en/personal-names',
+        '/numero-vida' => '/en/life-path',
+        '/numero-personalidad' => '/en/personality-number',
+        '/compatibilidad' => '/en/compatibility',
+        '/numeros-suerte' => '/en/lucky-numbers',
+        '/blog' => '/en/blog',
+        '/blog/' => '/en/blog/',
+        // Blog posts específicos
+        '/blog/que-es-numerologia-guia-completa' => '/en/blog/what-is-numerology-complete-guide',
+        '/blog/como-elegir-nombre-empresa-numerologia' => '/en/blog/how-to-choose-perfect-company-name-numerology',
+        '/blog/compatibilidad-numerologica-parejas-guia' => '/en/blog/numerological-compatibility-couples-guide',
+        '/blog/como-calcular-numero-vida-paso-paso' => '/en/blog/how-to-calculate-life-path-number-step-by-step',
+        '/blog/empresas-exitosas-numerologia-apple-google' => '/en/blog/successful-companies-numerology-apple-google',
+        '/blog/numeros-atraen-amor-relaciones' => '/en/blog/numbers-that-attract-love-lasting-relationships'
+    ];
+    
+    // Si existe mapeo directo, usarlo
+    if (isset($pageMapping[$currentPath])) {
+        return $pageMapping[$currentPath];
+    }
+    
+    // Si no existe mapeo, asumir que ya está en inglés o crear mapeo básico
+    if (strpos($currentPath, '/en/') === 0) {
+        return $currentPath; // Ya está en inglés
+    }
+    
+    // Default: agregar /en/ al inicio
+    return '/en' . $currentPath;
+}
+
+// Función para obtener la URL en español de la página actual
+function getCurrentPageSpanishUrl() {
+    $currentPath = $_SERVER['REQUEST_URI'];
+    
+    // Si ya estamos en español (sin /en/), devolver la misma URL
+    if (strpos($currentPath, '/en/') !== 0) {
+        return $currentPath;
+    }
+    
+    // Mapeo de páginas inglés -> español
+    $pageMapping = [
+        '/en/' => '/',
+        '/en/personal-names' => '/nombres-personales',
+        '/en/life-path' => '/numero-vida',
+        '/en/personality-number' => '/numero-personalidad',
+        '/en/compatibility' => '/compatibilidad',
+        '/en/lucky-numbers' => '/numeros-suerte',
+        '/en/blog' => '/blog',
+        '/en/blog/' => '/blog/',
+        // Blog posts específicos
+        '/en/blog/what-is-numerology-complete-guide' => '/blog/que-es-numerologia-guia-completa',
+        '/en/blog/how-to-choose-perfect-company-name-numerology' => '/blog/como-elegir-nombre-empresa-numerologia',
+        '/en/blog/numerological-compatibility-couples-guide' => '/blog/compatibilidad-numerologica-parejas-guia',
+        '/en/blog/how-to-calculate-life-path-number-step-by-step' => '/blog/como-calcular-numero-vida-paso-paso',
+        '/en/blog/successful-companies-numerology-apple-google' => '/blog/empresas-exitosas-numerologia-apple-google',
+        '/en/blog/numbers-that-attract-love-lasting-relationships' => '/blog/numeros-atraen-amor-relaciones'
+    ];
+    
+    // Si existe mapeo directo, usarlo
+    if (isset($pageMapping[$currentPath])) {
+        return $pageMapping[$currentPath];
+    }
+    
+    // Default: quitar /en/ del inicio
+    return str_replace('/en/', '/', $currentPath);
+}
+?>
