@@ -76,8 +76,6 @@ function calculatePersonalityNumber() {
             'consonants_count': consonantsUsed.length,
             'first_name_length': firstName.length,
             'last_name_length': lastName.length,
-            'result_number': finalNumber,
-            'is_master_number': [11, 22, 33].includes(finalNumber),
             'calculation_duration_ms': calculationTime,
             'session_value': getSessionValue(),
             'conversion_value': 1
@@ -85,11 +83,9 @@ function calculatePersonalityNumber() {
         
         // Evento específico
         gtag('event', 'calculator_used', {
-            'result_number': finalNumber,
             'consonants_ratio': consonantsUsed.length / fullName.replace(/\s/g, '').length,
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
-            'high_value_content': [11, 22, 33].includes(finalNumber),
             'calculation_successful': true
         });
         

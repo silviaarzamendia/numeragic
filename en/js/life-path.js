@@ -72,8 +72,6 @@ function calculateLifePath() {
             'birth_day': day,
             'birth_decade': Math.floor(year / 10) * 10,
             'age_category': getAgeCategory(year),
-            'result_number': finalNumber,
-            'is_master_number': [11, 22, 33].includes(finalNumber),
             'calculation_duration_ms': calculationTime,
             'session_value': getSessionValue(),
             'conversion_value': 1
@@ -81,23 +79,13 @@ function calculateLifePath() {
         
         // Evento específico
         gtag('event', 'life_path_calculated', {
-            'result_number': finalNumber,
             'birth_decade': Math.floor(year / 10) * 10,
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
-            'high_value_content': [11, 22, 33].includes(finalNumber),
             'calculation_successful': true
         });
         
-        // Track contenido premium (números maestros)
-        if ([11, 22, 33].includes(finalNumber)) {
-            console.log('🌟 Número maestro detectado!');
-            gtag('event', 'premium_content_viewed', {
-                'content_type': 'master_number_life_path',
-                'premium_value': 'high',
-                'calculator_type': 'life_path'
-            });
-        }
+        
         
         console.log('📊 Tracking de número de vida enviado');
         

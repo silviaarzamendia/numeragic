@@ -139,7 +139,6 @@ function calculateCompatibility() {
             'both_master_numbers': (isMasterNumber(number1) && isMasterNumber(number2)),
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
-            'high_value_content': true,
             'calculation_successful': true
         });
         

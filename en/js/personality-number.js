@@ -76,8 +76,6 @@ function calculatePersonalityNumber() {
             'first_name_length': firstName.length,
             'last_name_length': lastName.length,
             'consonants_count': consonantsUsed.length,
-            'result_number': finalNumber,
-            'is_master_number': [11, 22, 33].includes(finalNumber),
             'calculation_duration_ms': calculationTime,
             'session_value': getSessionValue(),
             'conversion_value': 1
@@ -85,24 +83,14 @@ function calculatePersonalityNumber() {
         
         // Evento específico
         gtag('event', 'personality_number_calculated', {
-            'result_number': finalNumber,
             'consonants_count': consonantsUsed.length,
             'name_complexity': getNameComplexity(fullName),
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
-            'high_value_content': [11, 22, 33].includes(finalNumber),
             'calculation_successful': true
         });
         
-        // Track contenido premium (números maestros)
-        if ([11, 22, 33].includes(finalNumber)) {
-            console.log('🌟 Número maestro detectado!');
-            gtag('event', 'premium_content_viewed', {
-                'content_type': 'master_number_personality',
-                'premium_value': 'high',
-                'calculator_type': 'personality'
-            });
-        }
+        
         
         console.log('📊 Tracking de número de personalidad enviado');
         

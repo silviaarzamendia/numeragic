@@ -89,7 +89,6 @@ function calculateLuckyNumbers() {
             'has_master_numbers': luckyNumbers.main.some(n => [11, 22, 33].includes(n)),
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
-            'high_value_content': true,
             'calculation_successful': true
         });
         

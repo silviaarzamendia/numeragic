@@ -92,15 +92,7 @@ function calculateNumerology() {
             'calculation_successful': true
         });
         
-        // Track contenido premium (números maestros)
-        if ([11, 22, 33].includes(finalNumber)) {
-            console.log('🌟 Número maestro detectado!');
-            gtag('event', 'premium_content_viewed', {
-                'content_type': 'master_number_business',
-                'premium_value': 'high',
-                'calculator_type': 'business'
-            });
-        }
+        
         
         console.log('📊 Tracking comercial enviado correctamente');
         
