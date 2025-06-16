@@ -73,7 +73,6 @@ function calculatePersonalityNumber() {
         // Evento principal
         trackCalculatorUsage('personality', {
             'name_length_category': categorizeLength(fullName.length),
-            'consonants_count': consonantsUsed.length,
             'first_name_length': firstName.length,
             'last_name_length': lastName.length,
             'calculation_duration_ms': calculationTime,
