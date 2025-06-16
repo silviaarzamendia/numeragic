@@ -67,11 +67,6 @@ function calculateLifePath() {
         
         // Evento principal
         trackCalculatorUsage('life_path', {
-            'birth_year': year,
-            'birth_month': month,
-            'birth_day': day,
-            'birth_decade': Math.floor(year / 10) * 10,
-            'age_category': getAgeCategory(year),
             'calculation_duration_ms': calculationTime,
             'session_value': getSessionValue(),
             'conversion_value': 1
@@ -79,7 +74,6 @@ function calculateLifePath() {
         
         // Evento específico
         gtag('event', 'life_path_calculated', {
-            'birth_decade': Math.floor(year / 10) * 10,
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true

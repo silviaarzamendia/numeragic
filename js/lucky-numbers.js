@@ -75,7 +75,6 @@ function calculateLuckyNumbers() {
         // Evento principal
         trackCalculatorUsage('lucky_numbers', {
             'name_length_category': categorizeLength(name.length),
-            'birth_decade': Math.floor(year / 10) * 10,
             'complete_profile_provided': true,
             'numbers_generated_count': luckyNumbers.main.length,
             'calculation_duration_ms': calculationTime,
@@ -85,8 +84,6 @@ function calculateLuckyNumbers() {
         
         // Evento específico
         gtag('event', 'lucky_numbers_calculated', {
-            'numbers_count': luckyNumbers.main.length,
-            'has_master_numbers': luckyNumbers.main.some(n => [11, 22, 33].includes(n)),
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true
