@@ -306,11 +306,6 @@ if (yearInput) {
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
 
 
-function categorizeNumber(number) {
-    if ([11, 22, 33].includes(number)) return 'master_number';
-    if (number >= 1 && number <= 9) return 'single_digit';
-    return 'compound';
-}
 
 function getAgeCategory(birthYear) {
     const currentYear = new Date().getFullYear();

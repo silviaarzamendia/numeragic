@@ -69,9 +69,7 @@ function calculateNumerology() {
         trackCalculatorUsage('business', {
             // Datos para AdSense optimization
 
-            'input_language': detectLanguage(name),
-            'has_numbers': /\d/.test(name),
-            'has_special_chars': /[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/.test(name),
+            
             'calculation_duration_ms': calculationTime,
             
             // Datos para SEO y UX
@@ -288,16 +286,7 @@ document.addEventListener('DOMContentLoaded', function() {
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
 
 
-function categorizeNumber(number) {
-    if ([11, 22, 33].includes(number)) return 'master_number';
-    if (number >= 1 && number <= 9) return 'single_digit';
-    return 'compound';
-}
 
-function detectLanguage(text) {
-    const spanishChars = /[ñáéíóúü]/i;
-    return spanishChars.test(text) ? 'spanish' : 'other';
-}
 
 
 function getSessionValue() {

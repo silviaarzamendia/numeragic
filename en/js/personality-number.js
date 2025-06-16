@@ -291,12 +291,6 @@ document.addEventListener('DOMContentLoaded', function() {
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
 
 
-function categorizeNumber(number) {
-    if ([11, 22, 33].includes(number)) return 'master_number';
-    if (number >= 1 && number <= 9) return 'single_digit';
-    return 'compound';
-}
-
 
 function getSessionValue() {
     const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
