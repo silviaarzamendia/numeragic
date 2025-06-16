@@ -126,13 +126,7 @@ include 'includes/header.php';
                 <p id="person2Info" style="color: #4a5568; font-weight: 600;"></p>
             </div>
         </div>
-        <div style="text-align: center; margin: 20px 0;">
-            <p><span id="type1Display"></span> vs <span id="type2Display"></span></p>
-            <div style="background: #f0f4f8; padding: 15px; border-radius: 10px; margin: 10px 0;">
-                <h3>Puntuación: <span id="compatibilityScore"></span></h3>
-                <h4>Nivel: <span id="compatibilityLevel"></span></h4>
-            </div>
-        </div>
+        
         <div class="meaning" id="compatibilityMeaning">
             <!-- El contenido se generará dinámicamente -->
         </div>

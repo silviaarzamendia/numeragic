@@ -112,10 +112,7 @@ function calculateCompatibility() {
         document.getElementById('type1Display').textContent = typeNames[person1Type];
         document.getElementById('type2Display').textContent = typeNames[person2Type];
         
-        const compatibility = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
-        document.getElementById('compatibilityScore').textContent = compatibility.score + '%';
-        document.getElementById('compatibilityLevel').textContent = compatibility.level;
-        document.getElementById('compatibilityMeaning').innerHTML = compatibility;
+        document.getElementById('compatibilityMeaning').innerHTML = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
         document.getElementById('compatibilityResult').style.display = 'block';
         
         console.log('✅ Cálculo de compatibilidad completado');
