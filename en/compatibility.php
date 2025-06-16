@@ -26,9 +26,9 @@ include 'includes/header.php';
                 <div class="input-group">
                     <label for="person1Type">Calculation type:</label>
                     <select id="person1Type">
-                        <option value="destino">Destiny Number (full name)</option>
-                        <option value="vida">Life Path Number (birth date)</option>
-                        <option value="personalidad">Personality Number (consonants)</option>
+                        <option value="destiny">Destiny Number</option>     <!-- destino → destiny -->
+                        <option value="life">Life Path Number</option>      <!-- vida → life -->
+                        <option value="personality">Personality Number</option> <!-- personalidad → personality -->
                     </select>
                 </div>
                 <div id="person1DateFields" style="display: none;">
@@ -70,9 +70,9 @@ include 'includes/header.php';
                 <div class="input-group">
                     <label for="person2Type">Calculation type:</label>
                     <select id="person2Type">
-                        <option value="destino">Destiny Number (full name)</option>
-                        <option value="vida">Life Path Number (birth date)</option>
-                        <option value="personalidad">Personality Number (consonants)</option>
+                        <option value="destiny">Destiny Number</option>
+                        <option value="life">Life Path Number</option> 
+                        <option value="personality">Personality Number</option>
                     </select>
                 </div>
                 <div id="person2DateFields" style="display: none;">
