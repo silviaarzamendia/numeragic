@@ -18,16 +18,13 @@
     })(window,document,'script','dataLayer','GTM-W9W5GXHD');</script>
     <!-- End Google Tag Manager -->
     
-    <meta charset="UTF-8">
+    <meta charset="UTF-8"> 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Business Numerology | Free Commercial Name Calculator</title>
-    <meta name="description" content="Discover the numerological energy of your business with our free calculator. Analyze commercial names and find the perfect number for your company.">
-    <meta name="keywords" content="business numerology, commercial name numerology, numerology calculator, company numbers, brand energy, business numerology, company name numerology">
+    <title><?php echo isset($page_title) ? $page_title : 'Free Numerology Calculator | Name, Business, Couple - Numeragic'; ?></title>
+    <meta name="description" content="<?php echo isset($page_description) ? $page_description : 'Free numerology calculator for names, businesses and couple compatibility. Discover your numerological energy instantly.'; ?>">
+    <meta name="keywords" content="<?php echo isset($page_keywords) ? $page_keywords : 'free numerology, numerology calculator, business numerology, couple compatibility, lucky numbers'; ?>">
     <meta name="author" content="Numeragic">
     <meta name="robots" content="index, follow">
-    
-    <!-- CANONICAL URL AÑADIDA -->
-    <link rel="canonical" href="https://numeragic.com/en/">
     
     <link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
@@ -38,9 +35,9 @@
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Business Numerology | Free Commercial Name Calculator">
-    <meta property="og:description" content="Discover the numerological energy of your business with our free calculator. Analyze commercial names and find the perfect number for your company.">
-    <meta property="og:url" content="https://numeragic.com/en/">
+    <meta property="og:title" content="<?php echo isset($page_title) ? $page_title : 'Free Numerology Calculator | Name, Business, Couple - Numeragic'; ?>">
+    <meta property="og:description" content="<?php echo isset($page_description) ? $page_description : 'Free numerology calculator for names, businesses and couple compatibility. Discover your numerological energy instantly.'; ?>">
+    <meta property="og:url" content="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
     <meta property="og:site_name" content="Numeragic">
     <meta property="og:image" content="https://numeragic.com/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -50,24 +47,24 @@
     
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Business Numerology | Free Commercial Name Calculator">
-    <meta name="twitter:description" content="Discover the numerological energy of your business with our free calculator. Analyze commercial names and find the perfect number for your company.">
+    <meta name="twitter:title" content="<?php echo isset($page_title) ? $page_title : 'Free Numerology Calculator | Name, Business, Couple - Numeragic'; ?>">
+    <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Free numerology calculator for names, businesses and couple compatibility. Discover your numerological energy instantly.'; ?>">
     <meta name="twitter:image" content="https://numeragic.com/images/og-image.jpg">
     
     <!-- Alternate language versions -->
-    <link rel="alternate" hreflang="en" href="https://numeragic.com/en/">
-    <link rel="alternate" hreflang="es" href="https://numeragic.com/">
-    <link rel="alternate" hreflang="x-default" href="https://numeragic.com/">
+    <link rel="alternate" hreflang="en" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
+    <link rel="alternate" hreflang="es" href="<?php echo getCurrentPageSpanishUrl(); ?>">
+    <link rel="alternate" hreflang="x-default" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
     
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      "name": "Numeragic - Business Numerology Calculator",
-      "description": "Free tool to calculate business name numerology and discover your company's energetic vibration.",
-      "url": "https://numeragic.com/en/",
-      "applicationCategory": "BusinessApplication",
+      "name": "Numeragic - Numerology Calculator",
+      "description": "Free tool to calculate numerology for names, businesses and couple compatibility. Discover your numerological energy.",
+      "url": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>",
+      "applicationCategory": "EntertainmentApplication",
       "operatingSystem": "Web",
       "inLanguage": "en",
       "offers": {
@@ -76,27 +73,29 @@
         "priceCurrency": "USD"
       },
       "featureList": [
-        "Business name numerology calculation",
-        "Company name energy analysis",
-        "Numerological compatibility",
-        "Lucky numbers generator",
-        "Life path calculation"
+        "Name numerology calculation",
+        "Business numerology",
+        "Couple compatibility",
+        "Lucky numbers",
+        "Life path"
       ],
       "author": {
         "@type": "Organization",
         "name": "Numeragic",
-        "url": "https://numeragic.com/",
-        "logo": "https://numeragic.com/images/numeragic.svg"
+        "url": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>",
+        "logo": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>/images/numeragic.svg"
       }
     }
     </script>
+    
+    <link rel="canonical" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
     
     <!-- Preload critical resources -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=1.1">
+    <link rel="stylesheet" href="/css/styles.css?v=1.2">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -184,7 +183,6 @@ function getCurrentPageEnglishUrl() {
         '/numero-vida' => '/en/life-path',
         '/numero-personalidad' => '/en/personality-number',
         '/compatibilidad' => '/en/compatibility',
-        '/numeros-suerte' => '/en/lucky-numbers',
         '/empresas' => '/en/business',
         '/blog' => '/en/blog',
         '/blog/' => '/en/blog/',
@@ -217,7 +215,6 @@ function getCurrentPageSpanishUrl() {
         '/en/life-path' => '/numero-vida',
         '/en/personality-number' => '/numero-personalidad',
         '/en/compatibility' => '/compatibilidad',
-        '/en/lucky-numbers' => '/numeros-suerte',
         '/en/business' => '/empresas',
         '/en/blog' => '/blog',
         '/en/blog/' => '/blog/',

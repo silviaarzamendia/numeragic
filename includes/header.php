@@ -178,7 +178,6 @@ function getCurrentPageEnglishUrl() {
         '/numero-vida' => '/en/life-path',
         '/numero-personalidad' => '/en/personality-number',
         '/compatibilidad' => '/en/compatibility',
-        '/numeros-suerte' => '/en/lucky-numbers',
         '/empresas' => '/en/business',
         '/blog' => '/en/blog',
         '/blog/' => '/en/blog/',
@@ -221,7 +220,7 @@ function getCurrentPageSpanishUrl() {
         '/en/life-path' => '/numero-vida',
         '/en/personality-number' => '/numero-personalidad',
         '/en/compatibility' => '/compatibilidad',
-        '/en/lucky-numbers' => '/numeros-suerte',
+        '/en/business' => '/empresas',
         '/en/blog' => '/blog',
         '/en/blog/' => '/blog/',
         // Blog posts específicos
