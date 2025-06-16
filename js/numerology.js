@@ -68,14 +68,13 @@ function calculateNumerology() {
         // Evento principal de conversión
         trackCalculatorUsage('business', {
             // Datos para AdSense optimization
-            'input_length_category': categorizeLength(name.length),
             'input_language': detectLanguage(name),
             'has_numbers': /\d/.test(name),
             'has_special_chars': /[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/.test(name),
             'calculation_duration_ms': calculationTime,
             
             // Datos para SEO y UX
-            'result_type': categorizeNumber(finalNumber),
+           
             'session_value': getSessionValue(),
             
             // Business metrics
@@ -85,8 +84,6 @@ function calculateNumerology() {
         
         // Evento específico para resultado
         gtag('event', 'business_numerology_calculated', {
-            'result_category': categorizeNumber(finalNumber),
-            'input_complexity': getInputComplexity(name),
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true
@@ -108,11 +105,7 @@ function calculateNumerology() {
 }
 
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-function categorizeLength(length) {
-    if (length <= 10) return 'short';
-    if (length <= 20) return 'medium';
-    return 'long';
-}
+
 
 function categorizeNumber(number) {
     if ([11, 22, 33].includes(number)) return 'master_number';
@@ -125,19 +118,6 @@ function detectLanguage(text) {
     return spanishChars.test(text) ? 'spanish' : 'other';
 }
 
-function getInputComplexity(text) {
-    const factors = [
-        text.length > 15,
-        /\d/.test(text),
-        /[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/.test(text),
-        text.split(' ').length > 2
-    ];
-    const complexity = factors.filter(Boolean).length;
-    
-    if (complexity >= 3) return 'high';
-    if (complexity >= 2) return 'medium';
-    return 'low';
-}
 
 function getSessionValue() {
     const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');

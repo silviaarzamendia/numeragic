@@ -304,11 +304,7 @@ if (yearInput) {
 }
 
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-function categorizeLength(length) {
-    if (length <= 10) return 'short';
-    if (length <= 20) return 'medium';
-    return 'long';
-}
+
 
 function categorizeNumber(number) {
     if ([11, 22, 33].includes(number)) return 'master_number';

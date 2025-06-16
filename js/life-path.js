@@ -276,11 +276,7 @@ document.getElementById('birthYear').style.cssText = `
 `;
 
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-function categorizeLength(length) {
-    if (length <= 10) return 'short';
-    if (length <= 20) return 'medium';
-    return 'long';
-}
+
 
 function getSessionValue() {
     const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');

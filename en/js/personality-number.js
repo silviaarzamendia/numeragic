@@ -72,10 +72,7 @@ function calculatePersonalityNumber() {
         
         // Evento principal
         trackCalculatorUsage('personality', {
-            'name_length_category': categorizeLength(fullName.length),
-            'first_name_length': firstName.length,
-            'last_name_length': lastName.length,
-            'consonants_count': consonantsUsed.length,
+            
             'calculation_duration_ms': calculationTime,
             'session_value': getSessionValue(),
             'conversion_value': 1
@@ -83,8 +80,6 @@ function calculatePersonalityNumber() {
         
         // Evento específico
         gtag('event', 'personality_number_calculated', {
-            'consonants_count': consonantsUsed.length,
-            'name_complexity': getNameComplexity(fullName),
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true
@@ -294,11 +289,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-function categorizeLength(length) {
-    if (length <= 10) return 'short';
-    if (length <= 20) return 'medium';
-    return 'long';
-}
+
 
 function categorizeNumber(number) {
     if ([11, 22, 33].includes(number)) return 'master_number';
@@ -306,19 +297,6 @@ function categorizeNumber(number) {
     return 'compound';
 }
 
-function getNameComplexity(text) {
-    const factors = [
-        text.length > 15,
-        /\d/.test(text),
-        /[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/.test(text),
-        text.split(' ').length > 2
-    ];
-    const complexity = factors.filter(Boolean).length;
-    
-    if (complexity >= 3) return 'high';
-    if (complexity >= 2) return 'medium';
-    return 'low';
-}
 
 function getSessionValue() {
     const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');

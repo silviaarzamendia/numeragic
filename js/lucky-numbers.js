@@ -74,7 +74,6 @@ function calculateLuckyNumbers() {
         
         // Evento principal
         trackCalculatorUsage('lucky_numbers', {
-            'name_length_category': categorizeLength(name.length),
             'complete_profile_provided': true,
             'numbers_generated_count': luckyNumbers.main.length,
             'calculation_duration_ms': calculationTime,
@@ -318,11 +317,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-function categorizeLength(length) {
-    if (length <= 10) return 'short';
-    if (length <= 20) return 'medium';
-    return 'long';
-}
+
 
 function getSessionValue() {
     const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');

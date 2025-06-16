@@ -72,9 +72,7 @@ function calculatePersonalityNumber() {
         
         // Evento principal
         trackCalculatorUsage('personality', {
-            'name_length_category': categorizeLength(fullName.length),
-            'first_name_length': firstName.length,
-            'last_name_length': lastName.length,
+            
             'calculation_duration_ms': calculationTime,
             'session_value': getSessionValue(),
             'conversion_value': 1
@@ -82,7 +80,7 @@ function calculatePersonalityNumber() {
         
         // Evento específico
         gtag('event', 'calculator_used', {
-            'consonants_ratio': consonantsUsed.length / fullName.replace(/\s/g, '').length,
+            
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true
@@ -271,11 +269,7 @@ document.getElementById('personalityLastName').addEventListener('keypress', func
 });
 
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-function categorizeLength(length) {
-    if (length <= 10) return 'short';
-    if (length <= 20) return 'medium';
-    return 'long';
-}
+
 
 function getSessionValue() {
     const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');

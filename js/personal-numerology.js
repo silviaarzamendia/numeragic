@@ -65,9 +65,7 @@ function calculatePersonalNumerology() {
         
         // Evento principal
         trackCalculatorUsage('personal_names', {
-            'name_length_category': categorizeLength(fullName.length),
-            'first_name_length': firstName.length,
-            'last_name_length': lastName.length,
+            
             'calculation_duration_ms': calculationTime,
             'session_value': getSessionValue(),
             'conversion_value': 1
@@ -75,7 +73,6 @@ function calculatePersonalNumerology() {
         
         // Evento específico
         gtag('event', 'calculator_used', {
-            'name_complexity': getNameComplexity(fullName),
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true
@@ -295,25 +292,7 @@ document.getElementById('lastName').addEventListener('keypress', function(e) {
 });
 
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-function categorizeLength(length) {
-    if (length <= 10) return 'short';
-    if (length <= 20) return 'medium';
-    return 'long';
-}
 
-function getNameComplexity(name) {
-    const factors = [
-        name.length > 15,
-        /\d/.test(name),
-        /[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/.test(name),
-        name.split(' ').length > 2
-    ];
-    const complexity = factors.filter(Boolean).length;
-    
-    if (complexity >= 3) return 'high';
-    if (complexity >= 2) return 'medium';
-    return 'low';
-}
 
 function getSessionValue() {
     const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');

@@ -123,8 +123,7 @@ function calculateCompatibility() {
         
         // Evento principal
         trackCalculatorUsage('compatibility', {
-            'input1_length_category': categorizeLength(person1Name.length),
-            'input2_length_category': categorizeLength(person2Name.length),
+
             'calculation_type_1': person1Type,
             'calculation_type_2': person2Type,
             'both_same_type': person1Type === person2Type,
@@ -366,11 +365,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-function categorizeLength(length) {
-    if (length <= 10) return 'short';
-    if (length <= 20) return 'medium';
-    return 'long';
-}
+
 
 function getSessionValue() {
     const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
