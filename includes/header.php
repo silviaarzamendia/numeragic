@@ -179,7 +179,7 @@ function getCurrentPageEnglishUrl() {
         '/numero-personalidad' => '/en/personality-number',
         '/compatibilidad' => '/en/compatibility',
         '/numeros-suerte' => '/en/lucky-numbers',
-        '/en/business' => '/empresas',
+        '/empresas' => '/en/business',
         '/blog' => '/en/blog',
         '/blog/' => '/en/blog/',
         // Blog posts específicos
