@@ -15,40 +15,161 @@ function reduceToSingleDigit(number) {
 }
 
 function calculateNumerology() {
-    const name = document.getElementById('companyName').value.trim();
+    console.log('🎯 calculateNumerology iniciando...');
     
+    const name = document.getElementById('companyName').value.trim();
+    const startTime = Date.now();
+    
+    console.log('📝 Nombre ingresado:', name.length > 0 ? 'SÍ' : 'NO');
+    
+    // 🚨 TRACKING: Error - Campo vacío
     if (!name) {
+        console.log('🚨 Error: Campo vacío');
+        trackBusinessError('empty_input_business', 'medium');
         alert('Por favor, ingresa el nombre de tu empresa');
         return;
     }
 
-    // Calcular la suma de todas las letras
-    let sum = 0;
-    for (let char of name) {
-        if (char.match(/[A-Za-z]/)) {
-            sum += letterToNumber(char);
-        }
+    // 🚨 TRACKING: Error - Muy corto
+    if (name.length < 2) {
+        console.log('🚨 Error: Nombre muy corto');
+        trackBusinessError('input_too_short_business', 'low');
+        alert('El nombre debe tener al menos 2 caracteres');
+        return;
     }
 
-    // Reducir a un solo dígito (excepto números maestros)
-    const finalNumber = reduceToSingleDigit(sum);
+    try {
+        console.log('🔢 Iniciando cálculo numerológico...');
+        
+        // Calcular la suma de todas las letras
+        let sum = 0;
+        for (let char of name) {
+            if (char.match(/[A-Za-z]/)) {
+                sum += letterToNumber(char);
+            }
+        }
 
-    // Mostrar resultado
-    document.getElementById('resultName').textContent = name;
-    document.getElementById('numerologyNumber').textContent = finalNumber;
-    document.getElementById('meaningContent').innerHTML = getMeaning(finalNumber);
-    document.getElementById('result').style.display = 'block';
+        // Reducir a un solo dígito (excepto números maestros)
+        const finalNumber = reduceToSingleDigit(sum);
+        
+        console.log('✅ Cálculo completado. Resultado:', finalNumber);
 
-    // 🎯 AGREGAR AQUÍ - Evento para GTM
-    gtag('event', 'calculator_used', {
-        'calculator_type': 'business',
-        'page_location': 'empresas',
-        'company_name_length': companyName.length,
-        'result_number': finalNumber
-    });
+        // Mostrar resultado
+        document.getElementById('resultName').textContent = name;
+        document.getElementById('numerologyNumber').textContent = finalNumber;
+        document.getElementById('meaningContent').innerHTML = getMeaning(finalNumber);
+        document.getElementById('result').style.display = 'block';
+
+        // 🚀 TRACKING COMERCIAL COMPLETO
+        const calculationTime = Date.now() - startTime;
+        
+        console.log('📊 Enviando tracking comercial...');
+        
+        // Evento principal de conversión
+        trackCalculatorUsage('business', {
+            // Datos para AdSense optimization
+            'input_length_category': categorizeLength(name.length),
+            'input_language': detectLanguage(name),
+            'has_numbers': /\d/.test(name),
+            'has_special_chars': /[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/.test(name),
+            'calculation_duration_ms': calculationTime,
+            
+            // Datos para SEO y UX
+            'result_type': categorizeNumber(finalNumber),
+            'session_value': getSessionValue(),
+            
+            // Business metrics
+            'conversion_value': 1,
+            'user_satisfaction_proxy': calculationTime < 1000 ? 'fast' : 'slow'
+        });
+        
+        // Evento específico para resultado
+        gtag('event', 'business_numerology_calculated', {
+            'result_category': categorizeNumber(finalNumber),
+            'input_complexity': getInputComplexity(name),
+            'user_engagement': getUserEngagementLevel(),
+            'adsense_value': calculateAdsenseValue(),
+            'calculation_successful': true
+        });
+        
+        // Track contenido premium (números maestros)
+        if ([11, 22, 33].includes(finalNumber)) {
+            console.log('🌟 Número maestro detectado!');
+            gtag('event', 'premium_content_viewed', {
+                'content_type': 'master_number_business',
+                'premium_value': 'high',
+                'calculator_type': 'business'
+            });
+        }
+        
+        console.log('📊 Tracking comercial enviado correctamente');
+        
+        // Scroll al resultado
+        document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
+        
+    } catch (error) {
+        console.log('🚨 Error en cálculo:', error);
+        trackBusinessError('calculation_failed_business', 'high');
+        console.error('Error en cálculo:', error);
+        alert('Error en el cálculo. Por favor, intenta nuevamente.');
+    }
+}
+
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+function categorizeLength(length) {
+    if (length <= 10) return 'short';
+    if (length <= 20) return 'medium';
+    return 'long';
+}
+
+function categorizeNumber(number) {
+    if ([11, 22, 33].includes(number)) return 'master_number';
+    if (number >= 1 && number <= 9) return 'single_digit';
+    return 'compound';
+}
+
+function detectLanguage(text) {
+    const spanishChars = /[ñáéíóúü]/i;
+    return spanishChars.test(text) ? 'spanish' : 'other';
+}
+
+function getInputComplexity(text) {
+    const factors = [
+        text.length > 15,
+        /\d/.test(text),
+        /[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/.test(text),
+        text.split(' ').length > 2
+    ];
+    const complexity = factors.filter(Boolean).length;
     
-    // Scroll al resultado
-    document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
+    if (complexity >= 3) return 'high';
+    if (complexity >= 2) return 'medium';
+    return 'low';
+}
+
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
 }
 
 function getMeaning(number) {
@@ -69,114 +190,114 @@ function getMeaning(number) {
             description: "Tu empresa vibra con energía de cooperación y diplomacia. Excelente para negocios que requieren trabajo en equipo.",
             characteristics: [
                 { label: "Fortalezas", value: "Cooperación, diplomacia, sensibilidad" },
-                { label: "Tipo de negocio", value: "Servicios, mediación, partnerships" },
-                { label: "Energía", value: "Armoniosa y colaborativa" },
-                { label: "Potencial", value: "Excelente para alianzas estratégicas" }
+                { label: "Tipo de negocio", value: "Servicios, relaciones públicas, mediación" },
+                { label: "Energía", value: "Colaborativa y armoniosa" },
+                { label: "Potencial", value: "Excelente para sociedades y alianzas" }
             ],
-            advice: "Aprovecha la energía colaborativa. Los partnerships y joint ventures serán clave para tu éxito."
+            advice: "El éxito llegará través de la colaboración. Busca socios estratégicos y enfócate en las relaciones humanas."
         },
         3: {
             title: "El Comunicador Creativo",
-            description: "Tu empresa tiene una energía creativa y comunicativa extraordinaria. Perfecta para industrias creativas.",
+            description: "Tu empresa está llena de creatividad y capacidad comunicativa. Perfecta para industrias creativas y de comunicación.",
             characteristics: [
                 { label: "Fortalezas", value: "Creatividad, comunicación, optimismo" },
-                { label: "Tipo de negocio", value: "Marketing, arte, entretenimiento" },
-                { label: "Energía", value: "Alegre y expresiva" },
-                { label: "Potencial", value: "Alto en industrias creativas" }
+                { label: "Tipo de negocio", value: "Medios, arte, entretenimiento, marketing" },
+                { label: "Energía", value: "Creativa y expresiva" },
+                { label: "Potencial", value: "Alto para inspirar y entretener" }
             ],
-            advice: "Tu empresa brillará en marketing y comunicación. La creatividad será tu diferenciador clave."
+            advice: "Usa tu creatividad para destacar. La comunicación efectiva será tu ventaja competitiva principal."
         },
         4: {
-            title: "El Constructor Estable",
-            description: "Tu empresa emana estabilidad y confiabilidad. Ideal para negocios que requieren solidez y confianza.",
+            title: "El Constructor Sistemático",
+            description: "Tu empresa tiene energía de estabilidad y construcción sólida. Ideal para negocios que requieren estructura y paciencia.",
             characteristics: [
-                { label: "Fortalezas", value: "Estabilidad, organización, confiabilidad" },
-                { label: "Tipo de negocio", value: "Construcción, finanzas, manufactura" },
-                { label: "Energía", value: "Sólida y confiable" },
+                { label: "Fortalezas", value: "Estabilidad, metodología, perseverancia" },
+                { label: "Tipo de negocio", value: "Construcción, manufactura, finanzas" },
+                { label: "Energía", value: "Estable y confiable" },
                 { label: "Potencial", value: "Excelente para crecimiento sostenido" }
             ],
-            advice: "Construye sobre bases sólidas. La confianza y la calidad serán tus mejores herramientas de marketing."
+            advice: "La constancia será tu éxito. Construye bases sólidas y mantén la disciplina en tus procesos."
         },
         5: {
             title: "El Aventurero Dinámico",
-            description: "Tu empresa vibra con energía de libertad y cambio. Perfecta para industrias dinámicas y en evolución.",
+            description: "Tu empresa vibra con energía de libertad y cambio. Perfecta para industrias dinámicas y en constante evolución.",
             characteristics: [
-                { label: "Fortalezas", value: "Adaptabilidad, libertad, dinamismo" },
+                { label: "Fortalezas", value: "Versatilidad, aventura, progreso" },
                 { label: "Tipo de negocio", value: "Viajes, tecnología, comercio" },
-                { label: "Energía", value: "Versátil y adaptable" },
-                { label: "Potencial", value: "Alto en mercados cambiantes" }
+                { label: "Energía", value: "Dinámica y versátil" },
+                { label: "Potencial", value: "Alto para adaptación y crecimiento" }
             ],
-            advice: "Mantente flexible y adaptable. Los cambios del mercado serán oportunidades para ti."
+            advice: "Abraza el cambio y la innovación. Tu capacidad de adaptación será tu mayor fortaleza."
         },
         6: {
             title: "El Cuidador Responsable",
-            description: "Tu empresa tiene energía de servicio y responsabilidad. Excelente para negocios centrados en el bienestar.",
+            description: "Tu empresa tiene energía de servicio y responsabilidad. Excelente para negocios centrados en el cuidado y la familia.",
             characteristics: [
-                { label: "Fortalezas", value: "Responsabilidad, cuidado, servicio" },
-                { label: "Tipo de negocio", value: "Salud, educación, familia" },
+                { label: "Fortalezas", value: "Responsabilidad, cuidado, armonía" },
+                { label: "Tipo de negocio", value: "Salud, educación, servicios familiares" },
                 { label: "Energía", value: "Nutritiva y protectora" },
-                { label: "Potencial", value: "Muy alto en servicios humanos" }
+                { label: "Potencial", value: "Alto para generar confianza y lealtad" }
             ],
-            advice: "Enfócate en el servicio al cliente y la responsabilidad social. Tu empresa puede hacer una diferencia real."
+            advice: "El servicio genuino será tu éxito. Enfócate en cuidar y nutrir a tus clientes como familia."
         },
         7: {
-            title: "El Analista Especializado",
-            description: "Tu empresa vibra con energía de análisis y especialización. Ideal para nichos específicos y expertise técnico.",
+            title: "El Investigador Sabio",
+            description: "Tu empresa vibra con energía de sabiduría y análisis profundo. Perfecta para investigación y especialización.",
             characteristics: [
-                { label: "Fortalezas", value: "Análisis, especialización, precisión" },
-                { label: "Tipo de negocio", value: "Investigación, tecnología, consultoría" },
+                { label: "Fortalezas", value: "Sabiduría, análisis, especialización" },
+                { label: "Tipo de negocio", value: "Investigación, consultoría, tecnología" },
                 { label: "Energía", value: "Analítica y especializada" },
-                { label: "Potencial", value: "Excelente en nichos específicos" }
+                { label: "Potencial", value: "Excelente para nichos especializados" }
             ],
-            advice: "Conviértete en el experto de tu industria. La especialización profunda será tu ventaja competitiva."
+            advice: "La especialización será tu ventaja. Enfócate en ser el experto en tu campo específico."
         },
         8: {
             title: "El Magnate del Éxito",
-            description: "Tu empresa tiene energía de éxito material y logros. Perfecta para generar abundancia y reconocimiento.",
+            description: "Tu empresa tiene energía de poder y éxito material. Perfecta para grandes logros financieros y empresariales.",
             characteristics: [
-                { label: "Fortalezas", value: "Éxito material, autoridad, logros" },
-                { label: "Tipo de negocio", value: "Finanzas, bienes raíces, corporativo" },
+                { label: "Fortalezas", value: "Poder, éxito material, organización" },
+                { label: "Tipo de negocio", value: "Finanzas, bienes raíces, corporaciones" },
                 { label: "Energía", value: "Poderosa y ambiciosa" },
-                { label: "Potencial", value: "Muy alto para grandes logros" }
+                { label: "Potencial", value: "Muy alto para éxito financiero" }
             ],
-            advice: "Piensa en grande. Tu empresa tiene potencial para logros materiales significativos y reconocimiento."
+            advice: "El éxito material está en tu destino. Mantén la integridad mientras construyes tu imperio."
         },
         9: {
-            title: "El Visionario Humanitario",
-            description: "Tu empresa vibra con energía de servicio universal y visión amplia. Ideal para impacto social positivo.",
+            title: "El Humanitario Visionario",
+            description: "Tu empresa vibra con energía humanitaria y visión global. Perfecta para causar impacto positivo en el mundo.",
             characteristics: [
-                { label: "Fortalezas", value: "Visión universal, servicio, compasión" },
-                { label: "Tipo de negocio", value: "ONGs, impacto social, global" },
-                { label: "Energía", value: "Inspiradora y universal" },
-                { label: "Potencial", value: "Alto para impacto global" }
+                { label: "Fortalezas", value: "Humanitarismo, visión global, generosidad" },
+                { label: "Tipo de negocio", value: "ONGs, educación global, sostenibilidad" },
+                { label: "Energía", value: "Humanitaria y visionaria" },
+                { label: "Potencial", value: "Alto para impacto social positivo" }
             ],
-            advice: "Tu empresa puede tener un impacto positivo en el mundo. Enfócate en la visión a largo plazo y el bien común."
+            advice: "Tu misión trasciende el dinero. Enfócate en cómo tu empresa puede mejorar el mundo."
         },
         11: {
-            title: "El Maestro Inspirador (Número Maestro)",
-            description: "¡Número maestro! Tu empresa tiene energía de inspiración y maestría espiritual. Potencial de liderazgo visionario.",
+            title: "El Visionario Iluminado (Número Maestro)",
+            description: "Tu empresa tiene energía de iluminación e inspiración. Potencial para liderar transformaciones importantes.",
             characteristics: [
-                { label: "Fortalezas", value: "Inspiración, intuición, liderazgo espiritual" },
-                { label: "Tipo de negocio", value: "Coaching, espiritualidad, innovación" },
-                { label: "Energía", value: "Inspiracional y visionaria" },
-                { label: "Potencial", value: "Extraordinario para inspirar cambios" }
+                { label: "Fortalezas", value: "Iluminación, inspiración, intuición" },
+                { label: "Tipo de negocio", value: "Innovación, espiritualidad, liderazgo" },
+                { label: "Energía", value: "Inspiradora e intuitiva" },
+                { label: "Potencial", value: "Extraordinario para transformar industrias" }
             ],
-            advice: "Tu empresa puede inspirar y transformar industrias completas. Confía en tu intuición y visión única."
+            advice: "Tu empresa puede iluminar nuevos caminos. Confía en tu intuición y lidera con el ejemplo."
         },
         22: {
-            title: "El Maestro Constructor (Número Maestro)",
-            description: "¡Número maestro! Tu empresa combina visión con capacidad de materialización. Potencial para construir algo duradero.",
+            title: "El Constructor Maestro (Número Maestro)",
+            description: "Tu empresa combina visión con capacidad práctica. Potencial para construir algo duradero y significativo.",
             characteristics: [
-                { label: "Fortalezas", value: "Visión práctica, construcción, materialización" },
-                { label: "Tipo de negocio", value: "Grandes proyectos, infraestructura" },
+                { label: "Fortalezas", value: "Visión práctica, construcción masiva, liderazgo" },
+                { label: "Tipo de negocio", value: "Grandes proyectos, infraestructura, tecnología" },
                 { label: "Energía", value: "Visionaria y práctica" },
-                { label: "Potencial", value: "Extraordinario para grandes logros" }
+                { label: "Potencial", value: "Extraordinario para proyectos masivos" }
             ],
-            advice: "Tu empresa puede construir algo que perdure en el tiempo. Combina tu visión con acción práctica."
+            advice: "Puedes construir algo que perdure generaciones. Piensa en grande pero mantén los pies en la tierra."
         },
         33: {
             title: "El Maestro Sanador (Número Maestro)",
-            description: "¡Número maestro! Tu empresa tiene energía de sanación y servicio universal. Potencial de impacto transformador.",
+            description: "Tu empresa tiene energía de sanación y servicio universal. Potencial de impacto transformador.",
             characteristics: [
                 { label: "Fortalezas", value: "Sanación, servicio universal, compasión" },
                 { label: "Tipo de negocio", value: "Salud, bienestar, transformación" },
@@ -213,8 +334,19 @@ function getMeaning(number) {
 }
 
 // Permitir calcular con Enter
-document.getElementById('companyName').addEventListener('keypress', function(e) {
-    if (e.key === 'Enter') {
-        calculateNumerology();
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('🔧 Configurando listener de Enter para numerología...');
+    
+    const input = document.getElementById('companyName');
+    if (input) {
+        input.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                console.log('⌨️ Enter presionado, calculando...');
+                calculateNumerology();
+            }
+        });
+        console.log('✅ Listener de Enter configurado');
+    } else {
+        console.log('⚠️ Input companyName no encontrado');
     }
 });
