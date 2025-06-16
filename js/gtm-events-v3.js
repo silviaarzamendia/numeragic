@@ -301,5 +301,7 @@ function getPageLoadTime() {
 window.pageStartTime = Date.now();
 console.log('🟢 GTM Events v3 COMPLETAMENTE CARGADO', new Date().toLocaleTimeString());
 
-// Test inmediato
-console.log('🧪 TEST INMEDIATO - Tipo de calculadora:', getCurrentCalculatorType());
+// Test con delay para timing
+setTimeout(() => {
+    console.log('🧪 TEST - Tipo de calculadora:', getCurrentCalculatorType());
+}, 100);
