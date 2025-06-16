@@ -20,41 +20,87 @@ function reduceToSingleDigit(number) {
 }
 
 function calculateLuckyNumbers() {
+    console.log('🎯 calculateLuckyNumbers starting...');
+    
     const name = document.getElementById('luckyName').value.trim();
     const day = parseInt(document.getElementById('luckyDay').value);
     const month = parseInt(document.getElementById('luckyMonth').value);
     const year = parseInt(document.getElementById('luckyYear').value);
+    const startTime = Date.now();
     
+    console.log('📝 Data entered:', {
+        name: name.length > 0 ? 'YES' : 'NO',
+        day: day || 'NO',
+        month: month || 'NO', 
+        year: year || 'NO'
+    });
+    
+    // 🚨 TRACKING: Errors
     if (!name || !day || !month || !year) {
+        console.log('🚨 Error: Incomplete fields');
+        trackBusinessError('incomplete_lucky_numbers_form', 'medium');
         alert('Please complete all fields');
         return;
     }
 
     if (day < 1 || day > 31 || month < 1 || month > 12 || year < 1900 || year > 2025) {
+        console.log('🚨 Error: Invalid date');
+        trackBusinessError('invalid_date_lucky_numbers', 'low');
         alert('Please enter a valid date');
         return;
     }
 
-    // Calculate base numbers
-    const destinyNumber = calculateDestinyNumber(name);
-    const lifePathNumber = calculateLifePathNumber(day, month, year);
-    const personalityNumber = calculatePersonalityNumber(name);
-    
-    // Generate lucky numbers
-    const luckyNumbers = generateLuckyNumbers(destinyNumber, lifePathNumber, personalityNumber, day, month, year);
-    
-    // Show result
-    document.getElementById('luckyResultName').textContent = name;
-    document.getElementById('mainLuckyNumbers').textContent = luckyNumbers.main.join(' - ');
-    document.getElementById('luckyMeaningContent').innerHTML = getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber);
-    document.getElementById('luckyResult').style.display = 'block';
-    
-    gtag('event', 'calculator_used', {
-        'calculator_type': 'lucky_numbers',
-        'page_location': 'en_home',  // 👈 DIFERENTE
-    });
-    // Scroll to result
-    document.getElementById('luckyResult').scrollIntoView({ behavior: 'smooth' });
+    try {
+        console.log('🔢 Calculating lucky numbers...');
+        
+        // Calculate base numbers
+        const destinyNumber = calculateDestinyNumber(name);
+        const lifePathNumber = calculateLifePathNumber(day, month, year);
+        const personalityNumber = calculatePersonalityNumber(name);
+        
+        // Generate lucky numbers
+        const luckyNumbers = generateLuckyNumbers(destinyNumber, lifePathNumber, personalityNumber, day, month, year);
+        
+        // Show result
+        document.getElementById('luckyResultName').textContent = name;
+        document.getElementById('mainLuckyNumbers').textContent = luckyNumbers.main.join(' - ');
+        document.getElementById('luckyMeaningContent').innerHTML = getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber);
+        document.getElementById('luckyResult').style.display = 'block';
+        
+        console.log('✅ Lucky numbers calculation completed');
+        
+        // 🚀 COMPLETE COMMERCIAL TRACKING
+        const calculationTime = Date.now() - startTime;
+        
+        console.log('📊 Sending commercial tracking...');
+        
+        // Main event
+        trackCalculatorUsage('lucky_numbers', {
+            'complete_profile_provided': true,
+            'calculation_duration_ms': calculationTime,
+            'session_value': getSessionValue(),
+            'conversion_value': 1
+        });
+        
+        // Specific event
+        gtag('event', 'lucky_numbers_calculated', {
+            'user_engagement': getUserEngagementLevel(),
+            'adsense_value': calculateAdsenseValue(),
+            'calculation_successful': true,
+            'has_master_numbers': hasAnyMasterNumbers(destinyNumber, lifePathNumber, personalityNumber)
+        });
+        
+        console.log('📊 Lucky numbers tracking sent');
+        
+        // Scroll to result
+        document.getElementById('luckyResult').scrollIntoView({ behavior: 'smooth' });
+        
+    } catch (error) {
+        console.log('🚨 Error in calculation:', error);
+        trackBusinessError('calculation_failed_lucky_numbers', 'high');
+        console.error('Error:', error);
+        alert('Calculation error. Please try again.');
+    }
 }
 
 function calculateDestinyNumber(name) {
@@ -258,6 +304,12 @@ function getPowerNumberMeaning(number) {
     return meanings[number] || "Special number with unique energy for your personal growth.";
 }
 
+// ADDITIONAL HELPER FUNCTIONS FOR GTM TRACKING
+function hasAnyMasterNumbers(destiny, lifePath, personality) {
+    const masterNumbers = [11, 22, 33];
+    return masterNumbers.includes(destiny) || masterNumbers.includes(lifePath) || masterNumbers.includes(personality);
+}
+
 // Additional styles for form
 document.addEventListener('DOMContentLoaded', function() {
     const inputs = document.querySelectorAll('#luckyName, #luckyDay, #luckyMonth, #luckyYear');
@@ -272,3 +324,52 @@ document.addEventListener('DOMContentLoaded', function() {
         `;
     });
 });
+
+// HELPER FUNCTIONS FOR BUSINESS INTELLIGENCE (fallbacks if not in gtm-events-v3.js)
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function getUserEngagementLevel() {
+    const timeOnPage = getTimeOnPage();
+    const scrollPercent = getScrollPercentage();
+    
+    if (timeOnPage > 120 && scrollPercent > 50) return 'high';
+    if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
+}
+
+// ADDITIONAL FUNCTIONS (fallbacks if missing from gtm-events-v3.js)
+function getTimeOnPage() {
+    if (typeof window.pageStartTime !== 'undefined') {
+        return Math.floor((Date.now() - window.pageStartTime) / 1000);
+    }
+    return 0;
+}
+
+function getScrollPercentage() {
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
+}
