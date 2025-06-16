@@ -76,7 +76,7 @@ function calculatePersonalNumerology() {
         });
         
         // Evento específico
-        gtag('event', 'personal_names_calculated', {
+        gtag('event', 'calculator_used', {
             'result_number': finalNumber,
             'name_complexity': getNameComplexity(fullName),
             'user_engagement': getUserEngagementLevel(),
@@ -297,6 +297,7 @@ document.getElementById('lastName').addEventListener('keypress', function(e) {
         calculatePersonalNumerology();
     }
 });
+
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
 function categorizeLength(length) {
     if (length <= 10) return 'short';
