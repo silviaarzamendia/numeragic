@@ -321,3 +321,43 @@ document.addEventListener('DOMContentLoaded', function() {
         `;
     });
 });
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+function categorizeLength(length) {
+    if (length <= 10) return 'short';
+    if (length <= 20) return 'medium';
+    return 'long';
+}
+
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function getUserEngagementLevel() {
+    const timeOnPage = getTimeOnPage();
+    const scrollPercent = getScrollPercentage();
+    
+    if (timeOnPage > 120 && scrollPercent > 50) return 'high';
+    if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
+}
