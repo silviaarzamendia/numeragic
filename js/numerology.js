@@ -350,3 +350,12 @@ document.addEventListener('DOMContentLoaded', function() {
         console.log('⚠️ Input companyName no encontrado');
     }
 });
+// FUNCIONES FALTANTES
+function getUserEngagementLevel() {
+    const timeOnPage = getTimeOnPage();
+    const scrollPercent = getScrollPercentage();
+    
+    if (timeOnPage > 120 && scrollPercent > 50) return 'high';
+    if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
+    return 'low';
+}
