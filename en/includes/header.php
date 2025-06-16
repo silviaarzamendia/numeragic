@@ -218,6 +218,7 @@ function getCurrentPageSpanishUrl() {
         '/en/personality-number' => '/numero-personalidad',
         '/en/compatibility' => '/compatibilidad',
         '/en/lucky-numbers' => '/numeros-suerte',
+        '/en/business' => '/empresas',
         '/en/blog' => '/blog',
         '/en/blog/' => '/blog/',
         // Specific blog posts
