@@ -6,50 +6,110 @@ function reduceToSingleDigit(number) {
 }
 
 function calculateLifePath() {
+    console.log('🎯 calculateLifePath iniciando...');
+    
     const day = parseInt(document.getElementById('birthDay').value);
     const month = parseInt(document.getElementById('birthMonth').value);
     const year = parseInt(document.getElementById('birthYear').value);
+    const startTime = Date.now();
     
+    console.log('📝 Datos ingresados:', {
+        day: !isNaN(day) ? 'SÍ' : 'NO',
+        month: !isNaN(month) ? 'SÍ' : 'NO',
+        year: !isNaN(year) ? 'SÍ' : 'NO'
+    });
+    
+    // 🚨 TRACKING: Error - Campos incompletos
     if (!day || !month || !year) {
+        console.log('🚨 Error: Fecha incompleta');
+        trackBusinessError('incomplete_date_life_path', 'medium');
         alert('Please complete your entire birth date');
         return;
     }
 
+    // 🚨 TRACKING: Error - Fecha inválida
     if (day < 1 || day > 31 || month < 1 || month > 12 || year < 1900 || year > 2025) {
+        console.log('🚨 Error: Fecha inválida');
+        trackBusinessError('invalid_date_life_path', 'low');
         alert('Please enter a valid date');
         return;
     }
 
-    // Reduce each component separately
-    const reducedDay = reduceToSingleDigit(day);
-    const reducedMonth = reduceToSingleDigit(month);
-    const reducedYear = reduceToSingleDigit(year);
-    
-    // Add the reduced components
-    const sum = reducedDay + reducedMonth + reducedYear;
-    const finalNumber = reduceToSingleDigit(sum);
+    try {
+        console.log('🔢 Calculando número de vida...');
+        
+        // Reduce each component separately
+        const reducedDay = reduceToSingleDigit(day);
+        const reducedMonth = reduceToSingleDigit(month);
+        const reducedYear = reduceToSingleDigit(year);
+        
+        // Add the reduced components
+        const sum = reducedDay + reducedMonth + reducedYear;
+        const finalNumber = reduceToSingleDigit(sum);
 
-    // Format date for display
-    const monthNames = ["", "January", "February", "March", "April", "May", "June",
-                       "July", "August", "September", "October", "November", "December"];
-    const formattedDate = `${monthNames[month]} ${day}, ${year}`;
+        // Format date for display
+        const monthNames = ["", "January", "February", "March", "April", "May", "June",
+                           "July", "August", "September", "October", "November", "December"];
+        const formattedDate = `${monthNames[month]} ${day}, ${year}`;
 
-    // Show result
-    document.getElementById('lifePathDate').textContent = formattedDate;
-    document.getElementById('lifePathNumber').textContent = finalNumber;
-    document.getElementById('lifePathMeaningContent').innerHTML = getLifePathMeaning(finalNumber);
-    document.getElementById('lifePathResult').style.display = 'block';
-    
-    // 🎯 AGREGAR AQUÍ - Evento para GTM
-    gtag('event', 'calculator_used', {
-        'calculator_type': 'life_path',
-        'page_location': 'en_life-path',
-        'birth_year': year,
-        'birth_month': month,
-        'result_number': finalNumber
-    });
-    // Scroll to result
-    document.getElementById('lifePathResult').scrollIntoView({ behavior: 'smooth' });
+        // Show result
+        document.getElementById('lifePathDate').textContent = formattedDate;
+        document.getElementById('lifePathNumber').textContent = finalNumber;
+        document.getElementById('lifePathMeaningContent').innerHTML = getLifePathMeaning(finalNumber);
+        document.getElementById('lifePathResult').style.display = 'block';
+        
+        console.log('✅ Cálculo de número de vida completado');
+        
+        // 🚀 TRACKING COMERCIAL COMPLETO
+        const calculationTime = Date.now() - startTime;
+        
+        console.log('📊 Enviando tracking comercial...');
+        
+        // Evento principal
+        trackCalculatorUsage('life_path', {
+            'birth_year': year,
+            'birth_month': month,
+            'birth_day': day,
+            'birth_decade': Math.floor(year / 10) * 10,
+            'age_category': getAgeCategory(year),
+            'result_number': finalNumber,
+            'is_master_number': [11, 22, 33].includes(finalNumber),
+            'calculation_duration_ms': calculationTime,
+            'session_value': getSessionValue(),
+            'conversion_value': 1
+        });
+        
+        // Evento específico
+        gtag('event', 'life_path_calculated', {
+            'result_number': finalNumber,
+            'birth_decade': Math.floor(year / 10) * 10,
+            'user_engagement': getUserEngagementLevel(),
+            'adsense_value': calculateAdsenseValue(),
+            'high_value_content': [11, 22, 33].includes(finalNumber),
+            'calculation_successful': true
+        });
+        
+        // Track contenido premium (números maestros)
+        if ([11, 22, 33].includes(finalNumber)) {
+            console.log('🌟 Número maestro detectado!');
+            gtag('event', 'premium_content_viewed', {
+                'content_type': 'master_number_life_path',
+                'premium_value': 'high',
+                'calculator_type': 'life_path'
+            });
+        }
+        
+        console.log('📊 Tracking de número de vida enviado');
+        
+        // Scroll to result
+        document.getElementById('lifePathResult').scrollIntoView({ behavior: 'smooth' });
+        
+    } catch (error) {
+        console.log('🚨 Error en cálculo:', error);
+        trackBusinessError('calculation_failed_life_path', 'high');
+        console.error('Error:', error);
+        alert('Calculation error. Please try again.');
+    }
 }
 
 function getLifePathMeaning(number) {
@@ -191,47 +251,129 @@ function getLifePathMeaning(number) {
 }
 
 // Allow calculating with Enter in the fields
-document.getElementById('birthDay').addEventListener('keypress', function(e) {
-    if (e.key === 'Enter') {
-        calculateLifePath();
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('🔧 Configurando listeners de Enter para número de vida...');
+    
+    const dayInput = document.getElementById('birthDay');
+    const monthInput = document.getElementById('birthMonth');
+    const yearInput = document.getElementById('birthYear');
+    
+    if (dayInput) {
+        dayInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                console.log('⌨️ Enter presionado en birthDay, calculando...');
+                calculateLifePath();
+            }
+        });
+        console.log('✅ Listener de Enter configurado para birthDay');
     }
-});
-
-document.getElementById('birthYear').addEventListener('keypress', function(e) {
-    if (e.key === 'Enter') {
-        calculateLifePath();
+    
+    if (yearInput) {
+        yearInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                console.log('⌨️ Enter presionado en birthYear, calculando...');
+                calculateLifePath();
+            }
+        });
+        console.log('✅ Listener de Enter configurado para birthYear');
     }
 });
 
 // Style for the select
-document.getElementById('birthMonth').style.cssText = `
-    width: 100%;
-    max-width: 400px;
-    padding: 15px;
-    border: 2px solid #e2e8f0;
-    border-radius: 10px;
-    font-size: 1.1em;
-    background: white;
-    color: #2d3748;
-`;
+const monthSelect = document.getElementById('birthMonth');
+if (monthSelect) {
+    monthSelect.style.cssText = `
+        width: 100%;
+        max-width: 400px;
+        padding: 15px;
+        border: 2px solid #e2e8f0;
+        border-radius: 10px;
+        font-size: 1.1em;
+        background: white;
+        color: #2d3748;
+    `;
+}
 
 // Style for number inputs
-document.getElementById('birthDay').style.cssText = `
-    width: 100%;
-    max-width: 400px;
-    padding: 15px;
-    border: 2px solid #e2e8f0;
-    border-radius: 10px;
-    font-size: 1.1em;
-    text-align: center;
-`;
+const dayInput = document.getElementById('birthDay');
+if (dayInput) {
+    dayInput.style.cssText = `
+        width: 100%;
+        max-width: 400px;
+        padding: 15px;
+        border: 2px solid #e2e8f0;
+        border-radius: 10px;
+        font-size: 1.1em;
+        text-align: center;
+    `;
+}
 
-document.getElementById('birthYear').style.cssText = `
-    width: 100%;
-    max-width: 400px;
-    padding: 15px;
-    border: 2px solid #e2e8f0;
-    border-radius: 10px;
-    font-size: 1.1em;
-    text-align: center;
-`;
+const yearInput = document.getElementById('birthYear');
+if (yearInput) {
+    yearInput.style.cssText = `
+        width: 100%;
+        max-width: 400px;
+        padding: 15px;
+        border: 2px solid #e2e8f0;
+        border-radius: 10px;
+        font-size: 1.1em;
+        text-align: center;
+    `;
+}
+
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+function categorizeLength(length) {
+    if (length <= 10) return 'short';
+    if (length <= 20) return 'medium';
+    return 'long';
+}
+
+function categorizeNumber(number) {
+    if ([11, 22, 33].includes(number)) return 'master_number';
+    if (number >= 1 && number <= 9) return 'single_digit';
+    return 'compound';
+}
+
+function getAgeCategory(birthYear) {
+    const currentYear = new Date().getFullYear();
+    const age = currentYear - birthYear;
+    
+    if (age < 25) return 'young';
+    if (age < 45) return 'adult';
+    if (age < 65) return 'mature';
+    return 'senior';
+}
+
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function getUserEngagementLevel() {
+    const timeOnPage = getTimeOnPage();
+    const scrollPercent = getScrollPercentage();
+    
+    if (timeOnPage > 120 && scrollPercent > 50) return 'high';
+    if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
+}
