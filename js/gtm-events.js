@@ -111,13 +111,39 @@ function trackConversionFunnel() {
 // FUNCIONES AUXILIARES
 function getCurrentCalculatorType() {
     const path = window.location.pathname;
+    
+    console.log('🔍 Detectando calculadora en:', path); // Debug temporal
+    
+    // Checks más específicos primero
+    if (path === '/empresas') return 'business';
+    if (path === '/compatibilidad') return 'compatibility';
+    if (path === '/numero-vida') return 'life_path';
+    if (path === '/numero-personalidad') return 'personality';
+    if (path === '/nombres-personales') return 'personal_names';
+    if (path === '/numeros-suerte') return 'lucky_numbers';
+    
+    // Checks con includes como fallback
     if (path.includes('empresas')) return 'business';
     if (path.includes('compatibilidad')) return 'compatibility';
     if (path.includes('numero-vida')) return 'life_path';
     if (path.includes('numero-personalidad')) return 'personality';
     if (path.includes('nombres-personales')) return 'personal_names';
     if (path.includes('numeros-suerte')) return 'lucky_numbers';
-    return 'homepage';
+    
+    // Inglés
+    if (path === '/en/' || path === '/en') return 'homepage';
+    if (path.includes('business')) return 'business';
+    if (path.includes('compatibility')) return 'compatibility';
+    if (path.includes('life-path')) return 'life_path';
+    if (path.includes('personality-number')) return 'personality';
+    if (path.includes('personal-names')) return 'personal_names';
+    if (path.includes('lucky-numbers')) return 'lucky_numbers';
+    
+    // Homepage al final
+    if (path === '/' || path === '') return 'homepage';
+    
+    console.log('⚠️ No detectado:', path);
+    return 'unknown';
 }
 
 function getUserType() {
