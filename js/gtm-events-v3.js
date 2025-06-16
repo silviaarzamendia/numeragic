@@ -1,7 +1,7 @@
 // 🚀 GTM Events - ENFOQUE COMERCIAL para Numeragic (ESPAÑOL) - DEBUG VERSION
 // Datos estratégicos para aumentar tráfico y optimizar publicidad
 
-console.log('🟢 GTM Events v3 CARGANDO...', new Date().toLocaleTimeString());
+//console.log('🟢 GTM Events v3 CARGANDO...', new Date().toLocaleTimeString());
 
 document.addEventListener('DOMContentLoaded', function() {
     console.log('🟢 DOMContentLoaded ejecutado en GTM Events v3');
@@ -281,7 +281,7 @@ function getScrollPercentage() {
     const total = document.body.scrollHeight - window.innerHeight;
     const percent = Math.round((scrolled / total) * 100);
     
-    console.log('📜 Scroll:', percent + '%');
+    //console.log('📜 Scroll:', percent + '%');
     return percent;
 }
 

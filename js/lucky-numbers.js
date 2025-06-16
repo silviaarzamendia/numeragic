@@ -20,45 +20,90 @@ function reduceToSingleDigit(number) {
 }
 
 function calculateLuckyNumbers() {
+    console.log('🎯 calculateLuckyNumbers iniciando...');
+    
     const name = document.getElementById('luckyName').value.trim();
     const day = parseInt(document.getElementById('luckyDay').value);
     const month = parseInt(document.getElementById('luckyMonth').value);
     const year = parseInt(document.getElementById('luckyYear').value);
+    const startTime = Date.now();
     
+    console.log('📝 Datos ingresados:', {
+        name: name.length > 0 ? 'SÍ' : 'NO',
+        day: day || 'NO',
+        month: month || 'NO', 
+        year: year || 'NO'
+    });
+    
+    // 🚨 TRACKING: Errores
     if (!name || !day || !month || !year) {
+        console.log('🚨 Error: Campos incompletos');
+        trackBusinessError('incomplete_lucky_numbers_form', 'medium');
         alert('Por favor, completa todos los campos');
         return;
     }
 
     if (day < 1 || day > 31 || month < 1 || month > 12 || year < 1900 || year > 2025) {
+        console.log('🚨 Error: Fecha inválida');
+        trackBusinessError('invalid_date_lucky_numbers', 'low');
         alert('Por favor, ingresa una fecha válida');
         return;
     }
 
-    // Calcular números base
-    const destinyNumber = calculateDestinyNumber(name);
-    const lifePathNumber = calculateLifePathNumber(day, month, year);
-    const personalityNumber = calculatePersonalityNumber(name);
-    
-    // Generar números de la suerte
-    const luckyNumbers = generateLuckyNumbers(destinyNumber, lifePathNumber, personalityNumber, day, month, year);
-    
-    // Mostrar resultado
-    document.getElementById('luckyResultName').textContent = name;
-    document.getElementById('mainLuckyNumbers').textContent = luckyNumbers.main.join(' - ');
-    document.getElementById('luckyMeaningContent').innerHTML = getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber);
-    document.getElementById('luckyResult').style.display = 'block';
-    
-    // 🎯 AGREGAR AQUÍ - Evento para GTM
-    gtag('event', 'calculator_used', {
-        'calculator_type': 'lucky_numbers',
-        'page_location': 'home',
-        'user_name_length': name.length,
-        'birth_year': year
-    });
-    
-    // Scroll al resultado
-    document.getElementById('luckyResult').scrollIntoView({ behavior: 'smooth' });
+    try {
+        console.log('🔢 Calculando números de la suerte...');
+        
+        // Tu código original de cálculo...
+        const destinyNumber = calculateDestinyNumber(name);
+        const lifePathNumber = calculateLifePathNumber(day, month, year);
+        const personalityNumber = calculatePersonalityNumber(name);
+        const luckyNumbers = generateLuckyNumbers(destinyNumber, lifePathNumber, personalityNumber, day, month, year);
+        
+        // Mostrar resultado original...
+        document.getElementById('luckyResultName').textContent = name;
+        document.getElementById('mainLuckyNumbers').textContent = luckyNumbers.main.join(' - ');
+        document.getElementById('luckyMeaningContent').innerHTML = getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber);
+        document.getElementById('luckyResult').style.display = 'block';
+        
+        console.log('✅ Cálculo completado');
+        
+        // 🚀 TRACKING COMERCIAL COMPLETO
+        const calculationTime = Date.now() - startTime;
+        
+        console.log('📊 Enviando tracking comercial...');
+        
+        // Evento principal
+        trackCalculatorUsage('lucky_numbers', {
+            'name_length_category': categorizeLength(name.length),
+            'birth_decade': Math.floor(year / 10) * 10,
+            'complete_profile_provided': true,
+            'numbers_generated_count': luckyNumbers.main.length,
+            'calculation_duration_ms': calculationTime,
+            'session_value': getSessionValue(),
+            'conversion_value': 1
+        });
+        
+        // Evento específico
+        gtag('event', 'lucky_numbers_calculated', {
+            'numbers_count': luckyNumbers.main.length,
+            'has_master_numbers': luckyNumbers.main.some(n => [11, 22, 33].includes(n)),
+            'user_engagement': getUserEngagementLevel(),
+            'adsense_value': calculateAdsenseValue(),
+            'high_value_content': true,
+            'calculation_successful': true
+        });
+        
+        console.log('📊 Tracking enviado correctamente');
+        
+        // Scroll al resultado
+        document.getElementById('luckyResult').scrollIntoView({ behavior: 'smooth' });
+        
+    } catch (error) {
+        console.log('🚨 Error en cálculo:', error);
+        trackBusinessError('calculation_failed_lucky_numbers', 'high');
+        console.error('Error:', error);
+        alert('Error en el cálculo. Intenta nuevamente.');
+    }
 }
 
 function calculateDestinyNumber(name) {
