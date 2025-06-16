@@ -41,4 +41,4 @@
         });
     </script>
     <script src="js/cookie-banner.js"></script>
-    <script src="/en/js/gtm-events-v3.js?v=1.1"></script>    
+    <script src="/en/js/gtm-events-v3.js?v=<?php echo time(); ?>"></script>    
