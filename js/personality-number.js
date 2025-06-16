@@ -20,10 +20,21 @@ function reduceToSingleDigit(number) {
 }
 
 function calculatePersonalityNumber() {
+    console.log('🎯 calculatePersonalityNumber iniciando...');
+    
     const firstName = document.getElementById('personalityFirstName').value.trim();
     const lastName = document.getElementById('personalityLastName').value.trim();
+    const startTime = Date.now();
     
+    console.log('📝 Datos ingresados:', {
+        firstName: firstName.length > 0 ? 'SÍ' : 'NO',
+        lastName: lastName.length > 0 ? 'SÍ' : 'NO'
+    });
+    
+    // 🚨 TRACKING: Errores
     if (!firstName || !lastName) {
+        console.log('🚨 Error: Faltan nombres');
+        trackBusinessError('missing_names_personality', 'medium');
         alert('Por favor, ingresa tu nombre y apellido completos');
         return;
     }
@@ -31,33 +42,68 @@ function calculatePersonalityNumber() {
     const fullName = firstName + ' ' + lastName;
     let consonantsUsed = [];
 
-    // Calcular la suma de solo las consonantes
-    let sum = 0;
-    for (let char of fullName) {
-        if (isConsonant(char)) {
-            sum += letterToNumber(char);
-            consonantsUsed.push(char.toUpperCase());
+    try {
+        console.log('🔢 Calculando número de personalidad...');
+        
+        // Calcular la suma de solo las consonantes
+        let sum = 0;
+        for (let char of fullName) {
+            if (isConsonant(char)) {
+                sum += letterToNumber(char);
+                consonantsUsed.push(char.toUpperCase());
+            }
         }
+
+        // Reducir a un solo dígito (excepto números maestros)
+        const finalNumber = reduceToSingleDigit(sum);
+
+        // Mostrar resultado
+        document.getElementById('personalityResultName').textContent = fullName;
+        document.getElementById('personalityNumberDisplay').textContent = finalNumber;
+        document.getElementById('personalityMeaningContent').innerHTML = getPersonalityMeaning(finalNumber, consonantsUsed);
+        document.getElementById('personalityResult').style.display = 'block';
+        
+        console.log('✅ Cálculo de número de personalidad completado');
+        
+        // 🚀 TRACKING COMERCIAL COMPLETO
+        const calculationTime = Date.now() - startTime;
+        
+        console.log('📊 Enviando tracking comercial...');
+        
+        // Evento principal
+        trackCalculatorUsage('personality', {
+            'name_length_category': categorizeLength(fullName.length),
+            'consonants_count': consonantsUsed.length,
+            'first_name_length': firstName.length,
+            'last_name_length': lastName.length,
+            'result_number': finalNumber,
+            'is_master_number': [11, 22, 33].includes(finalNumber),
+            'calculation_duration_ms': calculationTime,
+            'session_value': getSessionValue(),
+            'conversion_value': 1
+        });
+        
+        // Evento específico
+        gtag('event', 'calculator_used', {
+            'result_number': finalNumber,
+            'consonants_ratio': consonantsUsed.length / fullName.replace(/\s/g, '').length,
+            'user_engagement': getUserEngagementLevel(),
+            'adsense_value': calculateAdsenseValue(),
+            'high_value_content': [11, 22, 33].includes(finalNumber),
+            'calculation_successful': true
+        });
+        
+        console.log('📊 Tracking de número de personalidad enviado');
+        
+        // Scroll al resultado
+        document.getElementById('personalityResult').scrollIntoView({ behavior: 'smooth' });
+        
+    } catch (error) {
+        console.log('🚨 Error en cálculo:', error);
+        trackBusinessError('calculation_failed_personality', 'high');
+        console.error('Error:', error);
+        alert('Error en el cálculo. Intenta nuevamente.');
     }
-
-    // Reducir a un solo dígito (excepto números maestros)
-    const finalNumber = reduceToSingleDigit(sum);
-
-    // Mostrar resultado
-    document.getElementById('personalityResultName').textContent = fullName;
-    document.getElementById('personalityNumberDisplay').textContent = finalNumber;
-    document.getElementById('personalityMeaningContent').innerHTML = getPersonalityMeaning(finalNumber, consonantsUsed);
-    document.getElementById('personalityResult').style.display = 'block';
-    
-    // 🎯 AGREGAR AQUÍ - Evento para GTM
-    gtag('event', 'calculator_used', {
-        'calculator_type': 'personality',
-        'page_location': 'numero-personalidad', 
-        'consonants_count': consonantsUsed.length,
-        'result_number': finalNumber
-    });
-    // Scroll al resultado
-    document.getElementById('personalityResult').scrollIntoView({ behavior: 'smooth' });
 }
 
 function getPersonalityMeaning(number, consonants) {
@@ -228,3 +274,44 @@ document.getElementById('personalityLastName').addEventListener('keypress', func
         calculatePersonalityNumber();
     }
 });
+
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+function categorizeLength(length) {
+    if (length <= 10) return 'short';
+    if (length <= 20) return 'medium';
+    return 'long';
+}
+
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function getUserEngagementLevel() {
+    const timeOnPage = getTimeOnPage();
+    const scrollPercent = getScrollPercentage();
+    
+    if (timeOnPage > 120 && scrollPercent > 50) return 'high';
+    if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
+}
