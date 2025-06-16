@@ -20,20 +20,20 @@ function reduceToSingleDigit(number) {
 }
 
 function calculatePersonalityNumber() {
-    console.log('🎯 calculatePersonalityNumber iniciando...');
+    //console.log('🎯 calculatePersonalityNumber iniciando...');
     
     const firstName = document.getElementById('personalityFirstName').value.trim();
     const lastName = document.getElementById('personalityLastName').value.trim();
     const startTime = Date.now();
     
-    console.log('📝 Datos ingresados:', {
+    /*console.log('📝 Datos ingresados:', {
         firstName: firstName.length > 0 ? 'SÍ' : 'NO',
         lastName: lastName.length > 0 ? 'SÍ' : 'NO'
-    });
+    });*/
     
     // 🚨 TRACKING: Errores
     if (!firstName || !lastName) {
-        console.log('🚨 Error: Faltan nombres');
+        //console.log('🚨 Error: Faltan nombres');
         trackBusinessError('missing_names_personality', 'medium');
         alert('Please enter your complete first and last name');
         return;
@@ -43,7 +43,7 @@ function calculatePersonalityNumber() {
     let consonantsUsed = [];
 
     try {
-        console.log('🔢 Calculando número de personalidad...');
+        //console.log('🔢 Calculando número de personalidad...');
         
         // Calculate the sum of only the consonants
         let sum = 0;
@@ -63,12 +63,12 @@ function calculatePersonalityNumber() {
         document.getElementById('personalityMeaningContent').innerHTML = getPersonalityMeaning(finalNumber, consonantsUsed);
         document.getElementById('personalityResult').style.display = 'block';
         
-        console.log('✅ Cálculo de número de personalidad completado');
+        //console.log('✅ Cálculo de número de personalidad completado');
         
         // 🚀 TRACKING COMERCIAL COMPLETO
         const calculationTime = Date.now() - startTime;
         
-        console.log('📊 Enviando tracking comercial...');
+        //console.log('📊 Enviando tracking comercial...');
         
         // Evento principal
         trackCalculatorUsage('personality', {
@@ -87,13 +87,13 @@ function calculatePersonalityNumber() {
         
         
         
-        console.log('📊 Tracking de número de personalidad enviado');
+        //console.log('📊 Tracking de número de personalidad enviado');
         
         // Scroll to result
         document.getElementById('personalityResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        console.log('🚨 Error en cálculo:', error);
+        //console.log('🚨 Error en cálculo:', error);
         trackBusinessError('calculation_failed_personality', 'high');
         console.error('Error:', error);
         alert('Calculation error. Please try again.');
@@ -258,7 +258,7 @@ function getPersonalityMeaning(number, consonants) {
 
 // Allow calculating with Enter in both fields
 document.addEventListener('DOMContentLoaded', function() {
-    console.log('🔧 Configurando listeners de Enter para número de personalidad...');
+    //console.log('🔧 Configurando listeners de Enter para número de personalidad...');
     
     const firstNameInput = document.getElementById('personalityFirstName');
     const lastNameInput = document.getElementById('personalityLastName');
@@ -266,25 +266,25 @@ document.addEventListener('DOMContentLoaded', function() {
     if (firstNameInput) {
         firstNameInput.addEventListener('keypress', function(e) {
             if (e.key === 'Enter') {
-                console.log('⌨️ Enter presionado en personalityFirstName, calculando...');
+                //console.log('⌨️ Enter presionado en personalityFirstName, calculando...');
                 calculatePersonalityNumber();
             }
         });
-        console.log('✅ Listener de Enter configurado para personalityFirstName');
+        //console.log('✅ Listener de Enter configurado para personalityFirstName');
     } else {
-        console.log('⚠️ Input personalityFirstName no encontrado');
+        //console.log('⚠️ Input personalityFirstName no encontrado');
     }
     
     if (lastNameInput) {
         lastNameInput.addEventListener('keypress', function(e) {
             if (e.key === 'Enter') {
-                console.log('⌨️ Enter presionado en personalityLastName, calculando...');
+                //console.log('⌨️ Enter presionado en personalityLastName, calculando...');
                 calculatePersonalityNumber();
             }
         });
-        console.log('✅ Listener de Enter configurado para personalityLastName');
+        //console.log('✅ Listener de Enter configurado para personalityLastName');
     } else {
-        console.log('⚠️ Input personalityLastName no encontrado');
+        //console.log('⚠️ Input personalityLastName no encontrado');
     }
 });
 

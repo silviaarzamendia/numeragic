@@ -20,7 +20,7 @@ function reduceToSingleDigit(number) {
 }
 
 function calculateLuckyNumbers() {
-    console.log('🎯 calculateLuckyNumbers iniciando...');
+    //console.log('🎯 calculateLuckyNumbers iniciando...');
     
     const name = document.getElementById('luckyName').value.trim();
     const day = parseInt(document.getElementById('luckyDay').value);
@@ -28,30 +28,30 @@ function calculateLuckyNumbers() {
     const year = parseInt(document.getElementById('luckyYear').value);
     const startTime = Date.now();
     
-    console.log('📝 Datos ingresados:', {
+    /*console.log('📝 Datos ingresados:', {
         name: name.length > 0 ? 'SÍ' : 'NO',
         day: day || 'NO',
         month: month || 'NO', 
         year: year || 'NO'
-    });
+    });*/
     
     // 🚨 TRACKING: Errores
     if (!name || !day || !month || !year) {
-        console.log('🚨 Error: Campos incompletos');
+        //console.log('🚨 Error: Campos incompletos');
         trackBusinessError('incomplete_lucky_numbers_form', 'medium');
         alert('Por favor, completa todos los campos');
         return;
     }
 
     if (day < 1 || day > 31 || month < 1 || month > 12 || year < 1900 || year > 2025) {
-        console.log('🚨 Error: Fecha inválida');
+        //console.log('🚨 Error: Fecha inválida');
         trackBusinessError('invalid_date_lucky_numbers', 'low');
         alert('Por favor, ingresa una fecha válida');
         return;
     }
 
     try {
-        console.log('🔢 Calculando números de la suerte...');
+        //console.log('🔢 Calculando números de la suerte...');
         
         // Tu código original de cálculo...
         const destinyNumber = calculateDestinyNumber(name);
@@ -65,12 +65,12 @@ function calculateLuckyNumbers() {
         document.getElementById('luckyMeaningContent').innerHTML = getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber);
         document.getElementById('luckyResult').style.display = 'block';
         
-        console.log('✅ Cálculo completado');
+        //console.log('✅ Cálculo completado');
         
         // 🚀 TRACKING COMERCIAL COMPLETO
         const calculationTime = Date.now() - startTime;
         
-        console.log('📊 Enviando tracking comercial...');
+        //console.log('📊 Enviando tracking comercial...');
         
         // Evento principal
         trackCalculatorUsage('lucky_numbers', {
@@ -88,13 +88,13 @@ function calculateLuckyNumbers() {
             'calculation_successful': true
         });
         
-        console.log('📊 Tracking enviado correctamente');
+        //console.log('📊 Tracking enviado correctamente');
         
         // Scroll al resultado
         document.getElementById('luckyResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        console.log('🚨 Error en cálculo:', error);
+        //console.log('🚨 Error en cálculo:', error);
         trackBusinessError('calculation_failed_lucky_numbers', 'high');
         console.error('Error:', error);
         alert('Error en el cálculo. Intenta nuevamente.');

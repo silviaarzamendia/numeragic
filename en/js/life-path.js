@@ -6,22 +6,22 @@ function reduceToSingleDigit(number) {
 }
 
 function calculateLifePath() {
-    console.log('🎯 calculateLifePath iniciando...');
+    //console.log('🎯 calculateLifePath iniciando...');
     
     const day = parseInt(document.getElementById('birthDay').value);
     const month = parseInt(document.getElementById('birthMonth').value);
     const year = parseInt(document.getElementById('birthYear').value);
     const startTime = Date.now();
     
-    console.log('📝 Datos ingresados:', {
+    /*console.log('📝 Datos ingresados:', {
         day: !isNaN(day) ? 'SÍ' : 'NO',
         month: !isNaN(month) ? 'SÍ' : 'NO',
         year: !isNaN(year) ? 'SÍ' : 'NO'
-    });
+    });*/
     
     // 🚨 TRACKING: Error - Campos incompletos
     if (!day || !month || !year) {
-        console.log('🚨 Error: Fecha incompleta');
+        //console.log('🚨 Error: Fecha incompleta');
         trackBusinessError('incomplete_date_life_path', 'medium');
         alert('Please complete your entire birth date');
         return;
@@ -29,14 +29,14 @@ function calculateLifePath() {
 
     // 🚨 TRACKING: Error - Fecha inválida
     if (day < 1 || day > 31 || month < 1 || month > 12 || year < 1900 || year > 2025) {
-        console.log('🚨 Error: Fecha inválida');
+        //console.log('🚨 Error: Fecha inválida');
         trackBusinessError('invalid_date_life_path', 'low');
         alert('Please enter a valid date');
         return;
     }
 
     try {
-        console.log('🔢 Calculando número de vida...');
+        //console.log('🔢 Calculando número de vida...');
         
         // Reduce each component separately
         const reducedDay = reduceToSingleDigit(day);
@@ -58,12 +58,12 @@ function calculateLifePath() {
         document.getElementById('lifePathMeaningContent').innerHTML = getLifePathMeaning(finalNumber);
         document.getElementById('lifePathResult').style.display = 'block';
         
-        console.log('✅ Cálculo de número de vida completado');
+        //console.log('✅ Cálculo de número de vida completado');
         
         // 🚀 TRACKING COMERCIAL COMPLETO
         const calculationTime = Date.now() - startTime;
         
-        console.log('📊 Enviando tracking comercial...');
+        //console.log('📊 Enviando tracking comercial...');
         
         // Evento principal
         trackCalculatorUsage('life_path', {
@@ -81,13 +81,13 @@ function calculateLifePath() {
         
         
         
-        console.log('📊 Tracking de número de vida enviado');
+        //console.log('📊 Tracking de número de vida enviado');
         
         // Scroll to result
         document.getElementById('lifePathResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        console.log('🚨 Error en cálculo:', error);
+        //console.log('🚨 Error en cálculo:', error);
         trackBusinessError('calculation_failed_life_path', 'high');
         console.error('Error:', error);
         alert('Calculation error. Please try again.');
@@ -234,7 +234,7 @@ function getLifePathMeaning(number) {
 
 // Allow calculating with Enter in the fields
 document.addEventListener('DOMContentLoaded', function() {
-    console.log('🔧 Configurando listeners de Enter para número de vida...');
+    //console.log('🔧 Configurando listeners de Enter para número de vida...');
     
     const dayInput = document.getElementById('birthDay');
     const monthInput = document.getElementById('birthMonth');
@@ -243,21 +243,21 @@ document.addEventListener('DOMContentLoaded', function() {
     if (dayInput) {
         dayInput.addEventListener('keypress', function(e) {
             if (e.key === 'Enter') {
-                console.log('⌨️ Enter presionado en birthDay, calculando...');
+                //console.log('⌨️ Enter presionado en birthDay, calculando...');
                 calculateLifePath();
             }
         });
-        console.log('✅ Listener de Enter configurado para birthDay');
+        //console.log('✅ Listener de Enter configurado para birthDay');
     }
     
     if (yearInput) {
         yearInput.addEventListener('keypress', function(e) {
             if (e.key === 'Enter') {
-                console.log('⌨️ Enter presionado en birthYear, calculando...');
+                //console.log('⌨️ Enter presionado en birthYear, calculando...');
                 calculateLifePath();
             }
         });
-        console.log('✅ Listener de Enter configurado para birthYear');
+        //console.log('✅ Listener de Enter configurado para birthYear');
     }
 });
 

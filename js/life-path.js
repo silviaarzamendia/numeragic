@@ -6,36 +6,36 @@ function reduceToSingleDigit(number) {
 }
 
 function calculateLifePath() {
-    console.log('🎯 calculateLifePath iniciando...');
+    //console.log('🎯 calculateLifePath iniciando...');
     
     const day = parseInt(document.getElementById('birthDay').value);
     const month = parseInt(document.getElementById('birthMonth').value);
     const year = parseInt(document.getElementById('birthYear').value);
     const startTime = Date.now();
     
-    console.log('📝 Datos ingresados:', {
+    /*console.log('📝 Datos ingresados:', {
         day: day || 'NO',
         month: month || 'NO',
         year: year || 'NO'
-    });
+    });*/
     
     // 🚨 TRACKING: Errores
     if (!day || !month || !year) {
-        console.log('🚨 Error: Fecha incompleta');
+        //console.log('🚨 Error: Fecha incompleta');
         trackBusinessError('incomplete_date_life_path', 'medium');
         alert('Por favor, completa toda tu fecha de nacimiento');
         return;
     }
 
     if (day < 1 || day > 31 || month < 1 || month > 12 || year < 1900 || year > 2025) {
-        console.log('🚨 Error: Fecha inválida');
+        //console.log('🚨 Error: Fecha inválida');
         trackBusinessError('invalid_date_life_path', 'low');
         alert('Por favor, ingresa una fecha válida');
         return;
     }
 
     try {
-        console.log('🔢 Calculando número de vida...');
+        //console.log('🔢 Calculando número de vida...');
         
         // Reducir cada componente por separado
         const reducedDay = reduceToSingleDigit(day);
@@ -57,12 +57,12 @@ function calculateLifePath() {
         document.getElementById('lifePathMeaningContent').innerHTML = getLifePathMeaning(finalNumber);
         document.getElementById('lifePathResult').style.display = 'block';
         
-        console.log('✅ Cálculo de número de vida completado');
+        //console.log('✅ Cálculo de número de vida completado');
         
         // 🚀 TRACKING COMERCIAL COMPLETO
         const calculationTime = Date.now() - startTime;
         
-        console.log('📊 Enviando tracking comercial...');
+        //console.log('📊 Enviando tracking comercial...');
         
         // Evento principal
         trackCalculatorUsage('life_path', {
@@ -78,13 +78,13 @@ function calculateLifePath() {
             'calculation_successful': true
         });
         
-        console.log('📊 Tracking de número de vida enviado');
+        //console.log('📊 Tracking de número de vida enviado');
         
         // Scroll al resultado
         document.getElementById('lifePathResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        console.log('🚨 Error en cálculo:', error);
+        //console.log('🚨 Error en cálculo:', error);
         trackBusinessError('calculation_failed_life_path', 'high');
         console.error('Error:', error);
         alert('Error en el cálculo. Intenta nuevamente.');

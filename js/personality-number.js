@@ -20,20 +20,20 @@ function reduceToSingleDigit(number) {
 }
 
 function calculatePersonalityNumber() {
-    console.log('🎯 calculatePersonalityNumber iniciando...');
+    //console.log('🎯 calculatePersonalityNumber iniciando...');
     
     const firstName = document.getElementById('personalityFirstName').value.trim();
     const lastName = document.getElementById('personalityLastName').value.trim();
     const startTime = Date.now();
     
-    console.log('📝 Datos ingresados:', {
+    /*console.log('📝 Datos ingresados:', {
         firstName: firstName.length > 0 ? 'SÍ' : 'NO',
         lastName: lastName.length > 0 ? 'SÍ' : 'NO'
-    });
+    });*/
     
     // 🚨 TRACKING: Errores
     if (!firstName || !lastName) {
-        console.log('🚨 Error: Faltan nombres');
+        //console.log('🚨 Error: Faltan nombres');
         trackBusinessError('missing_names_personality', 'medium');
         alert('Por favor, ingresa tu nombre y apellido completos');
         return;
@@ -43,7 +43,7 @@ function calculatePersonalityNumber() {
     let consonantsUsed = [];
 
     try {
-        console.log('🔢 Calculando número de personalidad...');
+        //console.log('🔢 Calculando número de personalidad...');
         
         // Calcular la suma de solo las consonantes
         let sum = 0;
@@ -63,12 +63,12 @@ function calculatePersonalityNumber() {
         document.getElementById('personalityMeaningContent').innerHTML = getPersonalityMeaning(finalNumber, consonantsUsed);
         document.getElementById('personalityResult').style.display = 'block';
         
-        console.log('✅ Cálculo de número de personalidad completado');
+        //console.log('✅ Cálculo de número de personalidad completado');
         
         // 🚀 TRACKING COMERCIAL COMPLETO
         const calculationTime = Date.now() - startTime;
         
-        console.log('📊 Enviando tracking comercial...');
+        //console.log('📊 Enviando tracking comercial...');
         
         // Evento principal
         trackCalculatorUsage('personality', {
@@ -86,13 +86,13 @@ function calculatePersonalityNumber() {
             'calculation_successful': true
         });
         
-        console.log('📊 Tracking de número de personalidad enviado');
+        //console.log('📊 Tracking de número de personalidad enviado');
         
         // Scroll al resultado
         document.getElementById('personalityResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        console.log('🚨 Error en cálculo:', error);
+        //console.log('🚨 Error en cálculo:', error);
         trackBusinessError('calculation_failed_personality', 'high');
         console.error('Error:', error);
         alert('Error en el cálculo. Intenta nuevamente.');

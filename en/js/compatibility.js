@@ -53,7 +53,7 @@ function calculateNumberByType(name, type, day, month, year) {
 }
 
 function calculateCompatibility() {
-    console.log('🎯 calculateCompatibility starting...');
+    //console.log('🎯 calculateCompatibility starting...');
     
     const person1Name = document.getElementById('person1Name').value.trim();
     const person1Type = document.getElementById('person1Type').value;
@@ -61,16 +61,16 @@ function calculateCompatibility() {
     const person2Type = document.getElementById('person2Type').value;
     const startTime = Date.now();
     
-    console.log('📝 Data entered:', {
+    /*console.log('📝 Data entered:', {
         person1: person1Name.length > 0 ? 'YES' : 'NO',
         person2: person2Name.length > 0 ? 'YES' : 'NO',
         type1: person1Type,
         type2: person2Type
-    });
+    });*/
     
     // 🚨 TRACKING: Errors
     if (!person1Name || !person2Name) {
-        console.log('🚨 Error: Missing names');
+        //console.log('🚨 Error: Missing names');
         trackBusinessError('missing_names_compatibility', 'medium');
         alert('Please enter both names');
         return;
@@ -86,7 +86,7 @@ function calculateCompatibility() {
     const person2Year = parseInt(document.getElementById('person2Year').value);
     
     try {
-        console.log('🔢 Calculating compatibility...');
+        //console.log('🔢 Calculating compatibility...');
         
         // Calculate numbers
         const number1 = calculateNumberByType(person1Name, person1Type, person1Day, person1Month, person1Year);
@@ -115,12 +115,12 @@ function calculateCompatibility() {
         document.getElementById('compatibilityMeaningContent').innerHTML = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
         document.getElementById('compatibilityResult').style.display = 'block';
         
-        console.log('✅ Compatibility calculation completed');
+        //console.log('✅ Compatibility calculation completed');
         
         // 🚀 COMPLETE COMMERCIAL TRACKING
         const calculationTime = Date.now() - startTime;
         
-        console.log('📊 Sending commercial tracking...');
+        //console.log('📊 Sending commercial tracking...');
         
         // Main event
         trackCalculatorUsage('compatibility', {
@@ -141,13 +141,13 @@ function calculateCompatibility() {
             'calculation_successful': true
         });
         
-        console.log('📊 Compatibility tracking sent');
+        //console.log('📊 Compatibility tracking sent');
         
         // Scroll to result
         document.getElementById('compatibilityResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        console.log('🚨 Error in calculation:', error);
+        //console.log('🚨 Error in calculation:', error);
         trackBusinessError('calculation_failed_compatibility', 'high');
         console.error('Error:', error);
         alert('Calculation error. Please try again.');

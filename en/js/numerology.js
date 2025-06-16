@@ -15,16 +15,16 @@ function reduceToSingleDigit(number) {
 }
 
 function calculateNumerology() {
-    console.log('🎯 calculateNumerology iniciando...');
+    //console.log('🎯 calculateNumerology iniciando...');
     
     const name = document.getElementById('companyName').value.trim();
     const startTime = Date.now();
     
-    console.log('📝 Nombre ingresado:', name.length > 0 ? 'SÍ' : 'NO');
+    //console.log('📝 Nombre ingresado:', name.length > 0 ? 'SÍ' : 'NO');
     
     // 🚨 TRACKING: Error - Campo vacío
     if (!name) {
-        console.log('🚨 Error: Campo vacío');
+        //console.log('🚨 Error: Campo vacío');
         trackBusinessError('empty_input_business', 'medium');
         alert('Please enter your company name');
         return;
@@ -32,14 +32,14 @@ function calculateNumerology() {
 
     // 🚨 TRACKING: Error - Muy corto
     if (name.length < 2) {
-        console.log('🚨 Error: Nombre muy corto');
+        //console.log('🚨 Error: Nombre muy corto');
         trackBusinessError('input_too_short_business', 'low');
         alert('The name must have at least 2 characters');
         return;
     }
 
     try {
-        console.log('🔢 Iniciando cálculo numerológico...');
+        //console.log('🔢 Iniciando cálculo numerológico...');
         
         // Calculate the sum of all letters
         let sum = 0;
@@ -52,7 +52,7 @@ function calculateNumerology() {
         // Reduce to a single digit (except master numbers)
         const finalNumber = reduceToSingleDigit(sum);
         
-        console.log('✅ Cálculo completado. Resultado:', finalNumber);
+        //console.log('✅ Cálculo completado. Resultado:', finalNumber);
 
         // Show result
         document.getElementById('resultName').textContent = name;
@@ -63,7 +63,7 @@ function calculateNumerology() {
         // 🚀 TRACKING COMERCIAL COMPLETO
         const calculationTime = Date.now() - startTime;
         
-        console.log('📊 Enviando tracking comercial...');
+        //console.log('📊 Enviando tracking comercial...');
         
         // Evento principal de conversión
         trackCalculatorUsage('business', {
@@ -91,13 +91,13 @@ function calculateNumerology() {
         
         
         
-        console.log('📊 Tracking comercial enviado correctamente');
+        //console.log('📊 Tracking comercial enviado correctamente');
         
         // Scroll to result
         document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        console.log('🚨 Error en cálculo:', error);
+        //console.log('🚨 Error en cálculo:', error);
         trackBusinessError('calculation_failed_business', 'high');
         console.error('Error en cálculo:', error);
         alert('Calculation error. Please try again.');
@@ -267,19 +267,19 @@ function getMeaning(number) {
 
 // Allow calculating with Enter
 document.addEventListener('DOMContentLoaded', function() {
-    console.log('🔧 Configurando listener de Enter para numerología...');
+    //console.log('🔧 Configurando listener de Enter para numerología...');
     
     const input = document.getElementById('companyName');
     if (input) {
         input.addEventListener('keypress', function(e) {
             if (e.key === 'Enter') {
-                console.log('⌨️ Enter presionado, calculando...');
+                //console.log('⌨️ Enter presionado, calculando...');
                 calculateNumerology();
             }
         });
-        console.log('✅ Listener de Enter configurado');
+        //console.log('✅ Listener de Enter configurado');
     } else {
-        console.log('⚠️ Input companyName no encontrado');
+        //console.log('⚠️ Input companyName no encontrado');
     }
 });
 

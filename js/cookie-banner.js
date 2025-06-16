@@ -269,7 +269,7 @@ class NumeragicCookieBanner {
 
     loadGoogleAdSense() {
         // Para implementar cuando se agregue AdSense
-        console.log('Google AdSense será cargado cuando esté configurado');
+        //console.log('Google AdSense será cargado cuando esté configurado');
     }
 
     removeThirdPartyCookies() {
@@ -282,7 +282,7 @@ class NumeragicCookieBanner {
         this.deleteCookie('_gcl_au');
         this.deleteCookie('__gads');
         
-        console.log('Cookies de terceros eliminadas');
+        //console.log('Cookies de terceros eliminadas');
     }
 
     showToast(message) {

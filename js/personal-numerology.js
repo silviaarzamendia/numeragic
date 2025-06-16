@@ -15,20 +15,20 @@ function reduceToSingleDigit(number) {
 }
 
 function calculatePersonalNumerology() {
-    console.log('🎯 calculatePersonalNumerology iniciando...');
+    //console.log('🎯 calculatePersonalNumerology iniciando...');
     
     const firstName = document.getElementById('firstName').value.trim();
     const lastName = document.getElementById('lastName').value.trim();
     const startTime = Date.now();
     
-    console.log('📝 Datos ingresados:', {
+    /*console.log('📝 Datos ingresados:', {
         firstName: firstName.length > 0 ? 'SÍ' : 'NO',
         lastName: lastName.length > 0 ? 'SÍ' : 'NO'
-    });
+    });*/
     
     // 🚨 TRACKING: Errores
     if (!firstName || !lastName) {
-        console.log('🚨 Error: Faltan nombres');
+        //console.log('🚨 Error: Faltan nombres');
         trackBusinessError('missing_names_personal', 'medium');
         alert('Por favor, ingresa tu nombre y apellido completos');
         return;
@@ -37,7 +37,7 @@ function calculatePersonalNumerology() {
     const fullName = firstName + ' ' + lastName;
 
     try {
-        console.log('🔢 Calculando numerología personal...');
+        //console.log('🔢 Calculando numerología personal...');
         
         // Calcular la suma de todas las letras
         let sum = 0;
@@ -56,12 +56,12 @@ function calculatePersonalNumerology() {
         document.getElementById('personalMeaningContent').innerHTML = getPersonalMeaning(finalNumber);
         document.getElementById('personalResult').style.display = 'block';
         
-        console.log('✅ Cálculo de numerología personal completado');
+        //console.log('✅ Cálculo de numerología personal completado');
         
         // 🚀 TRACKING COMERCIAL COMPLETO
         const calculationTime = Date.now() - startTime;
         
-        console.log('📊 Enviando tracking comercial...');
+        //console.log('📊 Enviando tracking comercial...');
         
         // Evento principal
         trackCalculatorUsage('personal_names', {
@@ -78,13 +78,13 @@ function calculatePersonalNumerology() {
             'calculation_successful': true
         });
         
-        console.log('📊 Tracking de numerología personal enviado');
+        //console.log('📊 Tracking de numerología personal enviado');
         
         // Scroll al resultado
         document.getElementById('personalResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        console.log('🚨 Error en cálculo:', error);
+        //console.log('🚨 Error en cálculo:', error);
         trackBusinessError('calculation_failed_personal_names', 'high');
         console.error('Error:', error);
         alert('Error en el cálculo. Intenta nuevamente.');
