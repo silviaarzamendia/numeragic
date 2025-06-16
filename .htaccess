@@ -19,11 +19,15 @@ RewriteRule ^(.*)$ https://numeragic.com/$1 [R=301,L]
 # 2. Redirect /en sin slash a /en/ 
 RewriteRule ^en$ /en/ [R=301,L]
 
-# 3. Blog redirects
+# 3. Redirect old números de suerte page to new home
+RewriteRule ^numeros-suerte/?$ / [R=301,L]
+RewriteRule ^en/lucky-numbers/?$ /en/ [R=301,L]
+
+# 4. Blog redirects
 RewriteRule ^blog/index\.php$ /blog/ [R=301,L]
 RewriteRule ^blog$ /blog/ [R=301,L]
 
-# 4. Index.php redirects (español e inglés)
+# 5. Index.php redirects (español e inglés)
 RewriteRule ^index\.php$ / [R=301,L]
 RewriteRule ^en/index\.php$ /en/ [R=301,L]
 # ========== FIN NUEVOS REDIRECTS ==========
