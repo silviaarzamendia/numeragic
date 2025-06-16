@@ -21,7 +21,7 @@ function reduceToSingleDigit(number) {
 
 function calculateNumberByType(name, type, day, month, year) {
     switch(type) {
-        case 'destino':
+        case 'destiny':
             let sum = 0;
             for (let char of name) {
                 if (char.match(/[A-Za-z]/)) {
@@ -30,7 +30,7 @@ function calculateNumberByType(name, type, day, month, year) {
             }
             return reduceToSingleDigit(sum);
             
-        case 'vida':
+        case 'life':
             if (!day || !month || !year) return null;
             const reducedDay = reduceToSingleDigit(day);
             const reducedMonth = reduceToSingleDigit(month);
@@ -38,7 +38,7 @@ function calculateNumberByType(name, type, day, month, year) {
             const totalSum = reducedDay + reducedMonth + reducedYear;
             return reduceToSingleDigit(totalSum);
             
-        case 'personalidad':
+        case 'personality':
             let consonantSum = 0;
             for (let char of name) {
                 if (isConsonant(char)) {
@@ -53,12 +53,25 @@ function calculateNumberByType(name, type, day, month, year) {
 }
 
 function calculateCompatibility() {
+    console.log('🎯 calculateCompatibility starting...');
+    
     const person1Name = document.getElementById('person1Name').value.trim();
     const person1Type = document.getElementById('person1Type').value;
     const person2Name = document.getElementById('person2Name').value.trim();
     const person2Type = document.getElementById('person2Type').value;
+    const startTime = Date.now();
     
+    console.log('📝 Data entered:', {
+        person1: person1Name.length > 0 ? 'YES' : 'NO',
+        person2: person2Name.length > 0 ? 'YES' : 'NO',
+        type1: person1Type,
+        type2: person2Type
+    });
+    
+    // 🚨 TRACKING: Errors
     if (!person1Name || !person2Name) {
+        console.log('🚨 Error: Missing names');
+        trackBusinessError('missing_names_compatibility', 'medium');
         alert('Please enter both names');
         return;
     }
@@ -72,41 +85,86 @@ function calculateCompatibility() {
     const person2Month = parseInt(document.getElementById('person2Month').value);
     const person2Year = parseInt(document.getElementById('person2Year').value);
     
-    // Calculate numbers
-    const number1 = calculateNumberByType(person1Name, person1Type, person1Day, person1Month, person1Year);
-    const number2 = calculateNumberByType(person2Name, person2Type, person2Day, person2Month, person2Year);
-    
-    if (number1 === null || number2 === null) {
-        alert('Please complete all required fields');
-        return;
+    try {
+        console.log('🔢 Calculating compatibility...');
+        
+        // Calculate numbers
+        const number1 = calculateNumberByType(person1Name, person1Type, person1Day, person1Month, person1Year);
+        const number2 = calculateNumberByType(person2Name, person2Type, person2Day, person2Month, person2Year);
+        
+        if (number1 === null || number2 === null) {
+            trackBusinessError('incomplete_compatibility_data', 'medium');
+            alert('Please complete all required fields');
+            return;
+        }
+        
+        // Show result
+        document.getElementById('compatibilityNames').textContent = `${person1Name} and ${person2Name}`;
+        document.getElementById('number1Display').textContent = number1;
+        document.getElementById('number2Display').textContent = number2;
+        
+        const typeNames = {
+            'destiny': 'Destiny Number',
+            'life': 'Life Path Number', 
+            'personality': 'Personality Number'
+        };
+        
+        document.getElementById('person1Info').textContent = `${person1Name} - ${typeNames[person1Type]}`;
+        document.getElementById('person2Info').textContent = `${person2Name} - ${typeNames[person2Type]}`;
+        
+        document.getElementById('compatibilityMeaningContent').innerHTML = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
+        document.getElementById('compatibilityResult').style.display = 'block';
+        
+        console.log('✅ Compatibility calculation completed');
+        
+        // 🚀 COMPLETE COMMERCIAL TRACKING
+        const calculationTime = Date.now() - startTime;
+        
+        console.log('📊 Sending commercial tracking...');
+        
+        // Main event
+        trackCalculatorUsage('compatibility', {
+            'calculation_type_1': person1Type,
+            'calculation_type_2': person2Type,
+            'both_same_type': person1Type === person2Type,
+            'calculation_duration_ms': calculationTime,
+            'session_value': getSessionValue(),
+            'conversion_value': 1
+        });
+        
+        // Specific event
+        gtag('event', 'compatibility_calculated', {
+            'compatibility_level': getCompatibilityLevel(number1, number2),
+            'both_master_numbers': (isMasterNumber(number1) && isMasterNumber(number2)),
+            'user_engagement': getUserEngagementLevel(),
+            'adsense_value': calculateAdsenseValue(),
+            'calculation_successful': true
+        });
+        
+        console.log('📊 Compatibility tracking sent');
+        
+        // Scroll to result
+        document.getElementById('compatibilityResult').scrollIntoView({ behavior: 'smooth' });
+        
+    } catch (error) {
+        console.log('🚨 Error in calculation:', error);
+        trackBusinessError('calculation_failed_compatibility', 'high');
+        console.error('Error:', error);
+        alert('Calculation error. Please try again.');
     }
-    
-    // Show result
-    document.getElementById('compatibilityNames').textContent = `${person1Name} and ${person2Name}`;
-    document.getElementById('number1Display').textContent = number1;
-    document.getElementById('number2Display').textContent = number2;
-    
-    const typeNames = {
-        'destino': 'Destiny Number',
-        'vida': 'Life Path Number', 
-        'personalidad': 'Personality Number'
-    };
-    
-    document.getElementById('person1Info').textContent = `${person1Name} - ${typeNames[person1Type]}`;
-    document.getElementById('person2Info').textContent = `${person2Name} - ${typeNames[person2Type]}`;
-    
-    document.getElementById('compatibilityMeaningContent').innerHTML = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
-    document.getElementById('compatibilityResult').style.display = 'block';
-    
+}
 
-    gtag('event', 'calculator_used', {
-        'calculator_type': 'compatibility',
-        'page_location': 'en_compatibility',  // 👈 DIFERENTE
-        'person1_type': person1Type,
-        'person2_type': person2Type
-    });
-    // Scroll to result
-    document.getElementById('compatibilityResult').scrollIntoView({ behavior: 'smooth' });
+// ADDITIONAL HELPER FUNCTIONS
+function getCompatibilityLevel(num1, num2) {
+    const diff = Math.abs(num1 - num2);
+    if (diff === 0) return 'perfect';
+    if (diff <= 2) return 'high';
+    if (diff <= 4) return 'medium';
+    return 'low';
+}
+
+function isMasterNumber(number) {
+    return [11, 22, 33].includes(number);
 }
 
 function getCompatibilityMeaning(num1, num2, name1, name2) {
@@ -282,12 +340,12 @@ function getCompatibilityAdvice(num1, num2, level) {
 // Event listeners to show/hide date fields
 document.getElementById('person1Type').addEventListener('change', function() {
     const dateFields = document.getElementById('person1DateFields');
-    dateFields.style.display = this.value === 'vida' ? 'block' : 'none';
+    dateFields.style.display = this.value === 'life' ? 'block' : 'none';
 });
 
 document.getElementById('person2Type').addEventListener('change', function() {
     const dateFields = document.getElementById('person2DateFields');
-    dateFields.style.display = this.value === 'vida' ? 'block' : 'none';
+    dateFields.style.display = this.value === 'life' ? 'block' : 'none';
 });
 
 // Additional styles for input fields
@@ -304,3 +362,54 @@ document.addEventListener('DOMContentLoaded', function() {
         `;
     });
 });
+
+// HELPER FUNCTIONS FOR BUSINESS INTELLIGENCE
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function getUserEngagementLevel() {
+    const timeOnPage = getTimeOnPage();
+    const scrollPercent = getScrollPercentage();
+    
+    if (timeOnPage > 120 && scrollPercent > 50) return 'high';
+    if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
+}
+
+// ADDITIONAL FUNCTIONS (need to be defined if missing from gtm-events-v3.js)
+function getTimeOnPage() {
+    // This should be defined in gtm-events-v3.js - if not available, add fallback
+    if (typeof window.pageStartTime !== 'undefined') {
+        return Math.floor((Date.now() - window.pageStartTime) / 1000);
+    }
+    return 0;
+}
+
+function getScrollPercentage() {
+    // This should be defined in gtm-events-v3.js - if not available, add fallback
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
+}
