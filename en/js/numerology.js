@@ -15,38 +15,104 @@ function reduceToSingleDigit(number) {
 }
 
 function calculateNumerology() {
-    const name = document.getElementById('companyName').value.trim();
+    console.log('🎯 calculateNumerology iniciando...');
     
+    const name = document.getElementById('companyName').value.trim();
+    const startTime = Date.now();
+    
+    console.log('📝 Nombre ingresado:', name.length > 0 ? 'SÍ' : 'NO');
+    
+    // 🚨 TRACKING: Error - Campo vacío
     if (!name) {
+        console.log('🚨 Error: Campo vacío');
+        trackBusinessError('empty_input_business', 'medium');
         alert('Please enter your company name');
         return;
     }
 
-    // Calculate the sum of all letters
-    let sum = 0;
-    for (let char of name) {
-        if (char.match(/[A-Za-z]/)) {
-            sum += letterToNumber(char);
-        }
+    // 🚨 TRACKING: Error - Muy corto
+    if (name.length < 2) {
+        console.log('🚨 Error: Nombre muy corto');
+        trackBusinessError('input_too_short_business', 'low');
+        alert('The name must have at least 2 characters');
+        return;
     }
 
-    // Reduce to a single digit (except master numbers)
-    const finalNumber = reduceToSingleDigit(sum);
+    try {
+        console.log('🔢 Iniciando cálculo numerológico...');
+        
+        // Calculate the sum of all letters
+        let sum = 0;
+        for (let char of name) {
+            if (char.match(/[A-Za-z]/)) {
+                sum += letterToNumber(char);
+            }
+        }
 
-    // Show result
-    document.getElementById('resultName').textContent = name;
-    document.getElementById('numerologyNumber').textContent = finalNumber;
-    document.getElementById('meaningContent').innerHTML = getMeaning(finalNumber);
-    document.getElementById('result').style.display = 'block';
-    
-    gtag('event', 'calculator_used', {
-        'calculator_type': 'business',
-        'page_location': 'en_business',  // 👈 DIFERENTE
-        'company_name_length': companyName.length,
-        'result_number': finalNumber
-    });
-    // Scroll to result
-    document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
+        // Reduce to a single digit (except master numbers)
+        const finalNumber = reduceToSingleDigit(sum);
+        
+        console.log('✅ Cálculo completado. Resultado:', finalNumber);
+
+        // Show result
+        document.getElementById('resultName').textContent = name;
+        document.getElementById('numerologyNumber').textContent = finalNumber;
+        document.getElementById('meaningContent').innerHTML = getMeaning(finalNumber);
+        document.getElementById('result').style.display = 'block';
+
+        // 🚀 TRACKING COMERCIAL COMPLETO
+        const calculationTime = Date.now() - startTime;
+        
+        console.log('📊 Enviando tracking comercial...');
+        
+        // Evento principal de conversión
+        trackCalculatorUsage('business', {
+            // Datos para AdSense optimization
+            'input_length_category': categorizeLength(name.length),
+            'input_language': detectLanguage(name),
+            'has_numbers': /\d/.test(name),
+            'has_special_chars': /[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/.test(name),
+            'calculation_duration_ms': calculationTime,
+            
+            // Datos para SEO y UX
+            'result_type': categorizeNumber(finalNumber),
+            'session_value': getSessionValue(),
+            
+            // Business metrics
+            'conversion_value': 1,
+            'user_satisfaction_proxy': calculationTime < 1000 ? 'fast' : 'slow'
+        });
+        
+        // Evento específico para resultado
+        gtag('event', 'business_numerology_calculated', {
+            'result_category': categorizeNumber(finalNumber),
+            'input_complexity': getInputComplexity(name),
+            'user_engagement': getUserEngagementLevel(),
+            'adsense_value': calculateAdsenseValue(),
+            'calculation_successful': true
+        });
+        
+        // Track contenido premium (números maestros)
+        if ([11, 22, 33].includes(finalNumber)) {
+            console.log('🌟 Número maestro detectado!');
+            gtag('event', 'premium_content_viewed', {
+                'content_type': 'master_number_business',
+                'premium_value': 'high',
+                'calculator_type': 'business'
+            });
+        }
+        
+        console.log('📊 Tracking comercial enviado correctamente');
+        
+        // Scroll to result
+        document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
+        
+    } catch (error) {
+        console.log('🚨 Error en cálculo:', error);
+        trackBusinessError('calculation_failed_business', 'high');
+        console.error('Error en cálculo:', error);
+        alert('Calculation error. Please try again.');
+    }
 }
 
 function getMeaning(number) {
@@ -211,8 +277,85 @@ function getMeaning(number) {
 }
 
 // Allow calculating with Enter
-document.getElementById('companyName').addEventListener('keypress', function(e) {
-    if (e.key === 'Enter') {
-        calculateNumerology();
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('🔧 Configurando listener de Enter para numerología...');
+    
+    const input = document.getElementById('companyName');
+    if (input) {
+        input.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                console.log('⌨️ Enter presionado, calculando...');
+                calculateNumerology();
+            }
+        });
+        console.log('✅ Listener de Enter configurado');
+    } else {
+        console.log('⚠️ Input companyName no encontrado');
     }
 });
+
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+function categorizeLength(length) {
+    if (length <= 10) return 'short';
+    if (length <= 20) return 'medium';
+    return 'long';
+}
+
+function categorizeNumber(number) {
+    if ([11, 22, 33].includes(number)) return 'master_number';
+    if (number >= 1 && number <= 9) return 'single_digit';
+    return 'compound';
+}
+
+function detectLanguage(text) {
+    const spanishChars = /[ñáéíóúü]/i;
+    return spanishChars.test(text) ? 'spanish' : 'other';
+}
+
+function getInputComplexity(text) {
+    const factors = [
+        text.length > 15,
+        /\d/.test(text),
+        /[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/.test(text),
+        text.split(' ').length > 2
+    ];
+    const complexity = factors.filter(Boolean).length;
+    
+    if (complexity >= 3) return 'high';
+    if (complexity >= 2) return 'medium';
+    return 'low';
+}
+
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function getUserEngagementLevel() {
+    const timeOnPage = getTimeOnPage();
+    const scrollPercent = getScrollPercentage();
+    
+    if (timeOnPage > 120 && scrollPercent > 50) return 'high';
+    if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
+}
