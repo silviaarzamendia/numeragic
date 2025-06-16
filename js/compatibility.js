@@ -53,7 +53,7 @@ function calculateNumberByType(name, type, day, month, year) {
 }
 
 function calculateCompatibility() {
-    console.log('🎯 calculateCompatibility iniciando...');
+    //console.log('🎯 calculateCompatibility iniciando...');
     
     const person1Name = document.getElementById('person1Name').value.trim();
     const person1Type = document.getElementById('person1Type').value;
@@ -61,16 +61,16 @@ function calculateCompatibility() {
     const person2Type = document.getElementById('person2Type').value;
     const startTime = Date.now();
     
-    console.log('📝 Datos ingresados:', {
+    /*console.log('📝 Datos ingresados:', {
         person1: person1Name.length > 0 ? 'SÍ' : 'NO',
         person2: person2Name.length > 0 ? 'SÍ' : 'NO',
         type1: person1Type,
         type2: person2Type
-    });
+    });*/
     
     // 🚨 TRACKING: Errores
     if (!person1Name || !person2Name) {
-        console.log('🚨 Error: Faltan nombres');
+        //console.log('🚨 Error: Faltan nombres');
         trackBusinessError('missing_names_compatibility', 'medium');
         alert('Por favor, ingresa ambos nombres');
         return;
@@ -86,7 +86,7 @@ function calculateCompatibility() {
     const person2Year = parseInt(document.getElementById('person2Year').value);
     
     try {
-        console.log('🔢 Calculando compatibilidad...');
+        //console.log('🔢 Calculando compatibilidad...');
         
         // Calcular números (tu código original)
         const number1 = calculateNumberByType(person1Name, person1Type, person1Day, person1Month, person1Year);
@@ -114,12 +114,12 @@ function calculateCompatibility() {
         document.getElementById('compatibilityMeaning').innerHTML = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
         document.getElementById('compatibilityResult').style.display = 'block';
         
-        console.log('✅ Cálculo de compatibilidad completado');
+        //console.log('✅ Cálculo de compatibilidad completado');
         
         // 🚀 TRACKING COMERCIAL COMPLETO
         const calculationTime = Date.now() - startTime;
         
-        console.log('📊 Enviando tracking comercial...');
+        //console.log('📊 Enviando tracking comercial...');
         
         // Evento principal
         trackCalculatorUsage('compatibility', {
@@ -141,13 +141,13 @@ function calculateCompatibility() {
             'calculation_successful': true
         });
         
-        console.log('📊 Tracking de compatibilidad enviado');
+        //console.log('📊 Tracking de compatibilidad enviado');
         
         // Scroll al resultado
         document.getElementById('compatibilityResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        console.log('🚨 Error en cálculo:', error);
+        //console.log('🚨 Error en cálculo:', error);
         trackBusinessError('calculation_failed_compatibility', 'high');
         console.error('Error:', error);
         alert('Error en el cálculo. Intenta nuevamente.');
