@@ -15,42 +15,87 @@ function reduceToSingleDigit(number) {
 }
 
 function calculatePersonalNumerology() {
+    console.log('🎯 calculatePersonalNumerology iniciando...');
+    
     const firstName = document.getElementById('firstName').value.trim();
     const lastName = document.getElementById('lastName').value.trim();
+    const startTime = Date.now();
     
+    console.log('📝 Datos ingresados:', {
+        firstName: firstName.length > 0 ? 'SÍ' : 'NO',
+        lastName: lastName.length > 0 ? 'SÍ' : 'NO'
+    });
+    
+    // 🚨 TRACKING: Errores
     if (!firstName || !lastName) {
+        console.log('🚨 Error: Faltan nombres');
+        trackBusinessError('missing_names_personal', 'medium');
         alert('Por favor, ingresa tu nombre y apellido completos');
         return;
     }
 
     const fullName = firstName + ' ' + lastName;
 
-    // Calcular la suma de todas las letras
-    let sum = 0;
-    for (let char of fullName) {
-        if (char.match(/[A-Za-z]/)) {
-            sum += letterToNumber(char);
+    try {
+        console.log('🔢 Calculando numerología personal...');
+        
+        // Calcular la suma de todas las letras
+        let sum = 0;
+        for (let char of fullName) {
+            if (char.match(/[A-Za-z]/)) {
+                sum += letterToNumber(char);
+            }
         }
+
+        // Reducir a un solo dígito (excepto números maestros)
+        const finalNumber = reduceToSingleDigit(sum);
+
+        // Mostrar resultado
+        document.getElementById('personalResultName').textContent = fullName;
+        document.getElementById('personalNumerologyNumber').textContent = finalNumber;
+        document.getElementById('personalMeaningContent').innerHTML = getPersonalMeaning(finalNumber);
+        document.getElementById('personalResult').style.display = 'block';
+        
+        console.log('✅ Cálculo de numerología personal completado');
+        
+        // 🚀 TRACKING COMERCIAL COMPLETO
+        const calculationTime = Date.now() - startTime;
+        
+        console.log('📊 Enviando tracking comercial...');
+        
+        // Evento principal
+        trackCalculatorUsage('personal_names', {
+            'name_length_category': categorizeLength(fullName.length),
+            'first_name_length': firstName.length,
+            'last_name_length': lastName.length,
+            'result_number': finalNumber,
+            'is_master_number': [11, 22, 33].includes(finalNumber),
+            'calculation_duration_ms': calculationTime,
+            'session_value': getSessionValue(),
+            'conversion_value': 1
+        });
+        
+        // Evento específico
+        gtag('event', 'personal_names_calculated', {
+            'result_number': finalNumber,
+            'name_complexity': getNameComplexity(fullName),
+            'user_engagement': getUserEngagementLevel(),
+            'adsense_value': calculateAdsenseValue(),
+            'high_value_content': [11, 22, 33].includes(finalNumber),
+            'calculation_successful': true
+        });
+        
+        console.log('📊 Tracking de numerología personal enviado');
+        
+        // Scroll al resultado
+        document.getElementById('personalResult').scrollIntoView({ behavior: 'smooth' });
+        
+    } catch (error) {
+        console.log('🚨 Error en cálculo:', error);
+        trackBusinessError('calculation_failed_personal_names', 'high');
+        console.error('Error:', error);
+        alert('Error en el cálculo. Intenta nuevamente.');
     }
-
-    // Reducir a un solo dígito (excepto números maestros)
-    const finalNumber = reduceToSingleDigit(sum);
-
-    // Mostrar resultado
-    document.getElementById('personalResultName').textContent = fullName;
-    document.getElementById('personalNumerologyNumber').textContent = finalNumber;
-    document.getElementById('personalMeaningContent').innerHTML = getPersonalMeaning(finalNumber);
-    document.getElementById('personalResult').style.display = 'block';
-    
-    // 🎯 AGREGAR AQUÍ - Evento para GTM  
-    gtag('event', 'calculator_used', {
-        'calculator_type': 'personal_destiny',
-        'page_location': 'nombres-personales',
-        'name_length': fullName.length,
-        'result_number': finalNumber
-    });
-    // Scroll al resultado
-    document.getElementById('personalResult').scrollIntoView({ behavior: 'smooth' });
 }
 
 function getPersonalMeaning(number) {
@@ -252,3 +297,57 @@ document.getElementById('lastName').addEventListener('keypress', function(e) {
         calculatePersonalNumerology();
     }
 });
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+function categorizeLength(length) {
+    if (length <= 10) return 'short';
+    if (length <= 20) return 'medium';
+    return 'long';
+}
+
+function getNameComplexity(name) {
+    const factors = [
+        name.length > 15,
+        /\d/.test(name),
+        /[^a-zA-ZáéíóúÁÉÍÓÚñÑ\s]/.test(name),
+        name.split(' ').length > 2
+    ];
+    const complexity = factors.filter(Boolean).length;
+    
+    if (complexity >= 3) return 'high';
+    if (complexity >= 2) return 'medium';
+    return 'low';
+}
+
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function getUserEngagementLevel() {
+    const timeOnPage = getTimeOnPage();
+    const scrollPercent = getScrollPercentage();
+    
+    if (timeOnPage > 120 && scrollPercent > 50) return 'high';
+    if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
+}
