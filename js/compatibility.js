@@ -109,8 +109,7 @@ function calculateCompatibility() {
             'personalidad': 'Número de Personalidad'
         };
         
-        document.getElementById('type1Display').textContent = typeNames[person1Type];
-        document.getElementById('type2Display').textContent = typeNames[person2Type];
+        
         
         document.getElementById('compatibilityMeaning').innerHTML = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
         document.getElementById('compatibilityResult').style.display = 'block';
