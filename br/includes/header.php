@@ -158,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </a>
                 
                 <!-- Seletor de idiomas -->
-                <div class="language-selector">
+                <div class="language-selector"> 
                     <a href="<?php echo getCurrentPageEnglishUrl(); ?>" class="language-link" title="English version">
                         <span class="flag-icon">🇺🇸</span>
                         <span class="lang-text">EN</span>
@@ -198,6 +198,10 @@ function getCurrentPageEnglishUrl() {
         '/br/compatibilidade' => '/en/compatibility',
         '/br/blog' => '/en/blog',
         '/br/blog/' => '/en/blog/',
+        '/br/politica-privacidade' => '/en/privacy-policy',
+        '/br/politica-cookies' => '/en/cookie-policy',
+        '/br/termos-uso' => '/en/terms-of-use',
+        '/br/aviso-legal' => '/en/legal-notice',
         // NUEVOS: Blog posts específicos brasileño -> inglés
         '/br/blog/o-que-e-numerologia-guia-completo' => '/en/blog/what-is-numerology-complete-guide',
         '/br/blog/como-escolher-nome-empresa-numerologia' => '/en/blog/how-to-choose-perfect-company-name-numerology',
@@ -230,6 +234,10 @@ function getCurrentPageSpanishUrl() {
         '/br/compatibilidade' => '/compatibilidad',
         '/br/blog' => '/blog',
         '/br/blog/' => '/blog/',
+        '/br/politica-privacidade' => '/politica-privacidad',
+        '/br/politica-cookies' => '/politica-cookies',
+        '/br/termos-uso' => '/terminos-uso',
+        '/br/aviso-legal' => '/aviso-legal',
         // NUEVOS: Blog posts específicos brasileño -> español
         '/br/blog/o-que-e-numerologia-guia-completo' => '/blog/que-es-numerologia-guia-completa',
         '/br/blog/como-escolher-nome-empresa-numerologia' => '/blog/como-elegir-nombre-empresa-numerologia',

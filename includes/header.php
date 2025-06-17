@@ -79,7 +79,7 @@
         "Números de la suerte",
         "Camino de vida"
       ],
-      "author": {
+      "author": { 
         "@type": "Organization",
         "name": "Numeragic",
         "url": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>",
@@ -185,6 +185,10 @@ function getCurrentPageEnglishUrl() {
         '/empresas' => '/en/business',
         '/blog' => '/en/blog',
         '/blog/' => '/en/blog/',
+        '/politica-privacidad' => '/en/privacy-policy',
+        '/politica-cookies' => '/en/cookie-policy',
+        '/terminos-uso' => '/en/terms-of-use',
+        '/aviso-legal' => '/en/legal-notice',
         // Blog posts específicos
         '/blog/que-es-numerologia-guia-completa' => '/en/blog/what-is-numerology-complete-guide',
         '/blog/como-elegir-nombre-empresa-numerologia' => '/en/blog/how-to-choose-perfect-company-name-numerology',
@@ -227,6 +231,10 @@ function getCurrentPageSpanishUrl() {
         '/en/business' => '/empresas',
         '/en/blog' => '/blog',
         '/en/blog/' => '/blog/',
+        '/en/privacy-policy' => '/politica-privacidad',
+        '/en/cookie-policy' => '/politica-cookies',
+        '/en/terms-of-use' => '/terminos-uso',
+        '/en/legal-notice' => '/aviso-legal',
         // Blog posts específicos
         '/en/blog/what-is-numerology-complete-guide' => '/blog/que-es-numerologia-guia-completa',
         '/en/blog/how-to-choose-perfect-company-name-numerology' => '/blog/como-elegir-nombre-empresa-numerologia',
@@ -259,6 +267,10 @@ function getCurrentPageBrazilianUrl() {
         '/compatibilidad' => '/br/compatibilidade',
         '/blog' => '/br/blog',
         '/blog/' => '/br/blog/',
+        '/politica-privacidad' => '/br/politica-privacidade',
+        '/politica-cookies' => '/br/politica-cookies',
+        '/terminos-uso' => '/br/termos-uso',
+        '/aviso-legal' => '/br/aviso-legal',
         // Blog posts específicos español -> brasileño
         '/blog/que-es-numerologia-guia-completa' => '/br/blog/o-que-e-numerologia-guia-completo',
         '/blog/como-elegir-nombre-empresa-numerologia' => '/br/blog/como-escolher-nome-empresa-numerologia',
