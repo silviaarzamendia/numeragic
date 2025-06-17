@@ -154,6 +154,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <span class="flag-icon">🇪🇸</span>
                         <span class="lang-text">ES</span>
                     </a>
+                    <a href="<?php echo getCurrentPageBrazilianUrl(); ?>" class="language-link" title="Versão em português">
+                        <span class="flag-icon">🇧🇷</span>
+                        <span class="lang-text">BR</span>
+                    </a>
                 </div>
             </div>
             <div class="nav-toggle" id="navToggle">
@@ -239,5 +243,37 @@ function getCurrentPageSpanishUrl() {
     
     // Default: remove /en/ from beginning
     return str_replace('/en/', '/', $currentPath);
+}
+
+// Function to get Brazilian Portuguese URL of current page
+function getCurrentPageBrazilianUrl() {
+    $currentPath = $_SERVER['REQUEST_URI'];
+    
+    // Mapping from English -> Brazilian pages
+    $pageMapping = [
+        '/en/' => '/br/',
+        '/en/business' => '/br/empresas',
+        '/en/personal-names' => '/br/nomes-pessoais',
+        '/en/life-path' => '/br/caminho-vida',
+        '/en/personality-number' => '/br/numero-personalidade',
+        '/en/compatibility' => '/br/compatibilidade',
+        '/en/blog' => '/br/blog',
+        '/en/blog/' => '/br/blog/',
+        // Specific blog posts English -> Brazilian
+        '/en/blog/what-is-numerology-complete-guide' => '/br/blog/o-que-e-numerologia-guia-completo',
+        '/en/blog/how-to-choose-perfect-company-name-numerology' => '/br/blog/como-escolher-nome-empresa-numerologia',
+        '/en/blog/numerological-compatibility-couples-guide' => '/br/blog/compatibilidade-numerologica-casais-guia',
+        '/en/blog/how-to-calculate-life-path-number-step-by-step' => '/br/blog/como-calcular-numero-vida-passo-passo',
+        '/en/blog/successful-companies-numerology-apple-google' => '/br/blog/empresas-bem-sucedidas-numerologia-apple-google',
+        '/en/blog/numbers-that-attract-love-lasting-relationships' => '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros'
+    ];
+    
+    // If direct mapping exists, use it
+    if (isset($pageMapping[$currentPath])) {
+        return $pageMapping[$currentPath];
+    }
+    
+    // Default: replace /en/ with /br/
+    return str_replace('/en/', '/br/', $currentPath);
 }
 ?>

@@ -154,6 +154,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <span class="flag-icon">🇪🇸</span>
                         <span class="lang-text">ES</span>
                     </a>
+                    <a href="<?php echo getCurrentPageBrazilianUrl(); ?>" class="language-link" title="Versão em português">
+                        <span class="flag-icon">🇧🇷</span>
+                        <span class="lang-text">BR</span>
+                    </a>
                 </div>
             </div>
             <div class="nav-toggle" id="navToggle">
@@ -239,5 +243,37 @@ function getCurrentPageSpanishUrl() {
     
     // Default: quitar /en/ del inicio
     return str_replace('/en/', '/', $currentPath);
+}
+
+// Función para obtener la URL en portugués brasileño de la página actual
+function getCurrentPageBrazilianUrl() {
+    $currentPath = $_SERVER['REQUEST_URI'];
+    
+    // Mapeo de páginas español -> brasileño
+    $pageMapping = [
+        '/' => '/br/',
+        '/empresas' => '/br/empresas',
+        '/nombres-personales' => '/br/nomes-pessoais',
+        '/numero-vida' => '/br/caminho-vida',
+        '/numero-personalidad' => '/br/numero-personalidade',
+        '/compatibilidad' => '/br/compatibilidade',
+        '/blog' => '/br/blog',
+        '/blog/' => '/br/blog/',
+        // Blog posts específicos español -> brasileño
+        '/blog/que-es-numerologia-guia-completa' => '/br/blog/o-que-e-numerologia-guia-completo',
+        '/blog/como-elegir-nombre-empresa-numerologia' => '/br/blog/como-escolher-nome-empresa-numerologia',
+        '/blog/compatibilidad-numerologica-parejas-guia' => '/br/blog/compatibilidade-numerologica-casais-guia',
+        '/blog/como-calcular-numero-vida-paso-paso' => '/br/blog/como-calcular-numero-vida-passo-passo',
+        '/blog/empresas-exitosas-numerologia-apple-google' => '/br/blog/empresas-bem-sucedidas-numerologia-apple-google',
+        '/blog/numeros-atraen-amor-relaciones' => '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros'
+    ];
+    
+    // Si existe mapeo directo, usarlo
+    if (isset($pageMapping[$currentPath])) {
+        return $pageMapping[$currentPath];
+    }
+    
+    // Default: agregar /br/ al inicio
+    return '/br' . $currentPath;
 }
 ?>
