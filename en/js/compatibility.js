@@ -6,7 +6,7 @@ function letterToNumber(letter) {
     };
     return values[letter.toUpperCase()] || 0;
 }
-
+ 
 function isConsonant(letter) {
     const vowels = ['A', 'E', 'I', 'O', 'U'];
     return !vowels.includes(letter.toUpperCase()) && letter.match(/[A-Za-z]/);
@@ -122,24 +122,9 @@ function calculateCompatibility() {
         
         //console.log('📊 Sending commercial tracking...');
         
-        // Main event
-        trackCalculatorUsage('compatibility', {
-            'calculation_type_1': person1Type,
-            'calculation_type_2': person2Type,
-            'both_same_type': person1Type === person2Type,
-            'calculation_duration_ms': calculationTime,
-            'session_value': getSessionValue(),
-            'conversion_value': 1
-        });
+       
         
-        // Specific event
-        gtag('event', 'compatibility_calculated', {
-            'compatibility_level': getCompatibilityLevel(number1, number2),
-            'both_master_numbers': (isMasterNumber(number1) && isMasterNumber(number2)),
-            'user_engagement': getUserEngagementLevel(),
-            'adsense_value': calculateAdsenseValue(),
-            'calculation_successful': true
-        });
+       
         
         //console.log('📊 Compatibility tracking sent');
         
@@ -148,7 +133,6 @@ function calculateCompatibility() {
         
     } catch (error) {
         //console.log('🚨 Error in calculation:', error);
-        trackBusinessError('calculation_failed_compatibility', 'high');
         console.error('Error:', error);
         alert('Calculation error. Please try again.');
     }

@@ -121,25 +121,9 @@ function calculateCompatibility() {
         
         //console.log('📊 Enviando tracking comercial...');
         
-        // Evento principal
-        trackCalculatorUsage('compatibility', {
-
-            'calculation_type_1': person1Type,
-            'calculation_type_2': person2Type,
-            'both_same_type': person1Type === person2Type,
-            'calculation_duration_ms': calculationTime,
-            'session_value': getSessionValue(),
-            'conversion_value': 1
-        });
         
-        // Evento específico
-        gtag('event', 'compatibility_calculated', {
-            'compatibility_level': getCompatibilityLevel(number1, number2),
-            'both_master_numbers': (isMasterNumber(number1) && isMasterNumber(number2)),
-            'user_engagement': getUserEngagementLevel(),
-            'adsense_value': calculateAdsenseValue(),
-            'calculation_successful': true
-        });
+        
+      
         
         //console.log('📊 Tracking de compatibilidad enviado');
         
@@ -148,7 +132,6 @@ function calculateCompatibility() {
         
     } catch (error) {
         //console.log('🚨 Error en cálculo:', error);
-        trackBusinessError('calculation_failed_compatibility', 'high');
         console.error('Error:', error);
         alert('Error en el cálculo. Intenta nuevamente.');
     }
