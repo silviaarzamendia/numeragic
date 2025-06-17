@@ -2,7 +2,11 @@
     
     <footer class="footer" style="padding-bottom: 20px">
         <p>© <?php echo date('Y'); ?> - Numeragic | Free calculator</p>
-        <p><small>Entertainment and self-knowledge tool based on traditional numerology.<br>Results do not constitute professional advice nor guarantee specific outcomes. For important decisions, consult qualified professionals.</small></p>
+        <p><small>Entertainment and self-knowledge tool based on traditional numerology.<br>Results do not constitute professional advice nor guarantee specific results. For important decisions, consult qualified professionals.</small></p>
+        <a href="/en/privacy-policy">Privacy Policy</a>
+        <a href="/en/cookie-policy">Cookies</a>  
+        <a href="/en/terms-of-use">Terms of Use</a>
+        <a href="/en/legal-notice">Legal Notice</a>
     </footer>
 
     <script>
@@ -36,7 +40,7 @@
             }
         });
     </script>
-    <!-- Google Tag Manager Events -->
-<script src="/en/js/gtm-events-v3.js?v=<?php echo time(); ?>"></script> 
+    <script src="/en/js/cookie-banner.js"></script>
+    <script src="/en/js/gtm-events-v3.js?v=<?php echo time(); ?>"></script>
 </body>
 </html>
