@@ -159,7 +159,7 @@ include 'includes/header.php';
     
     <h4>Calcule todos os seus números:</h4>
     <p><strong>Número do Destino:</strong> Seu propósito de vida (nome completo). <a href="nomes-pessoais" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Número da Vida:</strong> Seu caminho de vida (data de nascimento). <a href="numero-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número da Vida:</strong> Seu caminho de vida (data de nascimento). <a href="caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
     <p><strong>Número da Personalidade:</strong> Sua imagem exterior (consoantes do nome). <a href="numero-personalidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
     <p><strong>Numerologia Empresarial:</strong> Energia de marcas e empresas. <a href="empresas" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
 </aside>
