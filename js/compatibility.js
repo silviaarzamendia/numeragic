@@ -93,7 +93,7 @@ function calculateCompatibility() {
         const number2 = calculateNumberByType(person2Name, person2Type, person2Day, person2Month, person2Year);
         
         if (number1 === null || number2 === null) {
-            trackBusinessError('incomplete_compatibility_data', 'medium');
+            trackCalculatorError('compatibility', 'calculation_failed');
             alert('Por favor, completa todos los campos requeridos');
             return;
         }

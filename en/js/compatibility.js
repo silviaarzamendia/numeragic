@@ -71,7 +71,7 @@ function calculateCompatibility() {
     // 🚨 TRACKING: Errors
     if (!person1Name || !person2Name) {
         //console.log('🚨 Error: Missing names');
-        trackBusinessError('missing_names_compatibility', 'medium');
+        trackCalculatorError('compatibility', 'calculation_failed');
         alert('Please enter both names');
         return;
     }
