@@ -27,7 +27,7 @@ include 'includes/header.php';
         </div>
 
         <div class="legal-section">
-            <h2>2. Objetivo e Natureza do Site</h2>
+            <h2>2. Objeto e Natureza do Site</h2>
             <p><strong>Numeragic</strong> é uma plataforma digital que oferece:</p>
             <ul>
                 <li><strong>Calculadoras numerológicas gratuitas</strong> para entretenimento e autoconhecimento</li>
@@ -89,63 +89,88 @@ include 'includes/header.php';
         <div class="legal-section">
             <h2>5. Limitação de Responsabilidade</h2>
             
-            <h3>5.1 Natureza do Conteúdo:</h3>
-            <div class="disclaimer-box">
-                <h4>⚠️ Disclaimer Importante</h4>
-                <p>A numerologia é um <strong>sistema de crenças</strong> sem validação científica. Nossos resultados são para <strong>entretenimento e reflexão pessoal</strong>, não para decisões importantes na vida.</p>
+            <div class="disclaimer-section">
+                <h3>⚠️ IMPORTANTE: Limitação de Responsabilidade</h3>
+                
+                <h4>5.1 Natureza da Numerologia:</h4>
+                <ul>
+                    <li>A numerologia é uma <strong>prática esotérica</strong> não científica</li>
+                    <li>Os resultados são para <strong>entretenimento e reflexão</strong></li>
+                    <li>Não constituem <strong>assessoria profissional</strong> de nenhum tipo</li>
+                    <li>Não devem ser usados para <strong>decisões importantes</strong></li>
+                </ul>
+
+                <h4>5.2 Não nos responsabilizamos por:</h4>
+                <ul>
+                    <li><strong>Decisões pessoais:</strong> Tomadas baseando-se em resultados numerológicos</li>
+                    <li><strong>Perdas econômicas:</strong> Derivadas do uso de nossas ferramentas</li>
+                    <li><strong>Problemas relacionais:</strong> Conflitos baseados em compatibilidade numerológica</li>
+                    <li><strong>Expectativas não cumpridas:</strong> Previsões que não se materializem</li>
+                    <li><strong>Interrupções do serviço:</strong> Quedas temporárias do site</li>
+                    <li><strong>Exatidão absoluta:</strong> Possíveis erros em cálculos complexos</li>
+                    <li><strong>Conteúdo externo:</strong> Links para sites de terceiros</li>
+                </ul>
+
+                <h4>5.3 Recomendação Importante:</h4>
+                <p class="important-advice">
+                    <strong>Para decisões importantes em sua vida (saúde, finanças, relacionamentos, carreira), consulte sempre profissionais qualificados em cada área específica.</strong>
+                </p>
             </div>
-
-            <h3>5.2 Limitações Específicas:</h3>
-            <ul>
-                <li><strong>Não somos responsáveis</strong> por decisões tomadas com base em nossos resultados</li>
-                <li><strong>Não oferecemos garantias</strong> sobre a precisão das interpretações numerológicas</li>
-                <li><strong>Não substituímos</strong> conselhos profissionais de psicólogos, médicos ou consultores</li>
-                <li><strong>Não nos responsabilizamos</strong> por problemas técnicos temporários</li>
-            </ul>
-
-            <h3>5.3 Uso Responsável:</h3>
-            <p>Recomendamos que os usuários:</p>
-            <ul>
-                <li>Usem os resultados como ferramenta de reflexão, não como verdades absolutas</li>
-                <li>Busquem conselhos profissionais para decisões importantes</li>
-                <li>Mantenham pensamento crítico sobre interpretações numerológicas</li>
-            </ul>
         </div>
 
         <div class="legal-section">
-            <h2>6. Disponibilidade do Serviço</h2>
-            <p>Nos esforçamos para manter o site funcionando, mas não garantimos:</p>
-            <ul>
-                <li>Disponibilidade 24/7 ininterrupta</li>
-                <li>Ausência total de erros técnicos</li>
-                <li>Compatibilidade com todos os dispositivos e navegadores</li>
-            </ul>
+            <h2>6. Proteção de Dados Pessoais</h2>
+            <p>O tratamento de dados pessoais é regido por nossa <a href="/br/politica-privacidade">Política de Privacidade</a>. Pontos-chave:</p>
             
-            <h3>6.1 Manutenção:</h3>
-            <p>Podemos realizar manutenções programadas que temporariamente afetem o acesso ao site.</p>
-        </div>
-
-        <div class="legal-section">
-            <h2>7. Proteção de Dados</h2>
-            <p>O tratamento de dados pessoais está detalhado em nossa <a href="/br/politica-privacidade">Política de Privacidade</a>.</p>
-            
-            <h3>7.1 Princípios Gerais:</h3>
+            <h3>6.1 Dados que NÃO armazenamos:</h3>
             <ul>
-                <li>Coletamos apenas dados essenciais para funcionamento</li>
-                <li>Não vendemos informações pessoais</li>
-                <li>Usamos medidas de segurança adequadas</li>
-                <li>Respeitamos direitos de privacidade dos usuários</li>
+                <li>❌ Resultados de cálculos numerológicos</li>
+                <li>❌ Nomes inseridos nas calculadoras</li>
+                <li>❌ Datas de nascimento específicas</li>
+                <li>❌ Informações pessoais identificáveis</li>
             </ul>
+
+            <h3>6.2 Dados que SIM coletamos:</h3>
+            <ul>
+                <li>✅ Estatísticas anônimas de uso (Google Analytics)</li>
+                <li>✅ Informações técnicas do navegador</li>
+                <li>✅ Emails (somente se você se inscrever na newsletter)</li>
+            </ul>
+
+            <h3>6.3 Seus Direitos:</h3>
+            <p>Contate <strong>hola@numeragic.com</strong> para exercer seus direitos de acesso, retificação, supressão e portabilidade sobre os dados que sim armazenamos (emails de newsletter e consultas).</p>
         </div>
 
         <div class="legal-section">
-            <h2>8. Publicidade</h2>
-            <p>Este site utiliza Google AdSense para exibir publicidade relevante:</p>
+            <h2>7. Cookies e Tecnologias de Rastreamento</h2>
+            <p>Utilizamos cookies para melhorar sua experiência. Detalhes completos em nossa <a href="/br/politica-cookies">Política de Cookies</a>.</p>
+            
+            <h3>7.1 Tipos de cookies:</h3>
             <ul>
-                <li>Os anúncios são personalizados por algoritmos do Google</li>
-                <li>Não controlamos o conteúdo específico dos anúncios</li>
-                <li>Anunciantes são responsáveis por seus produtos/serviços</li>
-                <li>Usuários podem gerenciar preferências de anúncios no Google</li>
+                <li><strong>Técnicos:</strong> Funcionamento básico do site</li>
+                <li><strong>Analíticos:</strong> Google Analytics para estatísticas</li>
+                <li><strong>Publicitários:</strong> Google AdSense (futuro)</li>
+            </ul>
+
+            <h3>7.2 Controle de cookies:</h3>
+            <p>Você pode gerenciar suas preferências na configuração do seu navegador ou através de nosso banner de cookies.</p>
+        </div>
+
+        <div class="legal-section">
+            <h2>8. Disponibilidade do Site</h2>
+            
+            <h3>8.1 Disponibilidade:</h3>
+            <ul>
+                <li><strong>Objetivo:</strong> Disponibilidade 24/7 os 365 dias do ano</li>
+                <li><strong>Realidade:</strong> Possíveis interrupções por manutenção ou falhas técnicas</li>
+                <li><strong>Responsabilidade:</strong> Não garantimos disponibilidade contínua</li>
+            </ul>
+
+            <h3>8.2 Manutenção:</h3>
+            <ul>
+                <li>Manutenções programadas serão notificadas quando possível</li>
+                <li>Atualizações de segurança podem requerer interrupções breves</li>
+                <li>Melhorias do site podem alterar temporariamente a funcionalidade</li>
             </ul>
         </div>
 
@@ -177,14 +202,14 @@ include 'includes/header.php';
                 <li>Modificar o design e funcionalidade do site</li>
                 <li>Adicionar novas ferramentas e serviços</li>
                 <li>Atualizar conteúdo e políticas</li>
-                <li>Descontinuar funcionalidades obsoletas</li>
+                <li>Descontinuar funções obsoletas</li>
             </ul>
 
             <h3>10.2 Notificação:</h3>
             <ul>
                 <li>Mudanças importantes em termos, privacidade ou funcionalidade serão notificadas no site</li>
-                <li>Alterações em políticas serão indicadas com data de atualização</li>
-                <li>O uso continuado implica aceitação das mudanças</li>
+                <li>Mudanças em políticas serão indicadas com data de atualização</li>
+                <li>O uso continuado implica aceitação de mudanças</li>
             </ul>
         </div>
 
@@ -200,24 +225,64 @@ include 'includes/header.php';
 
             <h3>11.2 Considerações internacionais:</h3>
             <ul>
-                <li>Para usuários do Brasil: Respeitamos princípios da LGPD como boa prática</li>
+                <li>Para usuários do Brasil: Aplicamos princípios da LGPD como boa prática</li>
                 <li>Para usuários da UE: Aplicamos princípios GDPR como boa prática</li>
                 <li>Para usuários de outros países: Respeitamos padrões internacionais</li>
             </ul>
         </div>
 
         <div class="legal-section">
-            <h2>12. Contato</h2>
-            <p>Para questões legais, técnicas ou sugestões:</p>
+            <h2>12. Contato e Atendimento ao Usuário</h2>
+            
+            <h3>12.1 Informações de contato:</h3>
+            <div class="contact-info">
+                <ul>
+                    <li><strong>📧 Email principal:</strong> hola@numeragic.com</li>
+                    <li><strong>🌐 Site:</strong> numeragic.com</li>
+                    <li><strong>📍 Localização:</strong> San Lorenzo, Paraguai</li>
+                </ul>
+            </div>
+
+            <h3>12.2 Tipos de consultas:</h3>
             <ul>
-                <li><strong>Email:</strong> hola@numeragic.com</li>
-                <li><strong>Site:</strong> <a href="/br/">numeragic.com/br</a></li>
+                <li><strong>Suporte técnico:</strong> Problemas com o site</li>
+                <li><strong>Privacidade:</strong> Consultas sobre dados pessoais</li>
+                <li><strong>Legal:</strong> Perguntas sobre termos e políticas</li>
+                <li><strong>Geral:</strong> Sugestões e comentários</li>
+            </ul>
+
+            <h3>12.3 Tempo de resposta:</h3>
+            <ul>
+                <li><strong>Objetivo:</strong> Resposta em 48-72 horas</li>
+                <li><strong>Consultas complexas:</strong> Até 5 dias úteis</li>
+                <li><strong>Horário:</strong> Atendimento de segunda a sexta-feira</li>
             </ul>
         </div>
 
-        <div class="legal-section disclaimer">
-            <h2>13. Legislação Aplicável</h2>
-            <p>Esta política se rege pelas leis do Paraguai, incluindo a Lei de Proteção de Dados Pessoais (Lei 6534/2020). Para usuários brasileiros, também aplicamos princípios da LGPD como boa prática. Para usuários da União Europeia, aplicamos princípios do GDPR como boa prática.</p>
+        <div class="legal-section final-section">
+            <h2>13. Vigência e Validade</h2>
+            
+            <div class="validity-info">
+                <h3>13.1 Entrada em vigor:</h3>
+                <p>Este aviso legal entra em vigor desde sua publicação no site e permanece vigente até nova modificação.</p>
+
+                <h3>13.2 Prevalência:</h3>
+                <p>Em caso de discrepância entre este aviso legal e outros documentos do site, prevalecem os <a href="/br/termos-uso">Termos de Uso</a> específicos.</p>
+
+                <h3>13.3 Idioma:</h3>
+                <p>Este documento está redigido em português. Em caso de traduções, a versão em espanhol prevalece em caso de conflito.</p>
+            </div>
+        </div>
+
+        <div class="legal-section acknowledgment">
+            <h2>🤝 Agradecimento</h2>
+            <div class="thanks-message">
+                <p>Obrigado por confiar no <strong>Numeragic</strong> para explorar o fascinante mundo da numerologia. Esperamos que nossas ferramentas proporcionem momentos de reflexão e inspiração.</p>
+                
+                <p>Lembre-se sempre de usar a numerologia como uma ferramenta de autoconhecimento e entretenimento, complementando sempre com seu próprio julgamento e, quando necessário, com o conselho de profissionais qualificados.</p>
+                
+                <p><strong>¡Divirta-se calculando e descobrindo os segredos dos números!</strong></p>
+            </div>
         </div>
     </div>
 </div>

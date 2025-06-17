@@ -35,9 +35,9 @@ include 'includes/header.php';
                 <li><strong>Informative blog</strong> with articles about numerology</li>
             </ul>
             
-            <div class="important-notice">
+            <div class="important-notice"> 
                 <h3>🎯 Website Purpose</h3>
-                <p>This website has <strong>entertainment, educational and self-knowledge purposes</strong>. It does not offer professional consulting, legal, medical, psychological or financial advice services.</p>
+                <p>This website has <strong>entertainment and self-knowledge purposes</strong>. It does not offer professional consulting, legal, medical, psychological or financial advice services.</p>
             </div>
         </div>
 
@@ -144,7 +144,7 @@ include 'includes/header.php';
         <div class="legal-section">
             <h2>7. Cookies and Tracking Technologies</h2>
             <p>We use cookies to improve your experience. Complete details in our <a href="/en/cookie-policy">Cookie Policy</a>.</p>
-            
+             
             <h3>7.1 Types of cookies:</h3>
             <ul>
                 <li><strong>Technical:</strong> Basic site functionality</li>

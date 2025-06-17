@@ -37,8 +37,8 @@ include 'includes/header.php';
             </ul>
             
             <div class="important-notice">
-                <h3>🎯 Finalidad del Sitio</h3>
-                <p>Este sitio web tiene <strong>propósitos de entretenimiento, educación y autoconocimiento</strong>. No ofrece servicios profesionales de consultoría, asesoramiento legal, médico, psicológico o financiero.</p>
+                <h3>🎯 Finalidad del Sitio</h3> 
+                <p>Este sitio web tiene <strong>propósitos de entretenimiento y autoconocimiento</strong>. No ofrece servicios profesionales de consultoría, asesoramiento legal, médico, psicológico o financiero.</p>
             </div>
         </div>
 
