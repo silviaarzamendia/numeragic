@@ -103,8 +103,6 @@ function calculateLifePath(day, month, year) {
 // FUNÇÃO PRINCIPAL DE CÁLCULO DE COMPATIBILIDADE
 function calculateCompatibility() {
     try {
-        
-        
         const person1Name = document.getElementById('person1Name').value.trim();
         const person2Name = document.getElementById('person2Name').value.trim();
         const person1Type = document.getElementById('person1Type').value;
@@ -174,33 +172,27 @@ function calculateCompatibility() {
         // Mostrar resultado
         document.getElementById('compatibilityResult').style.display = 'block';
         
-        // Tracking
-        const calculationTime = performance.now() - startTime;
-        
-        
+        // Tracking básico SEM dados sensíveis
+        trackCalculatorUsage('compatibility', {
+            'page_location': window.location.href,
+            'language': 'pt-BR',
+            'session_calculator_count': getSessionCalculatorCount(),
+            'user_type': getUserType(),
+            'device_category': getDeviceCategory()
+        });
         
         // Scroll para o resultado
         document.getElementById('compatibilityResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
+        // Tracking de erro SEM informações sensíveis
+        trackCalculatorError('compatibility', 'calculation_failed');
         console.error('Erro:', error);
         alert('Erro no cálculo. Tente novamente.');
     }
 }
 
-// FUNÇÕES AUXILIARES ADICIONAIS
-function getCompatibilityLevel(num1, num2) {
-    const diff = Math.abs(num1 - num2);
-    if (diff === 0) return 'perfect';
-    if (diff <= 2) return 'high';
-    if (diff <= 4) return 'medium';
-    return 'low';
-}
-
-function isMasterNumber(number) {
-    return [11, 22, 33].includes(number);
-}
-
+// FUNÇÃO PARA OBTER SIGNIFICADO DA COMPATIBILIDADE
 function getCompatibilityMeaning(num1, num2, name1, name2) {
     const compatibilityData = {
         // Número 1 compatibilidades
@@ -384,4 +376,54 @@ function getRelationshipTips(num1, num2) {
     const key2 = `${num2}-${num1}`;
     
     return tips[key1] || tips[key2] || "Conversem abertamente sobre suas diferenças e encontrem pontos em comum para construir uma base sólida de relacionamento.";
+}
+
+// FUNÇÕES DE TRACKING SEM DADOS SENSÍVEIS
+function trackCalculatorUsage(calculatorType, data) {
+    if (typeof gtag !== 'undefined') {
+        gtag('event', 'calculator_used', {
+            'calculator_type': calculatorType,
+            'page_location': data.page_location || window.location.href,
+            'language': data.language || 'pt-BR',
+            'session_calculator_count': data.session_calculator_count || 1,
+            'user_type': data.user_type || 'visitor',
+            'device_category': data.device_category || 'desktop'
+        });
+    }
+}
+
+function trackCalculatorError(calculatorType, errorType) {
+    if (typeof gtag !== 'undefined') {
+        gtag('event', 'calculator_error', {
+            'calculator_type': calculatorType,
+            'error_type': errorType,
+            'page_location': window.location.href,
+            'language': 'pt-BR'
+        });
+    }
+}
+
+// FUNÇÕES AUXILIARES PARA TRACKING
+function getSessionCalculatorCount() {
+    // Conta quantas vezes calculadoras foram usadas nesta sessão
+    let count = sessionStorage.getItem('calculator_count') || 0;
+    count = parseInt(count) + 1;
+    sessionStorage.setItem('calculator_count', count);
+    return count;
+}
+
+function getUserType() {
+    // Determina tipo de usuário baseado no comportamento
+    const calculatorCount = sessionStorage.getItem('calculator_count') || 0;
+    if (calculatorCount > 3) return 'engaged';
+    if (calculatorCount > 1) return 'returning';
+    return 'new';
+}
+
+function getDeviceCategory() {
+    // Detecta categoria do dispositivo
+    const width = window.innerWidth;
+    if (width <= 768) return 'mobile';
+    if (width <= 1024) return 'tablet';
+    return 'desktop';
 }
