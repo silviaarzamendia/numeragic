@@ -1,189 +1,6 @@
 <?php
-// Configuración de idiomas y URLs para Brasil
-$site_url = 'https://numeragic.com';
-$current_lang = 'br';
+// En br/includes/header.php, reemplaza las funciones actuales con estas versiones corregidas:
 
-// Meta tags por defecto para Brasil
-if (!isset($page_title)) $page_title = "Numerologia Gratuita | Calculadora de Numerologia Online";
-if (!isset($page_description)) $page_description = "Descubra os segredos dos números com nossa calculadora de numerologia gratuita. Calcule seu número da sorte, compatibilidade e muito mais!";
-if (!isset($page_keywords)) $page_keywords = "numerologia, calculadora numerologia, números da sorte, compatibilidade, caminho de vida";
-if (!isset($current_page)) $current_page = "";
-?>
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7X77S413P2"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-7X77S413P2');
-    </script>
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-W9W5GXHD');</script>
-    <!-- End Google Tag Manager -->
-    
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo isset($page_title) ? $page_title : 'Calculadora de Numerologia Grátis | Nome, Empresa, Casal - Numeragic'; ?></title>
-    <meta name="description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerologia para nomes, empresas e compatibilidade de casal. Descubra sua energia numerológica instantaneamente.'; ?>">
-    <meta name="keywords" content="<?php echo isset($page_keywords) ? $page_keywords : 'numerologia grátis, calculadora numerológica, numerologia empresarial, compatibilidade casal, números sorte'; ?>">
-    <meta name="author" content="Numeragic">
-    <meta name="robots" content="index, follow">
-    
-    <link rel="icon" type="image/png" href="/br/images/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/br/images/favicon.svg" />
-    <link rel="shortcut icon" href="/br/images/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/br/images/apple-touch-icon.png" />
-    <meta name="apple-mobile-web-app-title" content="Numeragic" />
-    <link rel="manifest" href="/br/images/site.webmanifest" />
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="<?php echo isset($page_title) ? $page_title : 'Calculadora de Numerologia Grátis | Nome, Empresa, Casal - Numeragic'; ?>">
-    <meta property="og:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerologia para nomes, empresas e compatibilidade de casal. Descubra sua energia numerológica instantaneamente.'; ?>">
-    <meta property="og:url" content="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
-    <meta property="og:site_name" content="Numeragic">
-    <meta property="og:image" content="https://numeragic.com/br/images/og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:locale" content="pt_BR">
-    
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="<?php echo isset($page_title) ? $page_title : 'Calculadora de Numerologia Grátis | Nome, Empresa, Casal - Numeragic'; ?>">
-    <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerologia para nomes, empresas e compatibilidade de casal. Descubra sua energia numerológica instantaneamente.'; ?>">
-    <meta property="og:locale:alternate" content="en_US">
-    <meta property="og:locale:alternate" content="es_ES">
-    <meta name="twitter:image" content="https://numeragic.com/br/images/og-image.jpg">
-    
-    <!-- Alternate language versions -->
-    <link rel="alternate" hreflang="es" href="<?php echo getCurrentPageSpanishUrl(); ?>">
-    <link rel="alternate" hreflang="en" href="<?php echo getCurrentPageEnglishUrl(); ?>">
-    <link rel="alternate" hreflang="pt-BR" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
-    <link rel="alternate" hreflang="x-default" href="<?php echo getCurrentPageSpanishUrl(); ?>">
-    
-    <!-- Schema.org JSON-LD -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "Numeragic - Calculadora de Numerologia",
-      "description": "Ferramenta gratuita para calcular a numerologia de nomes, empresas e compatibilidade de casal. Descubra sua energia numerológica.",
-      "url": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>",
-      "applicationCategory": "EntertainmentApplication",
-      "operatingSystem": "Web",
-      "inLanguage": "pt-BR",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "featureList": [
-        "Cálculo de numerologia de nomes",
-        "Numerologia empresarial",
-        "Compatibilidade de casal",
-        "Números da sorte",
-        "Caminho de vida"
-      ],
-      "author": {
-        "@type": "Organization",
-        "name": "Numeragic",
-        "url": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>",
-        "logo": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>/br/images/numeragic.svg"
-      }
-    }
-    </script>
-    
-    <link rel="canonical" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
-    
-    <!-- Preload critical resources -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    
-    <!-- CSS -->
-    <link rel="stylesheet" href="/br/css/styles.css?v=1.2">
-</head>
-<body class="<?php echo $current_page; ?>">
-    <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W9W5GXHD"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-    <!-- Menú de Navegação -->
-    <nav class="main-nav">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="/br/" title="Ir para a página principal do Numeragic - Calculadora de numerologia">
-                    <img src="/images/numeragic.svg" 
-                         alt="Numeragic - Números da Sorte e Calculadoras de Numerologia" 
-                         class="logo">
-                </a>
-            </div>
-            <div class="nav-menu" id="navMenu">
-                <a href="/br/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🍀</span>
-                    <span class="nav-text">Sorte</span>
-                    </a>
-                    <a href="/br/empresas" class="nav-link <?php echo ($current_page == 'empresas') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🏢</span>
-                    <span class="nav-text">Empresas</span>
-                </a>
-                <a href="/br/nomes-pessoais" class="nav-link <?php echo ($current_page == 'nomes-pessoais') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🎯</span>
-                    <span class="nav-text">Destino</span>
-                </a>
-                <a href="/br/caminho-vida" class="nav-link <?php echo ($current_page == 'caminho-vida') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🛤️</span>
-                    <span class="nav-text">Caminho</span>
-                </a>
-                <a href="/br/numero-personalidade" class="nav-link <?php echo ($current_page == 'numero-personalidade') ? 'active' : ''; ?>">
-                    <span class="nav-icon">👁️</span>
-                    <span class="nav-text">Personalidade</span>
-                </a>
-                <a href="/br/compatibilidade" class="nav-link <?php echo ($current_page == 'compatibilidade') ? 'active' : ''; ?>">
-                    <span class="nav-icon">💕</span>
-                    <span class="nav-text">Compatibilidade</span>
-                </a>
-                
-                
-                <a href="/br/blog" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
-                    <span class="nav-icon">📚</span>
-                    <span class="nav-text">Blog</span>
-                </a>
-                
-                <!-- Seletor de idiomas -->
-                <div class="language-selector">
-                    <a href="<?php echo getCurrentPageEnglishUrl(); ?>" class="language-link" title="English version">
-                        <span class="flag-icon">🇺🇸</span>
-                        <span class="lang-text">EN</span>
-                    </a>
-                    <a href="<?php echo getCurrentPageSpanishUrl(); ?>" class="language-link" title="Versión en español">
-                        <span class="flag-icon">🇪🇸</span>
-                        <span class="lang-text">ES</span>
-                    </a>
-                    <a href="<?php echo getCurrentPageBrazilianUrl(); ?>" class="language-link active" title="Versão em português">
-                        <span class="flag-icon">🇧🇷</span>
-                        <span class="lang-text">BR</span>
-                    </a>
-                </div>
-            </div>
-            <div class="nav-toggle" id="navToggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
-
-    <div class="container">
-
-<?php
 // Función para obtener la URL en inglés de la página actual
 function getCurrentPageEnglishUrl() {
     $currentPath = $_SERVER['REQUEST_URI'];
@@ -198,6 +15,13 @@ function getCurrentPageEnglishUrl() {
         '/br/compatibilidade' => '/en/compatibility',
         '/br/blog' => '/en/blog',
         '/br/blog/' => '/en/blog/',
+        // NUEVOS: Blog posts específicos brasileño -> inglés
+        '/br/blog/o-que-e-numerologia-guia-completo' => '/en/blog/what-is-numerology-complete-guide',
+        '/br/blog/como-escolher-nome-empresa-numerologia' => '/en/blog/how-to-choose-perfect-company-name-numerology',
+        '/br/blog/compatibilidade-numerologica-casais-guia' => '/en/blog/numerological-compatibility-couples-guide',
+        '/br/blog/como-calcular-numero-vida-passo-passo' => '/en/blog/how-to-calculate-life-path-number-step-by-step',
+        '/br/blog/empresas-bem-sucedidas-numerologia-apple-google' => '/en/blog/successful-companies-numerology-apple-google',
+        '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros' => '/en/blog/numbers-that-attract-love-lasting-relationships'
     ];
     
     // Si existe mapeo directo, usarlo
@@ -223,6 +47,13 @@ function getCurrentPageSpanishUrl() {
         '/br/compatibilidade' => '/compatibilidad',
         '/br/blog' => '/blog',
         '/br/blog/' => '/blog/',
+        // NUEVOS: Blog posts específicos brasileño -> español
+        '/br/blog/o-que-e-numerologia-guia-completo' => '/blog/que-es-numerologia-guia-completa',
+        '/br/blog/como-escolher-nome-empresa-numerologia' => '/blog/como-elegir-nombre-empresa-numerologia',
+        '/br/blog/compatibilidade-numerologica-casais-guia' => '/blog/compatibilidad-numerologica-parejas-guia',
+        '/br/blog/como-calcular-numero-vida-passo-passo' => '/blog/como-calcular-numero-vida-paso-paso',
+        '/br/blog/empresas-bem-sucedidas-numerologia-apple-google' => '/blog/empresas-exitosas-numerologia-apple-google',
+        '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros' => '/blog/numeros-atraen-amor-relaciones'
     ];
     
     // Si existe mapeo directo, usarlo
