@@ -139,7 +139,7 @@ include 'includes/header.php';
             </ul>
 
             <h3>6.3 Tus Derechos:</h3>
-            <p>Contacta <strong>hola@numeragic.com</strong> para ejercer tus derechos de acceso, rectificación, supresión y portabilidad.</p>
+            <p>Contacta <strong>hola@numeragic.com</strong> para ejercer tus derechos de acceso, rectificación, supresión y portabilidad sobre los datos que sí almacenamos (emails de newsletter y consultas).</p>
         </div>
 
         <div class="legal-section">

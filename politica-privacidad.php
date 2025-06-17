@@ -94,6 +94,12 @@ include 'includes/header.php';
                 <li><strong>Limitación:</strong> Restringir el procesamiento</li>
             </ul>
             <p>Para ejercer estos derechos, contacta: <strong>hola@numeragic.com</strong></p>
+            <p><strong>Nota importante:</strong> Como no almacenamos resultados de cálculos, nombres introducidos ni fechas de nacimiento de las calculadoras, los derechos de acceso y supresión aplican únicamente a:</p>
+            <ul>
+                <li>Tu email si te suscribiste al newsletter</li>
+                <li>Emails de consultas que nos hayas enviado</li>
+                <li>Datos de navegación en Google Analytics (gestionados por Google)</li>
+            </ul>
         </div>
 
         <div class="legal-section">
