@@ -93,7 +93,7 @@ function calculateCompatibility() {
         const number2 = calculateNumberByType(person2Name, person2Type, person2Day, person2Month, person2Year);
         
         if (number1 === null || number2 === null) {
-            trackBusinessError('incomplete_compatibility_data', 'medium');
+            trackCalculatorError('compatibility', 'calculation_failed');
             alert('Please complete all required fields');
             return;
         }
@@ -396,4 +396,50 @@ function getScrollPercentage() {
     const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
     const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
     return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
+}
+
+// AGREGAR AL FINAL DE en/js/compatibility.js:
+function trackCalculatorUsage(calculatorType, data) {
+    if (typeof gtag !== 'undefined') {
+        gtag('event', 'calculator_used', {
+            'calculator_type': calculatorType,
+            'page_location': data.page_location || window.location.href,
+            'language': data.language || 'en',
+            'session_calculator_count': data.session_calculator_count || 1,
+            'user_type': data.user_type || 'visitor',
+            'device_category': data.device_category || 'desktop'
+        });
+    }
+}
+
+function trackCalculatorError(calculatorType, errorType) {
+    if (typeof gtag !== 'undefined') {
+        gtag('event', 'calculator_error', {
+            'calculator_type': calculatorType,
+            'error_type': errorType,
+            'page_location': window.location.href,
+            'language': 'en'
+        });
+    }
+}
+
+function getSessionCalculatorCount() {
+    let count = sessionStorage.getItem('calculator_count') || 0;
+    count = parseInt(count) + 1;
+    sessionStorage.setItem('calculator_count', count);
+    return count;
+}
+
+function getUserType() {
+    const calculatorCount = sessionStorage.getItem('calculator_count') || 0;
+    if (calculatorCount > 3) return 'engaged';
+    if (calculatorCount > 1) return 'returning';
+    return 'new';
+}
+
+function getDeviceCategory() {
+    const width = window.innerWidth;
+    if (width <= 768) return 'mobile';
+    if (width <= 1024) return 'tablet';
+    return 'desktop';
 }
