@@ -2,7 +2,7 @@
 $page_title = "Numerologia para Empresas | Calculadora Gratuita de Nomes Comerciais";
 $page_description = "Descubra a energia numerológica da sua empresa com nossa calculadora gratuita. Analise nomes comerciais e encontre o número perfeito para seu negócio.";
 $page_keywords = "numerologia empresas, numerologia nomes comerciais, calculadora numerologia, números empresas, energia marca, numerologia negócios, nome empresa numerologia";
-$current_page = "home";
+$current_page = "empresas";
 
 include 'includes/header.php';
 ?>
@@ -70,155 +70,69 @@ include 'includes/header.php';
             <strong>🍔 Giraffas (Brasil)</strong>
             <p>Rede de fast food brasileiro com nome que transmite energia jovem e dinâmica, adequada ao setor alimentício.</p>
         </div>
+        <div class="example-item">
+            <strong>🏪 Americanas (Brasil)</strong>
+            <p>Tradicional varejista brasileira com nome que evoca amplitude e alcance nacional, refletindo sua presença em todo o país.</p>
+        </div>
     </div>
     
     <div class="brasil-focus">
         <h4>🇧🇷 Numerologia no Contexto Brasileiro</h4>
         <p>No Brasil, a numerologia empresarial ganha um significado especial considerando nossa cultura diversa e vibrante. Empresas brasileiras de sucesso frequentemente carregam nomes que refletem:</p>
         <ul>
-            <li><strong>Energia tropical:</strong> Nomes que transmitem alegria e vitalidade</li>
-            <li><strong>Força nacional:</strong> Marcas que representam o orgulho brasileiro</li>
-            <li><strong>Inovação tupiniquim:</strong> Criatividade genuinamente brasileira</li>
-            <li><strong>Proximidade cultural:</strong> Conexão com valores e tradições locais</li>
+            <li><strong>Energia tropical:</strong> Nomes que transmitem alegria e vitalidade brasileira</li>
+            <li><strong>Força nacional:</strong> Marcas que representam o orgulho e identidade brasileira</li>
+            <li><strong>Inovação tupiniquim:</strong> Criatividade genuinamente brasileira adaptada ao mercado global</li>
+            <li><strong>Proximidade cultural:</strong> Conexão profunda com valores e tradições regionais</li>
+            <li><strong>Empreendedorismo local:</strong> Energia que ressoa com o espírito empreendedor brasileiro</li>
         </ul>
     </div>
+    
+    <h4>💡 Como aplicar na sua empresa:</h4>
+    <ol>
+        <li><strong>Teste diferentes versões:</strong> Calcule a numerologia de várias opções de nome</li>
+        <li><strong>Consider o seu mercado:</strong> Pense em como o número ressoa com seu público-alvo brasileiro</li>
+        <li><strong>Analise a concorrência:</strong> Veja que energia numerológica predomina em seu setor</li>
+        <li><strong>Combine com estratégia:</strong> Use a numerologia como ferramenta complementar, não única</li>
+        <li><strong>Teste a sonoridade:</strong> Um bom nome deve soar bem tanto numerológica quanto foneticamente</li>
+    </ol>
 </aside>
 
-<section class="card features-section">
-    <h3>🔮 Explore mais ferramentas numerológicas</h3>
+<section class="card cta-section">
+    <h3>🚀 Explore mais ferramentas para seu negócio</h3>
     <div class="features-grid">
         <div class="feature-card">
-            <span class="feature-icon">✨</span>
-            <h4>Numerologia de Nomes</h4>
-            <p>Descubra a energia do seu nome completo e como ela influencia sua personalidade e destino.</p>
-            <a href="nomes-pessoais" class="feature-link">Calcular agora</a>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon">🛤️</span>
-            <h4>Caminho de Vida</h4>
-            <p>Calcule seu número do caminho de vida baseado na sua data de nascimento e descubra seu propósito.</p>
-            <a href="caminho-vida" class="feature-link">Descobrir caminho</a>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon">👁️</span>
-            <h4>Número da Personalidade</h4>
-            <p>Entenda como você é percebido pelos outros através do seu número da personalidade.</p>
-            <a href="numero-personalidade" class="feature-link">Ver personalidade</a>
-        </div>
-        <div class="feature-card">
             <span class="feature-icon">💕</span>
-            <h4>Compatibilidade</h4>
-            <p>Analise a compatibilidade numerológica entre você e seu parceiro, sócio ou amigo.</p>
+            <h4>Compatibilidade de Sócios</h4>
+            <p>Analise a compatibilidade numerológica entre você e seus sócios ou parceiros de negócio.</p>
             <a href="compatibilidade" class="feature-link">Verificar compatibilidade</a>
         </div>
-    </div>
-</section>
-
-<section class="card testimonials-section">
-    <h3>💬 O que nossos usuários brasileiros dizem</h3>
-    <div class="testimonials">
-        <div class="testimonial">
-            <p>"Usei a Numeragic para escolher o nome da minha startup em São Paulo. O resultado foi incrível - conseguimos investimento na primeira rodada!"</p>
-            <cite>- Carolina, Empreendedora de São Paulo</cite>
+        <div class="feature-card">
+            <span class="feature-icon">✨</span>
+            <h4>Numerologia Pessoal</h4>
+            <p>Descubra seu número do destino e como ele pode influenciar seu sucesso empresarial.</p>
+            <a href="nomes-pessoais" class="feature-link">Calcular destino</a>
         </div>
-        <div class="testimonial">
-            <p>"Como empresário no Rio, sempre busquei formas de me destacar. A numerologia me ajudou a entender melhor a energia da minha marca."</p>
-            <cite>- Roberto, Empresário do Rio de Janeiro</cite>
+        <div class="feature-card">
+            <span class="feature-icon">🍀</span>
+            <h4>Números da Sorte</h4>
+            <p>Encontre seus números pessoais da sorte para usar em decisões importantes do negócio.</p>
+            <a href="/" class="feature-link">Gerar números</a>
         </div>
-        <div class="testimonial">
-            <p>"Mudei o nome da minha loja em Belo Horizonte baseado na análise numerológica. As vendas aumentaram 40% em 6 meses!"</p>
-            <cite>- Mariana, Lojista de Belo Horizonte</cite>
+        <div class="feature-card">
+            <span class="feature-icon">📚</span>
+            <h4>Guias Empresariais</h4>
+            <p>Aprenda mais sobre como aplicar a numerologia nos seus negócios com nossos artigos especializados.</p>
+            <a href="blog" class="feature-link">Ler artigos</a>
         </div>
     </div>
 </section>
 
 <footer class="disclaimer">
-    <p><strong>📌 Importante:</strong> A numerologia é uma ferramenta de autoconhecimento e reflexão. Use-a como guia complementar junto com sua experiência empresarial, pesquisa de mercado e análise financeira. O sucesso nos negócios depende principalmente da qualidade do produto/serviço, estratégia de mercado e dedicação.</p>
+    <p><strong>📌 Importante:</strong> A numerologia é uma ferramenta de autoconhecimento e reflexão empresarial. Use-a como guia complementar junto com sua experiência de negócios, pesquisa de mercado e análise financeira. O sucesso empresarial depende principalmente da qualidade do produto/serviço, estratégia de mercado e dedicação.</p>
 </footer>
 
 <!-- JavaScript para a calculadora -->
-<script src="/js/numerology.js"></script>
-<script>
-// Adaptações específicas para o português brasileiro
-const brazilianMeanings = {
-    1: {
-        title: "Número 1 - Liderança e Inovação",
-        description: "Sua empresa tem energia de pioneirismo e liderança. É ideal para negócios que buscam ser os primeiros no mercado, startups inovadoras, ou empresas que querem liderar seu setor.",
-        traits: ["Liderança natural", "Inovação constante", "Independência", "Ambição", "Pioneirismo"],
-        businessTypes: "Startups, tecnologia, consultoria, franquias, empresas de coaching",
-        tips: "Foque em ser o primeiro ou melhor em seu nicho. Invista em inovação e tecnologia.",
-        color: "#ff6b6b"
-    },
-    2: {
-        title: "Número 2 - Colaboração e Parcerias",
-        description: "Sua empresa vibra com energia de cooperação e trabalho em equipe. Ideal para negócios que dependem de parcerias, relacionamentos e atendimento ao cliente.",
-        traits: ["Cooperação", "Diplomacia", "Trabalho em equipe", "Sensibilidade", "Parcerias"],
-        businessTypes: "Recursos humanos, mediação, terapias, hospitalidade, serviços ao cliente",
-        tips: "Construa relacionamentos sólidos. Foque na qualidade do atendimento e parcerias estratégicas.",
-        color: "#4ecdc4"
-    },
-    3: {
-        title: "Número 3 - Criatividade e Comunicação",
-        description: "Sua empresa possui energia criativa e comunicativa. Perfeita para negócios que envolvem arte, mídia, entretenimento ou qualquer área que exija criatividade.",
-        traits: ["Criatividade", "Comunicação", "Otimismo", "Expressão artística", "Inspiração"],
-        businessTypes: "Marketing, design, entretenimento, moda, artes, mídias sociais",
-        tips: "Use a criatividade como diferencial. Invista em marketing visual e comunicação impactante.",
-        color: "#ffe66d"
-    },
-    4: {
-        title: "Número 4 - Estabilidade e Estrutura",
-        description: "Sua empresa tem energia de estabilidade e organização. Ideal para negócios que precisam de confiança, estrutura sólida e crescimento consistente.",
-        traits: ["Estabilidade", "Organização", "Praticidade", "Confiabilidade", "Estrutura"],
-        businessTypes: "Construção, engenharia, contabilidade, bancos, seguros, logística",
-        tips: "Construa uma base sólida. Foque em processos eficientes e crescimento sustentável.",
-        color: "#95e1d3"
-    },
-    5: {
-        title: "Número 5 - Liberdade e Aventura",
-        description: "Sua empresa vibra com energia de mudança e aventura. Perfeita para negócios dinâmicos, que se adaptam rapidamente e exploram novos mercados.",
-        traits: ["Versatilidade", "Liberdade", "Aventura", "Mudança", "Dinamismo"],
-        businessTypes: "Turismo, vendas, importação/exportação, eventos, tecnologia móvel",
-        tips: "Mantenha-se flexível e adaptável. Explore novos mercados e oportunidades constantemente.",
-        color: "#ff8b94"
-    },
-    6: {
-        title: "Número 6 - Cuidado e Responsabilidade",
-        description: "Sua empresa tem energia de cuidado e responsabilidade social. Ideal para negócios focados no bem-estar, família, comunidade e sustentabilidade.",
-        traits: ["Responsabilidade", "Cuidado", "Harmonia", "Família", "Comunidade"],
-        businessTypes: "Saúde, educação, produtos familiares, sustentabilidade, ONGs",
-        tips: "Foque no impacto social positivo. Construa uma marca que as pessoas confiem e admirem.",
-        color: "#a8e6cf"
-    },
-    7: {
-        title: "Número 7 - Conhecimento e Espiritualidade",
-        description: "Sua empresa possui energia de sabedoria e busca por conhecimento. Perfeita para negócios que envolvem pesquisa, análise, espiritualidade ou expertise técnica.",
-        traits: ["Sabedoria", "Análise", "Intuição", "Espiritualidade", "Especialização"],
-        businessTypes: "Pesquisa, consultoria especializada, tecnologia, espiritualidade, análise",
-        tips: "Posicione-se como especialista em seu campo. Invista em conhecimento e diferenciação técnica.",
-        color: "#d4a574"
-    },
-    8: {
-        title: "Número 8 - Poder e Sucesso Material",
-        description: "Sua empresa vibra com energia de poder e sucesso financeiro. Ideal para negócios focados em crescimento, lucro e posições de liderança no mercado.",
-        traits: ["Ambição", "Poder", "Sucesso material", "Organização", "Liderança"],
-        businessTypes: "Finanças, investimentos, grandes corporações, luxo, imobiliário",
-        tips: "Pense grande e aja com autoridade. Foque em crescimento e resultados financeiros sólidos.",
-        color: "#ffd93d"
-    },
-    9: {
-        title: "Número 9 - Humanitarismo e Visão Global",
-        description: "Sua empresa tem energia humanitária e visão global. Perfeita para negócios que buscam impacto social, transformação e benefício coletivo.",
-        traits: ["Humanitarismo", "Generosidade", "Visão global", "Transformação", "Compaixão"],
-        businessTypes: "ONGs, impacto social, educação global, sustentabilidade, transformação",
-        tips: "Foque no impacto positivo no mundo. Construa uma missão que inspire e transforme.",
-        color: "#c7ceea"
-    }
-};
-
-// Sobrescrever meanings globais com versões brasileiras
-if (typeof meanings !== 'undefined') {
-    Object.assign(meanings, brazilianMeanings);
-}
-</script>
+<script src="/br/js/numerology.js"></script>
 
 <?php include 'includes/footer.php'; ?>
