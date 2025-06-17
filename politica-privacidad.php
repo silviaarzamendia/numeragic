@@ -23,23 +23,36 @@ include 'includes/header.php';
         </div>
 
         <div class="legal-section">
-            <h2>2. Qué Datos Recopilamos</h2>
-            <h3>2.1 Datos que proporcionas directamente:</h3>
-            <ul>
-                <li><strong>Nombres:</strong> Para cálculos de numerología personal y empresarial</li>
-                <li><strong>Fechas de nacimiento:</strong> Para cálculos de números de vida</li>
-                <li><strong>Email:</strong> Si te suscribes a nuestro newsletter (futuro)</li>
-            </ul>
-            
-            <h3>2.2 Datos recopilados automáticamente:</h3>
-            <ul>
-                <li><strong>Información de navegación:</strong> A través de Google Analytics</li>
-                <li><strong>Dirección IP:</strong> Para análisis geográfico anónimo</li>
-                <li><strong>Tipo de dispositivo y navegador:</strong> Para mejorar la experiencia</li>
-                <li><strong>Páginas visitadas:</strong> Para entender el uso del sitio</li>
-                <li><strong>Cookies:</strong> Ver nuestra <a href="/politica-cookies">Política de Cookies</a></li>
-            </ul>
-        </div>
+    <h2>2. Qué Datos Recopilamos</h2>
+    
+    <h3>2.1 Datos que proporcionas para procesamiento temporal:</h3>
+    <ul>
+        <li><strong>Nombres y fechas:</strong> Procesados localmente en tu navegador para cálculos numerológicos, <strong>no almacenados en nuestros servidores</strong></li>
+        <li><strong>Email:</strong> Solo si te suscribes a nuestra newsletter (futuro)</li>
+    </ul>
+    
+    <h3>2.2 Datos que NO recopilamos ni almacenamos:</h3>
+    <ul>
+        <li>❌ Resultados de cálculos numerológicos</li>
+        <li>❌ Nombres introducidos en las calculadoras</li>
+        <li>❌ Fechas de nacimiento de las calculadoras</li>
+        <li>❌ Cualquier información personal de las calculadoras</li>
+    </ul>
+    
+    <h3>2.3 Datos recopilados automáticamente:</h3>
+    <ul>
+        <li><strong>Información de navegación:</strong> A través de Google Analytics (anónima)</li>
+        <li><strong>Dirección IP:</strong> Para análisis geográfico anónimo</li>
+        <li><strong>Tipo de dispositivo y navegador:</strong> Para mejorar la experiencia</li>
+        <li><strong>Páginas visitadas:</strong> Para entender el uso del sitio</li>
+        <li><strong>Cookies:</strong> Ver nuestra <a href="/politica-cookies">Política de Cookies</a></li>
+    </ul>
+    
+    <div class="important-notice">
+        <h4>🔒 Importante sobre Privacidad</h4>
+        <p>Las calculadoras funcionan completamente en tu navegador. Los nombres, fechas y resultados <strong>nunca salen de tu dispositivo</strong> ni se envían a nuestros servidores. Esta información se procesa matemáticamente y se descarta inmediatamente.</p>
+    </div>
+</div>
 
         <div class="legal-section">
             <h2>3. Cómo Usamos tus Datos</h2>

@@ -28,30 +28,36 @@ include 'includes/header.php';
         </div>
 
         <div class="legal-section">
-            <h2>2. Dados que Coletamos</h2>
-            
-            <h3>2.1 Dados Fornecidos Voluntariamente:</h3>
-            <ul>
-                <li><strong>Nomes e datas:</strong> Para cálculos numerológicos (não armazenados permanentemente)</li>
-                <li><strong>Email de contato:</strong> Apenas quando você nos envia mensagens</li>
-                <li><strong>Preferências de idioma:</strong> Para personalizar sua experiência</li>
-            </ul>
-
-            <h3>2.2 Dados Coletados Automaticamente:</h3>
-            <ul>
-                <li><strong>Informações técnicas:</strong> IP, navegador, dispositivo, sistema operacional</li>
-                <li><strong>Dados de navegação:</strong> Páginas visitadas, tempo no site, origem do tráfego</li>
-                <li><strong>Cookies:</strong> Para funcionalidade e análise (veja nossa <a href="/br/politica-cookies">Política de Cookies</a>)</li>
-            </ul>
-
-            <h3>2.3 Dados que NÃO Coletamos:</h3>
-            <ul>
-                <li>Dados sensíveis (religiosos, políticos, saúde)</li>
-                <li>Informações financeiras ou bancárias</li>
-                <li>Dados de menores de 13 anos conscientemente</li>
-                <li>Histórico de cálculos numerológicos (são processados localmente)</li>
-            </ul>
-        </div>
+    <h2>2. What Data We Collect</h2>
+    
+    <h3>2.1 Data you provide for temporary processing:</h3>
+    <ul>
+        <li><strong>Names and dates:</strong> Processed locally in your browser for numerological calculations, <strong>not stored on our servers</strong></li>
+        <li><strong>Email:</strong> Only if you subscribe to our newsletter (future)</li>
+    </ul>
+    
+    <h3>2.2 Data we DO NOT collect or store:</h3>
+    <ul>
+        <li>❌ Numerological calculation results</li>
+        <li>❌ Names entered in calculators</li>
+        <li>❌ Birth dates from calculators</li>
+        <li>❌ Any personal information from calculators</li>
+    </ul>
+    
+    <h3>2.3 Data collected automatically:</h3>
+    <ul>
+        <li><strong>Navigation information:</strong> Through Google Analytics (anonymous)</li>
+        <li><strong>IP address:</strong> For anonymous geographic analysis</li>
+        <li><strong>Device and browser type:</strong> To improve experience</li>
+        <li><strong>Pages visited:</strong> To understand site usage</li>
+        <li><strong>Cookies:</strong> See our <a href="/en/cookie-policy">Cookie Policy</a></li>
+    </ul>
+    
+    <div class="important-notice">
+        <h4>🔒 Important about Privacy</h4>
+        <p>The calculators work entirely in your browser. Names, dates, and results <strong>never leave your device</strong> or get sent to our servers. This information is processed mathematically and discarded immediately.</p>
+    </div>
+</div>
 
         <div class="legal-section">
             <h2>3. Como Usamos Seus Dados</h2>

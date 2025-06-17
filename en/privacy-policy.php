@@ -23,23 +23,36 @@ include 'includes/header.php';
         </div>
 
         <div class="legal-section">
-            <h2>2. What Data We Collect</h2>
-            <h3>2.1 Data you provide directly:</h3>
-            <ul>
-                <li><strong>Names:</strong> For personal and business numerology calculations</li>
-                <li><strong>Birth dates:</strong> For life path number calculations</li>
-                <li><strong>Email:</strong> If you subscribe to our newsletter (future)</li>
-            </ul>
-            
-            <h3>2.2 Automatically collected data:</h3>
-            <ul>
-                <li><strong>Navigation information:</strong> Through Google Analytics</li>
-                <li><strong>IP address:</strong> For anonymous geographic analysis</li>
-                <li><strong>Device and browser type:</strong> To improve experience</li>
-                <li><strong>Pages visited:</strong> To understand site usage</li>
-                <li><strong>Cookies:</strong> See our <a href="/en/cookie-policy">Cookie Policy</a></li>
-            </ul>
-        </div>
+    <h2>2. What Data We Collect</h2>
+    
+    <h3>2.1 Data you provide for temporary processing:</h3>
+    <ul>
+        <li><strong>Names and dates:</strong> Processed locally in your browser for numerological calculations, <strong>not stored on our servers</strong></li>
+        <li><strong>Email:</strong> Only if you subscribe to our newsletter (future)</li>
+    </ul>
+    
+    <h3>2.2 Data we DO NOT collect or store:</h3>
+    <ul>
+        <li>❌ Numerological calculation results</li>
+        <li>❌ Names entered in calculators</li>
+        <li>❌ Birth dates from calculators</li>
+        <li>❌ Any personal information from calculators</li>
+    </ul>
+    
+    <h3>2.3 Data collected automatically:</h3>
+    <ul>
+        <li><strong>Navigation information:</strong> Through Google Analytics (anonymous)</li>
+        <li><strong>IP address:</strong> For anonymous geographic analysis</li>
+        <li><strong>Device and browser type:</strong> To improve experience</li>
+        <li><strong>Pages visited:</strong> To understand site usage</li>
+        <li><strong>Cookies:</strong> See our <a href="/en/cookie-policy">Cookie Policy</a></li>
+    </ul>
+    
+    <div class="important-notice">
+        <h4>🔒 Important about Privacy</h4>
+        <p>The calculators work entirely in your browser. Names, dates, and results <strong>never leave your device</strong> or get sent to our servers. This information is processed mathematically and discarded immediately.</p>
+    </div>
+</div>
 
         <div class="legal-section">
             <h2>3. How We Use Your Data</h2>
