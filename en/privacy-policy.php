@@ -25,18 +25,18 @@ include 'includes/header.php';
         <div class="legal-section">
     <h2>2. What Data We Collect</h2>
     
-    <h3>2.1 Data you provide for temporary processing:</h3>
+    <h3>2.1 Data we DO NOT collect or store:</h3>
     <ul>
-        <li><strong>Names and dates:</strong> Processed locally in your browser for numerological calculations, <strong>not stored on our servers</strong></li>
-        <li><strong>Email:</strong> Only if you subscribe to our newsletter (future)</li>
-    </ul>
-    
-    <h3>2.2 Data we DO NOT collect or store:</h3>
-    <ul>
-        <li>❌ Numerological calculation results</li>
         <li>❌ Names entered in calculators</li>
         <li>❌ Birth dates from calculators</li>
+        <li>❌ Numerological calculation results</li>
         <li>❌ Any personal information from calculators</li>
+    </ul>
+    
+    <h3>2.2 Data you provide voluntarily:</h3>
+    <ul>
+        <li><strong>Email:</strong> Only if you subscribe to our newsletter (future)</li>
+        <li><strong>Contact messages:</strong> Only if you write to us directly</li>
     </ul>
     
     <h3>2.3 Data collected automatically:</h3>
@@ -50,7 +50,7 @@ include 'includes/header.php';
     
     <div class="important-notice">
         <h4>🔒 Important about Privacy</h4>
-        <p>The calculators work entirely in your browser. Names, dates, and results <strong>never leave your device</strong> or get sent to our servers. This information is processed mathematically and discarded immediately.</p>
+        <p>All calculators work <strong>entirely in your browser</strong>. Names, dates, and results are processed with JavaScript on your device and <strong>never sent to our servers</strong>. This information never leaves your computer.</p>
     </div>
 </div>
 

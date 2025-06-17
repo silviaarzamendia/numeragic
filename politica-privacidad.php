@@ -25,18 +25,18 @@ include 'includes/header.php';
         <div class="legal-section">
     <h2>2. Qué Datos Recopilamos</h2>
     
-    <h3>2.1 Datos que proporcionas para procesamiento temporal:</h3>
+    <h3>2.1 Datos que NO recopilamos ni almacenamos:</h3>
     <ul>
-        <li><strong>Nombres y fechas:</strong> Procesados localmente en tu navegador para cálculos numerológicos, <strong>no almacenados en nuestros servidores</strong></li>
-        <li><strong>Email:</strong> Solo si te suscribes a nuestra newsletter (futuro)</li>
-    </ul>
-    
-    <h3>2.2 Datos que NO recopilamos ni almacenamos:</h3>
-    <ul>
-        <li>❌ Resultados de cálculos numerológicos</li>
         <li>❌ Nombres introducidos en las calculadoras</li>
         <li>❌ Fechas de nacimiento de las calculadoras</li>
+        <li>❌ Resultados de cálculos numerológicos</li>
         <li>❌ Cualquier información personal de las calculadoras</li>
+    </ul>
+    
+    <h3>2.2 Datos que proporcionas voluntariamente:</h3>
+    <ul>
+        <li><strong>Email:</strong> Solo si te suscribes a nuestra newsletter (futuro)</li>
+        <li><strong>Mensajes de contacto:</strong> Solo si nos escribes directamente</li>
     </ul>
     
     <h3>2.3 Datos recopilados automáticamente:</h3>
@@ -50,7 +50,7 @@ include 'includes/header.php';
     
     <div class="important-notice">
         <h4>🔒 Importante sobre Privacidad</h4>
-        <p>Las calculadoras funcionan completamente en tu navegador. Los nombres, fechas y resultados <strong>nunca salen de tu dispositivo</strong> ni se envían a nuestros servidores. Esta información se procesa matemáticamente y se descarta inmediatamente.</p>
+        <p>Todas las calculadoras funcionan <strong>completamente en tu navegador</strong>. Los nombres, fechas y resultados se procesan con JavaScript en tu dispositivo y <strong>nunca se envían a nuestros servidores</strong>. Esta información nunca sale de tu computadora.</p>
     </div>
 </div>
 

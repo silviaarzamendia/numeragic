@@ -28,34 +28,34 @@ include 'includes/header.php';
         </div>
 
         <div class="legal-section">
-    <h2>2. What Data We Collect</h2>
+    <h2>2. Que Dados Coletamos</h2>
     
-    <h3>2.1 Data you provide for temporary processing:</h3>
+    <h3>2.1 Dados que NÃO coletamos nem armazenamos:</h3>
     <ul>
-        <li><strong>Names and dates:</strong> Processed locally in your browser for numerological calculations, <strong>not stored on our servers</strong></li>
-        <li><strong>Email:</strong> Only if you subscribe to our newsletter (future)</li>
+        <li>❌ Nomes inseridos nas calculadoras</li>
+        <li>❌ Datas de nascimento das calculadoras</li>
+        <li>❌ Resultados de cálculos numerológicos</li>
+        <li>❌ Qualquer informação pessoal das calculadoras</li>
     </ul>
     
-    <h3>2.2 Data we DO NOT collect or store:</h3>
+    <h3>2.2 Dados que você fornece voluntariamente:</h3>
     <ul>
-        <li>❌ Numerological calculation results</li>
-        <li>❌ Names entered in calculators</li>
-        <li>❌ Birth dates from calculators</li>
-        <li>❌ Any personal information from calculators</li>
+        <li><strong>Email:</strong> Somente se você se inscrever em nossa newsletter (futuro)</li>
+        <li><strong>Mensagens de contato:</strong> Somente se você nos escrever diretamente</li>
     </ul>
     
-    <h3>2.3 Data collected automatically:</h3>
+    <h3>2.3 Dados coletados automaticamente:</h3>
     <ul>
-        <li><strong>Navigation information:</strong> Through Google Analytics (anonymous)</li>
-        <li><strong>IP address:</strong> For anonymous geographic analysis</li>
-        <li><strong>Device and browser type:</strong> To improve experience</li>
-        <li><strong>Pages visited:</strong> To understand site usage</li>
-        <li><strong>Cookies:</strong> See our <a href="/en/cookie-policy">Cookie Policy</a></li>
+        <li><strong>Informações de navegação:</strong> Através do Google Analytics (anônimas)</li>
+        <li><strong>Endereço IP:</strong> Para análise geográfica anônima</li>
+        <li><strong>Tipo de dispositivo e navegador:</strong> Para melhorar a experiência</li>
+        <li><strong>Páginas visitadas:</strong> Para entender o uso do site</li>
+        <li><strong>Cookies:</strong> Veja nossa <a href="/br/politica-cookies">Política de Cookies</a></li>
     </ul>
     
     <div class="important-notice">
-        <h4>🔒 Important about Privacy</h4>
-        <p>The calculators work entirely in your browser. Names, dates, and results <strong>never leave your device</strong> or get sent to our servers. This information is processed mathematically and discarded immediately.</p>
+        <h4>🔒 Importante sobre Privacidade</h4>
+        <p>Todas as calculadoras funcionam <strong>completamente no seu navegador</strong>. Os nomes, datas e resultados são processados com JavaScript no seu dispositivo e <strong>nunca são enviados para nossos servidores</strong>. Essas informações nunca saem do seu computador.</p>
     </div>
 </div>
 
