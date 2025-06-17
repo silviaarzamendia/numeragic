@@ -43,12 +43,11 @@ if (!isset($current_page)) $current_page = "";
     <link rel="alternate" hreflang="x-default" href="<?php echo $site_url . getCurrentPageSpanishUrl(); ?>">
     
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/x-icon" href="/br/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/brs/apple-touch-icon.png">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/style.css">
-    <link rel="stylesheet" href="/css/responsive.css">
+    <link rel="stylesheet" href="/br/css/style.css">
     
     <!-- Schema.org structured data -->
     <script type="application/ld+json">
