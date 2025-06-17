@@ -128,7 +128,7 @@ include '../includes/header.php';
 
     <!-- CTA para calculadoras -->
     <section class="related-calculators">
-        <h2>🔮 Explore sua numerologia completa</h2>
+        <h3>🔮 Explore sua numerologia completa</h3>
         <p>Depois de ler sobre numerologia, que tal calcular seus próprios números?</p>
         <div class="calculator-links">
             <a href="../" class="calculator-link">🍀 Números da Sorte</a>
