@@ -47,7 +47,7 @@ if (!isset($current_page)) $current_page = "";
     <link rel="apple-touch-icon" sizes="180x180" href="/brs/apple-touch-icon.png">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/br/css/style.css">
+    <link rel="stylesheet" href="/br/css/styles.css">
     
     <!-- Schema.org structured data -->
     <script type="application/ld+json">
