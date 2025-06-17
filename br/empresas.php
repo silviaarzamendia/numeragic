@@ -105,25 +105,25 @@ include 'includes/header.php';
             <span class="feature-icon">💕</span>
             <h4>Compatibilidade de Sócios</h4>
             <p>Analise a compatibilidade numerológica entre você e seus sócios ou parceiros de negócio.</p>
-            <a href="compatibilidade" class="feature-link">Verificar compatibilidade</a>
+            <a href="/br/compatibilidade" class="feature-link">Verificar compatibilidade</a>
         </div>
         <div class="feature-card">
             <span class="feature-icon">✨</span>
             <h4>Numerologia Pessoal</h4>
             <p>Descubra seu número do destino e como ele pode influenciar seu sucesso empresarial.</p>
-            <a href="nomes-pessoais" class="feature-link">Calcular destino</a>
+            <a href="/br/nomes-pessoais" class="feature-link">Calcular destino</a>
         </div>
         <div class="feature-card">
             <span class="feature-icon">🍀</span>
             <h4>Números da Sorte</h4>
             <p>Encontre seus números pessoais da sorte para usar em decisões importantes do negócio.</p>
-            <a href="/" class="feature-link">Gerar números</a>
+            <a href="/br/" class="feature-link">Gerar números</a>
         </div>
         <div class="feature-card">
             <span class="feature-icon">📚</span>
             <h4>Guias Empresariais</h4>
             <p>Aprenda mais sobre como aplicar a numerologia nos seus negócios com nossos artigos especializados.</p>
-            <a href="blog" class="feature-link">Ler artigos</a>
+            <a href="/br/blog" class="feature-link">Ler artigos</a>
         </div>
     </div>
 </section>

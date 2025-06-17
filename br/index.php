@@ -99,10 +99,10 @@ include 'includes/header.php';
     </ul>
     
     <h4>Calculate sua numerologia completa:</h4>
-    <p><strong>Número do Destino:</strong> Seu propósito de vida. <a href="nomes-pessoais" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Número da Vida:</strong> Seu caminho de vida. <a href="caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Número da Personalidade:</strong> Sua imagem exterior. <a href="numero-personalidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Compatibilidade:</strong> Com outras pessoas. <a href="compatibilidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número do Destino:</strong> Seu propósito de vida. <a href="/br/nomes-pessoais" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número da Vida:</strong> Seu caminho de vida. <a href="/br/caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número da Personalidade:</strong> Sua imagem exterior. <a href="/br/numero-personalidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Compatibilidade:</strong> Com outras pessoas. <a href="/br/compatibilidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
     
     <h4>💡 Dica importante:</h4>
     <p>Os números da sorte são mais efetivos quando você os usa com intenção positiva e confiança. A numerologia potencializa sua energia natural, mas sempre combinada com ação consciente e boas decisões.</p>
@@ -110,6 +110,6 @@ include 'includes/header.php';
 
 
 <!-- JavaScript para a calculadora -->
-<script src="/js/lucky-numbers.js"></script>
+<script src="/br/js/lucky-numbers.js"></script>
 
 <?php include 'includes/footer.php'; ?>

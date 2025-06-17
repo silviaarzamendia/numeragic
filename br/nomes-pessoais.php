@@ -59,8 +59,8 @@ include 'includes/header.php';
     
     <h4>Diferença com outros números numerológicos:</h4>
     <p><strong>Número do Destino:</strong> Baseado no seu nome completo e mostra seu propósito de vida.</p>
-    <p><strong>Número da Vida:</strong> Baseado na sua data de nascimento e revela seu caminho de vida. <a href="caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Número da Personalidade:</strong> Baseado apenas nas consoantes do seu nome. <a href="numero-personalidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número da Vida:</strong> Baseado na sua data de nascimento e revela seu caminho de vida. <a href="/br/caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número da Personalidade:</strong> Baseado apenas nas consoantes do seu nome. <a href="/br/numero-personalidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
     
     <div class="brasil-examples">
         <h4>🇧🇷 Exemplos de nomes brasileiros:</h4>
@@ -101,25 +101,25 @@ include 'includes/header.php';
             <span class="tool-icon">🛤️</span>
             <h4>Caminho de Vida</h4>
             <p>Descubra seu caminho de vida baseado na sua data de nascimento e entenda seu propósito maior.</p>
-            <a href="caminho-vida" class="tool-link">Calcular caminho</a>
+            <a href="/br/caminho-vida" class="tool-link">Calcular caminho</a>
         </div>
         <div class="tool-card">
             <span class="tool-icon">👁️</span>
             <h4>Número da Personalidade</h4>
             <p>Entenda como você é percebido pelos outros através do seu número da personalidade.</p>
-            <a href="numero-personalidade" class="tool-link">Ver personalidade</a>
+            <a href="/br/numero-personalidade" class="tool-link">Ver personalidade</a>
         </div>
         <div class="tool-card">
             <span class="tool-icon">💕</span>
             <h4>Compatibilidade</h4>
             <p>Analise a compatibilidade numerológica entre você e seu parceiro, amigo ou familiar.</p>
-            <a href="compatibilidade" class="tool-link">Verificar compatibilidade</a>
+            <a href="/br/compatibilidade" class="tool-link">Verificar compatibilidade</a>
         </div>
         <div class="tool-card">
             <span class="tool-icon">🍀</span>
             <h4>Números da Sorte</h4>
             <p>Encontre seus números pessoais da sorte para usar em decisões importantes da vida.</p>
-            <a href="/" class="tool-link">Gerar números</a>
+            <a href="/br/" class="tool-link">Gerar números</a>
         </div>
     </div>
 </section>
