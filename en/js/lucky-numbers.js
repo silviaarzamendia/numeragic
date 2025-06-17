@@ -76,10 +76,11 @@ function calculateLuckyNumbers() {
         
         // Main event
         trackCalculatorUsage('lucky_numbers', {
-            'complete_profile_provided': true,
-            'calculation_duration_ms': calculationTime,
-            'session_value': getSessionValue(),
-            'conversion_value': 1
+            'page_location': window.location.href,
+            'language': 'en',
+            'session_calculator_count': getSessionCalculatorCount(),
+            'user_type': getUserType(),
+            'device_category': getDeviceCategory()
         });
         
         // Specific event
@@ -97,7 +98,7 @@ function calculateLuckyNumbers() {
         
     } catch (error) {
         //console.log('🚨 Error in calculation:', error);
-        trackBusinessError('calculation_failed_lucky_numbers', 'high');
+       trackCalculatorError('lucky_numbers', 'calculation_failed');
         console.error('Error:', error);
         alert('Calculation error. Please try again.');
     }
@@ -372,4 +373,50 @@ function getScrollPercentage() {
     const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
     const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
     return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
+}
+
+// AGREGAR AL FINAL DEL ARCHIVO:
+function trackCalculatorUsage(calculatorType, data) {
+    if (typeof gtag !== 'undefined') {
+        gtag('event', 'calculator_used', {
+            'calculator_type': calculatorType,
+            'page_location': data.page_location || window.location.href,
+            'language': data.language || 'es',
+            'session_calculator_count': data.session_calculator_count || 1,
+            'user_type': data.user_type || 'visitor',
+            'device_category': data.device_category || 'desktop'
+        });
+    }
+}
+
+function trackCalculatorError(calculatorType, errorType) {
+    if (typeof gtag !== 'undefined') {
+        gtag('event', 'calculator_error', {
+            'calculator_type': calculatorType,
+            'error_type': errorType,
+            'page_location': window.location.href,
+            'language': 'es'
+        });
+    }
+}
+
+function getSessionCalculatorCount() {
+    let count = sessionStorage.getItem('calculator_count') || 0;
+    count = parseInt(count) + 1;
+    sessionStorage.setItem('calculator_count', count);
+    return count;
+}
+
+function getUserType() {
+    const calculatorCount = sessionStorage.getItem('calculator_count') || 0;
+    if (calculatorCount > 3) return 'engaged';
+    if (calculatorCount > 1) return 'returning';
+    return 'new';
+}
+
+function getDeviceCategory() {
+    const width = window.innerWidth;
+    if (width <= 768) return 'mobile';
+    if (width <= 1024) return 'tablet';
+    return 'desktop';
 }

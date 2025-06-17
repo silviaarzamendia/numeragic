@@ -166,6 +166,6 @@ include 'includes/header.php';
 
 <?php include 'includes/footer.php'; ?>
 
-<script src="js/compatibility.js"></script>
+<script src="/br/js/compatibility.js"></script>
 </body>
 </html>
