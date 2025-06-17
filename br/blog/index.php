@@ -127,14 +127,14 @@ include '../includes/header.php';
     </div>
 
     <!-- CTA para calculadoras -->
-    <section class="blog-cta">
+    <section class="related-calculators">
         <h2>🔮 Explore sua numerologia completa</h2>
         <p>Depois de ler sobre numerologia, que tal calcular seus próprios números?</p>
-        <div class="cta-buttons">
-            <a href="../" class="cta-button">🍀 Números da Sorte</a>
-            <a href="../nomes-pessoais" class="cta-button">✨ Número do Destino</a>
-            <a href="../caminho-vida" class="cta-button">🛤️ Caminho de Vida</a>
-            <a href="../compatibilidade" class="cta-button">💕 Compatibilidade</a>
+        <div class="calculator-links">
+            <a href="../" class="calculator-link">🍀 Números da Sorte</a>
+            <a href="../nomes-pessoais" class="calculator-link">✨ Número do Destino</a>
+            <a href="../caminho-vida" class="calculator-link">🛤️ Caminho de Vida</a>
+            <a href="../compatibilidade" class="calculator-link">💕 Compatibilidade</a>
         </div>
     </section>
 </div>
