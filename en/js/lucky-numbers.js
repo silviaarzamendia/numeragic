@@ -381,7 +381,7 @@ function trackCalculatorUsage(calculatorType, data) {
         gtag('event', 'calculator_used', {
             'calculator_type': calculatorType,
             'page_location': data.page_location || window.location.href,
-            'language': data.language || 'es',
+            'language': data.language || 'en',
             'session_calculator_count': data.session_calculator_count || 1,
             'user_type': data.user_type || 'visitor',
             'device_category': data.device_category || 'desktop'

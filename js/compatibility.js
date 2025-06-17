@@ -71,7 +71,7 @@ function calculateCompatibility() {
     // 🚨 TRACKING: Errores
     if (!person1Name || !person2Name) {
         //console.log('🚨 Error: Faltan nombres');
-        trackBusinessError('missing_names_compatibility', 'medium');
+        trackCalculatorError('compatibility', 'calculation_failed');
         alert('Por favor, ingresa ambos nombres');
         return;
     }
@@ -382,4 +382,49 @@ function calculateAdsenseValue() {
     if (score >= 3) return 'premium';
     if (score >= 2) return 'high';
     return 'standard';
+}
+// AGREGAR AL FINAL DEL ARCHIVO:
+function trackCalculatorUsage(calculatorType, data) {
+    if (typeof gtag !== 'undefined') {
+        gtag('event', 'calculator_used', {
+            'calculator_type': calculatorType,
+            'page_location': data.page_location || window.location.href,
+            'language': data.language || 'es',
+            'session_calculator_count': data.session_calculator_count || 1,
+            'user_type': data.user_type || 'visitor',
+            'device_category': data.device_category || 'desktop'
+        });
+    }
+}
+
+function trackCalculatorError(calculatorType, errorType) {
+    if (typeof gtag !== 'undefined') {
+        gtag('event', 'calculator_error', {
+            'calculator_type': calculatorType,
+            'error_type': errorType,
+            'page_location': window.location.href,
+            'language': 'es'
+        });
+    }
+}
+
+function getSessionCalculatorCount() {
+    let count = sessionStorage.getItem('calculator_count') || 0;
+    count = parseInt(count) + 1;
+    sessionStorage.setItem('calculator_count', count);
+    return count;
+}
+
+function getUserType() {
+    const calculatorCount = sessionStorage.getItem('calculator_count') || 0;
+    if (calculatorCount > 3) return 'engaged';
+    if (calculatorCount > 1) return 'returning';
+    return 'new';
+}
+
+function getDeviceCategory() {
+    const width = window.innerWidth;
+    if (width <= 768) return 'mobile';
+    if (width <= 1024) return 'tablet';
+    return 'desktop';
 }
