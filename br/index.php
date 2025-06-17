@@ -108,41 +108,6 @@ include 'includes/header.php';
     <p>Os números da sorte são mais efetivos quando você os usa com intenção positiva e confiança. A numerologia potencializa sua energia natural, mas sempre combinada com ação consciente e boas decisões.</p>
 </aside>
 
-<section class="card features-section">
-    <h3>🔮 Explore mais ferramentas numerológicas</h3>
-    <div class="features-grid">
-        <div class="feature-card">
-            <span class="feature-icon">🏢</span>
-            <h4>Numerologia Empresarial</h4>
-            <p>Descubra a energia numerológica da sua empresa e como ela influencia o sucesso do seu negócio.</p>
-            <a href="/br/empresas" class="feature-link">Calcular empresa</a>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon">✨</span>
-            <h4>Numerologia de Nomes</h4>
-            <p>Descubra a energia do seu nome completo e como ela influencia sua personalidade e destino.</p>
-            <a href="nomes-pessoais" class="feature-link">Calcular agora</a>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon">🛤️</span>
-            <h4>Caminho de Vida</h4>
-            <p>Calcule seu número do caminho de vida baseado na sua data de nascimento e descubra seu propósito.</p>
-            <a href="caminho-vida" class="feature-link">Descobrir caminho</a>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon">💕</span>
-            <h4>Compatibilidade</h4>
-            <p>Analise a compatibilidade numerológica entre você e seu parceiro, sócio ou amigo.</p>
-            <a href="compatibilidade" class="feature-link">Verificar compatibilidade</a>
-        </div>
-    </div>
-</section>
-
-
-
-<footer class="disclaimer">
-    <p><strong>📌 Importante:</strong> A numerologia é uma ferramenta de autoconhecimento e reflexão. Use-a como guia complementar junto com sua intuição e bom senso. Os números da sorte podem influenciar positivamente sua energia e confiança, mas lembre-se sempre de jogar com responsabilidade.</p>
-</footer>
 
 <!-- JavaScript para a calculadora -->
 <script src="/js/lucky-numbers.js"></script>
