@@ -76,7 +76,7 @@ include '../includes/header.php';
 
         <!-- Artículo 4 - Guía -->
         <article class="article-card">
-            <div class="article-image" style="background-image: url('../images/blog/thumbnails/guia-numerologia.jpg');"></div>
+            <div class="article-image" style="background-image: url('../images/blog/thumbnails/guia-numerologia2.jpg');"></div>
             <div class="article-content">
                 <span class="article-category">Guías básicas</span>
                 <h2 class="article-title">
