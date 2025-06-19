@@ -18,7 +18,7 @@ include '../includes/header.php';
         
         <!-- Artículo 1 - Guía -->
         <article class="article-card">
-            <div class="article-image" style="background-image: url('images/blog/thumbnails/que-es-numerologia.avif');">
+            <div class="article-image" style="background-image: url('../images/blog/thumbnails/que-es-numerologia.avif');">
                 🎯 <!-- Opcional: mantener emoji como overlay -->
             </div>
             <div class="article-content">

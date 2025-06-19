@@ -10,7 +10,7 @@ include '../includes/header.php';
 <div class="blog-container">
     <article class="article-single">
         <!-- Imagen hero del artículo -->
-        <div class="article-hero-image" style="background-image: url('images/blog/heroes/que-es-numerologia.avif');"></div>
+        <div class="article-hero-image" style="background-image: url('../images/blog/heroes/que-es-numerologia.avif');"></div>
         
         <header>
 
