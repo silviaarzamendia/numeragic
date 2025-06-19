@@ -9,7 +9,11 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
+        <!-- Imagen hero del artículo -->
+        <div class="article-hero-image" style="background-image: url('images/blog/heroes/que-es-numerologia.avif');"></div>
+        
         <header>
+
             <span class="article-category">Guías básicas</span>
             <h1>¿Qué es la numerología? Guía completa para principiantes</h1>
             <div class="article-meta">

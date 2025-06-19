@@ -334,14 +334,56 @@ body {
 .article-image {
     width: 100%;
     height: 200px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 3em;
     color: white;
+    position: relative;
+    overflow: hidden;
+}
+.article-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.3);
+    z-index: 1;
 }
 
+/* El emoji/icono va encima del overlay */
+.article-image > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* PARA ARTÍCULO INDIVIDUAL - Nueva clase */
+.article-hero-image {
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.article-hero-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.2);
+}
 .article-content {
     padding: 25px;
 }
@@ -763,6 +805,16 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     .lang-text {
         font-size: 0.9em;
     }
+    /* Optimización para móviles */
+      
+            .article-image {
+                height: 180px;
+            }
+            
+            .article-hero-image {
+                height: 250px;
+            }
+        
 }
 
 /* Efecto hover especial para las banderas */
