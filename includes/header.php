@@ -40,6 +40,7 @@
     <meta property="og:url" content="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
     <meta property="og:site_name" content="Numeragic">
     <meta property="og:image" content="https://numeragic.com/images/og-image.avif">
+    <meta property="og:image" content="https://numeragic.com/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="es_ES">
@@ -50,6 +51,7 @@
     <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerología para nombres, empresas y compatibilidad de pareja. Descubre tu energía numerológica al instante.'; ?>">
     <meta property="og:locale:alternate" content="en_US">
     <meta name="twitter:image" content="https://numeragic.com/images/og-image.avif">
+    <meta name="twitter:image" content="https://numeragic.com/images/og-image.jpg">
     
     <!-- Alternate language versions - CORREGIDO -->
     <link rel="alternate" hreflang="es" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
