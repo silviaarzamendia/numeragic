@@ -39,6 +39,8 @@ include '../includes/header.php';
         <!-- Artículo 2 - Empresarial -->
         <article class="article-card">
             <div class="article-image" style="background-image: url('../images/blog/thumbnails/numerologia-empresas.jpg');">
+                
+            </div>
             <div class="article-content">
                 <span class="article-category">Numerología empresarial</span>
                 <h2 class="article-title">
