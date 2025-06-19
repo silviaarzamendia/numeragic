@@ -80,6 +80,13 @@ ServerSignature Off
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-XSS-Protection "1; mode=block"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    # NUEVO: Headers CORS para imágenes OG (soluciona ERR_BLOCKED_BY_ORB)
+    <FilesMatch "\.(avif|jpg|jpeg|png|gif|webp)$">
+        Header always set Access-Control-Allow-Origin "*"
+        Header always set Access-Control-Allow-Methods "GET"
+        Header always set Access-Control-Allow-Headers "Accept, Accept-Language, Content-Language, Content-Type"
+        Header always set Cross-Origin-Resource-Policy "cross-origin"
+    </FilesMatch>
     
     # X-Frame-Options condicional - más permisivo para bots sociales
     SetEnvIf User-Agent "facebookexternalhit|Twitterbot|LinkedInBot|Googlebot" social_bot
@@ -122,4 +129,5 @@ ServerSignature Off
     ExpiresByType video/x-ms-wmv "access plus 1 month"
     ExpiresByType application/x-shockwave-flash "access plus 1 month"
     ExpiresByType text/x-cross-domain-policy "access plus 1 week"
+    ExpiresByType image/avif "access plus 1 month"
 </IfModule>
