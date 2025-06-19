@@ -50,7 +50,7 @@ if (!isset($current_page)) $current_page = "";
     <meta property="og:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerologia para nomes, empresas e compatibilidade de casal. Descubra sua energia numerológica instantaneamente.'; ?>">
     <meta property="og:url" content="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
     <meta property="og:site_name" content="Numeragic">
-    <meta property="og:image" content="https://numeragic.com/br/images/og-image.jpg">
+    <meta property="og:image" content="https://numeragic.com/br/images/og-image.avif">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="pt_BR">
@@ -61,7 +61,7 @@ if (!isset($current_page)) $current_page = "";
     <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerologia para nomes, empresas e compatibilidade de casal. Descubra sua energia numerológica instantaneamente.'; ?>">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="es_ES">
-    <meta name="twitter:image" content="https://numeragic.com/br/images/og-image.jpg">
+    <meta name="twitter:image" content="https://numeragic.com/br/images/og-image.avif">
     
     <!-- Alternate language versions -->
     <link rel="alternate" hreflang="es" href="<?php echo getCurrentPageSpanishUrl(); ?>">

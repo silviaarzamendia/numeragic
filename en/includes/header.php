@@ -39,7 +39,7 @@
     <meta property="og:description" content="<?php echo isset($page_description) ? $page_description : 'Free numerology calculator for names, businesses and couple compatibility. Discover your numerological energy instantly.'; ?>">
     <meta property="og:url" content="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
     <meta property="og:site_name" content="Numeragic">
-    <meta property="og:image" content="https://numeragic.com/en/images/og-image.jpg">
+    <meta property="og:image" content="https://numeragic.com/en/images/og-image.avif">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="en_US">
@@ -49,7 +49,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?php echo isset($page_title) ? $page_title : 'Free Numerology Calculator | Name, Business, Couple - Numeragic'; ?>">
     <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Free numerology calculator for names, businesses and couple compatibility. Discover your numerological energy instantly.'; ?>">
-    <meta name="twitter:image" content="https://numeragic.com/en/images/og-image.jpg">
+    <meta name="twitter:image" content="https://numeragic.com/en/images/og-image.avif">
     
     <!-- Alternate language versions -->
     <link rel="alternate" hreflang="en" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
