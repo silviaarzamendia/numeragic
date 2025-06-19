@@ -456,7 +456,7 @@ include '../includes/header.php';
                 <h3>💕 Explore your love potential</h3>
                 <div class="calculator-links">
                     <a href="../compatibility" class="calculator-link">💕 Compatibility with someone special</a>
-                    <a href="../" class="calculator-link">🍀 Lucky numbers in love</a>
+                    <a href="../" class="calculator-link">🍀 Lucky numbers</a>
                     <a href="numerological-compatibility-couples-guide" class="calculator-link">📖 Complete compatibility guide</a>
                 </div>
             </div>

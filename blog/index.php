@@ -130,7 +130,7 @@ include '../includes/header.php';
     <div class="related-calculators">
         <h3>🧮 Prueba nuestras calculadoras numerológicas</h3>
         <div class="calculator-links">
-            <a href="../index" class="calculator-link">🏢 Numerología empresas</a>
+            <a href="../empresas" class="calculator-link">🏢 Numerología empresas</a>
             <a href="../nombres-personales" class="calculator-link">🎯 Número de destino</a>
             <a href="../numero-vida" class="calculator-link">🛤️ Número de vida</a>
             <a href="../numero-personalidad" class="calculator-link">👁️ Personalidad</a>
