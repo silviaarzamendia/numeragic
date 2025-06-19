@@ -9,6 +9,7 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
+        <div class="article-hero-image" style="background-image: url('../images/blog/heroes/apple-google-numerologia.jpg');"></div>
         <header>
             <span class="article-category">Numerología empresarial</span>
             <h1>Análisis numerológico: ¿Por qué Apple y Google son tan exitosas?</h1>

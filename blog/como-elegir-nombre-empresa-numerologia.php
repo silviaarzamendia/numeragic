@@ -9,7 +9,7 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
-         <div class="article-hero-image" style="background-image: url('../images/blog/heroes/numerologia-empresas.jpg');"></div>
+         <div class="article-hero-image" style="background-image: url('../images/blog/heroes/nombre-para-tu-empresa.jpg');"></div>
         <header>
             <span class="article-category">Numerología empresarial</span>
             <h1>Cómo elegir el nombre perfecto para tu empresa con numerología</h1>

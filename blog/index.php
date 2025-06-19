@@ -38,7 +38,7 @@ include '../includes/header.php';
 
         <!-- Artículo 2 - Empresarial -->
         <article class="article-card">
-            <div class="article-image" style="background-image: url('../images/blog/thumbnails/numerologia-empresas.jpg');">
+            <div class="article-image" style="background-image: url('../images/blog/thumbnails/nombre-para-tu-empresa.jpg');">
                 
             </div>
             <div class="article-content">
@@ -94,7 +94,7 @@ include '../includes/header.php';
 
         <!-- Artículo 5 - Empresarial -->
         <article class="article-card">
-            <div class="article-image">🏢</div>
+            <div class="article-image" style="background-image: url('../images/blog/thumbnails/apple-google-numerologia.jpg');"></div>
             <div class="article-content">
                 <span class="article-category">Numerología empresarial</span>
                 <h2 class="article-title">
