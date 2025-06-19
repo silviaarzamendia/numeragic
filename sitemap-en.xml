@@ -48,7 +48,7 @@
     
     <!-- English blog -->
     <url>
-        <loc>https://numeragic.com/en/blog</loc>
+        <loc>https://numeragic.com/en/blog/</loc>
         <lastmod>2025-06-16T10:00:00Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
