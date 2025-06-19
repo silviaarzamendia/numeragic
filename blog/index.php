@@ -58,7 +58,7 @@ include '../includes/header.php';
 
         <!-- Artículo 3 - Relaciones -->
         <article class="article-card">
-            <div class="article-image" style="background-image: url('../images/blog/thumbnails/compatibilidad-pareja.jpg');">
+            <div class="article-image" style="background-image: url('../images/blog/thumbnails/compatibilidad-pareja.jpg');"></div>
             <div class="article-content">
                 <span class="article-category">Relaciones y amor</span>
                 <h2 class="article-title">
