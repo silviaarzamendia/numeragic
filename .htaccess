@@ -30,6 +30,16 @@ RewriteRule ^blog$ /blog/ [R=301,L]
 # 5. Index.php redirects (español e inglés)
 RewriteRule ^index\.php$ / [R=301,L]
 RewriteRule ^en/index\.php$ /en/ [R=301,L]
+# ========== REDIRECTS PARA URLs INCORRECTAS EN INGLÉS ==========
+# Redirect de términos en español a inglés correcto
+RewriteRule ^en/empresas/?$ /en/business [R=301,L]
+RewriteRule ^en/blog/empresas-exitosas-numerologia-apple-google/?$ /en/blog/successful-companies-numerology-apple-google [R=301,L]
+
+# Otros redirects similares que podrías necesitar
+RewriteRule ^en/aviso-legal/?$ /en/legal-notice [R=301,L]
+RewriteRule ^en/politica-privacidad/?$ /en/privacy-policy [R=301,L]
+RewriteRule ^en/terminos-uso/?$ /en/terms-of-use [R=301,L]
+RewriteRule ^en/politica-cookies/?$ /en/cookie-policy [R=301,L]
 # ========== FIN NUEVOS REDIRECTS ==========
 
 # ========== EXCEPCIÓN PARA ARCHIVOS XML Y TXT ==========
