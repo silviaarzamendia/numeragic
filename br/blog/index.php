@@ -18,7 +18,9 @@ include '../includes/header.php';
         
         <!-- Artigo 1 - Guia -->
         <article class="article-card">
-            <div class="article-image">🎯</div>
+            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/que-es-numerologia.avif');">
+                
+            </div>
             <div class="article-content">
                 <span class="article-category">Guias básicos</span>
                 <h2 class="article-title">
@@ -36,7 +38,9 @@ include '../includes/header.php';
 
         <!-- Artigo 2 - Empresarial -->
         <article class="article-card">
-            <div class="article-image">💼</div>
+            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/nombre-para-tu-empresa.jpg');">
+                
+            </div>
             <div class="article-content">
                 <span class="article-category">Numerologia empresarial</span>
                 <h2 class="article-title">
@@ -54,7 +58,7 @@ include '../includes/header.php';
 
         <!-- Artigo 3 - Relacionamentos -->
         <article class="article-card">
-            <div class="article-image">💕</div>
+            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/compatibilidad-pareja.jpg');"></div>
             <div class="article-content">
                 <span class="article-category">Relacionamentos e amor</span>
                 <h2 class="article-title">
@@ -72,7 +76,7 @@ include '../includes/header.php';
 
         <!-- Artigo 4 - Guia -->
         <article class="article-card">
-            <div class="article-image">🔢</div>
+            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/guia-numerologia2.jpg');"></div>
             <div class="article-content">
                 <span class="article-category">Guias básicos</span>
                 <h2 class="article-title">
@@ -90,7 +94,7 @@ include '../includes/header.php';
 
         <!-- Artigo 5 - Empresarial -->
         <article class="article-card">
-            <div class="article-image">🏢</div>
+            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/apple-google-numerologia.jpg');"></div>
             <div class="article-content">
                 <span class="article-category">Numerologia empresarial</span>
                 <h2 class="article-title">
@@ -108,7 +112,7 @@ include '../includes/header.php';
 
         <!-- Artigo 6 - Relacionamentos -->
         <article class="article-card">
-            <div class="article-image">❤️</div>
+            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/numeros-atraen-amor.jpg');"></div>
             <div class="article-content">
                 <span class="article-category">Relacionamentos e amor</span>
                 <h2 class="article-title">
