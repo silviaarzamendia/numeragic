@@ -9,6 +9,7 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
+        <div class="article-hero-image" style="background-image: url('../../images/blog/heroes/numeros-atraen-amor.jpg');"></div>
         <header>
             <span class="article-category">Relacionamentos e amor</span>
             <h1>Números que atraem amor e relacionamentos duradouros</h1>

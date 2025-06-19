@@ -8,6 +8,7 @@ include '../includes/header.php';
 ?>
 
 <div class="blog-container">
+    <div class="article-hero-image" style="background-image: url('../../images/blog/heroes/apple-google-numerologia.jpg');"></div>
     <article class="article-single">
         <header>
             <span class="article-category">Business numerology</span>

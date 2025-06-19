@@ -9,6 +9,7 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
+        <div class="article-hero-image" style="background-image: url('../../images/blog/heroes/guia-numerologia2.jpg');"></div>
         <header>
             <span class="article-category">Guias básicos</span>
             <h1>Como calcular seu número da vida passo a passo</h1>

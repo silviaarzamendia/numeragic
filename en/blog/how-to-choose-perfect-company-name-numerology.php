@@ -9,6 +9,7 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
+        <div class="article-hero-image" style="background-image: url('../../images/blog/heroes/nombre-para-tu-empresa.jpg');"></div>
         <header>
             <span class="article-category">Business numerology</span>
             <h1>How to choose the perfect company name with numerology</h1>

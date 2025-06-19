@@ -9,6 +9,7 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
+        <div class="article-hero-image" style="background-image: url('../../images/blog/heroes/compatibilidad-pareja.jpg');"></div>
         <header>
             <span class="article-category">Relationships and love</span>
             <h1>Numerological compatibility in couples: complete guide</h1>

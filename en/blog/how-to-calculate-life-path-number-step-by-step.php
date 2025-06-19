@@ -8,6 +8,7 @@ include '../includes/header.php';
 ?>
 
 <div class="blog-container">
+    <div class="article-hero-image" style="background-image: url('../../images/blog/heroes/guia-numerologia2.jpg');"></div>
     <article class="article-single">
         <header>
             <span class="article-category">Basic guides</span>
