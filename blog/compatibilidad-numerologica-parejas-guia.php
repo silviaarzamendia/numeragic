@@ -9,7 +9,7 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
-        <div class="article-hero-image" style="background-image: url('../images/blog/heroes/numerologia-empresas.jpg');"></div>
+        <div class="article-hero-image" style="background-image: url('../images/blog/heroes/compatibilidad-pareja.jpg');"></div>
         <header>
             <span class="article-category">Relaciones y amor</span>
             <h1>Compatibilidad numerológica en parejas: guía completa</h1>
