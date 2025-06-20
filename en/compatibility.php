@@ -18,7 +18,7 @@ include 'includes/header.php';
         
         <div class="compatibility-inputs">
             <div class="person-input">
-                <h3 style="color: #667eea; margin-bottom: 15px;">First Person/Business</h3>
+                <h3 style="color: #667eea; margin-bottom: 15px;">First Person</h3>
                 <div class="input-group">
                     <label for="person1Name">Name:</label>
                     <input type="text" id="person1Name" placeholder="e.g. John Smith" maxlength="60">
@@ -62,7 +62,7 @@ include 'includes/header.php';
             </div>
 
             <div class="person-input">
-                <h3 style="color: #764ba2; margin-bottom: 15px;">Second Person/Business</h3>
+                <h3 style="color: #764ba2; margin-bottom: 15px;">Second Person</h3>
                 <div class="input-group">
                     <label for="person2Name">Name:</label>
                     <input type="text" id="person2Name" placeholder="e.g. Mary Johnson" maxlength="60">
