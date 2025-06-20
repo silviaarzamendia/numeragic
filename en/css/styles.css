@@ -177,7 +177,7 @@ body {
     border-radius: 2px;
 }
 
-/* ========== MENÚ MÓVIL MEJORADO - VISTA EN GRILLA CON IDIOMAS SEPARADOS ========== */
+/* ========== MENÚ MÓVIL MEJORADO - CENTRADO VERTICALMENTE ========== */
 
 @media (max-width: 768px) {
     .nav-menu {
@@ -189,14 +189,15 @@ body {
         background: rgba(255, 255, 255, 0.98);
         backdrop-filter: blur(15px);
         
-        /* Grilla limpia y directa */
+        /* CAMBIO PRINCIPAL: Centrado vertical */
         display: grid !important;
         grid-template-columns: 1fr 1fr !important;
         grid-template-rows: repeat(4, auto) auto !important; /* 4 filas para nav + 1 para idiomas */
         grid-gap: 15px !important;
         padding: 20px !important;
-        align-content: start !important;
+        align-content: center !important; /* ← CAMBIO: de 'start' a 'center' */
         justify-items: center !important;
+        justify-content: center !important; /* ← NUEVO: centra horizontalmente también */
         transition: left 0.3s ease;
         overflow-y: auto;
     }
@@ -205,11 +206,11 @@ body {
         left: 0;
     }
 
-    /* SOLUCIÓN 1: Iconos arriba, texto debajo */
+    /* Iconos arriba, texto debajo */
     .nav-menu > a.nav-link,
     .nav-menu > .nav-dropdown {
         display: flex !important;
-        flex-direction: column !important; /* ← Esto asegura icono arriba, texto debajo */
+        flex-direction: column !important;
         align-items: center !important;
         justify-content: center !important;
         min-width: 100px !important;
@@ -240,28 +241,28 @@ body {
 
     /* Iconos y texto */
     .nav-icon {
-        font-size: 2em !important;
+        font-size: 1.3em !important;
         margin-bottom: 4px !important;
         display: block !important;
     }
 
     .nav-text {
-        font-size: 0.9em !important;
+        font-size: 0.8em !important;
         line-height: 1.2 !important;
         display: block !important;
     }
 
-    /* SOLUCIÓN 2: El selector de idiomas va en la última fila, ocupando ambas columnas */
+    /* El selector de idiomas va en la última fila */
     .language-selector {
         grid-column: 1 / -1 !important; /* Ocupa ambas columnas */
         display: flex !important;
         justify-content: center !important;
         gap: 15px !important;
-        margin-top: 20px !important;
+        margin-top: 15px !important; /* ← REDUCIDO: menos margen para centrado */
         padding: 15px 0 !important;
         border-top: 1px solid rgba(102, 126, 234, 0.1) !important;
         width: 100% !important;
-        order: 10 !important; /* ← Esto fuerza que vaya al final */
+        order: 10 !important;
     }
 
     /* Idiomas más pequeños y compactos */
@@ -352,7 +353,7 @@ body {
 
         .language-selector {
             gap: 10px !important;
-            margin-top: 15px !important;
+            margin-top: 12px !important; /* ← REDUCIDO para pantallas pequeñas */
         }
 
         .language-selector .language-link {
