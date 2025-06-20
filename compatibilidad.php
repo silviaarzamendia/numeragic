@@ -16,7 +16,7 @@ include 'includes/header.php';
     <section class="input-section">
         <h2>Calcula la Compatibilidad entre Números</h2>
         
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 20px;">
+        <div class="compatibility-inputs">
             <div class="person-input">
                 <h3 style="color: #667eea; margin-bottom: 15px;">Primera Persona/Empresa</h3>
                 <div class="input-group">

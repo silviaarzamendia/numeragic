@@ -1283,3 +1283,69 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
         margin: 20px 0 !important;
     }
 }
+
+/* ========== CLASES PARA COMPATIBILIDAD RESPONSIVE ========== */
+
+/* Grid responsive para los formularios de compatibilidad */
+.compatibility-inputs {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 30px !important;
+    margin-bottom: 20px !important;
+}
+
+/* Responsive para móvil */
+@media (max-width: 768px) {
+    .compatibility-inputs {
+        grid-template-columns: 1fr !important; /* Una columna en móvil */
+        gap: 20px !important;
+        margin-bottom: 15px !important;
+    }
+}
+
+/* Para pantallas muy pequeñas */
+@media (max-width: 480px) {
+    .compatibility-inputs {
+        gap: 15px !important;
+        margin-bottom: 10px !important;
+    }
+    
+    .person-input h3 {
+        font-size: 1.1em !important;
+        margin-bottom: 10px !important;
+    }
+}
+
+/* Mejoras adicionales para la vista de resultado en móvil */
+@media (max-width: 768px) {
+    #compatibilityResult .result {
+        padding: 15px !important;
+    }
+    
+    /* Los números en el resultado también responsive */
+    #compatibilityResult div[style*="display: flex"] {
+        flex-direction: column !important;
+        gap: 15px !important;
+        text-align: center !important;
+    }
+    
+    #compatibilityResult div[style*="display: flex"] > div {
+        margin: 0 auto !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .compatibility-inputs .input-group {
+        margin-bottom: 12px !important;
+    }
+    
+    .compatibility-inputs label {
+        font-size: 0.9em !important;
+    }
+    
+    .compatibility-inputs input,
+    .compatibility-inputs select {
+        font-size: 0.9em !important;
+        padding: 10px !important;
+    }
+}
