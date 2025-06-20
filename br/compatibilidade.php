@@ -14,7 +14,7 @@ include 'includes/header.php';
 
 <main class="card">
     <section class="input-section">
-        <h2>Calcule a Compatibilidade entre Números</h2>
+        <h2>Calcule a Compatibilidade</h2>
         
         <div class="compatibility-inputs">
             <div class="person-input">

@@ -1491,3 +1491,107 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
         padding: 10px !important;
     }
 }
+
+/* ========== CONTENEDORES PARA PERSON-INPUT EN COMPATIBILIDAD ========== */
+
+.person-input {
+    background: rgba(102, 126, 234, 0.03) !important; /* Lilita muy suave */
+    border: 1px solid rgba(102, 126, 234, 0.08) !important;
+    border-radius: 16px !important;
+    padding: 20px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.04) !important;
+}
+
+/* Efecto hover sutil */
+.person-input:hover {
+    background: rgba(102, 126, 234, 0.05) !important;
+    border-color: rgba(102, 126, 234, 0.12) !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.08) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* El h3 dentro del person-input */
+.person-input h3 {
+    margin-top: 0 !important;
+    margin-bottom: 15px !important;
+    padding-bottom: 8px !important;
+    border-bottom: 1px solid rgba(102, 126, 234, 0.1) !important;
+    font-weight: 600 !important;
+}
+
+/* Espaciado para los input-groups dentro */
+.person-input .input-group {
+    margin-bottom: 15px !important;
+}
+
+.person-input .input-group:last-child {
+    margin-bottom: 0 !important;
+}
+
+/* Los campos de fecha que aparecen/desaparecen */
+.person-input #person1DateFields,
+.person-input #person2DateFields {
+    margin-top: 10px !important;
+    padding: 12px !important;
+    background: rgba(255, 255, 255, 0.5) !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(102, 126, 234, 0.06) !important;
+}
+
+/* Responsive para móvil - más padding y espacios */
+@media (max-width: 768px) {
+    .person-input {
+        padding: 18px !important;
+        margin-bottom: 15px !important; /* Espacio entre las dos personas */
+        border-radius: 14px !important;
+    }
+    
+    .person-input h3 {
+        font-size: 1.1em !important;
+        text-align: center !important;
+        margin-bottom: 12px !important;
+    }
+    
+    .person-input .input-group {
+        margin-bottom: 12px !important;
+    }
+    
+    .person-input #person1DateFields,
+    .person-input #person2DateFields {
+        padding: 10px !important;
+        margin-top: 8px !important;
+    }
+}
+
+/* Para pantallas muy pequeñas */
+@media (max-width: 480px) {
+    .person-input {
+        padding: 15px !important;
+        border-radius: 12px !important;
+    }
+    
+    .person-input h3 {
+        font-size: 1em !important;
+        margin-bottom: 10px !important;
+    }
+    
+    .person-input .input-group {
+        margin-bottom: 10px !important;
+    }
+}
+
+/* Alternativa con gris suave (comentado, por si prefieres cambiar) */
+/*
+.person-input {
+    background: rgba(248, 250, 252, 0.8) !important;
+    border: 1px solid rgba(226, 232, 240, 0.6) !important;
+    border-radius: 16px !important;
+    padding: 20px !important;
+}
+
+.person-input:hover {
+    background: rgba(241, 245, 249, 0.9) !important;
+    border-color: rgba(203, 213, 225, 0.8) !important;
+}
+*/
