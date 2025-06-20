@@ -204,81 +204,55 @@ function generateLuckyNumbers(destiny, lifePath, personality, day, month, year) 
 function getLuckyNumbersMeaning(luckyNumbers, destiny, lifePath) {
     const powerMeaning = getPowerNumberMeaning(luckyNumbers.power);
     
-    let html = `
-        <div class="lucky-numbers-first-row">
-            <div style="background: #fff5f5; padding: 20px; border-radius: 12px; border-left: 4px solid #e53e3e;">
-                <h4 style="color: #e53e3e; margin-bottom: 10px; display: flex; align-items: center;">
-                    <span style="margin-right: 8px;">🎯</span> Número de Poder
-                </h4>
-                <div style="font-size: 2em; font-weight: bold; color: #e53e3e; text-align: center; margin: 10px 0;">
-                    ${luckyNumbers.power}
-                </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">${powerMeaning}</p>
-            </div>
-            
-            <div style="background: #f0fff4; padding: 20px; border-radius: 12px; border-left: 4px solid #38a169;">
-                <h4 style="color: #38a169; margin-bottom: 10px; display: flex; align-items: center;">
-                    <span style="margin-right: 8px;">💰</span> Números de Abundancia
-                </h4>
-                <div style="font-size: 1.5em; font-weight: bold; color: #38a169; text-align: center; margin: 10px 0;">
-                    ${luckyNumbers.abundance.join(' - ')}
-                </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para finanzas, inversiones y éxito material</p>
-            </div>
-        </div>
-        
-        <div class="lucky-numbers-grid">
-            <div style="background: #fef5e7; padding: 20px; border-radius: 12px; border-left: 4px solid #d69e2e;">
-                <h4 style="color: #d69e2e; margin-bottom: 10px; display: flex; align-items: center;">
-                    <span style="margin-right: 8px;">❤️</span> Números de Armonía
-                </h4>
-                <div style="font-size: 1.5em; font-weight: bold; color: #d69e2e; text-align: center; margin: 10px 0;">
-                    ${luckyNumbers.harmony.join(' - ')}
-                </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para amor, relaciones y asuntos del corazón</p>
-            </div>
-            
-            <div style="background: #e6fffa; padding: 20px; border-radius: 12px; border-left: 4px solid #319795;">
-                <h4 style="color: #319795; margin-bottom: 10px; display: flex; align-items: center;">
-                    <span style="margin-right: 8px;">🚀</span> Números de Acción
-                </h4>
-                <div style="font-size: 1.5em; font-weight: bold; color: #319795; text-align: center; margin: 10px 0;">
-                    ${luckyNumbers.action.join(' - ')}
-                </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para nuevos proyectos y decisiones importantes</p>
-            </div>
-        </div>
-        
-        <div style="background: #edf2f7; padding: 20px; border-radius: 12px; margin: 20px 0; border-left: 4px solid #667eea;">
-            <h4 style="color: #667eea; margin-bottom: 15px; display: flex; align-items: center;">
-                <span style="margin-right: 8px;">📅</span> Días Favorables del Mes
+    // Parte del código que necesitas cambiar en getLuckyNumbersMeaning():
+
+let html = `
+    <div class="lucky-numbers-first-row">
+        <div style="background: #fff5f5; padding: 20px; border-radius: 12px; border-left: 4px solid #e53e3e;">
+            <h4 style="color: #e53e3e; margin-bottom: 10px; display: flex; align-items: center;">
+                <span style="margin-right: 8px;">🎯</span> Número de Poder
             </h4>
-            <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-                ${luckyNumbers.favorableDays.map(day => 
-                    `<div style="background: #667eea; color: white; padding: 8px 12px; border-radius: 8px; font-weight: bold;">${day}</div>`
-                ).join('')}
+            <div style="font-size: 2em; font-weight: bold; color: #e53e3e; text-align: center; margin: 10px 0;">
+                ${luckyNumbers.power}
             </div>
-            <p style="color: #4a5568; margin-top: 15px; text-align: center; font-size: 0.9em;">
-                Estos días del mes son especialmente favorables para ti
-            </p>
+            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">${powerMeaning}</p>
         </div>
         
-        <div style="background: linear-gradient(135deg, #667eea, #764ba2); padding: 25px; border-radius: 15px; margin: 25px 0; color: white;">
-            <h4 style="color: white; margin-bottom: 15px; text-align: center;">✨ Cómo Usar tus Números de la Suerte</h4>
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 0.9em; color: white">
-                <div>
-                    <p style="color: white"><strong>🎲 Para Lotería:</strong> Usa tus números principales o combínalos con números de abundancia</p>
-                    <p style="color: white"><strong>🏠 Direcciones:</strong> Busca casas u oficinas que sumen a uno de tus números principales</p>
-                    <p style="color: white"><strong>📞 Códigos:</strong> Incorpora tus números de poder en contraseñas importantes</p>
-                </div>
-                <div>
-                    <p style="color: white"><strong>💼 Negocios:</strong> Lanza proyectos en días favorables usando números de acción</p>
-                    <p style="color: white"><strong>💕 Amor:</strong> Usa números de armonía para fechas especiales y decisiones románticas</p>
-                    <p style="color: white"><strong>💰 Finanzas:</strong> Considera números de abundancia para inversiones importantes</p>
-                </div>
+        <div style="background: #f0fff4; padding: 20px; border-radius: 12px; border-left: 4px solid #38a169;">
+            <h4 style="color: #38a169; margin-bottom: 10px; display: flex; align-items: center;">
+                <span style="margin-right: 8px;">💰</span> Números de Abundancia
+            </h4>
+            <div style="font-size: 1.5em; font-weight: bold; color: #38a169; text-align: center; margin: 10px 0;">
+                ${luckyNumbers.abundance.join(' - ')}
             </div>
+            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para finanzas, inversiones y éxito material</p>
         </div>
-    `;
+    </div>
+    
+    <div class="lucky-numbers-grid">
+        <div style="background: #fef5e7; padding: 20px; border-radius: 12px; border-left: 4px solid #d69e2e;">
+            <h4 style="color: #d69e2e; margin-bottom: 10px; display: flex; align-items: center;">
+                <span style="margin-right: 8px;">❤️</span> Números de Armonía
+            </h4>
+            <div style="font-size: 1.5em; font-weight: bold; color: #d69e2e; text-align: center; margin: 10px 0;">
+                ${luckyNumbers.harmony.join(' - ')}
+            </div>
+            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para amor, relaciones y asuntos del corazón</p>
+        </div>
+        
+        <div style="background: #e6fffa; padding: 20px; border-radius: 12px; border-left: 4px solid #319795;">
+            <h4 style="color: #319795; margin-bottom: 10px; display: flex; align-items: center;">
+                <span style="margin-right: 8px;">🚀</span> Números de Acción
+            </h4>
+            <div style="font-size: 1.5em; font-weight: bold; color: #319795; text-align: center; margin: 10px 0;">
+                ${luckyNumbers.action.join(' - ')}
+            </div>
+            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para nuevos proyectos y decisiones importantes</p>
+        </div>
+    </div>
+    
+    <!-- El resto del código sigue igual -->
+`;
     
     return html;
 }
