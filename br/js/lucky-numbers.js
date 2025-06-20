@@ -226,8 +226,8 @@ function getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber) {
             </p>
         </div>
         
-        <div class="lucky-numbers-grid">
-            <h4 style="color: white; margin-bottom: 15px; text-align: center; color: #4a5568">✨ Como Usar seus Números da Sorte</h4>
+        <div style="background: linear-gradient(135deg, #667eea, #764ba2); padding: 25px; border-radius: 15px; margin: 25px 0; color: white;">
+            <h4 style="color: white; margin-bottom: 15px; text-align: center;">✨ Como Usar seus Números da Sorte</h4>
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 0.9em; color: white">
                 <div>
                     <p style="color: white"><strong>🎲 Para Loterias:</strong> Use seus números principais ou combine-os com números de abundância</p>
