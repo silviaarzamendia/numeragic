@@ -110,7 +110,7 @@ if (!isset($current_page)) $current_page = "";
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/br/css/styles.css?v=2.5">
+    <link rel="stylesheet" href="/br/css/styles.css?v=2.6">
 </head>
 <body class="<?php echo $current_page; ?>">
     <!-- Google Tag Manager (noscript) -->
