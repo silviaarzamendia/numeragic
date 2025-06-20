@@ -218,7 +218,7 @@ include '../includes/header.php';
 
     <!-- Navegação do blog -->
     <div style="text-align: center; margin: 40px 0;">
-        <a href="index.php" class="btn">← Voltar ao blog</a>
+        <a href="/" class="btn">← Voltar ao blog</a>
     </div>
 </div>
 

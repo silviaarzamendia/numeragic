@@ -312,7 +312,7 @@ include '../includes/header.php';
 
     <!-- Navegación del blog -->
     <div style="text-align: center; margin: 40px 0;">
-        <a href="index.php" class="btn">← Volver al blog</a>
+        <a href="/" class="btn">← Volver al blog</a>
     </div>
 </div>
 
