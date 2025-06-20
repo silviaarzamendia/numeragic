@@ -240,13 +240,13 @@ body {
 
     /* Iconos y texto */
     .nav-icon {
-        font-size: 1.3em !important;
+        font-size: 2em !important;
         margin-bottom: 4px !important;
         display: block !important;
     }
 
     .nav-text {
-        font-size: 0.8em !important;
+        font-size: 0.9em !important;
         line-height: 1.2 !important;
         display: block !important;
     }
@@ -916,6 +916,12 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 
 /* Responsive - móvil */
 @media (max-width: 768px) {
+    .article-single{
+        padding: 20px;
+    }
+    .article-single h1 {
+    font-size: 1.9em;
+}
     .language-selector {
         width: 100%;
         justify-content: center;
