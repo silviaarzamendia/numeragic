@@ -1241,3 +1241,49 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
         text-align: center;
     }
 }
+
+/* ========== CLASES PARA NÚMEROS DE LA SUERTE RESPONSIVE ========== */
+
+/* Grid responsive para los cuadritos de números */
+.lucky-numbers-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px !important;
+    margin: 30px 0 !important; /* MÁS ESPACIO entre filas */
+}
+
+/* Grid para la primera fila (Número de Poder y Abundancia) */
+.lucky-numbers-first-row {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px !important;
+    margin: 30px 0 !important; /* MÁS ESPACIO entre filas */
+}
+
+/* Responsive para móvil */
+@media (max-width: 768px) {
+    .lucky-numbers-grid {
+        grid-template-columns: 1fr !important; /* Una columna en móvil */
+        gap: 15px !important;
+        margin: 25px 0 !important;
+    }
+    
+    .lucky-numbers-first-row {
+        grid-template-columns: 1fr !important; /* Una columna en móvil */
+        gap: 15px !important;
+        margin: 25px 0 !important;
+    }
+}
+
+/* Para pantallas muy pequeñas */
+@media (max-width: 480px) {
+    .lucky-numbers-grid {
+        gap: 12px !important;
+        margin: 20px 0 !important;
+    }
+    
+    .lucky-numbers-first-row {
+        gap: 12px !important;
+        margin: 20px 0 !important;
+    }
+}

@@ -208,7 +208,7 @@ function getLuckyNumbersMeaning(luckyNumbers, destiny, lifePath) {
     const powerMeaning = getPowerNumberMeaning(luckyNumbers.power);
     
     let html = `
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+         <div class="lucky-numbers-first-row">
             <div style="background: #fff5f5; padding: 20px; border-radius: 12px; border-left: 4px solid #e53e3e;">
                 <h4 style="color: #e53e3e; margin-bottom: 10px; display: flex; align-items: center;">
                     <span style="margin-right: 8px;">🎯</span> Power Number
@@ -230,7 +230,7 @@ function getLuckyNumbersMeaning(luckyNumbers, destiny, lifePath) {
             </div>
         </div>
         
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+        <div class="lucky-numbers-grid">
             <div style="background: #fef5e7; padding: 20px; border-radius: 12px; border-left: 4px solid #d69e2e;">
                 <h4 style="color: #d69e2e; margin-bottom: 10px; display: flex; align-items: center;">
                     <span style="margin-right: 8px;">❤️</span> Harmony Numbers
@@ -252,7 +252,7 @@ function getLuckyNumbersMeaning(luckyNumbers, destiny, lifePath) {
             </div>
         </div>
         
-        <div style="background: #edf2f7; padding: 20px; border-radius: 12px; margin: 20px 0; border-left: 4px solid #667eea;">
+       <div class="lucky-numbers-grid">
             <h4 style="color: #667eea; margin-bottom: 15px; display: flex; align-items: center;">
                 <span style="margin-right: 8px;">📅</span> Favorable Days of the Month
             </h4>

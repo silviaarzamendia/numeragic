@@ -170,7 +170,7 @@ function generateLuckyNumbers(destiny, lifePath, personality, day, month, year) 
 
 function getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber) {
     const html = `
-        <div style="background: #f0f8ff; padding: 25px; border-radius: 15px; margin: 20px 0; border-left: 5px solid #667eea;">
+        <div class="lucky-numbers-first-row">
             <h4 style="color: #667eea; margin-bottom: 15px; text-align: center; font-size: 1.3em;">
                 🎲 Seu Número de Poder: ${luckyNumbers.power}
             </h4>
@@ -190,7 +190,7 @@ function getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber) {
             </div>
         </div>
         
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+        <div class="lucky-numbers-grid">
             <div style="background: #fef5e7; padding: 20px; border-radius: 12px; border-left: 4px solid #d69e2e;">
                 <h4 style="color: #d69e2e; margin-bottom: 10px; display: flex; align-items: center;">
                     <span style="margin-right: 8px;">❤️</span> Números de Harmonia
@@ -212,7 +212,7 @@ function getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber) {
             </div>
         </div>
         
-        <div style="background: #edf2f7; padding: 20px; border-radius: 12px; margin: 20px 0; border-left: 4px solid #667eea;">
+        <div class="lucky-numbers-grid">
             <h4 style="color: #667eea; margin-bottom: 15px; display: flex; align-items: center;">
                 <span style="margin-right: 8px;">📅</span> Dias Favoráveis do Mês
             </h4>
@@ -226,7 +226,7 @@ function getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber) {
             </p>
         </div>
         
-        <div style="background: linear-gradient(135deg, #667eea, #764ba2); padding: 25px; border-radius: 15px; margin: 25px 0; color: white;">
+        <div class="lucky-numbers-grid">
             <h4 style="color: white; margin-bottom: 15px; text-align: center;">✨ Como Usar seus Números da Sorte</h4>
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 0.9em; color: white">
                 <div>

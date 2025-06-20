@@ -646,10 +646,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 
 .meaning {
     background: #f7fafc;
-    padding: 25px;
     border-radius: 10px;
-    border-left: 5px solid #667eea;
-    margin: 20px 0;
     text-align: left;
 }
 
