@@ -20,10 +20,10 @@ include 'includes/header.php';
             <label for="luckyName">Full name:</label>
             <input type="text" id="luckyName" placeholder="e.g. John Michael Smith Johnson" maxlength="60">
         </div>
-        
+        <div>Birth date</div>
         <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px;">
             <div class="input-group">
-                <label for="luckyDay">Birth day:</label>
+                <label for="luckyDay">Day:</label>
                 <input type="number" id="luckyDay" min="1" max="31" placeholder="15">
             </div>
             <div class="input-group">
