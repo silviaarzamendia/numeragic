@@ -177,7 +177,7 @@ body {
     border-radius: 2px;
 }
 
-/* ========== MENÚ MÓVIL MEJORADO - VISTA EN GRILLA ========== */
+/* ========== MENÚ MÓVIL MEJORADO - VISTA EN GRILLA CON IDIOMAS SEPARADOS ========== */
 
 @media (max-width: 768px) {
     .nav-menu {
@@ -188,13 +188,11 @@ body {
         height: calc(100vh - 70px);
         background: rgba(255, 255, 255, 0.98);
         backdrop-filter: blur(15px);
-        /* CAMBIO PRINCIPAL: De flex-direction: column a grid */
-        display: grid !important;
-        grid-template-columns: 1fr 1fr !important; /* 2 columnas */
-        grid-gap: 15px !important;
-        padding: 30px 20px !important;
-        align-content: start !important;
-        justify-items: center !important;
+        
+        /* Cambiamos a flexbox para mejor control */
+        display: flex !important;
+        flex-direction: column !important;
+        padding: 20px !important;
         transition: left 0.3s ease;
         overflow-y: auto;
     }
@@ -203,8 +201,47 @@ body {
         left: 0;
     }
 
-    .nav-link {
-        /* Más compactos para que quepan mejor */
+    /* Contenedor para los links principales (sin idiomas) */
+    .nav-menu > a.nav-link,
+    .nav-menu > .nav-dropdown {
+        /* Solo los links directos van en la grilla */
+    }
+
+    /* Crear una grilla solo para los nav-links principales */
+    .nav-menu {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 0 !important;
+    }
+
+    /* Los primeros elementos (nav-links) van en grilla */
+    .nav-menu > a.nav-link:nth-child(-n+7),
+    .nav-menu > .nav-dropdown {
+        display: inline-block !important;
+        position: relative !important;
+    }
+
+    /* Contenedor específico para crear la grilla de navegación */
+    .nav-menu::before {
+        content: '';
+        display: block;
+        width: 100%;
+    }
+
+    /* Reorganizar con CSS Grid específico */
+    .nav-menu {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        grid-template-rows: repeat(4, auto) auto !important; /* 4 filas para nav + 1 para idiomas */
+        grid-gap: 15px !important;
+        padding: 20px !important;
+        align-content: start !important;
+        justify-items: center !important;
+    }
+
+    /* Los nav-links principales ocupan las primeras 8 celdas (4x2) */
+    .nav-menu > a.nav-link,
+    .nav-menu > .nav-dropdown {
         min-width: 100px !important;
         max-width: 140px !important;
         padding: 12px 8px !important;
@@ -213,6 +250,36 @@ body {
         width: 100% !important;
     }
 
+    /* El selector de idiomas va en la última fila, ocupando ambas columnas */
+    .language-selector {
+        grid-column: 1 / -1 !important; /* Ocupa ambas columnas */
+        display: flex !important;
+        justify-content: center !important;
+        gap: 15px !important;
+        margin-top: 20px !important;
+        padding: 15px 0 !important;
+        border-top: 1px solid rgba(102, 126, 234, 0.1) !important;
+        width: 100% !important;
+    }
+
+    /* Idiomas más pequeños y compactos */
+    .language-selector .language-link {
+        min-width: 60px !important;
+        max-width: 70px !important;
+        padding: 8px 12px !important;
+        font-size: 0.85em !important;
+    }
+
+    .language-selector .flag-icon {
+        font-size: 1.2em !important;
+        margin-bottom: 2px !important;
+    }
+
+    .language-selector .lang-text {
+        font-size: 0.7em !important;
+    }
+
+    /* Estilos para los nav-links principales */
     .nav-icon {
         font-size: 1.3em !important;
         margin-bottom: 4px !important;
@@ -254,14 +321,15 @@ body {
         border-bottom: none !important;
     }
 
-    /* Para pantallas muy pequeñas - mantener 2 columnas pero más compacto */
+    /* Para pantallas muy pequeñas */
     @media (max-width: 480px) {
         .nav-menu {
-            padding: 20px 15px !important;
+            padding: 15px !important;
             grid-gap: 12px !important;
         }
         
-        .nav-link {
+        .nav-menu > a.nav-link,
+        .nav-menu > .nav-dropdown {
             min-width: 80px !important;
             max-width: 120px !important;
             padding: 10px 6px !important;
@@ -274,12 +342,16 @@ body {
         .nav-text {
             font-size: 0.75em !important;
         }
-    }
-    
-    /* Si hay muchos elementos, permitir scroll vertical manteniendo la grilla */
-    .nav-menu {
-        max-height: calc(100vh - 70px) !important;
-        overflow-y: auto !important;
+
+        .language-selector {
+            gap: 10px !important;
+            margin-top: 15px !important;
+        }
+
+        .language-selector .language-link {
+            min-width: 50px !important;
+            padding: 6px 8px !important;
+        }
     }
 }
 
