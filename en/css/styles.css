@@ -189,10 +189,14 @@ body {
         background: rgba(255, 255, 255, 0.98);
         backdrop-filter: blur(15px);
         
-        /* Cambiamos a flexbox para mejor control */
-        display: flex !important;
-        flex-direction: column !important;
+        /* Grilla limpia y directa */
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        grid-template-rows: repeat(4, auto) auto !important; /* 4 filas para nav + 1 para idiomas */
+        grid-gap: 15px !important;
         padding: 20px !important;
+        align-content: start !important;
+        justify-items: center !important;
         transition: left 0.3s ease;
         overflow-y: auto;
     }
@@ -201,56 +205,53 @@ body {
         left: 0;
     }
 
-    /* Contenedor para los links principales (sin idiomas) */
+    /* SOLUCIÓN 1: Iconos arriba, texto debajo */
     .nav-menu > a.nav-link,
     .nav-menu > .nav-dropdown {
-        /* Solo los links directos van en la grilla */
-    }
-
-    /* Crear una grilla solo para los nav-links principales */
-    .nav-menu {
         display: flex !important;
-        flex-direction: column !important;
-        gap: 0 !important;
-    }
-
-    /* Los primeros elementos (nav-links) van en grilla */
-    .nav-menu > a.nav-link:nth-child(-n+7),
-    .nav-menu > .nav-dropdown {
-        display: inline-block !important;
-        position: relative !important;
-    }
-
-    /* Contenedor específico para crear la grilla de navegación */
-    .nav-menu::before {
-        content: '';
-        display: block;
-        width: 100%;
-    }
-
-    /* Reorganizar con CSS Grid específico */
-    .nav-menu {
-        display: grid !important;
-        grid-template-columns: 1fr 1fr !important;
-        grid-template-rows: repeat(4, auto) auto !important; /* 4 filas para nav + 1 para idiomas */
-        grid-gap: 15px !important;
-        padding: 20px !important;
-        align-content: start !important;
-        justify-items: center !important;
-    }
-
-    /* Los nav-links principales ocupan las primeras 8 celdas (4x2) */
-    .nav-menu > a.nav-link,
-    .nav-menu > .nav-dropdown {
+        flex-direction: column !important; /* ← Esto asegura icono arriba, texto debajo */
+        align-items: center !important;
+        justify-content: center !important;
         min-width: 100px !important;
         max-width: 140px !important;
         padding: 12px 8px !important;
         font-size: 0.9em !important;
         text-align: center !important;
         width: 100% !important;
+        text-decoration: none !important;
+        color: #4a5568 !important;
+        border-radius: 12px !important;
+        transition: all 0.3s ease !important;
     }
 
-    /* El selector de idiomas va en la última fila, ocupando ambas columnas */
+    /* Estilos hover y active */
+    .nav-menu > a.nav-link:hover,
+    .nav-menu > .nav-dropdown:hover {
+        background: rgba(102, 126, 234, 0.1) !important;
+        color: #667eea !important;
+        transform: translateY(-2px) !important;
+    }
+
+    .nav-menu > a.nav-link.active {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+        color: white !important;
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3) !important;
+    }
+
+    /* Iconos y texto */
+    .nav-icon {
+        font-size: 1.3em !important;
+        margin-bottom: 4px !important;
+        display: block !important;
+    }
+
+    .nav-text {
+        font-size: 0.8em !important;
+        line-height: 1.2 !important;
+        display: block !important;
+    }
+
+    /* SOLUCIÓN 2: El selector de idiomas va en la última fila, ocupando ambas columnas */
     .language-selector {
         grid-column: 1 / -1 !important; /* Ocupa ambas columnas */
         display: flex !important;
@@ -260,34 +261,32 @@ body {
         padding: 15px 0 !important;
         border-top: 1px solid rgba(102, 126, 234, 0.1) !important;
         width: 100% !important;
+        order: 10 !important; /* ← Esto fuerza que vaya al final */
     }
 
     /* Idiomas más pequeños y compactos */
     .language-selector .language-link {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
         min-width: 60px !important;
         max-width: 70px !important;
         padding: 8px 12px !important;
         font-size: 0.85em !important;
+        text-decoration: none !important;
+        border-radius: 8px !important;
+        transition: all 0.3s ease !important;
     }
 
     .language-selector .flag-icon {
         font-size: 1.2em !important;
         margin-bottom: 2px !important;
+        display: block !important;
     }
 
     .language-selector .lang-text {
         font-size: 0.7em !important;
-    }
-
-    /* Estilos para los nav-links principales */
-    .nav-icon {
-        font-size: 1.3em !important;
-        margin-bottom: 4px !important;
-    }
-
-    .nav-text {
-        font-size: 0.8em !important;
-        line-height: 1.2 !important;
+        display: block !important;
     }
 
     /* Ajustar el dropdown para que funcione en la grilla */
@@ -315,10 +314,18 @@ body {
         border-bottom: 1px solid rgba(102, 126, 234, 0.1) !important;
         padding: 8px 12px !important;
         font-size: 0.75em !important;
+        display: block !important;
+        text-decoration: none !important;
+        color: #4a5568 !important;
     }
 
     .dropdown-item:last-child {
         border-bottom: none !important;
+    }
+
+    .dropdown-item:hover {
+        background: rgba(102, 126, 234, 0.1) !important;
+        color: #667eea !important;
     }
 
     /* Para pantallas muy pequeñas */
