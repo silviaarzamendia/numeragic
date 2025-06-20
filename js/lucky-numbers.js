@@ -11,7 +11,7 @@ function isConsonant(letter) {
     const vowels = ['A', 'E', 'I', 'O', 'U'];
     return !vowels.includes(letter.toUpperCase()) && letter.match(/[A-Za-z]/);
 }
-
+ 
 function reduceToSingleDigit(number) {
     while (number > 9 && number !== 11 && number !== 22 && number !== 33) {
         number = number.toString().split('').reduce((sum, digit) => sum + parseInt(digit), 0);
@@ -205,7 +205,7 @@ function getLuckyNumbersMeaning(luckyNumbers, destiny, lifePath) {
     const powerMeaning = getPowerNumberMeaning(luckyNumbers.power);
     
     let html = `
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+        <div class="lucky-numbers-first-row">
             <div style="background: #fff5f5; padding: 20px; border-radius: 12px; border-left: 4px solid #e53e3e;">
                 <h4 style="color: #e53e3e; margin-bottom: 10px; display: flex; align-items: center;">
                     <span style="margin-right: 8px;">🎯</span> Número de Poder
@@ -227,7 +227,7 @@ function getLuckyNumbersMeaning(luckyNumbers, destiny, lifePath) {
             </div>
         </div>
         
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+        <div class="lucky-numbers-grid">
             <div style="background: #fef5e7; padding: 20px; border-radius: 12px; border-left: 4px solid #d69e2e;">
                 <h4 style="color: #d69e2e; margin-bottom: 10px; display: flex; align-items: center;">
                     <span style="margin-right: 8px;">❤️</span> Números de Armonía
