@@ -1293,6 +1293,13 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     gap: 30px !important;
     margin-bottom: 20px !important;
 }
+/* Grid responsive para los cuadritos de resultados de compatibilidad */
+.compatibility-results-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px !important;
+    margin: 20px 0 !important;
+}
 
 /* Responsive para móvil */
 @media (max-width: 768px) {
@@ -1300,6 +1307,15 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
         grid-template-columns: 1fr !important; /* Una columna en móvil */
         gap: 20px !important;
         margin-bottom: 15px !important;
+    }
+    .compatibility-results-grid {
+        grid-template-columns: 1fr !important; /* Una columna en móvil */
+        gap: 15px !important;
+        margin: 20px 0 !important;
+    }
+    .compatibility-results-grid {
+        gap: 12px !important;
+        margin: 15px 0 !important;
     }
 }
 

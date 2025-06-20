@@ -247,7 +247,7 @@ function getCompatibilityMeaning(num1, num2, name1, name2) {
             </p>
         </div>
         
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+         <div class="compatibility-results-grid">
             <div style="background: #e6fffa; padding: 20px; border-radius: 10px; border-left: 4px solid #38a169;">
                 <h5 style="color: #38a169; margin-bottom: 10px; font-size: 1.1em;">💪 Fortalezas de la Relación</h5>
                 <p style="color: #2d3748; line-height: 1.5;">${compatibility.strengths}</p>
