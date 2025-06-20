@@ -241,13 +241,13 @@ body {
 
     /* Iconos y texto */
     .nav-icon {
-        font-size: 1.3em !important;
+        font-size: 1.7em !important;
         margin-bottom: 4px !important;
         display: block !important;
     }
 
     .nav-text {
-        font-size: 0.8em !important;
+        font-size: 1em !important;
         line-height: 1.2 !important;
         display: block !important;
     }
@@ -280,13 +280,13 @@ body {
     }
 
     .language-selector .flag-icon {
-        font-size: 1.2em !important;
+        font-size: 1.6em !important;
         margin-bottom: 2px !important;
         display: block !important;
     }
 
     .language-selector .lang-text {
-        font-size: 0.7em !important;
+        font-size: 1em !important;
         display: block !important;
     }
 
