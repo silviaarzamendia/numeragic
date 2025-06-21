@@ -247,7 +247,7 @@ let html = `
             <div style="font-size: 1.5em; font-weight: bold; color: #319795; text-align: center; margin: 10px 0;">
                 ${luckyNumbers.action.join(' - ')}
             </div>
-            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para nuevos proyectos y decisiones importantes</p>
+            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para nuevos comienzos y proyectos</p>
         </div>
     </div>
     
