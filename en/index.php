@@ -80,20 +80,18 @@ include 'includes/header.php';
     
     <h4>What to use your lucky numbers for?</h4>
     <ul>
-        <li><strong>Lottery and games:</strong> Use your main numbers to increase your chances</li>
-        <li><strong>Important decisions:</strong> Dates for signing contracts, moving, starting projects</li>
-        <li><strong>Address selection:</strong> House, office, or apartment numbers</li>
-        <li><strong>Codes and passwords:</strong> Numbers that resonate with your personal energy</li>
-        <li><strong>Special dates:</strong> Days for important events like weddings or launches</li>
-        <li><strong>Investments:</strong> Amounts that align with your numerological vibration</li>
+        <li><strong>New beginnings</strong></li>
+        <li><strong>Address selection</strong></li>
+        <li><strong>Codes and passwords</strong></li>
+        <li><strong>Special dates</strong></li>
     </ul>
     
     <h4>Types of numbers you'll receive:</h4>
     <ul>
         <li><strong>🎯 Main Numbers:</strong> Your 5 most powerful numbers for general use</li>
-        <li><strong>🎲 Power Number:</strong> Your strongest number for crucial decisions</li>
-        <li><strong>💰 Abundance Numbers:</strong> Special for financial and material matters</li>
-        <li><strong>❤️ Harmony Numbers:</strong> For relationships and heart matters</li>
+        <li><strong>🎲 Power Number:</strong> Your strongest number for personal decisions</li>
+        <li><strong>💰 Abundance Numbers:</strong> Special for material matters</li>
+        <li><strong>❤️ Harmony Numbers:</strong> For spiritual matters</li>
         <li><strong>🚀 Action Numbers:</strong> For new beginnings and initiatives</li>
         <li><strong>📅 Favorable Days:</strong> Days of the month that are especially lucky for you</li>
     </ul>

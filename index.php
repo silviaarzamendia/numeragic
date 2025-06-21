@@ -80,20 +80,18 @@ include 'includes/header.php';
     
     <h4>¿Para qué usar tus números de la suerte?</h4>
     <ul>
-        <li><strong>Lotería y juegos:</strong> Utiliza tus números principales para aumentar tus posibilidades</li>
-        <li><strong>Decisiones importantes:</strong> Fechas para firmar contratos, mudanzas, iniciar proyectos</li>
-        <li><strong>Elección de direcciones:</strong> Números de casa, oficina, o apartamento</li>
-        <li><strong>Códigos y contraseñas:</strong> Números que resuenen con tu energía personal</li>
-        <li><strong>Fechas especiales:</strong> Días para eventos importantes como bodas o lanzamientos</li>
-        <li><strong>Inversiones:</strong> Montos que se alineen con tu vibración numerológica</li>
+        <li><strong>Nuevos comienzos</strong></li>
+        <li><strong>Elección de direcciones</strong></li>
+        <li><strong>Códigos y contraseñas</strong></li>
+        <li><strong>Fechas especiales</strong></li>
     </ul>
     
     <h4>Tipos de números que recibirás:</h4>
     <ul>
         <li><strong>🎯 Números Principales:</strong> Tus 5 números más poderosos para uso general</li>
-        <li><strong>🎲 Número de Poder:</strong> Tu número más fuerte para decisiones cruciales</li>
-        <li><strong>💰 Números de Abundancia:</strong> Especiales para temas financieros y materiales</li>
-        <li><strong>❤️ Números de Armonía:</strong> Para relaciones y asuntos del corazón</li>
+        <li><strong>🎲 Número de Poder:</strong> Tu número más fuerte para decisiones personales</li>
+        <li><strong>💰 Números de Abundancia:</strong> Especiales para temas materiales</li>
+        <li><strong>❤️ Números de Armonía:</strong> Para asuntos espirituales</li>
         <li><strong>🚀 Números de Acción:</strong> Para nuevos comienzos e iniciativas</li>
         <li><strong>📅 Días Favorables:</strong> Días del mes que son especialmente afortunados</li>
     </ul>

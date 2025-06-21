@@ -80,7 +80,6 @@ include 'includes/header.php';
     
     <h4>Para que usar seus números da sorte?</h4>
     <ul>
-        <li><strong>Loteria e jogos:</strong> Utilize seus números principais para aumentar suas chances</li>
         <li><strong>Decisões importantes:</strong> Datas para assinar contratos, mudanças, iniciar projetos</li>
         <li><strong>Escolha de endereços:</strong> Números de casa, escritório ou apartamento</li>
         <li><strong>Códigos e senhas:</strong> Números que ressoem com sua energia pessoal</li>
