@@ -170,25 +170,25 @@ function generateLuckyNumbers(destiny, lifePath, personality, day, month, year) 
 
 function getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber) {
     const html = `
-        <div class="lucky-numbers-first-row">
+       <div class="lucky-numbers-first-row">
             <div style="background: #fff5f5; padding: 20px; border-radius: 12px; border-left: 4px solid #e53e3e;">
                 <h4 style="color: #e53e3e; margin-bottom: 10px; display: flex; align-items: center;">
-                    <span style="margin-right: 8px;">🎯</span> Seu Número de Poder
+                    <span style="margin-right: 8px;">🎯</span> Power Number
                 </h4>
                 <div style="font-size: 2em; font-weight: bold; color: #e53e3e; text-align: center; margin: 10px 0;">
                     ${luckyNumbers.power}
                 </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">${powerMeaning}</p>
+                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">${getPowerNumberMeaning(luckyNumbers.power)}</p>
             </div>
             
             <div style="background: #f0fff4; padding: 20px; border-radius: 12px; border-left: 4px solid #38a169;">
                 <h4 style="color: #38a169; margin-bottom: 10px; display: flex; align-items: center;">
-                    <span style="margin-right: 8px;">💰</span> Números de Abundância
+                    <span style="margin-right: 8px;">💰</span> Abundance Numbers
                 </h4>
                 <div style="font-size: 1.5em; font-weight: bold; color: #38a169; text-align: center; margin: 10px 0;">
-                    ${luckyNumbers.abundance.join(' - ')}
+                     ${luckyNumbers.abundance.join(' - ')}
                 </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para finanças, investimentos e sucesso material</p>
+                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">For finances, investments and material success</p>
             </div>
         </div>
         
@@ -210,7 +210,7 @@ function getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber) {
                 <div style="font-size: 1.5em; font-weight: bold; color: #319795; text-align: center; margin: 10px 0;">
                     ${luckyNumbers.action.join(' - ')}
                 </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para novos começos e projetos</p>
+                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para novos projetos e decisões importantes</p>
             </div>
         </div>
         
