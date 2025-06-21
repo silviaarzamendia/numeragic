@@ -1,7 +1,7 @@
 <?php
 $page_title = "Lucky Numbers | Free Personal Fortune Calculator - Numeragic";
 $page_description = "Discover your personalized lucky numbers with your name and birth date. Free calculator to find your fortune code and personal lucky numbers.";
-$page_keywords = "lucky numbers, personal lucky numbers calculator, fortune numbers, lottery numbers, numerology luck, fortune code, personal luck calculator";
+$page_keywords = "lucky numbers, personal lucky numbers calculator, fortune numbers, numerology luck, lucky code, personal luck calculator";
 $current_page = "home";
 
 include 'includes/header.php';
@@ -65,7 +65,7 @@ include 'includes/header.php';
         <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 25px; border-radius: 15px; margin: 20px 0; color: white; text-align: center;">
             <h3 style="margin-bottom: 15px; color: white;">🍀 Your Main Lucky Numbers</h3>
             <div id="mainLuckyNumbers" style="font-size: 2em; font-weight: bold; margin: 15px 0;"></div>
-            <p style="opacity: 0.9; font-size: 1.1em;">Use them for important decisions, lottery, and special moments</p>
+            <p style="opacity: 0.9; font-size: 1.1em;">Use them for important decisions and special moments</p>
         </div>
 
         <div class="meaning" id="luckyMeaningContent">

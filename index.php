@@ -1,7 +1,7 @@
 <?php
 $page_title = "Números de la Suerte | Calculadora Gratuita Personal - Numeragic";
-$page_description = "Descubre tus números de la suerte personalizados con tu nombre y fecha de nacimiento. Calculadora gratuita para encontrar tu código de la fortuna.";
-$page_keywords = "numeros de la suerte, calculadora suerte personal, numeros fortuna, numeros loteria, suerte numerologia, codigo fortuna";
+$page_description = "Descubre tus números de la suerte personalizados con tu nombre y fecha de nacimiento. Calculadora gratuita para encontrar tu código de la suerte.";
+$page_keywords = "numeros de la suerte, calculadora suerte personal, numeros suerte, suerte numerologia, codigo fortuna";
 $current_page = "home";
 
 include 'includes/header.php';
@@ -65,7 +65,7 @@ include 'includes/header.php';
         <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 25px; border-radius: 15px; margin: 20px 0; color: white; text-align: center;">
             <h3 style="margin-bottom: 15px; color: white;">🍀 Tus Números Principales de la Suerte</h3>
             <div id="mainLuckyNumbers" style="font-size: 2em; font-weight: bold; margin: 15px 0;"></div>
-            <p style="opacity: 0.9; font-size: 1.1em;">Úsalos para decisiones importantes, lotería, y momentos especiales</p>
+            <p style="opacity: 0.9; font-size: 1.1em;">Úsalos para decisiones importantes y momentos especiales</p>
         </div>
 
         <div class="meaning" id="luckyMeaningContent">
