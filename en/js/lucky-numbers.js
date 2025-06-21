@@ -266,21 +266,7 @@ function getLuckyNumbersMeaning(luckyNumbers, destiny, lifePath) {
             </p>
         </div>
         
-        <div style="background: linear-gradient(135deg, #667eea, #764ba2); padding: 25px; border-radius: 15px; margin: 25px 0; color: white;">
-            <h4 style="color: white; margin-bottom: 15px; text-align: center;">✨ How to Use Your Lucky Numbers</h4>
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 0.9em; color: white">
-                <div>
-                    <p style="color: white"><strong>🎲 For Lottery:</strong> Use your main numbers or combine them with abundance numbers</p>
-                    <p style="color: white"><strong>🏠 Addresses:</strong> Look for houses or offices that add up to one of your main numbers</p>
-                    <p style="color: white"><strong>📞 Codes:</strong> Incorporate your power numbers in important passwords</p>
-                </div>
-                <div>
-                    <p style="color: white"><strong>💼 Business:</strong> Launch projects on favorable days using action numbers</p>
-                    <p style="color: white"><strong>💕 Love:</strong> Use harmony numbers for special dates and romantic decisions</p>
-                    <p style="color: white"><strong>💰 Finance:</strong> Consider abundance numbers for important investments</p>
-                </div>
-            </div>
-        </div>
+        
     `;
     
     return html;
@@ -288,17 +274,17 @@ function getLuckyNumbersMeaning(luckyNumbers, destiny, lifePath) {
 
 function getPowerNumberMeaning(number) {
     const meanings = {
-        1: "Leadership and new beginnings. Use it to start important projects.",
+        1: "Leadership and new beginnings. Use it to start projects.",
         2: "Cooperation and diplomacy. Perfect for partnerships and teamwork.",
         3: "Creativity and communication. Ideal for artistic expression and social activities.",
-        4: "Stability and construction. Excellent for investments and solid foundations.",
+        4: "Stability and construction. Excellent for beginnings and solid foundations.",
         5: "Freedom and adventure. Use it for important changes and new experiences.",
         6: "Love and responsibility. Perfect for family, home and caring for others.",
-        7: "Wisdom and intuition. Ideal for important decisions and spiritual search.",
-        8: "Material success and power. Excellent for business and financial achievements.",
+        7: "Wisdom and intuition. Ideal for spiritual search.",
+        8: "Material success and power. Excellent for material achievements.",
         9: "Universal service and wisdom. Perfect for humanitarian causes and helping others.",
-        11: "Inspiration and elevated intuition. Use it for important visionary decisions.",
-        22: "Manifestation of great visions. Ideal for ambitious and lasting projects.",
+        11: "Inspiration and elevated intuition. Use it for visionary projects.",
+        22: "Manifestation of great visions. Ideal for lasting projects.",
         33: "Universal love and healing. Perfect for selfless service and transformation."
     };
     

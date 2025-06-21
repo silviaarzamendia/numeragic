@@ -259,17 +259,17 @@ let html = `
 
 function getPowerNumberMeaning(number) {
     const meanings = {
-        1: "Liderazgo y nuevos comienzos. Úsalo para iniciar proyectos importantes.",
+        1: "Liderazgo y nuevos comienzos. Úsalo para iniciar nuevos proyectos.",
         2: "Cooperación y diplomacia. Perfecto para asociaciones y trabajos en equipo.",
         3: "Creatividad y comunicación. Ideal para expresión artística y social.",
-        4: "Estabilidad y construcción. Excelente para inversiones y bases sólidas.",
-        5: "Libertad y aventura. Úsalo para cambios importantes y nuevas experiencias.",
+        4: "Estabilidad y construcción. Excelente para inicios y bases sólidas.",
+        5: "Libertad y aventura. Úsalo para cambios y nuevas experiencias.",
         6: "Amor y responsabilidad. Perfecto para familia, hogar y cuidado de otros.",
-        7: "Sabiduría e intuición. Ideal para decisiones importantes y búsqueda espiritual.",
-        8: "Éxito material y poder. Excelente para negocios y logros financieros.",
+        7: "Sabiduría e intuición. Ideal para búsqueda espiritual.",
+        8: "Éxito material y poder. Excelente para logros materiales.",
         9: "Servicio universal y sabiduría. Perfecto para causas humanitarias y ayuda.",
-        11: "Inspiración e intuición elevada. Úsalo para decisiones visionarias importantes.",
-        22: "Manifestación de grandes visiones. Ideal para proyectos ambiciosos y duraderos.",
+        11: "Inspiración e intuición elevada. Úsalo para proyectos visionarios.",
+        22: "Manifestación de grandes visiones. Ideal para proyectos duraderos.",
         33: "Amor universal y sanación. Perfecto para servicio desinteresado y transformación."
     };
     
