@@ -783,7 +783,6 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .meaning {
-    background: #f7fafc;
     border-radius: 10px;
     text-align: left;
 }
