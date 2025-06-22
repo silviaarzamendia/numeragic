@@ -225,7 +225,7 @@ let html = `
             <div style="font-size: 1.5em; font-weight: bold; color: #38a169; text-align: center; margin: 10px 0;">
                 ${luckyNumbers.abundance.join(' - ')}
             </div>
-            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para finanzas, inversiones y éxito material</p>
+            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para éxito material</p>
         </div>
     </div>
     
