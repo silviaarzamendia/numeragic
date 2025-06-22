@@ -251,7 +251,19 @@ let html = `
         </div>
     </div>
     
-    <!-- El resto del código sigue igual -->
+<div class="">
+    <h4 style="color: #667eea; margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+        <span style="margin-right: 8px;">📅</span> Días Favorables del Mes
+    </h4>
+    <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+        ${luckyNumbers.favorableDays.map(day => 
+            `<div style="background: #667eea; color: white; padding: 8px 12px; border-radius: 8px; font-weight: bold;">${day}</div>`
+        ).join('')}
+    </div>
+    <p style="color: #4a5568; margin-top: 15px; text-align: center; font-size: 0.9em;">
+        Estos días del mes son especialmente favorables para ti
+    </p>
+</div>
 `;
     
     return html;
