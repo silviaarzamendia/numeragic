@@ -86,7 +86,6 @@ include '../includes/header.php';
             <ul>
                 <li><strong>Business numerology</strong> - For choosing company and brand names</li>
                 <li><strong>Relationship numerology</strong> - Couple compatibility analysis</li>
-                <li><strong>Financial numerology</strong> - Lucky numbers for investments</li>
                 <li><strong>Digital numerology</strong> - Online calculators and applications</li>
             </ul>
 

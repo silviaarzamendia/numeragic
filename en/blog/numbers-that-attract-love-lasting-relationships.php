@@ -375,7 +375,6 @@ include '../includes/header.php';
                 <li>Professional networking events</li>
                 <li>Leadership or entrepreneurship conferences</li>
                 <li>Gyms and competitive sports activities</li>
-                <li>Investment clubs or financial education</li>
             </ul>
 
             <p><strong>To attract creative numbers (3, 5):</strong></p>
