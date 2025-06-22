@@ -252,8 +252,8 @@ function getLuckyNumbersMeaning(luckyNumbers, destiny, lifePath) {
             </div>
         </div>
         
-       <div class="lucky-numbers-grid">
-            <h4 style="color: #667eea; margin-bottom: 15px; display: flex; align-items: center;">
+       <div class="">
+            <h4 style="color: #667eea; margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
                 <span style="margin-right: 8px;">📅</span> Favorable Days of the Month
             </h4>
             <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
