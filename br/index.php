@@ -80,18 +80,17 @@ include 'includes/header.php';
     
     <h4>Para que usar seus números da sorte?</h4>
     <ul>
-        <li><strong>Decisões importantes:</strong> Datas para assinar contratos, mudanças, iniciar projetos</li>
-        <li><strong>Escolha de endereços:</strong> Números de casa, escritório ou apartamento</li>
-        <li><strong>Códigos e senhas:</strong> Números que ressoem com sua energia pessoal</li>
-        <li><strong>Datas especiais:</strong> Dias para eventos importantes como casamentos ou lançamentos</li>
-        <li><strong>Investimentos:</strong> Valores que se alinhem com sua vibração numerológica</li>
+        <li><strong>Novos começos</strong></li>
+        <li><strong>Escolha de endereços</strong></li>
+        <li><strong>Códigos e senhas</strong></li>
+        <li><strong>Datas especiais</strong></li>
     </ul>
     
     <h4>Tipos de números que você receberá:</h4>
     <ul>
         <li><strong>🎯 Números Principais:</strong> Seus 5 números mais poderosos para uso geral</li>
-        <li><strong>🎲 Número de Poder:</strong> Seu número mais forte para decisões cruciais</li>
-        <li><strong>💰 Números de Abundância:</strong> Especiais para temas financeiros e materiais</li>
+        <li><strong>🎲 Número de Poder:</strong> Seu número mais forte para decisões pessoais</li>
+        <li><strong>💰 Números de Abundância:</strong> Especiais para temas materiais</li>
         <li><strong>❤️ Números de Harmonia:</strong> Para relacionamentos e assuntos do coração</li>
         <li><strong>🚀 Números de Ação:</strong> Para novos começos e iniciativas</li>
         <li><strong>📅 Dias Favoráveis:</strong> Dias do mês que são especialmente afortunados</li>

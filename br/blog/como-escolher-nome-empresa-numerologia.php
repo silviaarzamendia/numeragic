@@ -98,7 +98,7 @@ include '../includes/header.php';
             <p><strong>Exemplo:</strong> Empresas que vendem conhecimento especializado</p>
 
             <h3>Número 8 - O Executivo</h3>
-            <p><strong>Ideal para:</strong> Grandes corporações, investimentos, imóveis, luxo</p>
+            <p><strong>Ideal para:</strong> Grandes corporações, imóveis, luxo</p>
             <p><strong>Características:</strong> Sucesso material, poder, ambição, autoridade</p>
             <p><strong>Exemplo:</strong> Empresas focadas em resultados financeiros e status</p>
 
