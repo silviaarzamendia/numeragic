@@ -69,7 +69,7 @@ include 'includes/header.php';
         <section class="oracle-section">
             <h2>🔮 Oráculo Numerológico</h2>
             <p>¿Tienes una pregunta específica? Consulta nuestro oráculo numerológico único</p>
-            <a href="/oraculo" class="oracle-btn">Consultar Oráculo</a>
+            <a href="/oraculo-numerologia" class="oracle-btn">Consultar Oráculo</a>
         </section>
 
         <!-- Sección del Blog -->
