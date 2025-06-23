@@ -216,6 +216,12 @@ include 'includes/header.php';
             setTimeout(() => {
                 numberReveal.textContent = '';
             }, 500);
+
+            // Scroll suave hasta arriba
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
         }
 
         // Inicialización
