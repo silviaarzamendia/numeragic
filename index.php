@@ -21,7 +21,7 @@ include 'includes/header.php';
                 <span class="calculator-icon">🏢</span>
                 <h3>Numerología Empresarial</h3>
                 <p>Descubre la energía numerológica de tu empresa y encuentra el nombre perfecto para tu negocio</p>
-                <span class="calculator-badge">Más Popular</span>
+                <span class="calculator-badge">Ver calculadora</span>
             </a>
 
             <!-- Nombres Personales -->
@@ -29,7 +29,7 @@ include 'includes/header.php';
                 <span class="calculator-icon">✨</span>
                 <h3>Nombres Personales</h3>
                 <p>Calcula tu número de destino y descubre las características de tu personalidad según la numerología</p>
-                <span class="calculator-badge">Gratuito</span>
+                <span class="calculator-badge">Ver calculadora</span>
             </a>
 
             <!-- Número de Vida -->
@@ -37,7 +37,7 @@ include 'includes/header.php';
                 <span class="calculator-icon">🛤️</span>
                 <h3>Número de Vida</h3>
                 <p>Encuentra tu camino de vida y el propósito que viniste a cumplir en esta existencia</p>
-                <span class="calculator-badge">Esencial</span>
+                <span class="calculator-badge">Ver calculadora</span>
             </a>
 
             <!-- Compatibilidad -->
@@ -45,7 +45,7 @@ include 'includes/header.php';
                 <span class="calculator-icon">💕</span>
                 <h3>Compatibilidad de Pareja</h3>
                 <p>Analiza la compatibilidad numerológica entre dos personas y descubre su potencial amoroso</p>
-                <span class="calculator-badge">Para Parejas</span>
+                <span class="calculator-badge">Ver calculadora</span>
             </a>
 
             <!-- Personalidad -->
@@ -53,7 +53,7 @@ include 'includes/header.php';
                 <span class="calculator-icon">🎭</span>
                 <h3>Número de Personalidad</h3>
                 <p>Descubre cómo te perciben los demás y cuál es tu imagen exterior según la numerología</p>
-                <span class="calculator-badge">Autoconocimiento</span>
+                <span class="calculator-badge">Ver calculadora</span>
             </a>
 
             <!-- Números de la Suerte -->
@@ -61,7 +61,7 @@ include 'includes/header.php';
                 <span class="calculator-icon">🍀</span>
                 <h3>Números de la Suerte</h3>
                 <p>Encuentra tus números personales de la suerte basados en tu fecha de nacimiento y nombre</p>
-                <span class="calculator-badge">Suerte</span>
+                <span class="calculator-badge">Ver calculadora</span>
             </a>
         </section>
 
@@ -69,7 +69,7 @@ include 'includes/header.php';
         <section class="oracle-section">
             <h2>🔮 Oráculo Numerológico</h2>
             <p>¿Tienes una pregunta específica? Consulta nuestro oráculo numerológico único</p>
-            <a href="/oraculo-numerologia" class="oracle-btn">Consultar Oráculo</a>
+            <a href="/oraculo-numerologia" class="oracle-btn">Ver Oráculo</a>
         </section>
 
         <!-- Sección del Blog -->
