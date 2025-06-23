@@ -8,8 +8,8 @@ include 'includes/header.php';
 ?>
 
 <header class="header">
-    <h1>✨ Números da Sorte ✨</h1>
-    <p>Descubra seus números pessoais de fortuna e energia positiva</p>
+    <h1>✨ Calculadora de números da Sorte ✨</h1>
+    <p>Descubra seus números pessoais de sorte, fortuna e energia positiva com a calculadora Numeragic</p>
 </header>
 
 <main class="card">

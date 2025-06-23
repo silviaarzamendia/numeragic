@@ -1,5 +1,5 @@
 <?php
-$page_title = "Lucky Numbers | Free Personal Fortune Calculator - Numeragic";
+$page_title = "Lucky Number Calculator | Free Personal Calculator - Numeragic";
 $page_description = "Discover your personalized lucky numbers with your name and birth date. Free calculator to find your fortune code and personal lucky numbers.";
 $page_keywords = "lucky numbers, personal lucky numbers calculator, fortune numbers, numerology luck, lucky code, personal luck calculator";
 $current_page = "lucky-numbers";
@@ -8,8 +8,8 @@ include 'includes/header.php';
 ?>
 
 <header class="header">
-    <h1>✨ Lucky Numbers ✨</h1>
-    <p>Discover your personal numbers of fortune and positive energy</p>
+    <h1>✨ Lucky Number Calculator ✨</h1>
+    <p>Discover your personal numbers of luck and positive energy with Numeragic Calculator</p>
 </header>
 
 <main class="card">

@@ -1,5 +1,5 @@
 <?php
-$page_title = "Números de la Suerte | Calculadora Gratuita Personal - Numeragic";
+$page_title = "Calculadora de la Suerte | Calculadora Gratuita Personal - Numeragic";
 $page_description = "Descubre tus números de la suerte personalizados con tu nombre y fecha de nacimiento. Calculadora gratuita para encontrar tu código de la suerte.";
 $page_keywords = "numeros de la suerte, calculadora suerte personal, numeros suerte, suerte numerologia, codigo fortuna";
 $current_page = "numeros-suerte";
@@ -8,8 +8,8 @@ include 'includes/header.php';
 ?>
 
 <header class="header">
-    <h1>✨ Números de la Suerte ✨</h1>
-    <p>Descubre tus números personales de fortuna y energía positiva</p>
+    <h1>✨ Calculadora de la Suerte ✨</h1>
+    <p>Descubre tus números personales de la suerte y energía positiva con la calculadora de la suerte Numeragic</p>
 </header>
 
 <main class="card">
