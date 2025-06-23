@@ -79,7 +79,7 @@ include '../includes/header.php';
             <div class="blog-articles">
                 <!-- Artigo 1 -->
                 <a href="/br/blog/o-que-e-numerologia-guia-completo" class="blog-article">
-                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/o-que-e-numerologia.avif');"></div>
+                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/que-es-numerologia.avif')"></div>
                     <div class="blog-content">
                         <span class="blog-category">Guias básicos</span>
                         <h3 class="blog-title">O que é numerologia? Guia completo para iniciantes</h3>
@@ -93,7 +93,7 @@ include '../includes/header.php';
 
                 <!-- Artigo 2 -->
                 <a href="/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros" class="blog-article">
-                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/numeros-atraem-amor.avif');"></div>
+                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/nombre-para-tu-empresa.jpg');"></div>
                     <div class="blog-content">
                         <span class="blog-category">Amor e relacionamentos</span>
                         <h3 class="blog-title">Números que atraem amor e relacionamentos duradouros</h3>
