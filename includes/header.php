@@ -97,7 +97,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=1.7">
+    <link rel="stylesheet" href="/css/styles.css?v=1.8">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
