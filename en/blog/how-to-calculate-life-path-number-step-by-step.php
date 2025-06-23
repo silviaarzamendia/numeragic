@@ -211,7 +211,7 @@ include '../includes/header.php';
                 <div class="calculator-links">
                     <a href="../personal-names" class="calculator-link">🎯 Destiny number</a>
                     <a href="../personality-number" class="calculator-link">👁️ Personality number</a>
-                    <a href="../" class="calculator-link">🍀 Lucky numbers</a>
+                    <a href="../lucky-numbers" class="calculator-link">🍀 Lucky numbers</a>
                 </div>
             </div>
 

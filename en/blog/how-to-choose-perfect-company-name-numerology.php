@@ -163,7 +163,7 @@ include '../includes/header.php';
                 <div class="calculator-links">
                     <a href="../business" class="calculator-link">🏢 Business calculator</a>
                     <a href="../personal-names" class="calculator-link">🎯 Your destiny number</a>
-                    <a href="../" class="calculator-link">🍀 Lucky numbers</a>
+                    <a href="../lucky-numbers" class="calculator-link">🍀 Lucky numbers</a>
                 </div>
             </div>
 

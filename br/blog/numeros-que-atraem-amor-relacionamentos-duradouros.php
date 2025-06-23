@@ -353,7 +353,7 @@ include '../includes/header.php';
             <div class="related-calculators">
                 <h3>🔮 Continue sua jornada amorosa</h3>
                 <div class="calculator-links">
-                    <a href="../" class="calculator-link">🍀 Seus números da sorte</a>
+                    <a href="../numeros-sorte" class="calculator-link">🍀 Seus números da sorte</a>
                     <a href="compatibilidade-numerologica-casais-guia" class="calculator-link">💕 Guia de compatibilidade</a>
                     <a href="o-que-e-numerologia-guia-completo" class="calculator-link">📚 Introdução à numerologia</a>
                 </div>

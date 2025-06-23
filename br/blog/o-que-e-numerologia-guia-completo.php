@@ -144,7 +144,7 @@ include '../includes/header.php';
                 <h3>🔮 Continue explorando</h3>
                 <div class="calculator-links">
                     <a href="../compatibilidade" class="calculator-link">💕 Compatibilidade numerológica</a>
-                    <a href="../" class="calculator-link">🍀 Números da sorte</a>
+                    <a href="../numeros-sorte" class="calculator-link">🍀 Números da sorte</a>
                     <a href="como-calcular-numero-vida-passo-passo" class="calculator-link">📖 Como calcular seu número da vida</a>
                 </div>
             </div>

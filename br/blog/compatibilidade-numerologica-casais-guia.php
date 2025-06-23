@@ -235,7 +235,7 @@ include '../includes/header.php';
             <div class="related-calculators">
                 <h3>🔮 Continue explorando</h3>
                 <div class="calculator-links">
-                    <a href="../" class="calculator-link">🍀 Números da sorte</a>
+                    <a href="../numeros-sorte" class="calculator-link">🍀 Números da sorte</a>
                     <a href="numeros-que-atraem-amor-relacionamentos-duradouros" class="calculator-link">💖 Números que atraem amor</a>
                     <a href="como-calcular-numero-vida-passo-passo" class="calculator-link">📖 Calcule seu número da vida</a>
                 </div>
