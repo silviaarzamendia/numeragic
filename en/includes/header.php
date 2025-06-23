@@ -113,10 +113,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                          class="logo">
                 </a>
             </div>
+            <a href="/en/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
+                <span class="nav-icon">🔮</span>
+                <span class="nav-text">Oracle</span>
+            </a>
             <div class="nav-menu" id="navMenu">
                 <a href="/en/lucky-numbers" class="nav-link <?php echo ($current_page == 'lucky-numbers') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
-                    <span class="nav-text">Lucky Numbers</span>
+                    <span class="nav-text">Luck</span>
                 </a>
                 <a href="/en/business" class="nav-link <?php echo ($current_page == 'business') ? 'active' : ''; ?>">
                     <span class="nav-icon">🏢</span>

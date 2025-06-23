@@ -115,6 +115,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </a>
             </div>
             <div class="nav-menu" id="navMenu">
+                <a href="/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🔮</span>
+                    <span class="nav-text">Oráculo</span>
+                </a>
                 <a href="/numeros-suerte" class="nav-link <?php echo ($current_page == 'numeros-suerte') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
                     <span class="nav-text">Suerte</span>
