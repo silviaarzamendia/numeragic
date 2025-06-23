@@ -271,7 +271,7 @@ include '../includes/header.php';
                 <h3>💝 Explora más sobre relaciones</h3>
                 <div class="calculator-links">
                     <a href="../compatibilidad" class="calculator-link">💕 Calcula tu compatibilidad</a>
-                    <a href="../" class="calculator-link">🍀 Números de la suerte</a>
+                    <a href="../numeros-suerte" class="calculator-link">🍀 Números de la suerte</a>
                     <a href="que-es-numerologia-guia-completa" class="calculator-link">📖 Introducción a la numerología</a>
                 </div>
             </div>
