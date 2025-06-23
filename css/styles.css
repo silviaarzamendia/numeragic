@@ -1597,3 +1597,351 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     border-color: rgba(203, 213, 225, 0.8) !important;
 }
 */
+
+
+
+/* ========================================
+   ORACLE NUMEROLÓGICO - CSS ADDON 
+   Para integrar con el diseño existente de Numeragic
+   ======================================== */
+
+/* Contenedor principal del Oracle - usando tus estilos existentes */
+.oracle-container {
+    background: white;
+    border-radius: 25px;
+    padding: 50px 40px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* Borde brillante usando tus colores */
+.oracle-container::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #667eea, #764ba2, #f093fb, #f5576c);
+    border-radius: 25px;
+    z-index: -1;
+    animation: oracleBorderGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes oracleBorderGlow {
+    0% { opacity: 0.5; }
+    100% { opacity: 0.8; }
+}
+
+/* Títulos usando tu tipografía */
+.oracle-title {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+.oracle-subtitle {
+    color: #666;
+    margin-bottom: 40px;
+    font-size: 1.2em;
+    line-height: 1.4;
+}
+
+/* Formulario del Oracle */
+.oracle-form {
+    margin-bottom: 30px;
+}
+
+.oracle-input-group {
+    margin-bottom: 25px;
+}
+
+.oracle-label {
+    display: block;
+    color: #555;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+/* Select usando tu estilo de inputs */
+.oracle-select {
+    width: 100%;
+    padding: 15px 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 15px;
+    font-size: 1.1em;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 20px;
+}
+
+.oracle-select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Prompt de pregunta */
+.oracle-question-prompt {
+    background: linear-gradient(135deg, #f8f9ff 0%, #e8ecff 100%);
+    padding: 25px;
+    border-radius: 15px;
+    margin: 30px 0;
+    border-left: 5px solid #667eea;
+}
+
+.oracle-question-prompt p {
+    color: #4a5568;
+    font-size: 1.1em;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Botón principal - usando tus gradientes */
+.oracle-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 18px 45px;
+    font-size: 1.3em;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.oracle-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
+}
+
+.oracle-btn:active {
+    transform: translateY(-1px);
+}
+
+.oracle-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+/* Contenedor de la bola de cristal */
+.oracle-crystal-container {
+    margin: 40px 0;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.oracle-crystal-container.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Bola de cristal */
+.oracle-crystal-ball {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 20px;
+    position: relative;
+    transition: all 0.6s ease;
+}
+
+.oracle-crystal-ball img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 25px rgba(102, 126, 234, 0.3));
+}
+
+.oracle-crystal-ball.consulting {
+    animation: oracleMysticalGlow 2s ease-in-out;
+}
+
+@keyframes oracleMysticalGlow {
+    0%, 100% { 
+        transform: scale(1);
+        filter: drop-shadow(0 10px 25px rgba(102, 126, 234, 0.3));
+    }
+    50% { 
+        transform: scale(1.05);
+        filter: drop-shadow(0 15px 35px rgba(102, 126, 234, 0.6));
+    }
+}
+
+/* Número que aparece en la bola */
+.oracle-number-reveal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3em;
+    font-weight: bold;
+    color: #667eea;
+    opacity: 0;
+    transition: all 0.5s ease;
+    text-shadow: 0 0 20px rgba(102, 126, 234, 0.5);
+}
+
+.oracle-number-reveal.show {
+    opacity: 1;
+    animation: oracleNumberPulse 1s ease-in-out;
+}
+
+@keyframes oracleNumberPulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.2); }
+}
+
+/* Contenedor de resultado */
+.oracle-result {
+    margin-top: 30px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease 0.5s;
+}
+
+.oracle-result.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Tarjeta de resultado - usando tu gradiente alternativo */
+.oracle-result-card {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    padding: 30px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 15px 35px rgba(240, 147, 251, 0.3);
+}
+
+.oracle-result-number {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.oracle-result-interpretation {
+    font-size: 1.2em;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.oracle-result-area {
+    font-size: 1em;
+    opacity: 0.9;
+    font-style: italic;
+}
+
+/* Botón para consultar otra vez */
+.oracle-ask-again {
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: rgba(255,255,255,0.2);
+    border: 2px solid rgba(255,255,255,0.5);
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.oracle-ask-again:hover {
+    background: rgba(255,255,255,0.3);
+    transform: translateY(-2px);
+}
+
+/* Responsive - Móvil */
+@media (max-width: 768px) {
+    .oracle-container {
+        padding: 30px 25px;
+        border-radius: 20px;
+    }
+    
+    .oracle-title {
+        font-size: 2em;
+    }
+    
+    .oracle-subtitle {
+        font-size: 1.1em;
+    }
+    
+    .oracle-crystal-ball {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .oracle-number-reveal {
+        font-size: 2.5em;
+    }
+    
+    .oracle-result-number {
+        font-size: 2em;
+    }
+    
+    .oracle-result-interpretation {
+        font-size: 1.1em;
+    }
+}
+
+/* Responsive - Mobile pequeño */
+@media (max-width: 480px) {
+    .oracle-container {
+        padding: 25px 20px;
+        border-radius: 18px;
+    }
+    
+    .oracle-title {
+        font-size: 1.8em;
+    }
+    
+    .oracle-btn {
+        padding: 15px 35px;
+        font-size: 1.2em;
+    }
+    
+    .oracle-crystal-ball {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .oracle-number-reveal {
+        font-size: 2.2em;
+    }
+}
+
+/* Integración con tu diseño existente */
+.main-oracle {
+    padding: 40px 20px;
+}
+
+/* Si necesitas que se integre con tu layout de calculadoras */
+.calculator-section.oracle {
+    text-align: center;
+}
+
+/* Para mantener consistencia con tus colores */
+.oracle-primary-color { color: #667eea; }
+.oracle-secondary-color { color: #764ba2; }
+.oracle-accent-color { color: #f093fb; }
