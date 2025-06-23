@@ -273,7 +273,7 @@ function getCurrentPageBrazilianUrl() {
     // Mapping from English -> Brazilian pages
     $pageMapping = [
         '/en/' => '/br/',
-        '/en/numerology-oracle' => '/br/oraculo-numerologia',
+        '/en/oracle-numerology' => '/br/oraculo-numerologia',
         '/en/lucky-numbers' => '/br/numeros-sorte',
         '/en/business' => '/br/empresas',
         '/en/personal-names' => '/br/nomes-pessoais',
@@ -286,21 +286,43 @@ function getCurrentPageBrazilianUrl() {
         '/en/cookie-policy' => '/br/politica-cookies',
         '/en/terms-of-use' => '/br/termos-uso',
         '/en/legal-notice' => '/br/aviso-legal',
-        // Specific blog posts English -> Brazilian
+        // Blog posts específicos (inglés -> brasileño)
         '/en/blog/what-is-numerology-complete-guide' => '/br/blog/o-que-e-numerologia-guia-completo',
         '/en/blog/how-to-choose-perfect-company-name-numerology' => '/br/blog/como-escolher-nome-empresa-numerologia',
         '/en/blog/numerological-compatibility-couples-guide' => '/br/blog/compatibilidade-numerologica-casais-guia',
-        '/en/blog/how-to-calculate-life-path-number-step-by-step' => '/br/blog/como-calcular-numero-vida-passo-passo',
-        '/en/blog/successful-companies-numerology-apple-google' => '/br/blog/empresas-bem-sucedidas-numerologia-apple-google',
-        '/en/blog/numbers-that-attract-love-lasting-relationships' => '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros'
+        '/en/blog/how-to-calculate-life-path-number-step-by-step' => '/br/blog/como-calcular-numero-caminho-vida-passo-passo',
+        '/en/blog/successful-companies-numerology-apple-google' => '/br/blog/empresas-exitosas-numerologia-apple-google',
+        '/en/blog/numbers-that-attract-love-lasting-relationships' => '/br/blog/numeros-que-atraem-amor-relacionamentos'
     ];
     
-    // If direct mapping exists, use it
+    // Si existe mapeo directo, usarlo
     if (isset($pageMapping[$currentPath])) {
         return $pageMapping[$currentPath];
     }
     
-    // Default: replace /en/ with /br/
+    // Si ya estamos en brasileño, devolver la misma URL
+    if (strpos($currentPath, '/br/') === 0) {
+        return $currentPath;
+    }
+    // Si no está en inglés (/en/), asumir que es español y convertir a brasileño
+    if (strpos($currentPath, '/en/') !== 0) {
+        // Mapeo desde español a brasileño (para casos edge)
+        $spanishToBrazilian = [
+            '/' => '/br/',
+            '/empresas' => '/br/empresas',
+            '/nombres-personales' => '/br/nomes-pessoais',
+            '/numero-vida' => '/br/caminho-vida',
+            '/numero-personalidad' => '/br/numero-personalidade',
+            '/compatibilidad' => '/br/compatibilidade',
+            '/blog' => '/br/blog',
+        ];
+        
+        if (isset($spanishToBrazilian[$currentPath])) {
+            return $spanishToBrazilian[$currentPath];
+        }
+    }
+    
+    // Default: reemplazar /en/ por /br/
     return str_replace('/en/', '/br/', $currentPath);
 }
 ?>
