@@ -129,6 +129,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <div class="nav-menu" id="navMenu">
                 <a href="/br/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-text">Início</span>
+                </a>
+                <a href="/br/" class="nav-link <?php echo ($current_page == 'oraculo-numerologia') ? 'active' : ''; ?>">
                     <span class="nav-icon">🔮</span>
                     <span class="nav-text">Oráculo</span>
                 </a>
@@ -197,6 +201,7 @@ function getCurrentPageEnglishUrl() {
     // Mapeo de páginas brasileño -> inglés
     $pageMapping = [
         '/br/' => '/en/',
+        '/br/oraculo-numerologia' => '/en/oracle-numerology',
         '/br/numeros-sorte' => '/en/lucky-numbers',
         '/br/empresas' => '/en/business',
         '/br/nomes-pessoais' => '/en/personal-names',
@@ -234,6 +239,7 @@ function getCurrentPageSpanishUrl() {
     // Mapeo de páginas brasileño -> español
     $pageMapping = [
         '/br/' => '/',
+        '/br/oraculo-numerologia' => '/oraculo-numerologia',
         '/br/numeros-sorte' => '/numeros-suerte',
         '/br/empresas' => '/empresas',
         '/br/nomes-pessoais' => '/nombres-personales',

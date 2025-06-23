@@ -53,7 +53,7 @@ body {
 
 .nav-menu {
     display: flex;
-    gap: 8px;
+    gap: 3px;
     align-items: center;
 }
 .nav-logo .logo{
@@ -65,7 +65,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 8px 16px;
+    padding: 8px 6px;
     text-decoration: none;
     color: #4a5568;
     border-radius: 12px;
@@ -1943,3 +1943,247 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 .oracle-primary-color { color: #667eea; }
 .oracle-secondary-color { color: #764ba2; }
 .oracle-accent-color { color: #f093fb; }
+
+
+/* ========== ESTILOS PARA NUEVA HOME ========== */
+
+/* Grid de calculadoras principales */
+.calculators-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.calculator-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.calculator-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.calculator-icon {
+    font-size: 3em;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.calculator-card h3 {
+    color: #667eea;
+    font-size: 1.4em;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.calculator-card p {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+}
+
+.calculator-badge {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 500;
+    display: inline-block;
+}
+
+/* Sección del oráculo - menos prominente */
+.oracle-section {
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 50px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.oracle-section h2 {
+    color: white;
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.oracle-section p {
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 20px;
+    font-size: 1.1em;
+}
+
+.oracle-section  .oracle-btn {
+    background: rgba(255,255,255,0.2);
+    color: white;
+    padding: 15px 30px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.oracle-section .oracle-btn:hover {
+    background: rgba(255,255,255,0.3);
+    transform: translateY(-2px);
+}
+
+/* Sección del blog en home */
+.blog-section {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.blog-section h2 {
+    color: #667eea;
+    font-size: 2em;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.blog-articles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.blog-article {
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+}
+
+.blog-article:hover {
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.2);
+    transform: translateY(-3px);
+}
+
+.blog-image {
+    width: 100%;
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+}
+
+.blog-content {
+    padding: 20px;
+}
+
+.blog-category {
+    background: #f7fafc;
+    color: #667eea;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.blog-title {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+.blog-excerpt {
+    color: #666;
+    font-size: 0.9em;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.blog-more {
+    color: #667eea;
+    font-weight: 500;
+    font-size: 0.9em;
+}
+
+.blog-footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.blog-footer a {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.blog-footer a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Responsive para nueva home */
+@media (max-width: 768px) {
+    .calculators-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .calculator-card {
+        padding: 25px;
+    }
+    
+    .calculator-icon {
+        font-size: 2.5em;
+    }
+    
+    .blog-articles {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .blog-section {
+        padding: 25px;
+    }
+
+    .oracle-section {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .calculator-card {
+        padding: 20px;
+    }
+    
+    .oracle-section {
+        padding: 20px;
+    }
+
+    .blog-section {
+        padding: 20px;
+    }
+
+    .calculator-icon {
+        font-size: 2.2em;
+    }
+}

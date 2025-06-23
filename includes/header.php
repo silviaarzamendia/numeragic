@@ -188,6 +188,7 @@ function getCurrentPageEnglishUrl() {
     // Mapeo de páginas español -> inglés
     $pageMapping = [
         '/' => '/en/',
+        '/oraculo-numerologia' => '/en/numerology-oracle',
         '/numeros-suerte' => '/en/lucky-numbers',
         '/nombres-personales' => '/en/personal-names',
         '/numero-vida' => '/en/life-path',
@@ -235,6 +236,7 @@ function getCurrentPageSpanishUrl() {
     // Mapeo de páginas inglés -> español
     $pageMapping = [
         '/en/' => '/',
+        '/en/oracle-numerology' => '/oraculo-numerologia',
         '/en/lucky-numbers' => '/numeros-suerte',
         '/en/personal-names' => '/nombres-personales',
         '/en/life-path' => '/numero-vida',
@@ -272,6 +274,7 @@ function getCurrentPageBrazilianUrl() {
     // Mapeo de páginas español -> brasileño
     $pageMapping = [
         '/' => '/br/',
+        '/oraculo-numerologia' => '/br/oraculo-numerologia',
         '/numeros-suerte' => '/br/numeros-sorte',
         '/empresas' => '/br/empresas',
         '/nombres-personales' => '/br/nomes-pessoais',
