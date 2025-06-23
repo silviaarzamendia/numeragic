@@ -14,7 +14,7 @@ include 'includes/header.php';
         
         <form class="oracle-form" id="oracleForm">
             <div class="oracle-input-group">
-                <label for="consultArea" class="oracle-label">Choose a theme:</label>
+                <label for="consultArea" class="oracle-label">Choose a topic:</label>
                 <select id="consultArea" name="consultArea" class="oracle-select">
                     <option value="general">🌟 General Consultation</option>
                     <option value="amor">💕 Love and Relationships</option>
