@@ -114,7 +114,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </a>
             </div>
             <div class="nav-menu" id="navMenu">
-                <a href="/en/lucky-numbers" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
+                <a href="/en/lucky-numbers" class="nav-link <?php echo ($current_page == 'lucky-numbers') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
                     <span class="nav-text">Lucky Numbers</span>
                 </a>
@@ -184,6 +184,7 @@ function getCurrentPageEnglishUrl() {
     // Mapping from Spanish -> English pages
     $pageMapping = [
         '/' => '/en/',
+        '/numeros-suerte' => '/en/lucky-numbers',
         '/nombres-personales' => '/en/personal-names',
         '/numero-vida' => '/en/life-path',
         '/numero-personalidad' => '/en/personality-number',
@@ -220,6 +221,7 @@ function getCurrentPageSpanishUrl() {
     // Mapping from English -> Spanish pages
     $pageMapping = [
         '/en/' => '/',
+        '/en/lucky-numbers' => '/numeros-suerte',
         '/en/personal-names' => '/nombres-personales',
         '/en/life-path' => '/numero-vida',
         '/en/personality-number' => '/numero-personalidad',
@@ -261,6 +263,7 @@ function getCurrentPageBrazilianUrl() {
     // Mapping from English -> Brazilian pages
     $pageMapping = [
         '/en/' => '/br/',
+        '/en/lucky-numbers' => '/br/numeros-sorte',
         '/en/business' => '/br/empresas',
         '/en/personal-names' => '/br/nomes-pessoais',
         '/en/life-path' => '/br/caminho-vida',

@@ -180,6 +180,7 @@ function getCurrentPageEnglishUrl() {
     // Mapeo de páginas español -> inglés
     $pageMapping = [
         '/' => '/en/',
+        '/numeros-suerte' => '/en/lucky-numbers',
         '/nombres-personales' => '/en/personal-names',
         '/numero-vida' => '/en/life-path',
         '/numero-personalidad' => '/en/personality-number',
@@ -226,6 +227,7 @@ function getCurrentPageSpanishUrl() {
     // Mapeo de páginas inglés -> español
     $pageMapping = [
         '/en/' => '/',
+        '/en/lucky-numbers' => '/numeros-suerte',
         '/en/personal-names' => '/nombres-personales',
         '/en/life-path' => '/numero-vida',
         '/en/personality-number' => '/numero-personalidad',
@@ -262,6 +264,7 @@ function getCurrentPageBrazilianUrl() {
     // Mapeo de páginas español -> brasileño
     $pageMapping = [
         '/' => '/br/',
+        '/numeros-suerte' => '/br/numeros-sorte',
         '/empresas' => '/br/empresas',
         '/nombres-personales' => '/br/nomes-pessoais',
         '/numero-vida' => '/br/caminho-vida',

@@ -128,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </a>
             </div>
             <div class="nav-menu" id="navMenu">
-                <a href="/br/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
+                <a href="/br/" class="nav-link <?php echo ($current_page == 'numeros-sorte') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
                     <span class="nav-text">Sorte</span>
                     </a>
@@ -193,6 +193,7 @@ function getCurrentPageEnglishUrl() {
     // Mapeo de páginas brasileño -> inglés
     $pageMapping = [
         '/br/' => '/en/',
+        '/br/numeros-sorte' => '/en/lucky-numbers',
         '/br/empresas' => '/en/business',
         '/br/nomes-pessoais' => '/en/personal-names',
         '/br/caminho-vida' => '/en/life-path',
@@ -229,6 +230,7 @@ function getCurrentPageSpanishUrl() {
     // Mapeo de páginas brasileño -> español
     $pageMapping = [
         '/br/' => '/',
+        '/br/numeros-sorte' => '/numeros-suerte',
         '/br/empresas' => '/empresas',
         '/br/nomes-pessoais' => '/nombres-personales',
         '/br/caminho-vida' => '/numero-vida',
