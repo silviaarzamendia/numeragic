@@ -295,34 +295,12 @@ function getCurrentPageBrazilianUrl() {
         '/en/blog/numbers-that-attract-love-lasting-relationships' => '/br/blog/numeros-que-atraem-amor-relacionamentos'
     ];
     
-    // Si existe mapeo directo, usarlo
+     // Si existe mapeo directo, usarlo
     if (isset($pageMapping[$currentPath])) {
         return $pageMapping[$currentPath];
     }
     
-    // Si ya estamos en brasileño, devolver la misma URL
-    if (strpos($currentPath, '/br/') === 0) {
-        return $currentPath;
-    }
-    // Si no está en inglés (/en/), asumir que es español y convertir a brasileño
-    if (strpos($currentPath, '/en/') !== 0) {
-        // Mapeo desde español a brasileño (para casos edge)
-        $spanishToBrazilian = [
-            '/' => '/br/',
-            '/empresas' => '/br/empresas',
-            '/nombres-personales' => '/br/nomes-pessoais',
-            '/numero-vida' => '/br/caminho-vida',
-            '/numero-personalidad' => '/br/numero-personalidade',
-            '/compatibilidad' => '/br/compatibilidade',
-            '/blog' => '/br/blog',
-        ];
-        
-        if (isset($spanishToBrazilian[$currentPath])) {
-            return $spanishToBrazilian[$currentPath];
-        }
-    }
-    
-    // Default: reemplazar /en/ por /br/
-    return str_replace('/en/', '/br/', $currentPath);
+    // Default: agregar /br/ al inicio
+    return '/br' . $currentPath;
 }
 ?>
