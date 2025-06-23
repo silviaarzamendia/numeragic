@@ -1,113 +1,229 @@
 <?php
-$page_title = "Números da Sorte | Calculadora Gratuita Pessoal - Numeragic";
-$page_description = "Descubra seus números da sorte personalizados com seu nome e data de nascimento. Calculadora gratuita para encontrar seu código da fortuna.";
-$page_keywords = "numeros da sorte, calculadora sorte pessoal, numeros fortuna, sorte numerologia, codigo fortuna";
+$page_title = "Oráculo Numerológico Gratuito | Perguntas e Respostas Místicas - Numeragic";
+$page_description = "Pergunte ao Oráculo Numerológico sobre amor, trabalho, dinheiro e mais. Receba orientação numerológica instantânea para entretenimento. Experimente grátis agora!";
+$page_keywords = "oráculo místico numerologia, oráculo espiritual grátis, numerologia divinação grátis, oráculo esotérico numerologia, perguntas místicas respostas, orientação espiritual entretenimento, oráculo da sorte grátis";
 $current_page = "home";
 
 include 'includes/header.php';
 ?>
 
-<header class="header">
-    <h1>✨ Números da Sorte ✨</h1>
-    <p>Descubra seus números pessoais de fortuna e energia positiva</p>
-</header>
-
-<main class="card">
-    <section class="input-section">
-        <h2>Calcule seus Números da Sorte</h2>
+<section class="calculator-section oracle">
+    <div class="oracle-container">
+        <h1 class="oracle-title">🔮 Oráculo Numerológico</h1>
+        <p class="oracle-subtitle">Consulte o universo sobre qualquer aspecto da sua vida</p>
         
-        <div class="input-group">
-            <label for="luckyName">Nome completo:</label>
-            <input type="text" id="luckyName" placeholder="Ex: João Carlos Silva Santos" maxlength="50">
-        </div>
-        <div>Data de nascimento:</div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px;">
-            <div class="input-group">
-                <label for="luckyDay">Dia:</label>
-                <input type="number" id="luckyDay" min="1" max="31" placeholder="15">
-            </div>
-            <div class="input-group">
-                <label for="luckyMonth">Mês:</label>
-                <select id="luckyMonth">
-                    <option value="">Mês</option>
-                    <option value="1">Janeiro</option>
-                    <option value="2">Fevereiro</option>
-                    <option value="3">Março</option>
-                    <option value="4">Abril</option>
-                    <option value="5">Maio</option>
-                    <option value="6">Junho</option>
-                    <option value="7">Julho</option>
-                    <option value="8">Agosto</option>
-                    <option value="9">Setembro</option>
-                    <option value="10">Outubro</option>
-                    <option value="11">Novembro</option>
-                    <option value="12">Dezembro</option>
+        <form class="oracle-form" id="oracleForm">
+            <div class="oracle-input-group">
+                <label for="consultArea" class="oracle-label">Escolha um tema:</label>
+                <select id="consultArea" name="consultArea" class="oracle-select">
+                    <option value="general">🌟 Consulta Geral</option>
+                    <option value="amor">💕 Amor e Relacionamentos</option>
+                    <option value="trabalho">💼 Trabalho e Carreira</option>
+                    <option value="dinheiro">💰 Dinheiro e Abundância</option>
+                    <option value="familia">🏠 Família e Lar</option>
+                    <option value="crescimento">🌱 Crescimento Pessoal</option>
                 </select>
             </div>
-            <div class="input-group">
-                <label for="luckyYear">Ano:</label>
-                <input type="number" id="luckyYear" min="1900" max="2025" placeholder="1990">
+            
+            <div class="oracle-question-prompt">
+                <p>Faça sua pergunta mentalmente e concentre-se nela...</p>
+            </div>
+            
+            <button type="button" class="oracle-btn" onclick="consultOracle()" id="oracleBtn">
+                🔮 Consultar o Oráculo
+            </button>
+        </form>
+        
+        <div class="oracle-crystal-container" id="crystalContainer">
+            <div class="oracle-crystal-ball" id="crystalBall">
+                <img src="/br/images/magic-ball.webp" alt="Bola de cristal mística">
+                <div class="oracle-number-reveal" id="numberReveal"></div>
             </div>
         </div>
-
-        <small style="color: #666; font-size: 0.9em; margin-bottom: 20px; display: block; text-align: center;">
-            Seus números da sorte são calculados baseados na sua numerologia pessoal completa
-        </small>
         
-        <button class="btn" onclick="calculateLuckyNumbers()" type="button" aria-label="Calcular números da sorte">
-            Gerar meus Números da Sorte
-        </button>
-    </section>
+        <div class="oracle-result" id="result">
+            <div class="oracle-result-card">
+                <div class="oracle-result-number" id="resultNumber"></div>
+                <div class="oracle-result-interpretation" id="resultInterpretation"></div>
+                <div class="oracle-result-area" id="resultArea"></div>
+                <button class="oracle-ask-again" onclick="resetOracle()">✨ Fazer outra consulta</button>
+            </div>
+        </div>
+    </div>
+</section>
 
-    <section id="luckyResult" class="result" aria-live="polite">
-        <h2>Números da Sorte para: <span id="luckyResultName"></span></h2>
+<script>
+    const interpretations = {
+        general: {
+            1: "É hora de tomar a iniciativa. Sua energia de liderança está no auge. Confie nos seus instintos e dê o primeiro passo.",
+            2: "A colaboração e paciência serão suas melhores aliadas. Não force as situações, deixe que fluam naturalmente.",
+            3: "Sua criatividade e habilidades de comunicação brilharão. Expresse suas ideias com confiança e otimismo.",
+            4: "O trabalho constante e disciplina levarão você ao sucesso. Construa bases sólidas para o futuro.",
+            5: "Mudanças e novas experiências estão chegando. Mantenha-se flexível e abrace as oportunidades.",
+            6: "Amor, família e responsabilidade são prioridades. Cuide daqueles que importam para você.",
+            7: "Busque a sabedoria interior. É momento de reflexão profunda e crescimento espiritual.",
+            8: "Sucesso material e reconhecimento estão ao seu alcance. Sua determinação dará frutos.",
+            9: "Ajude outros e contribua para o bem comum. Sua generosidade será recompensada.",
+            11: "Sua intuição está extraordinariamente elevada. Confie nas suas percepções mais profundas.",
+            22: "Você pode manifestar grandes visões na realidade. Pense grande e aja com propósito."
+        },
+        amor: {
+            1: "Tome a iniciativa no amor. Se está solteiro(a), atreva-se a conquistar. Se tem parceiro(a), lidere pelo exemplo.",
+            2: "Harmonia e compreensão mútua fortalecerão seu relacionamento. Escute com o coração aberto.",
+            3: "Comunicação e alegria renovarão a paixão. Expresse seus sentimentos sem medo.",
+            4: "Construa relacionamentos sólidos baseados na confiança e compromisso. Estabilidade traz felicidade.",
+            5: "Novas aventuras românticas ou mudanças positivas no seu relacionamento atual se aproximam.",
+            6: "Amor incondicional e harmonia familiar são sua força. Cultive relacionamentos próximos.",
+            7: "Conecte-se espiritualmente com seu(sua) parceiro(a) ou busque alguém que compreenda sua alma profunda.",
+            8: "Reconhecimento e respeito mútuo elevarão seu relacionamento a novos níveis de compromisso.",
+            9: "Ame sem condições e perdoe. Sua generosidade amorosa curará feridas do passado.",
+            11: "Uma conexão kármica especial está presente. Confie nos sinais do destino no amor.",
+            22: "Você pode construir um relacionamento extraordinário e duradouro que inspire outros."
+        },
+        trabalho: {
+            1: "Lidere novos projetos e tome decisões importantes. Sua capacidade de liderança será reconhecida.",
+            2: "Trabalhe em equipe e busque parceiros confiáveis. A colaboração multiplicará seus resultados.",
+            3: "Use sua criatividade e habilidades comunicativas. Apresente suas ideias com entusiasmo e clareza.",
+            4: "Perseverança e trabalho metódico levarão você ao sucesso. Mantenha disciplina constante.",
+            5: "Mudanças profissionais positivas se aproximam. Mantenha-se aberto(a) a novas oportunidades.",
+            6: "Equilibre trabalho e vida pessoal. Sua responsabilidade será valorizada pelos superiores.",
+            7: "Desenvolva sua expertise e especialização. Sua sabedoria profissional será muito procurada.",
+            8: "Conquistas materiais importantes e promoções estão a caminho. Sua ambição dará frutos.",
+            9: "Contribua para o bem comum através do seu trabalho. Projetos humanitários trarão satisfação.",
+            11: "Sua intuição profissional está muito aguçada. Confie nos seus palpites sobre decisões no trabalho.",
+            22: "Você pode criar algo duradouro e significativo na sua carreira. Pense no impacto a longo prazo."
+        },
+        dinheiro: {
+            1: "Invista em você mesmo(a) e em novas oportunidades. Sua independência financeira está crescendo.",
+            2: "Parcerias financeiras ou investimentos conjuntos serão benéficos. Busque conselhos confiáveis.",
+            3: "Diversifique suas fontes de renda. Sua criatividade pode gerar oportunidades econômicas.",
+            4: "Poupe e construa patrimônio gradualmente. Estabilidade financeira requer paciência e disciplina.",
+            5: "Mudanças financeiras positivas se aproximam. Mantenha-se alerta a novas fontes de renda.",
+            6: "Equilibre gastos familiares e pessoais. Sua generosidade será recompensada economicamente.",
+            7: "Invista na sua educação e crescimento pessoal. Conhecimento será seu melhor investimento.",
+            8: "Grandes oportunidades financeiras estão chegando. Sua visão empresarial dará excelentes resultados.",
+            9: "Doe e compartilhe sua abundância. O que você dá generosamente retornará multiplicado.",
+            11: "Confie na sua intuição financeira. Suas percepções sobre investimentos serão muito certeiras.",
+            22: "Você pode construir uma fortuna duradoura. Pense em investimentos a longo prazo e legado financeiro."
+        },
+        familia: {
+            1: "Assuma a liderança em assuntos familiares. Sua iniciativa resolverá conflitos pendentes.",
+            2: "União e cooperação familiar serão essenciais. Busque compromissos que beneficiem todos.",
+            3: "Organize reuniões familiares e mantenha comunicação aberta. A alegria retornará ao lar.",
+            4: "Estabeleça tradições e rotinas que fortaleçam os laços familiares. Estabilidade é fundamental.",
+            5: "Mudanças positivas na dinâmica familiar. Novos membros ou mudanças trarão renovação.",
+            6: "Seu papel como cuidador(a) familiar será fundamental. Amor incondicional curará feridas.",
+            7: "Busque sabedoria ancestral e honre tradições familiares. Espiritualidade unirá todos.",
+            8: "Sucesso e reconhecimento familiar estão chegando. Sua família será motivo de orgulho.",
+            9: "Perdoe e cure relacionamentos familiares do passado. Sua generosidade transformará o ambiente.",
+            11: "Conexões familiares profundas e especiais se revelarão. Confie nos laços kármicos.",
+            22: "Você pode criar um legado familiar duradouro. Sua influência positiva marcará gerações."
+        },
+        crescimento: {
+            1: "Comece um novo capítulo de autodescoberta. Sua autenticidade é sua maior força.",
+            2: "Desenvolva sua inteligência emocional e empatia. Relacionamentos serão sua escola de crescimento.",
+            3: "Expresse sua criatividade e alegria de viver. Seu otimismo inspirará outros a crescer também.",
+            4: "Construa hábitos sólidos e disciplina pessoal. Crescimento constante requer estrutura.",
+            5: "Abrace mudanças como oportunidades de evolução. Sua adaptabilidade é uma grande virtude.",
+            6: "Cultive amor próprio e compaixão pelos outros. Seu coração é seu guia mais sábio.",
+            7: "Aprofunde sua espiritualidade e sabedoria interior. Meditação acelerará sua evolução.",
+            8: "Desenvolva seu poder pessoal e confiança. Sua capacidade de manifestar é extraordinária.",
+            9: "Sirva outros como parte do seu crescimento. Sua evolução beneficiará toda a humanidade.",
+            11: "Sua intuição espiritual está despertando. Confie nos seus dons psíquicos e percepções elevadas.",
+            22: "Você está destinado(a) a ser um(a) mestre(a) espiritual. Seu crescimento inspirará transformações massivas."
+        }
+    };
+
+    const areaNames = {
+        general: "Consulta Geral",
+        amor: "Amor e Relacionamentos",
+        trabalho: "Trabalho e Carreira", 
+        dinheiro: "Dinheiro e Abundância",
+        familia: "Família e Lar",
+        crescimento: "Crescimento Pessoal"
+    };
+
+    function consultOracle() {
+        const btn = document.getElementById('oracleBtn');
+        const crystalContainer = document.getElementById('crystalContainer');
+        const crystalBall = document.getElementById('crystalBall');
+        const numberReveal = document.getElementById('numberReveal');
+        const result = document.getElementById('result');
         
-        <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 25px; border-radius: 15px; margin: 20px 0; color: white; text-align: center;">
-            <h3 style="margin-bottom: 15px; color: white;">🍀 Seus Números Principais da Sorte</h3>
-            <div id="mainLuckyNumbers" style="font-size: 2em; font-weight: bold; margin: 15px 0;"></div>
-            <p style="opacity: 0.9; font-size: 1.1em;">Use-os para decisões pessoais e momentos especiais</p>
-        </div>
+        // Desabilitar botão
+        btn.disabled = true;
+        btn.textContent = '🔮 Consultando...';
+        
+        // Mostrar bola de cristal
+        crystalContainer.classList.add('show');
+        
+        setTimeout(() => {
+            // Animar bola de cristal
+            crystalBall.classList.add('consulting');
+            
+            setTimeout(() => {
+                // Gerar número (1-9 mais números mestres 11, 22)
+                const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22];
+                const randomNumber = numbers[Math.floor(Math.random() * numbers.length)];
+                
+                // Mostrar número na bola
+                numberReveal.textContent = randomNumber;
+                numberReveal.classList.add('show');
+                
+                setTimeout(() => {
+                    // Mostrar resultado
+                    showResult(randomNumber);
+                    
+                    // Restaurar botão
+                    btn.disabled = false;
+                    btn.textContent = '🔮 Consultar o Oráculo';
+                    crystalBall.classList.remove('consulting');
+                    
+                }, 1000);
+            }, 1000);
+        }, 500);
+    }
 
-        <div class="meaning" id="luckyMeaningContent">
-            <!-- O conteúdo será gerado dinamicamente -->
-        </div>
-    </section>
-</main>
+    function showResult(number) {
+        const area = document.getElementById('consultArea').value;
+        const resultDiv = document.getElementById('result');
+        const resultNumber = document.getElementById('resultNumber');
+        const resultInterpretation = document.getElementById('resultInterpretation');
+        const resultArea = document.getElementById('resultArea');
+        
+        resultNumber.textContent = `Seu número é: ${number}`;
+        resultInterpretation.textContent = interpretations[area][number];
+        resultArea.textContent = `Área consultada: ${areaNames[area]}`;
+        
+        resultDiv.classList.add('show');
+    }
 
-<aside class="card info-section">
-    <h3>Como funcionam os Números da Sorte?</h3>
-    <p>Os números da sorte são calculados combinando múltiplos aspectos da sua numerologia pessoal: seu número do destino, número da vida e padrões energéticos únicos da sua data de nascimento e nome completo.</p>
-    
-    <h4>Para que usar seus números da sorte?</h4>
-    <ul>
-        <li><strong>Novos começos</strong></li>
-        <li><strong>Escolha de endereços</strong></li>
-        <li><strong>Códigos e senhas</strong></li>
-        <li><strong>Datas especiais</strong></li>
-    </ul>
-    
-    <h4>Tipos de números que você receberá:</h4>
-    <ul>
-        <li><strong>🎯 Números Principais:</strong> Seus 5 números mais poderosos para uso geral</li>
-        <li><strong>🎲 Número de Poder:</strong> Seu número mais forte para decisões pessoais</li>
-        <li><strong>💰 Números de Abundância:</strong> Especiais para temas materiais</li>
-        <li><strong>❤️ Números de Harmonia:</strong> Para relacionamentos e assuntos do coração</li>
-        <li><strong>🚀 Números de Ação:</strong> Para novos começos e iniciativas</li>
-        <li><strong>📅 Dias Favoráveis:</strong> Dias do mês que são especialmente afortunados</li>
-    </ul>
-    
-    <h4>Calculate sua numerologia completa:</h4>
-    <p><strong>Número do Destino:</strong> Seu propósito de vida. <a href="/br/nomes-pessoais" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Número da Vida:</strong> Seu caminho de vida. <a href="/br/caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Número da Personalidade:</strong> Sua imagem exterior. <a href="/br/numero-personalidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Compatibilidade:</strong> Com outras pessoas. <a href="/br/compatibilidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    
-    <h4>💡 Dica importante:</h4>
-    <p>Os números da sorte são mais efetivos quando você os usa com intenção positiva e confiança. A numerologia potencializa sua energia natural, mas sempre combinada com ação consciente e boas decisões.</p>
-</aside>
+    function resetOracle() {
+        const crystalContainer = document.getElementById('crystalContainer');
+        const numberReveal = document.getElementById('numberReveal');
+        const result = document.getElementById('result');
+        
+        // Ocultar elementos
+        crystalContainer.classList.remove('show');
+        numberReveal.classList.remove('show');
+        result.classList.remove('show');
+        
+        // Limpar número
+        setTimeout(() => {
+            numberReveal.textContent = '';
+        }, 500);
+        
+        // Scroll suave para o topo
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    }
 
-
-<!-- JavaScript para a calculadora -->
-<script src="/br/js/lucky-numbers.js"></script>
+    // Inicialização
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('🔮 Oráculo Numerológico carregado corretamente');
+    });
+</script>
 
 <?php include 'includes/footer.php'; ?>

@@ -1,0 +1,113 @@
+<?php
+$page_title = "Números da Sorte | Calculadora Gratuita Pessoal - Numeragic";
+$page_description = "Descubra seus números da sorte personalizados com seu nome e data de nascimento. Calculadora gratuita para encontrar seu código da fortuna.";
+$page_keywords = "numeros da sorte, calculadora sorte pessoal, numeros fortuna, sorte numerologia, codigo fortuna";
+$current_page = "numeros-sorte";
+
+include 'includes/header.php';
+?>
+
+<header class="header">
+    <h1>✨ Números da Sorte ✨</h1>
+    <p>Descubra seus números pessoais de fortuna e energia positiva</p>
+</header>
+
+<main class="card">
+    <section class="input-section">
+        <h2>Calcule seus Números da Sorte</h2>
+        
+        <div class="input-group">
+            <label for="luckyName">Nome completo:</label>
+            <input type="text" id="luckyName" placeholder="Ex: João Carlos Silva Santos" maxlength="50">
+        </div>
+        <div>Data de nascimento:</div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px;">
+            <div class="input-group">
+                <label for="luckyDay">Dia:</label>
+                <input type="number" id="luckyDay" min="1" max="31" placeholder="15">
+            </div>
+            <div class="input-group">
+                <label for="luckyMonth">Mês:</label>
+                <select id="luckyMonth">
+                    <option value="">Mês</option>
+                    <option value="1">Janeiro</option>
+                    <option value="2">Fevereiro</option>
+                    <option value="3">Março</option>
+                    <option value="4">Abril</option>
+                    <option value="5">Maio</option>
+                    <option value="6">Junho</option>
+                    <option value="7">Julho</option>
+                    <option value="8">Agosto</option>
+                    <option value="9">Setembro</option>
+                    <option value="10">Outubro</option>
+                    <option value="11">Novembro</option>
+                    <option value="12">Dezembro</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="luckyYear">Ano:</label>
+                <input type="number" id="luckyYear" min="1900" max="2025" placeholder="1990">
+            </div>
+        </div>
+
+        <small style="color: #666; font-size: 0.9em; margin-bottom: 20px; display: block; text-align: center;">
+            Seus números da sorte são calculados baseados na sua numerologia pessoal completa
+        </small>
+        
+        <button class="btn" onclick="calculateLuckyNumbers()" type="button" aria-label="Calcular números da sorte">
+            Gerar meus Números da Sorte
+        </button>
+    </section>
+
+    <section id="luckyResult" class="result" aria-live="polite">
+        <h2>Números da Sorte para: <span id="luckyResultName"></span></h2>
+        
+        <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 25px; border-radius: 15px; margin: 20px 0; color: white; text-align: center;">
+            <h3 style="margin-bottom: 15px; color: white;">🍀 Seus Números Principais da Sorte</h3>
+            <div id="mainLuckyNumbers" style="font-size: 2em; font-weight: bold; margin: 15px 0;"></div>
+            <p style="opacity: 0.9; font-size: 1.1em;">Use-os para decisões pessoais e momentos especiais</p>
+        </div>
+
+        <div class="meaning" id="luckyMeaningContent">
+            <!-- O conteúdo será gerado dinamicamente -->
+        </div>
+    </section>
+</main>
+
+<aside class="card info-section">
+    <h3>Como funcionam os Números da Sorte?</h3>
+    <p>Os números da sorte são calculados combinando múltiplos aspectos da sua numerologia pessoal: seu número do destino, número da vida e padrões energéticos únicos da sua data de nascimento e nome completo.</p>
+    
+    <h4>Para que usar seus números da sorte?</h4>
+    <ul>
+        <li><strong>Novos começos</strong></li>
+        <li><strong>Escolha de endereços</strong></li>
+        <li><strong>Códigos e senhas</strong></li>
+        <li><strong>Datas especiais</strong></li>
+    </ul>
+    
+    <h4>Tipos de números que você receberá:</h4>
+    <ul>
+        <li><strong>🎯 Números Principais:</strong> Seus 5 números mais poderosos para uso geral</li>
+        <li><strong>🎲 Número de Poder:</strong> Seu número mais forte para decisões pessoais</li>
+        <li><strong>💰 Números de Abundância:</strong> Especiais para temas materiais</li>
+        <li><strong>❤️ Números de Harmonia:</strong> Para relacionamentos e assuntos do coração</li>
+        <li><strong>🚀 Números de Ação:</strong> Para novos começos e iniciativas</li>
+        <li><strong>📅 Dias Favoráveis:</strong> Dias do mês que são especialmente afortunados</li>
+    </ul>
+    
+    <h4>Calculate sua numerologia completa:</h4>
+    <p><strong>Número do Destino:</strong> Seu propósito de vida. <a href="/br/nomes-pessoais" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número da Vida:</strong> Seu caminho de vida. <a href="/br/caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número da Personalidade:</strong> Sua imagem exterior. <a href="/br/numero-personalidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Compatibilidade:</strong> Com outras pessoas. <a href="/br/compatibilidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    
+    <h4>💡 Dica importante:</h4>
+    <p>Os números da sorte são mais efetivos quando você os usa com intenção positiva e confiança. A numerologia potencializa sua energia natural, mas sempre combinada com ação consciente e boas decisões.</p>
+</aside>
+
+
+<!-- JavaScript para a calculadora -->
+<script src="/br/js/lucky-numbers.js"></script>
+
+<?php include 'includes/footer.php'; ?>

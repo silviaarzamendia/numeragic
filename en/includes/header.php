@@ -96,7 +96,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=1.7">
+    <link rel="stylesheet" href="/css/styles.css?v=1.8">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -114,7 +114,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </a>
             </div>
             <div class="nav-menu" id="navMenu">
-                <a href="/en/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
+                <a href="/en/lucky-numbers" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
                     <span class="nav-text">Lucky Numbers</span>
                 </a>

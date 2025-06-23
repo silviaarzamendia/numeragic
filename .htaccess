@@ -20,7 +20,6 @@ RewriteRule ^(.*)$ https://numeragic.com/$1 [R=301,L]
 RewriteRule ^en$ /en/ [R=301,L]
 
 # 3. Redirect old números de suerte page to new home
-RewriteRule ^en/lucky-numbers/?$ /en/ [R=301,L]
 
 # 4. Blog redirects
 RewriteRule ^blog/index\.php$ /blog/ [R=301,L]
