@@ -1,5 +1,5 @@
 <?php
-$page_title = "Compatibilidad Numerológica | Calcula la Compatibilidad entre Números";
+$page_title = "Compatibilidad Numerológica | Calcula la Compatibilidad Numerología";
 $page_description = "Descubre la compatibilidad numerológica entre dos personas o empresas. Análisis detallado de relaciones, sociedades y vínculos según la numerología.";
 $page_keywords = "compatibilidad numerología, números compatibles, relaciones numerología, compatibilidad pareja numerología, socios numerología, análisis relaciones";
 $current_page = "compatibilidad";
@@ -8,8 +8,8 @@ include 'includes/header.php';
 ?>
 
 <header class="header">
-    <h1>✨ Compatibilidad Numerológica ✨</h1>
-    <p>Descubre la compatibilidad entre dos números y su potencial de relación</p>
+    <h1>✨ Compatibilidad según la Numerología ✨</h1>
+    <p>Descubre la compatibilidad entre dos personas y su potencial de relación según la numerología</p>
 </header>
 
 <main class="card">

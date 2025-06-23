@@ -1,6 +1,6 @@
 <?php
-$page_title = "Numerological Compatibility | Calculate Compatibility Between Numbers";
-$page_description = "Discover numerological compatibility between two people or businesses. Detailed analysis of relationships, partnerships, and bonds according to numerology.";
+$page_title = "Numerology Compatibility | Calculate Numerology Compatibility Between People";
+$page_description = "Discover numerological compatibility between two people. Detailed analysis of relationships, partnerships, and bonds according to numerology.";
 $page_keywords = "numerology compatibility, compatible numbers, numerology relationships, couple compatibility numerology, business partners numerology, relationship analysis";
 $current_page = "compatibility";
 
@@ -8,8 +8,8 @@ include 'includes/header.php';
 ?>
 
 <header class="header">
-    <h1>✨ Numerological Compatibility ✨</h1>
-    <p>Discover the compatibility between two numbers and their relationship potential</p>
+    <h1>✨ Numerology Compatibility ✨</h1>
+    <p>Discover the compatibility between two people and their relationship potential</p>
 </header>
 
 <main class="card">

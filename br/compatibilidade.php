@@ -1,6 +1,6 @@
 <?php
-$page_title = "Compatibilidade Numerológica | Calcule a Compatibilidade entre Números";
-$page_description = "Descubra a compatibilidade numerológica entre duas pessoas ou empresas. Análise detalhada de relacionamentos, sociedades e vínculos segundo a numerologia.";
+$page_title = "Compatibilidade Numerología | Calcule a Compatibilidade segundo a Numerología";
+$page_description = "Descubra a compatibilidade numerológica entre duas pessoas. Análise detalhada de relacionamentos, sociedades e vínculos segundo a numerologia.";
 $page_keywords = "compatibilidade numerologia, números compatíveis, relacionamentos numerologia, compatibilidade casal numerologia, sócios numerologia, análise relacionamentos";
 $current_page = "compatibilidade";
 
