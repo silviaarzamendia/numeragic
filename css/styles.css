@@ -2028,7 +2028,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     font-size: 1.1em;
 }
 
-.oracle-btn {
+.oracle-section  .oracle-btn {
     background: rgba(255,255,255,0.2);
     color: white;
     padding: 15px 30px;
@@ -2040,7 +2040,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     display: inline-block;
 }
 
-.oracle-btn:hover {
+.oracle-section .oracle-btn:hover {
     background: rgba(255,255,255,0.3);
     transform: translateY(-2px);
 }
