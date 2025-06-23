@@ -8,12 +8,12 @@ include 'includes/header.php';
 ?>
 
 <div class="container">
-        
+<header class="header">
+    <h1>🔮 Oraculo Numerológico</h1>
+    <p>Pregunta al universo de la numerología sobre cualquier aspecto de tu vida</p>
+</header>
     <section class="calculator-section oracle">
         <div class="oracle-container">
-            <h1 class="oracle-title">🔮 Oraculo Numerológico</h1>
-            <p class="oracle-subtitle">Preguntale al universo de la numerología sobre cualquier aspecto de tu vida</p>
-            
             <form class="oracle-form" id="oracleForm">
                 <div class="oracle-input-group">
                     <label for="consultArea" class="oracle-label">Elige un tema:</label>
