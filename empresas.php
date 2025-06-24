@@ -1,14 +1,14 @@
 <?php
-$page_title = "Numerología para Empresas y Startups | Calculadora Gratuita de Nombres Comerciales";
-$page_description = "Descubre la energía numerológica de tu empresa o startup con nuestra calculadora gratuita. Analiza nombres comerciales y encuentra el número perfecto para tu negocio.";
-$page_keywords = "numerología empresas, numerología startup, numerología nombres comerciales, calculadora numerología, números empresas, energía marca, numerología negocios, nombre empresa numerología, startup numerología, emprendedores numerología";
+$page_title = "Numerología para Empresas, Startups y Emprendimientos | Calculadora Gratuita";
+$page_description = "Descubre la energía numerológica de tu empresa, startup o emprendimiento con nuestra calculadora gratuita. Analiza nombres comerciales y encuentra el número perfecto para tu negocio.";
+$page_keywords = "numerología empresas, numerología startup, numerología emprendimiento, numerología nombres comerciales, calculadora numerología, números empresas, energía marca, numerología negocios, nombre empresa numerología, startup numerología, emprendedores numerología, emprendimiento numerología";
 $current_page = "empresas";
 
 include 'includes/header.php';
 ?>
 
 <header class="header">
-    <h1>✨ Numerología para Empresas y Startups ✨</h1>
+    <h1>✨ Numerología para tu Empresa, Startup o Emprendimiento ✨</h1>
     <p>Descubre la energía numerológica de tu marca y su potencial de éxito</p>
 </header>
 
