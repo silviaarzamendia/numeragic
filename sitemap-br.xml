@@ -53,6 +53,14 @@
         <priority>0.8</priority>
     </url>
     
+    <!-- Oráculo Numerológico -->
+    <url>
+        <loc>https://numeragic.com/br/oraculo-numerologia</loc>
+        <lastmod>2025-06-23T10:00:00Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
     <!-- Blog -->
     <url>
         <loc>https://numeragic.com/br/blog/</loc>
