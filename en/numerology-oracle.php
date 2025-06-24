@@ -1,6 +1,6 @@
 <?php
 $page_title = "Free Numerological Oracle | Mystical Questions & Answers - Numeragic";
-$page_description = "Ask the Numerological Oracle about love, work, money and more. Receive instant numerological guidance for entertainment. Try it free now!";
+$page_description = "Ask the Numerology Oracle about love, work, money and more. Receive instant numerological guidance for entertainment. Try it free now!";
 $page_keywords = "mystical oracle numerology, spiritual oracle free, numerology divination free, esoteric numerology oracle, mystical questions answers, spiritual guidance entertainment, fortune oracle free";
 $current_page = "numerology-oracle";
 
@@ -9,7 +9,7 @@ include 'includes/header.php';
 
 <header class="header">
     <h1>🔮 Numerological Oracle</h1>
-    <p>Ask the universe about any aspect of your life</p>
+    <p>Ask the numerology universe about any aspect of your life</p>
 </header>
 
 <section class="calculator-section oracle">

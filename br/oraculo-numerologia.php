@@ -1,17 +1,19 @@
 <?php
 $page_title = "Oráculo Numerológico Gratuito | Perguntas e Respostas Místicas - Numeragic";
-$page_description = "Pergunte ao Oráculo Numerológico sobre amor, trabalho, dinheiro e mais. Receba orientação numerológica instantânea para entretenimento. Experimente grátis agora!";
+$page_description = "Pergunte ao Oráculo da Numerologia sobre amor, trabalho, dinheiro e mais. Receba orientação numerológica instantânea para entretenimento. Experimente grátis agora!";
 $page_keywords = "oráculo místico numerologia, oráculo espiritual grátis, numerologia divinação grátis, oráculo esotérico numerologia, perguntas místicas respostas, orientação espiritual entretenimento, oráculo da sorte grátis";
 $current_page = "oraculo-numerologia";
 
 include 'includes/header.php';
 ?>
 
+<header class="header">
+    <h1>🔮 Oráculo Numerológico</h1>
+    <p>Consulte o universo da numerologia sobre qualquer aspecto da sua vida</p>
+</header>
+
 <section class="calculator-section oracle">
     <div class="oracle-container">
-        <h1 class="oracle-title">🔮 Oráculo Numerológico</h1>
-        <p class="oracle-subtitle">Consulte o universo sobre qualquer aspecto da sua vida</p>
-        
         <form class="oracle-form" id="oracleForm">
             <div class="oracle-input-group">
                 <label for="consultArea" class="oracle-label">Escolha um tema:</label>
