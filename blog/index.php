@@ -44,7 +44,7 @@ include '../includes/header.php';
             <div class="article-content">
                 <span class="article-category">Numerología empresarial</span>
                 <h2 class="article-title">
-                    <a href="como-elegir-nombre-empresa-numerologia">Cómo elegir el nombre perfecto para tu empresa con numerología</a>
+                    <a href="como-elegir-nombre-empresa-numerologia">Cómo elegir el nombre perfecto para tu empresa o emprendimiento con numerología</a>
                 </h2>
                 <p class="article-excerpt">
                     Aprende a utilizar la numerología para crear nombres de empresa que atraigan éxito, clientes y prosperidad. Guía paso a paso con ejemplos reales.

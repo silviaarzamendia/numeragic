@@ -93,7 +93,7 @@ include 'includes/header.php';
                     <div class="blog-image" style="background-image: url('/images/blog/thumbnails/nombre-para-tu-empresa.jpg');"></div>
                     <div class="blog-content">
                         <span class="blog-category">Numerología empresarial</span>
-                        <h3 class="blog-title">Cómo elegir el nombre perfecto para tu empresa con numerología</h3>
+                        <h3 class="blog-title">Cómo elegir el nombre perfecto para tu empresa o emprendimiento con numerología</h3>
                         <p class="blog-excerpt">Aprende a utilizar la numerología para crear nombres de empresa que atraigan éxito, clientes y prosperidad...</p>
                         <span class="blog-more">Leer más →</span>
                     </div>
