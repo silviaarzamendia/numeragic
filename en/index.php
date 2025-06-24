@@ -84,7 +84,7 @@ include 'includes/header.php';
                     <div class="blog-content">
                         <span class="blog-category">Business numerology</span>
                         <h3 class="blog-title">Numerological Analysis of Donald Trump: The Numbers Behind the Business Empire</h3>
-                        <p class="blog-excerpt">Discover the numerological secrets behind Donald Trump's business success and how he built a multimillion-dollar empire using...</p>
+                        <p class="blog-excerpt">Discover the numerological secrets behind Donald Trump's business success and how he built a multimillion-dollar empire using the energy of his personal numbers.</p>
                         <span class="blog-more">Read more →</span>
                     </div>
                 </a>

@@ -79,7 +79,7 @@ include 'includes/header.php';
             <div class="blog-articles">
 
                 <a href="/br/blog/analise-numerologica-donald-trump-imperio-empresarial" class="blog-article">
-                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/analisis-numerologico-donald-trump.jpg')"></div>
+                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/analisis-numerologia-donald-trump.jpg')"></div>
                     <div class="blog-content">
                         <span class="blog-category">Numerologia empresarial</span>
                         <h3 class="blog-title">Análise numerológica de Donald Trump: Os números por trás do império empresarial</h3>
