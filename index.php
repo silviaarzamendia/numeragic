@@ -106,6 +106,16 @@ include 'includes/header.php';
                         <span class="blog-more">Leer más →</span>
                     </div>
                 </a>
+
+                <a href="/blog/compatibilidad-numerologica-parejas-guia" class="blog-article">
+                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/compatibilidad-pareja.jpg');"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Relaciones y amor</span>
+                        <h3 class="blog-title">Compatibilidad numerológica en parejas: guía completa</h3>
+                        <p class="blog-excerpt">Descubre cómo la numerología puede revelar la compatibilidad entre dos personas y qué números funcionan mejor...</p>
+                        <span class="blog-more">Leer más →</span>
+                    </div>
+                </a>
             </div>
 
             <div class="blog-footer">
