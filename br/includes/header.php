@@ -132,10 +132,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <span class="nav-icon">🏠</span>
                     <span class="nav-text">Início</span>
                 </a>
-                <a href="/br/oraculo-numerologia" class="nav-link <?php echo ($current_page == 'oraculo-numerologia') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🔮</span>
-                    <span class="nav-text">Oráculo</span>
-                </a>
+                
                 <a href="/br/numeros-sorte" class="nav-link <?php echo ($current_page == 'numeros-sorte') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
                     <span class="nav-text">Sorte</span>
@@ -160,7 +157,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <span class="nav-icon">💕</span>
                     <span class="nav-text">Compatibilidade</span>
                 </a>
-                
+                <a href="/br/oraculo-numerologia" class="nav-link <?php echo ($current_page == 'oraculo-numerologia') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🔮</span>
+                    <span class="nav-text">Oráculo</span>
+                </a>
                 
                 <a href="/br/blog" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
                     <span class="nav-icon">📚</span>

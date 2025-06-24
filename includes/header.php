@@ -119,10 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <span class="nav-icon">🏠</span>
                     <span class="nav-text">Inicio</span>
                 </a>
-                <a href="/oraculo-numerologia" class="nav-link <?php echo ($current_page == 'oraculo-numerologia') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🔮</span>
-                    <span class="nav-text">Oráculo</span>
-                </a>
+               
                 <a href="/numeros-suerte" class="nav-link <?php echo ($current_page == 'numeros-suerte') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
                     <span class="nav-text">Suerte</span>
@@ -146,6 +143,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <a href="/compatibilidad" class="nav-link <?php echo ($current_page == 'compatibilidad') ? 'active' : ''; ?>">
                     <span class="nav-icon">💕</span>
                     <span class="nav-text">Compatibilidad</span>
+                </a>
+                 <a href="/oraculo-numerologia" class="nav-link <?php echo ($current_page == 'oraculo-numerologia') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🔮</span>
+                    <span class="nav-text">Oráculo</span>
                 </a>
                 
                 

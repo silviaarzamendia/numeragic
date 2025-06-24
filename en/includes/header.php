@@ -117,10 +117,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                <span class="nav-icon">🏠</span>
                 <span class="nav-text">Home</span>
             </a>
-            <a href="/en/numerology-oracle" class="nav-link <?php echo ($current_page == 'numerology-oracle') ? 'active' : ''; ?>">
-                <span class="nav-icon">🔮</span>
-                <span class="nav-text">Oracle</span>
-            </a>
+            
             <div class="nav-menu" id="navMenu">
                 <a href="/en/lucky-numbers" class="nav-link <?php echo ($current_page == 'lucky-numbers') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
@@ -146,7 +143,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <span class="nav-icon">💕</span>
                     <span class="nav-text">Compatibility</span>
                 </a>
-                
+                <a href="/en/numerology-oracle" class="nav-link <?php echo ($current_page == 'numerology-oracle') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🔮</span>
+                    <span class="nav-text">Oracle</span>
+                </a>
                 
                 <a href="/en/blog" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
                     <span class="nav-icon">📚</span>
