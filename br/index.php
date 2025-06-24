@@ -84,10 +84,7 @@ include 'includes/header.php';
                         <span class="blog-category">Guias básicos</span>
                         <h3 class="blog-title">O que é numerologia? Guia completo para iniciantes</h3>
                         <p class="blog-excerpt">Descubra o fascinante mundo da numerologia do zero. Aprenda o que é, como funciona e como você pode usá-la no seu dia a dia.</p>
-                    </div>
-                    <div class="article-meta">
-                        <span>📅 Junho 2025</span>
-                        <a href="/br/blog/o-que-e-numerologia-guia-completo" class="read-more">Leia mais →</a>
+                        <span class="blog-more">Leia mais →</span>
                     </div>
                 </a>
 
@@ -98,10 +95,7 @@ include 'includes/header.php';
                         <span class="blog-category">Amor e relacionamentos</span>
                         <h3 class="blog-title">Números que atraem amor e relacionamentos duradouros</h3>
                         <p class="blog-excerpt">Descubra quais números têm o poder de atrair amor para sua vida e como usá-los para encontrar relacionamentos duradouros.</p>
-                    </div>
-                    <div class="article-meta">
-                        <span>📅 Junho 2025</span>
-                        <a href="/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros" class="read-more">Leia mais →</a>
+                        <span class="blog-more">Leia mais →</span>
                     </div>
                 </a>
             </div>

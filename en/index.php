@@ -85,10 +85,7 @@ include 'includes/header.php';
                         <span class="blog-category">Basic guides</span>
                         <h3 class="blog-title">What is numerology? Complete guide for beginners</h3>
                         <p class="blog-excerpt">Discover the fascinating world of numerology from scratch. Learn what it is, how it works and how you can use it in your daily life.</p>
-                    </div>
-                    <div class="article-meta">
-                        <span>📅 June 2025</span>
-                        <a href="/en/blog/what-is-numerology-complete-guide" class="read-more">Read more →</a>
+                        <span class="blog-more">Read more →</span>
                     </div>
                 </a>
 
@@ -99,11 +96,8 @@ include 'includes/header.php';
                         <span class="blog-category">Love & relationships</span>
                         <h3 class="blog-title">Numbers that attract love and lasting relationships</h3>
                         <p class="blog-excerpt">Discover which numbers have the power to attract love into your life and how to use them to find lasting relationships.</p>
-                    </div>
-                    <div class="article-meta">
-                        <span>📅 June 2025</span>
-                        <a href="/en/blog/numbers-that-attract-love-lasting-relationships" class="read-more">Read more →</a>
-                    </div>
+                        <span class="blog-more">Read more →</span>
+                    </div>                    
                 </a>
             </div>
 
