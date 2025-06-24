@@ -208,7 +208,8 @@ function getCurrentPageEnglishUrl() {
         '/blog/compatibilidad-numerologica-parejas-guia' => '/en/blog/numerological-compatibility-couples-guide',
         '/blog/como-calcular-numero-vida-paso-paso' => '/en/blog/how-to-calculate-life-path-number-step-by-step',
         '/blog/empresas-exitosas-numerologia-apple-google' => '/en/blog/successful-companies-numerology-apple-google',
-        '/blog/numeros-atraen-amor-relaciones' => '/en/blog/numbers-that-attract-love-lasting-relationships'
+        '/blog/numeros-atraen-amor-relaciones' => '/en/blog/numbers-that-attract-love-lasting-relationships',
+        '/blog/analisis-numerologico-donald-trump-imperio-empresarial' => '/en/blog/numerological-analysis-donald-trump-business-empire'
     ];
     
     // Si existe mapeo directo, usarlo
@@ -256,7 +257,8 @@ function getCurrentPageSpanishUrl() {
         '/en/blog/numerological-compatibility-couples-guide' => '/blog/compatibilidad-numerologica-parejas-guia',
         '/en/blog/how-to-calculate-life-path-number-step-by-step' => '/blog/como-calcular-numero-vida-paso-paso',
         '/en/blog/successful-companies-numerology-apple-google' => '/blog/empresas-exitosas-numerologia-apple-google',
-        '/en/blog/numbers-that-attract-love-lasting-relationships' => '/blog/numeros-atraen-amor-relaciones'
+        '/en/blog/numbers-that-attract-love-lasting-relationships' => '/blog/numeros-atraen-amor-relaciones',
+        '/en/blog/numerological-analysis-donald-trump-business-empire' => '/blog/analisis-numerologico-donald-trump-imperio-empresarial'
     ];
     
     // Si existe mapeo directo, usarlo
@@ -294,7 +296,8 @@ function getCurrentPageBrazilianUrl() {
         '/blog/compatibilidad-numerologica-parejas-guia' => '/br/blog/compatibilidade-numerologica-casais-guia',
         '/blog/como-calcular-numero-vida-paso-paso' => '/br/blog/como-calcular-numero-vida-passo-passo',
         '/blog/empresas-exitosas-numerologia-apple-google' => '/br/blog/empresas-bem-sucedidas-numerologia-apple-google',
-        '/blog/numeros-atraen-amor-relaciones' => '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros'
+        '/blog/numeros-atraen-amor-relaciones' => '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros',
+        '/blog/analisis-numerologico-donald-trump-imperio-empresarial' => '/br/blog/analise-numerologica-donald-trump-imperio-empresarial'
     ];
     
     // Si existe mapeo directo, usarlo

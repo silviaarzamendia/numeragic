@@ -9,7 +9,7 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
-        <div class="article-hero-image" style="background-image: url('../images/blog/heroes/trump-numerologia.jpg');"></div>
+        <div class="article-hero-image" style="background-image: url('../images/blog/heroes/analisis-numerologia-analisis-numerologia-donald-trump.jpg');"></div>
         <header>
             <span class="article-category">Numerología empresarial</span>
             <h1>Análisis numerológico de Donald Trump: Los números detrás del imperio empresarial</h1>

@@ -74,7 +74,7 @@ include 'includes/header.php';
 
         <!-- Blog Section -->
         <section class="blog-section">
-            <h2>📚 Latest Numerology Guides</h2>
+            <h2>📚 Latest numerology posts</h2>
             
             <div class="blog-articles">
                 
