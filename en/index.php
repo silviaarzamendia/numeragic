@@ -77,8 +77,18 @@ include 'includes/header.php';
             <h2>📚 Latest Numerology Guides</h2>
             
             <div class="blog-articles">
-                <!-- Article 1 -->
+                
                  
+                <a href="/en/blog/numerological-analysis-donald-trump-business-empire" class="blog-article">
+                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/analisis-numerologia-donald-trump.jpg');"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Business numerology</span>
+                        <h3 class="blog-title">Numerological Analysis of Donald Trump: The Numbers Behind the Business Empire</h3>
+                        <p class="blog-excerpt">Discover the numerological secrets behind Donald Trump's business success and how he built a multimillion-dollar empire using...</p>
+                        <span class="blog-more">Read more →</span>
+                    </div>
+                </a>
+
                 <a href="/en/blog/what-is-numerology-complete-guide" class="blog-article">
                     <div class="blog-image" style="background-image: url('/images/blog/thumbnails/que-es-numerologia.avif');"></div>
                     <div class="blog-content">
@@ -89,9 +99,19 @@ include 'includes/header.php';
                     </div>
                 </a>
 
-                <!-- Article 2 -->
-                <a href="/en/blog/numbers-that-attract-love-lasting-relationships" class="blog-article">
+                
+                <a href="/en/blog/how-to-choose-perfect-company-name-numerology" class="blog-article">
                     <div class="blog-image" style="background-image: url('../images/blog/thumbnails/nombre-para-tu-empresa.jpg');"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Business numerology</span>
+                        <h3 class="blog-title">How to choose the perfect company name with numerology</h3>
+                        <p class="blog-excerpt">Learn to use numerology to create company names that attract success, customers and prosperity. </p>
+                        <span class="blog-more">Read more →</span>
+                    </div>                    
+                </a>
+
+                <a href="/en/blog/numbers-that-attract-love-lasting-relationships" class="blog-article">
+                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/compatibilidad-pareja.jpg');"></div>
                     <div class="blog-content">
                         <span class="blog-category">Love & relationships</span>
                         <h3 class="blog-title">Numbers that attract love and lasting relationships</h3>

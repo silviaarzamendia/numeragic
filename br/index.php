@@ -77,7 +77,17 @@ include 'includes/header.php';
             <h2>📚 Últimos Guias de Numerologia</h2>
             
             <div class="blog-articles">
-                <!-- Artigo 1 -->
+
+                <a href="/br/blog/analise-numerologica-donald-trump-imperio-empresarial" class="blog-article">
+                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/analisis-numerologico-donald-trump.jpg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Numerologia empresarial</span>
+                        <h3 class="blog-title">Análise numerológica de Donald Trump: Os números por trás do império empresarial</h3>
+                        <p class="blog-excerpt">Descubra os segredos numerológicos por trás do sucesso empresarial de Donald Trump e como construiu um império multimilionário...</p>
+                        <span class="blog-more">Leia mais →</span>
+                    </div>
+                </a>
+
                 <a href="/br/blog/o-que-e-numerologia-guia-completo" class="blog-article">
                     <div class="blog-image" style="background-image: url('../images/blog/thumbnails/que-es-numerologia.avif')"></div>
                     <div class="blog-content">
@@ -88,7 +98,16 @@ include 'includes/header.php';
                     </div>
                 </a>
 
-                <!-- Artigo 2 -->
+                <a href="/br/blog/como-escolher-nome-empresa-numerologia" class="blog-article">
+                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/nombre-para-tu-empresa.jpg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Numerologia empresarial</span>
+                        <h3 class="blog-title">Como escolher o nome perfeito para sua empresa com numerologia</h3>
+                        <p class="blog-excerpt">Aprenda a utilizar a numerologia para criar nomes de empresa que atraem sucesso, clientes e prosperidade. Guia passo a passo...</p>
+                        <span class="blog-more">Leia mais →</span>
+                    </div>
+                </a>
+
                 <a href="/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros" class="blog-article">
                     <div class="blog-image" style="background-image: url('../images/blog/thumbnails/nombre-para-tu-empresa.jpg');"></div>
                     <div class="blog-content">
