@@ -1,6 +1,6 @@
 <?php
 $page_title = "Cómo elegir el nombre perfecto para tu empresa con numerología | Guía 2025";
-$page_description = "Aprende a usar la numerología para crear nombres de empresa que atraigan éxito, clientes y prosperidad. Guía paso a paso con ejemplos de empresas exitosas.";
+$page_description = "Aprende a usar la numerología para crear nombres de empresa y emprendimientos que atraigan éxito, clientes y prosperidad. Guía paso a paso con ejemplos de empresas exitosas.";
 $page_keywords = "nombre empresa numerología, numerología empresarial, elegir nombre negocio, nombres empresas exitosas, numerología para startups, energía nombres comerciales";
 $current_page = "blog-empresarial";
 
@@ -12,7 +12,7 @@ include '../includes/header.php';
          <div class="article-hero-image" style="background-image: url('../images/blog/heroes/nombre-para-tu-empresa.jpg');"></div>
         <header>
             <span class="article-category">Numerología empresarial</span>
-            <h1>Cómo elegir el nombre perfecto para tu empresa con numerología</h1>
+            <h1>Cómo elegir el nombre perfecto para tu empresa o emprendimiento con numerología</h1>
             <div class="article-meta">
                 <span>📅 Junio 2025</span>
                 <span>⏱️ 12 min de lectura</span>

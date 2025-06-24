@@ -17,7 +17,7 @@ include 'includes/header.php';
         <h2>Calcula la Numerología de tu Empresa</h2>
         <div class="input-group">
             <label for="companyName">Nombre de tu Empresa o Marca:</label>
-            <input type="text" id="companyName" placeholder="Ej: Apple, Microsoft, Tesla..." maxlength="50" aria-describedby="company-help">
+            <input type="text" id="companyName" placeholder="Ej: Apple, Microsoft, Tesla, tu emprendimiento..." maxlength="50" aria-describedby="company-help">
             <small id="company-help" style="color: #666; font-size: 0.9em; margin-top: 5px; display: block;">
                 Ingresa el nombre completo de tu empresa tal como aparece oficialmente
             </small>
