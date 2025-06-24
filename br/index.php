@@ -4,7 +4,7 @@ $page_description = "Calculadoras de numerologia gratuitas para descobrir seu ca
 $page_keywords = "calculadora numerologia grátis, número do caminho da vida, número do destino, compatibilidade numerologia, numerologia empresarial, números da sorte calculadora";
 $current_page = "home";
 
-include '../includes/header.php';
+include 'includes/header.php';
 ?>
 
 <div class="container">
@@ -113,4 +113,4 @@ include '../includes/header.php';
         </section>
 </div>
 
-<?php include '../includes/footer.php'; ?>
+<?php include 'includes/footer.php'; ?>

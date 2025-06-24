@@ -4,7 +4,7 @@ $page_description = "Free numerology calculators to discover your life path, des
 $page_keywords = "free numerology calculator, life path number, destiny number, numerology compatibility, business numerology, lucky numbers calculator";
 $current_page = "home";
 
-include '../includes/header.php';
+include 'includes/header.php';
 ?>
 
 <div class="container">
@@ -113,4 +113,4 @@ include '../includes/header.php';
         </section>
 </div>
 
-<?php include '../includes/footer.php'; ?>
+<?php include 'includes/footer.php'; ?>
