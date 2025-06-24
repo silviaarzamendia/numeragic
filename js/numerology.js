@@ -130,15 +130,15 @@ function calculateAdsenseValue() {
 function getMeaning(number) {
     const meanings = {
         1: {
-            title: "El Líder Innovador",
-            description: "Tu empresa tiene la energía del liderazgo y la innovación. Es perfecta para ser pionera en su industria.",
+            title: "El Líder Pionero",
+            description: "Tu empresa tiene una energía de liderazgo excepcional. Es perfecta para ser pionera en su industria.",
             characteristics: [
                 { label: "Fortalezas", value: "Liderazgo, innovación, independencia" },
-                { label: "Tipo de negocio", value: "Startups, tecnología, consultoría" },
+                { label: "Tipo de negocio", value: "Startups, tecnología, consultoría, emprendimientos innovadores" },
                 { label: "Energía", value: "Dinámica y emprendedora" },
                 { label: "Potencial", value: "Muy alto para liderar mercados" }
             ],
-            advice: "Esta empresa está destinada a ser número uno en su campo. Enfócate en la innovación y no temas tomar riesgos calculados."
+            advice: "Tu empresa o emprendimiento está destinado a ser número uno en su campo. Enfócate en la innovación y no temas tomar riesgos calculados."
         },
         2: {
             title: "El Colaborador Diplomático",
@@ -175,14 +175,14 @@ function getMeaning(number) {
         },
         5: {
             title: "El Aventurero Dinámico",
-            description: "Tu empresa vibra con energía de libertad y cambio. Perfecta para industrias dinámicas y en constante evolución.",
+            description: "Tu empresa vibra con energía de libertad y cambio. Perfecta para emprendimientos dinámicos y en constante evolución.",
             characteristics: [
-                { label: "Fortalezas", value: "Versatilidad, aventura, progreso" },
-                { label: "Tipo de negocio", value: "Viajes, tecnología, comercio" },
-                { label: "Energía", value: "Dinámica y versátil" },
-                { label: "Potencial", value: "Alto para adaptación y crecimiento" }
+                { label: "Fortalezas", value: "Adaptabilidad, libertad, innovación" },
+                { label: "Tipo de negocio", value: "Tecnología, viajes, emprendimientos digitales, startups disruptivas" },
+                { label: "Energía", value: "Libre y adaptable" },
+                { label: "Potencial", value: "Excelente para mercados cambiantes" }
             ],
-            advice: "Abraza el cambio y la innovación. Tu capacidad de adaptación será tu mayor fortaleza."
+            advice: "Tu emprendimiento prosperará con la versatilidad. Mantente flexible y aprovecha las nuevas oportunidades del mercado."
         },
         6: {
             title: "El Cuidador Responsable",
