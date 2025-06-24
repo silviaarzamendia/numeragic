@@ -74,7 +74,7 @@ include 'includes/header.php';
 
         <!-- Sección del Blog -->
         <section class="blog-section">
-            <h2>📚 Últimas Guías de Numerología</h2>
+            <h2>📚 Últimas notas sobre Numerología</h2>
             
             <div class="blog-articles">
                 <a href="/blog/analisis-numerologico-donald-trump-imperio-empresarial" class="blog-article">
