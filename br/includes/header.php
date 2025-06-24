@@ -201,7 +201,7 @@ function getCurrentPageEnglishUrl() {
     // Mapeo de páginas brasileño -> inglés
     $pageMapping = [
         '/br/' => '/en/',
-        '/br/oraculo-numerologia' => '/en/oracle-numerology',
+        '/br/oraculo-numerologia' => '/en/numerology-oracle',
         '/br/numeros-sorte' => '/en/lucky-numbers',
         '/br/empresas' => '/en/business',
         '/br/nomes-pessoais' => '/en/personal-names',

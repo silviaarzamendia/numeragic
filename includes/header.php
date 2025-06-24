@@ -236,7 +236,7 @@ function getCurrentPageSpanishUrl() {
     // Mapeo de páginas inglés -> español
     $pageMapping = [
         '/en/' => '/',
-        '/en/oracle-numerology' => '/oraculo-numerologia',
+        '/en/numerology-oracle' => '/oraculo-numerologia',
         '/en/lucky-numbers' => '/numeros-suerte',
         '/en/personal-names' => '/nombres-personales',
         '/en/life-path' => '/numero-vida',
