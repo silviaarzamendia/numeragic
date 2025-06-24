@@ -77,7 +77,16 @@ include 'includes/header.php';
             <h2>📚 Últimas Guías de Numerología</h2>
             
             <div class="blog-articles">
-                <!-- Artículo 1 -->
+                <a href="/blog/analisis-numerologico-donald-trump-imperio-empresarial" class="blog-article">
+                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/analisis-numerologia-donald-trump.jpg');"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Numerología empresarial</span>
+                        <h3 class="blog-title">Análisis numerológico de Donald Trump: Los números detrás del imperio empresarial</h3>
+                        <p class="blog-excerpt">Descubre los secretos numerológicos detrás del éxito empresarial de Donald Trump y cómo construyó un imperio multimillonario...</p>
+                        <span class="blog-more">Leer más →</span>
+                    </div>
+                </a>
+
                 <a href="/blog/que-es-numerologia-guia-completa" class="blog-article">
                     <div class="blog-image" style="background-image: url('/images/blog/thumbnails/que-es-numerologia.avif');"></div>
                     <div class="blog-content">
@@ -88,7 +97,6 @@ include 'includes/header.php';
                     </div>
                 </a>
 
-                <!-- Artículo 2 -->
                 <a href="/blog/como-elegir-nombre-empresa-numerologia" class="blog-article">
                     <div class="blog-image" style="background-image: url('/images/blog/thumbnails/nombre-para-tu-empresa.jpg');"></div>
                     <div class="blog-content">

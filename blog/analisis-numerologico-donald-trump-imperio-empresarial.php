@@ -232,6 +232,15 @@ include '../includes/header.php';
                     <p><strong>Estilo:</strong> Construcción visible + Magnetismo premium</p>
                 </div>
 
+                <div class="entrepreneur-card rockefeller">
+                    <div class="entrepreneur-header">
+                        <h4>⛽ John D. Rockefeller</h4>
+                        <span class="number-badge">8</span>
+                    </div>
+                    <p><strong>Número:</strong> 8 (Poder material)</p>
+                    <p><strong>Estilo:</strong> Monopolio estratégico + Acumulación masiva</p>
+                </div>
+
                 <div class="entrepreneur-card gates">
                     <div class="entrepreneur-header">
                         <h4>💻 Bill Gates</h4>
@@ -361,6 +370,11 @@ include '../includes/header.php';
 .entrepreneur-card.trump {
     border-left-color: #e74c3c;
     background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+}
+
+.entrepreneur-card.rockefeller {
+    border-left-color: #8e44ad;
+    background: linear-gradient(135deg, #f8f5ff 0%, #ffffff 100%);
 }
 
 .entrepreneur-card.gates {
