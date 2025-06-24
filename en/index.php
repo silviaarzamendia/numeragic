@@ -78,8 +78,9 @@ include 'includes/header.php';
             
             <div class="blog-articles">
                 <!-- Article 1 -->
+                 
                 <a href="/en/blog/what-is-numerology-complete-guide" class="blog-article">
-                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/que-es-numerologia.avif');"></div>
+                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/que-es-numerologia.avif');"></div>
                     <div class="blog-content">
                         <span class="blog-category">Basic guides</span>
                         <h3 class="blog-title">What is numerology? Complete guide for beginners</h3>
