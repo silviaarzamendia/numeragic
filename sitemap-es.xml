@@ -104,6 +104,13 @@
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
+
+    <url>
+        <loc>https://numeragic.com/blog/analisis-numerologico-donald-trump-imperio-empresarial</loc>
+        <lastmod>2025-06-24T10:00:00Z</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
     
     <url>
         <loc>https://numeragic.com/blog/numeros-atraen-amor-relaciones</loc>
