@@ -7,10 +7,13 @@ $current_page = "numerology-oracle";
 include 'includes/header.php';
 ?>
 
+<header class="header">
+    <h1>🔮 Numerological Oracle</h1>
+    <p>Ask the universe about any aspect of your life</p>
+</header>
+
 <section class="calculator-section oracle">
     <div class="oracle-container">
-        <h1 class="oracle-title">🔮 Numerological Oracle</h1>
-        <p class="oracle-subtitle">Ask the universe about any aspect of your life</p>
         
         <form class="oracle-form" id="oracleForm">
             <div class="oracle-input-group">

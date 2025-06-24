@@ -5,9 +5,9 @@ $page_keywords = "oráculo numerológico gratuito, preguntas numerología gratis
 $current_page = "oraculo-numerologia";
 
 include 'includes/header.php';
-?>
+?> 
 
-<div class="container">
+
 <header class="header">
     <h1>🔮 Oraculo Numerológico</h1>
     <p>Pregunta al universo de la numerología sobre cualquier aspecto de tu vida</p>
