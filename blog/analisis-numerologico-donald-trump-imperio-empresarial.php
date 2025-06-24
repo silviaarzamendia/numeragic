@@ -9,7 +9,7 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
-        <div class="article-hero-image" style="background-image: url('../images/blog/heroes/analisis-numerologia-donald-trump.jpg');"></div>
+        <div class="article-hero-image" style="background-image: url('../images/blog/heroes/trump-numerologia.jpg');"></div>
         <header>
             <span class="article-category">Numerología empresarial</span>
             <h1>Análisis numerológico de Donald Trump: Los números detrás del imperio empresarial</h1>
@@ -222,28 +222,34 @@ include '../includes/header.php';
 
             <h2>Comparación con otros imperios empresariales</h2>
 
-            <table class="comparison-table">
-                <tr>
-                    <th>Empresario</th>
-                    <th>Número Principal</th>
-                    <th>Estilo de Construcción</th>
-                </tr>
-                <tr>
-                    <td><strong>Donald Trump</strong></td>
-                    <td>4 (Vida) + 7 (Marca)</td>
-                    <td>Construcción visible + Magnetismo premium</td>
-                </tr>
-                <tr>
-                    <td><strong>Bill Gates</strong></td>
-                    <td>1 (Liderazgo)</td>
-                    <td>Innovación tecnológica + Filantropía</td>
-                </tr>
-                <tr>
-                    <td><strong>Warren Buffett</strong></td>
-                    <td>6 (Responsabilidad)</td>
-                    <td>Inversión prudente + Crecimiento sostenible</td>
-                </tr>
-            </table>
+            <div class="entrepreneurs-comparison">
+                <div class="entrepreneur-card trump">
+                    <div class="entrepreneur-header">
+                        <h4>🏢 Donald Trump</h4>
+                        <span class="number-badge">4 + 7</span>
+                    </div>
+                    <p><strong>Números:</strong> 4 (Vida) + 7 (Marca)</p>
+                    <p><strong>Estilo:</strong> Construcción visible + Magnetismo premium</p>
+                </div>
+
+                <div class="entrepreneur-card gates">
+                    <div class="entrepreneur-header">
+                        <h4>💻 Bill Gates</h4>
+                        <span class="number-badge">1</span>
+                    </div>
+                    <p><strong>Número:</strong> 1 (Liderazgo)</p>
+                    <p><strong>Estilo:</strong> Innovación tecnológica + Filantropía</p>
+                </div>
+
+                <div class="entrepreneur-card buffett">
+                    <div class="entrepreneur-header">
+                        <h4>💰 Warren Buffett</h4>
+                        <span class="number-badge">6</span>
+                    </div>
+                    <p><strong>Número:</strong> 6 (Responsabilidad)</p>
+                    <p><strong>Estilo:</strong> Inversión prudente + Crecimiento sostenible</p>
+                </div>
+            </div>
 
             <p>Cada número crea un estilo diferente de construcción de riqueza y reconocimiento.</p>
 
@@ -326,31 +332,77 @@ include '../includes/header.php';
 </div>
 
 <style>
-.comparison-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 20px 0;
+.entrepreneurs-comparison {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+@media (min-width: 768px) {
+    .entrepreneurs-comparison {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+}
+
+.entrepreneur-card {
     background: white;
-    border-radius: 10px;
-    overflow: hidden;
+    border-radius: 15px;
+    padding: 20px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-left: 5px solid;
+    transition: transform 0.3s ease;
 }
 
-.comparison-table th,
-.comparison-table td {
-    padding: 12px 15px;
-    text-align: left;
-    border-bottom: 1px solid #eee;
+.entrepreneur-card:hover {
+    transform: translateY(-5px);
 }
 
-.comparison-table th {
+.entrepreneur-card.trump {
+    border-left-color: #e74c3c;
+    background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+}
+
+.entrepreneur-card.gates {
+    border-left-color: #3498db;
+    background: linear-gradient(135deg, #f5f9ff 0%, #ffffff 100%);
+}
+
+.entrepreneur-card.buffett {
+    border-left-color: #27ae60;
+    background: linear-gradient(135deg, #f5fff5 0%, #ffffff 100%);
+}
+
+.entrepreneur-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.entrepreneur-header h4 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 18px;
+}
+
+.number-badge {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
     font-weight: 600;
+    font-size: 14px;
 }
 
-.comparison-table tr:hover {
-    background-color: #f8f9ff;
+.entrepreneur-card p {
+    margin: 8px 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+.entrepreneur-card p strong {
+    color: #2c3e50;
 }
 
 .important-box {
