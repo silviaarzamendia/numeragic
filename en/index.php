@@ -93,7 +93,7 @@ include 'includes/header.php';
 
                 <!-- Article 2 -->
                 <a href="/en/blog/numbers-that-attract-love-lasting-relationships" class="blog-article">
-                    <div class="blog-image" style="background-image: url('url('../images/blog/thumbnails/nombre-para-tu-empresa.jpg');"></div>
+                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/nombre-para-tu-empresa.jpg');"></div>
                     <div class="blog-content">
                         <span class="blog-category">Love & relationships</span>
                         <h3 class="blog-title">Numbers that attract love and lasting relationships</h3>
