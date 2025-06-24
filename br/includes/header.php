@@ -144,15 +144,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </a>
                    
                 <a href="/br/nomes-pessoais" class="nav-link <?php echo ($current_page == 'nomes-pessoais') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🎯</span>
-                    <span class="nav-text">Destino</span>
+                    <span class="nav-icon">✨</span>
+                    <span class="nav-text">Nomes</span>
                 </a>
                 <a href="/br/caminho-vida" class="nav-link <?php echo ($current_page == 'caminho-vida') ? 'active' : ''; ?>">
                     <span class="nav-icon">🛤️</span>
                     <span class="nav-text">Caminho</span>
                 </a>
                 <a href="/br/numero-personalidade" class="nav-link <?php echo ($current_page == 'numero-personalidade') ? 'active' : ''; ?>">
-                    <span class="nav-icon">👁️</span>
+                    <span class="nav-icon">🎭</span>
                     <span class="nav-text">Personalidade</span>
                 </a>
                 <a href="/br/compatibilidade" class="nav-link <?php echo ($current_page == 'compatibilidade') ? 'active' : ''; ?>">

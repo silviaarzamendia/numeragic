@@ -129,15 +129,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </a>
                     
                 <a href="/nombres-personales" class="nav-link <?php echo ($current_page == 'nombres-personales') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🎯</span>
-                    <span class="nav-text">Destino</span>
+                    <span class="nav-icon">✨</span>
+                    <span class="nav-text">Nombres</span>
                 </a>
                 <a href="/numero-vida" class="nav-link <?php echo ($current_page == 'numero-vida') ? 'active' : ''; ?>">
                     <span class="nav-icon">🛤️</span>
                     <span class="nav-text">Camino</span>
                 </a>
                 <a href="/numero-personalidad" class="nav-link <?php echo ($current_page == 'numero-personalidad') ? 'active' : ''; ?>">
-                    <span class="nav-icon">👁️</span>
+                    <span class="nav-icon">🎭</span>
                     <span class="nav-text">Personalidad</span>
                 </a>
                 <a href="/compatibilidad" class="nav-link <?php echo ($current_page == 'compatibilidad') ? 'active' : ''; ?>">

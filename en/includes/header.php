@@ -130,15 +130,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </a>
                
                 <a href="/en/personal-names" class="nav-link <?php echo ($current_page == 'personal-names') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🎯</span>
-                    <span class="nav-text">Destiny</span>
+                    <span class="nav-icon">✨</span>
+                    <span class="nav-text">Names</span>
                 </a>
                 <a href="/en/life-path" class="nav-link <?php echo ($current_page == 'life-path') ? 'active' : ''; ?>">
                     <span class="nav-icon">🛤️</span>
                     <span class="nav-text">Life Path</span>
                 </a>
                 <a href="/en/personality-number" class="nav-link <?php echo ($current_page == 'personality-number') ? 'active' : ''; ?>">
-                    <span class="nav-icon">👁️</span>
+                    <span class="nav-icon">🎭</span>
                     <span class="nav-text">Personality</span>
                 </a>
                 <a href="/en/compatibility" class="nav-link <?php echo ($current_page == 'compatibility') ? 'active' : ''; ?>">
