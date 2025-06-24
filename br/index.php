@@ -109,7 +109,7 @@ include 'includes/header.php';
                 </a>
 
                 <a href="/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros" class="blog-article">
-                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/nombre-para-tu-empresa.jpg');"></div>
+                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/compatibilidad-numerologica.jpg');"></div>
                     <div class="blog-content">
                         <span class="blog-category">Amor e relacionamentos</span>
                         <h3 class="blog-title">Números que atraem amor e relacionamentos duradouros</h3>
