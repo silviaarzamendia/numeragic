@@ -16,7 +16,25 @@ include '../includes/header.php';
     <!-- Articles Grid -->
     <div class="articles-grid">
         
-        <!-- Article 1 - Guide -->
+        <article class="article-card">
+            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/analisis-numerologia-donald-trump.jpg');">
+                
+            </div>
+            <div class="article-content">
+                <span class="article-category">Business numerology</span>
+                <h2 class="article-title">
+                    <a href="numerological-analysis-donald-trump-business-empire">Numerological Analysis of Donald Trump: The Numbers Behind the Business Empire</a>
+                </h2>
+                <p class="article-excerpt">
+                    Discover the numerological secrets behind Donald Trump's business success and how he built a multimillion-dollar empire using the energy of his personal numbers.
+                </p>
+                <div class="article-meta">
+                    <span>📅 June 2025</span>
+                    <a href="numerological-analysis-donald-trump-business-empire" class="read-more">Read more →</a>
+                </div>
+            </div>
+        </article>
+
         <article class="article-card">
             <div class="article-image" style="background-image: url('../../images/blog/thumbnails/que-es-numerologia.avif');">
                 
@@ -36,7 +54,6 @@ include '../includes/header.php';
             </div>
         </article>
 
-        <!-- Article 2 - Business -->
         <article class="article-card">
             <div class="article-image" style="background-image: url('../../images/blog/thumbnails/nombre-para-tu-empresa.jpg');">
                 
@@ -56,7 +73,6 @@ include '../includes/header.php';
             </div>
         </article>
 
-        <!-- Article 3 - Relationships -->
         <article class="article-card">
             <div class="article-image" style="background-image: url('../../images/blog/thumbnails/compatibilidad-pareja.jpg');"></div>
             <div class="article-content">
@@ -74,7 +90,6 @@ include '../includes/header.php';
             </div>
         </article>
 
-        <!-- Article 4 - Guide -->
         <article class="article-card">
             <div class="article-image" style="background-image: url('../../images/blog/thumbnails/guia-numerologia2.jpg');"></div>
             <div class="article-content">
@@ -92,7 +107,6 @@ include '../includes/header.php';
             </div>
         </article>
 
-        <!-- Article 5 - Business -->
         <article class="article-card">
             <div class="article-image" style="background-image: url('../../images/blog/thumbnails/apple-google-numerologia.jpg');"></div>
             <div class="article-content">
@@ -110,7 +124,6 @@ include '../includes/header.php';
             </div>
         </article>
 
-        <!-- Article 6 - Relationships -->
         <article class="article-card">
             <div class="article-image" style="background-image: url('../../images/blog/thumbnails/numeros-atraen-amor.jpg');"></div>
             <div class="article-content">
