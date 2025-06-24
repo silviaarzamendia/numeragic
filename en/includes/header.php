@@ -117,7 +117,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                <span class="nav-icon">🏠</span>
                 <span class="nav-text">Home</span>
             </a>
-            <a href="/en/oracle-numerology" class="nav-link <?php echo ($current_page == 'oracle-numerology') ? 'active' : ''; ?>">
+            <a href="/en/numerology-oracle" class="nav-link <?php echo ($current_page == 'oracle-numerology') ? 'active' : ''; ?>">
                 <span class="nav-icon">🔮</span>
                 <span class="nav-text">Oracle</span>
             </a>
