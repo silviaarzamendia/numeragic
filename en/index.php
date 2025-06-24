@@ -102,7 +102,7 @@ include 'includes/header.php';
             </div>
 
             <div class="blog-footer">
-                <a href="/blog">Ver todos los artículos</a>
+                <a href="/en/blog">View all posts</a>
             </div>
         </section>
 </div>
