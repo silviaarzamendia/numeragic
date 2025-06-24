@@ -101,9 +101,8 @@ include 'includes/header.php';
                 </a>
             </div>
 
-            <div class="blog-cta">
-                <p>Want to learn more about numerology?</p>
-                <a href="/en/blog" class="blog-btn">Visit our blog</a>
+            <div class="blog-footer">
+                <a href="/blog">Ver todos los artículos</a>
             </div>
         </section>
 </div>
