@@ -119,15 +119,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <span class="nav-icon">🏠</span>
                     <span class="nav-text">Inicio</span>
                 </a>
-               
+               <a href="/empresas" class="nav-link <?php echo ($current_page == 'empresas') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🏢</span>
+                    <span class="nav-text">Empresas</span>
+                </a>
                 <a href="/numeros-suerte" class="nav-link <?php echo ($current_page == 'numeros-suerte') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
                     <span class="nav-text">Suerte</span>
                     </a>
-                    <a href="/empresas" class="nav-link <?php echo ($current_page == 'empresas') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🏢</span>
-                    <span class="nav-text">Empresas</span>
-                </a>
+                    
                 <a href="/nombres-personales" class="nav-link <?php echo ($current_page == 'nombres-personales') ? 'active' : ''; ?>">
                     <span class="nav-icon">🎯</span>
                     <span class="nav-text">Destino</span>

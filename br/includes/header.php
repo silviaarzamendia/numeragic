@@ -132,15 +132,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <span class="nav-icon">🏠</span>
                     <span class="nav-text">Início</span>
                 </a>
+
+                 <a href="/br/empresas" class="nav-link <?php echo ($current_page == 'empresas') ? 'active' : ''; ?>">
+                    <span class="nav-icon">🏢</span>
+                    <span class="nav-text">Empresas</span>
+                </a>
                 
                 <a href="/br/numeros-sorte" class="nav-link <?php echo ($current_page == 'numeros-sorte') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
                     <span class="nav-text">Sorte</span>
                     </a>
-                    <a href="/br/empresas" class="nav-link <?php echo ($current_page == 'empresas') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🏢</span>
-                    <span class="nav-text">Empresas</span>
-                </a>
+                   
                 <a href="/br/nomes-pessoais" class="nav-link <?php echo ($current_page == 'nomes-pessoais') ? 'active' : ''; ?>">
                     <span class="nav-icon">🎯</span>
                     <span class="nav-text">Destino</span>
