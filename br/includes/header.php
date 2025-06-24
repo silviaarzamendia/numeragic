@@ -132,11 +132,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <span class="nav-icon">🏠</span>
                     <span class="nav-text">Início</span>
                 </a>
-                <a href="/br/" class="nav-link <?php echo ($current_page == 'oraculo-numerologia') ? 'active' : ''; ?>">
+                <a href="/br/oraculo-numerologia" class="nav-link <?php echo ($current_page == 'oraculo-numerologia') ? 'active' : ''; ?>">
                     <span class="nav-icon">🔮</span>
                     <span class="nav-text">Oráculo</span>
                 </a>
-                <a href="/br/" class="nav-link <?php echo ($current_page == 'numeros-sorte') ? 'active' : ''; ?>">
+                <a href="/br/numeros-sorte" class="nav-link <?php echo ($current_page == 'numeros-sorte') ? 'active' : ''; ?>">
                     <span class="nav-icon">🍀</span>
                     <span class="nav-text">Sorte</span>
                     </a>
