@@ -17,7 +17,7 @@ include 'includes/header.php';
         <!-- Grid Principal de Calculadoras -->
         <section class="calculators-grid">
             <!-- Empresas (tu calculadora principal) -->
-            <a href="/empresas" class="calculator-card">
+            <a href="/empresas" class="calculator-card calculator-nav-link" data-calculator="empresas">
                 <span class="calculator-icon">🏢</span>
                 <h3>Numerología Empresarial</h3>
                 <p>Descubre la energía numerológica de tu empresa y encuentra el nombre perfecto para tu negocio</p>
@@ -25,7 +25,7 @@ include 'includes/header.php';
             </a>
 
             <!-- Nombres Personales -->
-            <a href="/nombres-personales" class="calculator-card">
+            <a href="/nombres-personales" class="calculator-card calculator-nav-link" data-calculator="nombres-personales">
                 <span class="calculator-icon">✨</span>
                 <h3>Nombres Personales</h3>
                 <p>Calcula tu número de destino y descubre las características de tu personalidad según la numerología</p>
@@ -33,7 +33,7 @@ include 'includes/header.php';
             </a>
 
             <!-- Número de Vida -->
-            <a href="/numero-vida" class="calculator-card">
+            <a href="/numero-vida" class="calculator-card calculator-nav-link" data-calculator="numero-vida">
                 <span class="calculator-icon">🛤️</span>
                 <h3>Número de Vida</h3>
                 <p>Encuentra tu camino de vida y el propósito que viniste a cumplir en esta existencia</p>
@@ -41,7 +41,7 @@ include 'includes/header.php';
             </a>
 
             <!-- Compatibilidad -->
-            <a href="/compatibilidad" class="calculator-card">
+            <a href="/compatibilidad" class="calculator-card calculator-nav-link" data-calculator="compatibilidad">
                 <span class="calculator-icon">💕</span>
                 <h3>Compatibilidad de Pareja</h3>
                 <p>Analiza la compatibilidad numerológica entre dos personas y descubre su potencial amoroso</p>
@@ -49,7 +49,7 @@ include 'includes/header.php';
             </a>
 
             <!-- Personalidad -->
-            <a href="/numero-personalidad" class="calculator-card">
+            <a href="/numero-personalidad" class="calculator-card calculator-nav-link" data-calculator="numero-personalidad">
                 <span class="calculator-icon">🎭</span>
                 <h3>Número de Personalidad</h3>
                 <p>Descubre cómo te perciben los demás y cuál es tu imagen exterior según la numerología</p>
@@ -57,7 +57,7 @@ include 'includes/header.php';
             </a>
 
             <!-- Números de la Suerte -->
-            <a href="/numeros-suerte" class="calculator-card">
+            <a href="/numeros-suerte" class="calculator-card calculator-nav-link" data-calculator="numeros-suerte">
                 <span class="calculator-icon">🍀</span>
                 <h3>Números de la Suerte</h3>
                 <p>Encuentra tus números personales de la suerte basados en tu fecha de nacimiento y nombre</p>
@@ -66,7 +66,7 @@ include 'includes/header.php';
         </section>
 
         <!-- Sección del Oráculo (menos prominente) -->
-        <section class="oracle-section">
+        <section class="oracle-section" data-calculator="oraculo">
             <h2>🔮 Oráculo Numerológico</h2>
             <p>¿Tienes una pregunta específica? Consulta nuestro oráculo numerológico único</p>
             <a href="/oraculo-numerologia" class="oracle-btn">Ver Oráculo</a>
