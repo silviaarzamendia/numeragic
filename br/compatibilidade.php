@@ -1,5 +1,5 @@
 <?php
-$page_title = "💕 Compatibilidade de Casais: Teste Numerológico GRÁTIS";
+$page_title = "💕 Teste de Compatibilidade de Casal GRÁTIS | Numerologia do Amor";
 $page_description = "Descubra a compatibilidade numerológica entre duas pessoas. Análise detalhada de relacionamentos, sociedades e vínculos segundo a numerologia.";
 $page_keywords = "compatibilidade numerologia, números compatíveis, relacionamentos numerologia, compatibilidade casal numerologia, sócios numerologia, análise relacionamentos";
 $current_page = "compatibilidade";

@@ -1,5 +1,5 @@
 <?php
-$page_title = "Personal Name Numerology | Discover Your Destiny Number";
+$page_title = "✨ FREE Destiny Number Calculator | Discover Your Life Purpose Through Names";
 $page_description = "Calculate your full name numerology and discover your destiny number. Free personality and characteristics analysis according to numerology.";
 $page_keywords = "personal name numerology, destiny number, personality numerology, name calculator, name meaning numerology, personal numerological analysis";
 $current_page = "personal-names";

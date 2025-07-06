@@ -1,5 +1,5 @@
 <?php
-$page_title = "Número de Vida | Calculadora de Camino de Vida Numerológico";
+$page_title = "🛤️ Calcula Tu Número de Vida GRATIS | Descubre Tu Camino de Vida";
 $page_description = "Descubre tu número de vida basado en tu fecha de nacimiento. Conoce tu camino de vida, lecciones principales y propósito según la numerología.";
 $page_keywords = "número de vida, camino de vida numerología, fecha de nacimiento numerología, lecciones de vida, propósito vida numerología";
 $current_page = "numero-vida";
