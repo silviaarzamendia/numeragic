@@ -1,5 +1,5 @@
 <?php
-$page_title = "Números da Sorte | Calculadora Gratuita Pessoal - Numeragic";
+$page_title = "🍀 Descubra Seus Números da Sorte GRÁTIS | Calculadora 2025";
 $page_description = "Descubra seus números da sorte personalizados com seu nome e data de nascimento. Calculadora gratuita para encontrar seu código da fortuna.";
 $page_keywords = "numeros da sorte, calculadora sorte pessoal, numeros fortuna, sorte numerologia, codigo fortuna";
 $current_page = "numeros-sorte";

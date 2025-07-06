@@ -1,5 +1,5 @@
 <?php
-$page_title = "Compatibilidad Numerológica | Calcula la Compatibilidad Numerología";
+$page_title = "💕 ¿Somos Compatibles? Descubre Tu Compatibilidad en Pareja GRATIS";
 $page_description = "Descubre la compatibilidad numerológica entre dos personas o empresas. Análisis detallado de relaciones, sociedades y vínculos según la numerología.";
 $page_keywords = "compatibilidad numerología, números compatibles, relaciones numerología, compatibilidad pareja numerología, socios numerología, análisis relaciones";
 $current_page = "compatibilidad";

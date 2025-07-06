@@ -1,5 +1,5 @@
 <?php
-$page_title = "How to choose the perfect company name with numerology | Guide 2025";
+$page_title = "✨ Business Name Numerology: Choose Your Company's Lucky Name | Guide 2025";
 $page_description = "Learn to use numerology to create company names that attract success, customers and prosperity. Step-by-step guide with examples of successful companies.";
 $page_keywords = "company name numerology, business numerology, choose business name, successful company names, startup numerology, commercial name energy";
 $current_page = "blog-business";

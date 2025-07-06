@@ -1,5 +1,5 @@
 <?php
-$page_title = "Free Numerology Calculators | Discover Your Numerological Energy - Numeragic";
+$page_title = "🚀 FREE Business Name Numerology Calculator | Find Your Lucky Name";
 $page_description = "Free numerology calculators to discover your life path, destiny number, compatibility and business numerology. Unlock your numerological secrets now!";
 $page_keywords = "free numerology calculator, life path number, destiny number, numerology compatibility, business numerology, lucky numbers calculator";
 $current_page = "home";

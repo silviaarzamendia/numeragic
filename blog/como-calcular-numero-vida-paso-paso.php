@@ -1,5 +1,5 @@
 <?php
-$page_title = "Cómo calcular tu número de vida paso a paso | Guía completa 2025";
+$page_title = "🔮 Cómo Calcular Tu Número de Vida Paso a Paso [Guía 2025]";
 $page_description = "Aprende a calcular tu número de vida de forma sencilla con ejemplos prácticos. Descubre qué revela sobre tu camino, propósito y las lecciones que viniste a aprender.";
 $page_keywords = "calcular número de vida, camino de vida numerología, cómo calcular número vida, numerología fecha nacimiento, número vida paso a paso";
 $current_page = "blog-guias";

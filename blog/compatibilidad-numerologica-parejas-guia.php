@@ -1,5 +1,5 @@
 <?php
-$page_title = "Compatibilidad numerológica en parejas: guía completa 2025";
+$page_title = "💕 Guía Completa: Compatibilidad Numerológica en Parejas 2025";
 $page_description = "Descubre cómo la numerología revela la compatibilidad entre dos personas. Aprende qué números funcionan mejor juntos en el amor y las relaciones duraderas.";
 $page_keywords = "compatibilidad numerológica parejas, números compatibles amor, numerología relaciones, compatibilidad números destino, almas gemelas numerología";
 $current_page = "blog-relaciones";
