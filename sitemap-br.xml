@@ -71,6 +71,12 @@
     
     <!-- Posts do blog -->
     <url>
+        <loc>https://numeragic.com/br/blog/por-que-fazer-teste-compatibilidade-casal-guia-completo</loc>
+        <lastmod>2025-07-08T10:00:00Z</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
         <loc>https://numeragic.com/br/blog/o-que-e-numerologia-guia-completo</loc>
         <lastmod>2025-06-22T10:00:00Z</lastmod>
         <changefreq>monthly</changefreq>

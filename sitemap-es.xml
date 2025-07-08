@@ -71,6 +71,12 @@
     
     <!-- Artículos del blog en español -->
     <url>
+        <loc>https://numeragic.com/blog/test-compatibilidad-pareja-guia-completa</loc>
+        <lastmod>2025-07-08T10:00:00Z</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
         <loc>https://numeragic.com/blog/que-es-numerologia-guia-completa</loc>
         <lastmod>2025-06-22T10:00:00Z</lastmod>
         <changefreq>monthly</changefreq>
