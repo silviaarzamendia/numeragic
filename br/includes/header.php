@@ -223,7 +223,8 @@ function getCurrentPageEnglishUrl() {
         '/br/blog/como-calcular-numero-vida-passo-passo' => '/en/blog/how-to-calculate-life-path-number-step-by-step',
         '/br/blog/empresas-bem-sucedidas-numerologia-apple-google' => '/en/blog/successful-companies-numerology-apple-google',
         '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros' => '/en/blog/numbers-that-attract-love-lasting-relationships',
-        '/br/blog/analise-numerologica-donald-trump-imperio-empresarial' => '/en/blog/numerological-analysis-donald-trump-business-empire'
+        '/br/blog/analise-numerologica-donald-trump-imperio-empresarial' => '/en/blog/numerological-analysis-donald-trump-business-empire',
+        '/br/blog/por-que-fazer-teste-compatibilidade-casal-guia-completo' => '/en/blog/why-take-couple-compatibility-test-complete-guide'
     ];
     
     // Si existe mapeo directo, usarlo
@@ -262,7 +263,8 @@ function getCurrentPageSpanishUrl() {
         '/br/blog/como-calcular-numero-vida-passo-passo' => '/blog/como-calcular-numero-vida-paso-paso',
         '/br/blog/empresas-bem-sucedidas-numerologia-apple-google' => '/blog/empresas-exitosas-numerologia-apple-google',
         '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros' => '/blog/numeros-atraen-amor-relaciones',
-        '/br/blog/analise-numerologica-donald-trump-imperio-empresarial' => '/blog/analisis-numerologico-donald-trump-imperio-empresarial'
+        '/br/blog/analise-numerologica-donald-trump-imperio-empresarial' => '/blog/analisis-numerologico-donald-trump-imperio-empresarial',
+        '/br/blog/por-que-fazer-teste-compatibilidade-casal-guia-completo' => '/blog/test-compatibilidad-pareja'
     ];
     
     // Si existe mapeo directo, usarlo

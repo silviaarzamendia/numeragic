@@ -209,7 +209,8 @@ function getCurrentPageEnglishUrl() {
         '/blog/como-calcular-numero-vida-paso-paso' => '/en/blog/how-to-calculate-life-path-number-step-by-step',
         '/blog/empresas-exitosas-numerologia-apple-google' => '/en/blog/successful-companies-numerology-apple-google',
         '/blog/numeros-atraen-amor-relaciones' => '/en/blog/numbers-that-attract-love-lasting-relationships',
-        '/blog/analisis-numerologico-donald-trump-imperio-empresarial' => '/en/blog/numerological-analysis-donald-trump-business-empire'
+        '/blog/analisis-numerologico-donald-trump-imperio-empresarial' => '/en/blog/numerological-analysis-donald-trump-business-empire',
+        '/blog/test-compatibilidad-pareja' => '/en/blog/why-take-couple-compatibility-test-complete-guide'
     ];
     
     // Si existe mapeo directo, usarlo
@@ -258,7 +259,8 @@ function getCurrentPageSpanishUrl() {
         '/en/blog/how-to-calculate-life-path-number-step-by-step' => '/blog/como-calcular-numero-vida-paso-paso',
         '/en/blog/successful-companies-numerology-apple-google' => '/blog/empresas-exitosas-numerologia-apple-google',
         '/en/blog/numbers-that-attract-love-lasting-relationships' => '/blog/numeros-atraen-amor-relaciones',
-        '/en/blog/numerological-analysis-donald-trump-business-empire' => '/blog/analisis-numerologico-donald-trump-imperio-empresarial'
+        '/en/blog/numerological-analysis-donald-trump-business-empire' => '/blog/analisis-numerologico-donald-trump-imperio-empresarial',
+        '/en/blog/why-take-couple-compatibility-test-complete-guide' => '/blog/test-compatibilidad-pareja'
     ];
     
     // Si existe mapeo directo, usarlo
@@ -297,7 +299,8 @@ function getCurrentPageBrazilianUrl() {
         '/blog/como-calcular-numero-vida-paso-paso' => '/br/blog/como-calcular-numero-vida-passo-passo',
         '/blog/empresas-exitosas-numerologia-apple-google' => '/br/blog/empresas-bem-sucedidas-numerologia-apple-google',
         '/blog/numeros-atraen-amor-relaciones' => '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros',
-        '/blog/analisis-numerologico-donald-trump-imperio-empresarial' => '/br/blog/analise-numerologica-donald-trump-imperio-empresarial'
+        '/blog/analisis-numerologico-donald-trump-imperio-empresarial' => '/br/blog/analise-numerologica-donald-trump-imperio-empresarial',
+        '/blog/test-compatibilidad-pareja' => '/br/blog/por-que-fazer-teste-compatibilidade-casal-guia-completo'
     ];
     
     // Si existe mapeo directo, usarlo
