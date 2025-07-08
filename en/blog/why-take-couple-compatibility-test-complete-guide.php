@@ -71,7 +71,7 @@ include '../includes/header.php';
                 <h3>🧮 Discover your compatibility now</h3>
                 <p>At Numeragic we have a <a href="../en/compatibility" target="_blank">super easy-to-use calculator</a> that will analyze your numerological compatibility in minutes.</p>
                 <div class="calculator-links">
-                    <a href="../en/compatibility" target="_blank" class="calculator-link">💕 Compatibility calculator</a>
+                    <a href="../compatibility" target="_blank" class="calculator-link">💕 Compatibility calculator</a>
                 </div>
             </div>
 
