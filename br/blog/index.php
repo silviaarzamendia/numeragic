@@ -15,7 +15,26 @@ include '../includes/header.php';
 
     <!-- Grid de Artigos -->
     <div class="articles-grid">
-        
+    
+
+    <article class="article-card">
+        <div class="article-image" style="background-image: url('../../images/blog/thumbnails/test-compatibilidad-pareja.jpg');">
+            
+        </div>
+        <div class="article-content">
+            <span class="article-category">Relacionamentos e amor</span>
+            <h2 class="article-title">
+                <a href="por-que-fazer-teste-compatibilidade-casal-guia-completo">Por que fazer um teste de compatibilidade de casal? O guia completo para fortalecer seu relacionamento</a>
+            </h2>
+            <p class="article-excerpt">
+                Descubra os benefícios de fazer um teste de compatibilidade de casal e como usar os resultados para fortalecer seu relacionamento. Inclui calculadora de compatibilidade numerológica gratuita.
+            </p>
+            <div class="article-meta">
+                <span>📅 Julho 2025</span>
+                <a href="por-que-fazer-teste-compatibilidade-casal-guia-completo" class="read-more">Ler mais →</a>
+            </div>
+        </div>
+    </article>
 
     <article class="article-card">
         <div class="article-image" style="background-image: url('../../images/blog/thumbnails/analisis-numerologia-donald-trump.jpg');">

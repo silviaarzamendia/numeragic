@@ -78,12 +78,12 @@ include 'includes/header.php';
             
             <div class="blog-articles">
 
-                <a href="/br/blog/analise-numerologica-donald-trump-imperio-empresarial" class="blog-article">
-                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/analisis-numerologia-donald-trump.jpg')"></div>
+                <a href="/br/blog/por-que-fazer-teste-compatibilidade-casal-guia-completo" class="blog-article">
+                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/test-compatibilidad-pareja.jpg')"></div>
                     <div class="blog-content">
-                        <span class="blog-category">Numerologia empresarial</span>
-                        <h3 class="blog-title">Análise numerológica de Donald Trump: Os números por trás do império empresarial</h3>
-                        <p class="blog-excerpt">Descubra os segredos numerológicos por trás do sucesso empresarial de Donald Trump e como construiu um império multimilionário...</p>
+                        <span class="blog-category">Relacionamentos e amor</span>
+                        <h3 class="blog-title">Por que fazer um teste de compatibilidade de casal? O guia completo para fortalecer seu relacionamento</h3>
+                        <p class="blog-excerpt">Descubra os benefícios de fazer um teste de compatibilidade de casal e como usar os resultados para fortalecer seu relacionamento. Inclui calculadora de compatibilidade numerológica gratuita...</p>
                         <span class="blog-more">Leia mais →</span>
                     </div>
                 </a>
