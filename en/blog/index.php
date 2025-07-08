@@ -15,6 +15,25 @@ include '../includes/header.php';
 
     <!-- Articles Grid -->
     <div class="articles-grid">
+
+        <article class="article-card">
+            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/test-compatibilidad-pareja.jpg');">
+                
+            </div>
+            <div class="article-content">
+                <span class="article-category">Relationships and love</span>
+                <h2 class="article-title">
+                    <a href="why-take-couple-compatibility-test-complete-guide">Why Take a Couple Compatibility Test? The Complete Guide to Strengthening Your Relationship</a>
+                </h2>
+                <p class="article-excerpt">
+                    Discover the benefits of taking a couple compatibility test and how to use the results to strengthen your relationship. Includes free numerological compatibility calculator.
+                </p>
+                <div class="article-meta">
+                    <span>📅 July 2025</span>
+                    <a href="why-take-couple-compatibility-test-complete-guide" class="read-more">Read more →</a>
+                </div>
+            </div>
+        </article>
         
         <article class="article-card">
             <div class="article-image" style="background-image: url('../../images/blog/thumbnails/analisis-numerologia-donald-trump.jpg');">

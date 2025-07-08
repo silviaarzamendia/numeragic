@@ -79,12 +79,12 @@ include 'includes/header.php';
             <div class="blog-articles">
                 
                  
-                <a href="/en/blog/numerological-analysis-donald-trump-business-empire" class="blog-article">
-                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/analisis-numerologia-donald-trump.jpg');"></div>
+                <a href="/en/blog/why-take-couple-compatibility-test-complete-guide" class="blog-article">
+                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/test-compatibilidad-pareja.jpg');"></div>
                     <div class="blog-content">
-                        <span class="blog-category">Business numerology</span>
-                        <h3 class="blog-title">Numerological Analysis of Donald Trump: The Numbers Behind the Business Empire</h3>
-                        <p class="blog-excerpt">Discover the numerological secrets behind Donald Trump's business success and how he built a multimillion-dollar empire using the energy of his personal numbers.</p>
+                        <span class="blog-category">Relationships and love</span>
+                        <h3 class="blog-title">Why Take a Couple Compatibility Test? The Complete Guide to Strengthening Your Relationship</h3>
+                        <p class="blog-excerpt">Discover the benefits of taking a couple compatibility test and how to use the results to strengthen your relationship. Includes free numerological compatibility calculator.</p>
                         <span class="blog-more">Read more →</span>
                     </div>
                 </a>
