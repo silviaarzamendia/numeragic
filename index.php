@@ -77,12 +77,12 @@ include 'includes/header.php';
             <h2>📚 Últimas notas sobre numerología</h2>
             
             <div class="blog-articles">
-                <a href="/blog/analisis-numerologico-donald-trump-imperio-empresarial" class="blog-article">
-                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/analisis-numerologia-donald-trump.jpg');"></div>
+                <a href="/blog/test-compatibilidad-pareja" class="blog-article">
+                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/test-compatibilidad-pareja.jpg');"></div>
                     <div class="blog-content">
-                        <span class="blog-category">Numerología empresarial</span>
-                        <h3 class="blog-title">Análisis numerológico de Donald Trump: Los números detrás del imperio empresarial</h3>
-                        <p class="blog-excerpt">Descubre los secretos numerológicos detrás del éxito empresarial de Donald Trump y cómo construyó un imperio multimillonario...</p>
+                        <span class="blog-category">Relaciones y amor</span>
+                        <h3 class="blog-title">¿Por qué hacer un test de compatibilidad de pareja? La guía completa para fortalecer tu relación</h3>
+                        <p class="blog-excerpt">Descubre los beneficios reales de hacer un test de compatibilidad de pareja y cómo usar los resultados para fortalecer tu relación...</p>
                         <span class="blog-more">Leer más →</span>
                     </div>
                 </a>
