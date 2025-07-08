@@ -16,6 +16,20 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://numeragic.com/$1 [R=301,L]
 
+# Convertir intentos de WordPress en visitas a la home
+RewriteRule ^wp-admin/.*$ / [R=301,L]
+RewriteRule ^wp-content/.*$ / [R=301,L]
+RewriteRule ^wp-includes/.*$ / [R=301,L]
+RewriteRule ^wordpress/.*$ / [R=301,L]
+RewriteRule ^xmlrpc\.php$ / [R=301,L]
+RewriteRule ^wp-login\.php$ / [R=301,L]
+RewriteRule ^wp-config\.php$ / [R=301,L]
+RewriteRule ^wp-.*\.php$ / [R=301,L]
+
+# Otros intentos comunes de exploit
+RewriteRule ^admin/.*$ / [R=301,L]
+RewriteRule ^administrator/.*$ / [R=301,L]
+
 # 2. Redirect /en sin slash a /en/ 
 RewriteRule ^en$ /en/ [R=301,L]
 
