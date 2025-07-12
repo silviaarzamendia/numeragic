@@ -282,6 +282,13 @@ function getMeaning(number) {
     
     html += `
         </div>
+        <!-- NUEVA SECCIÓN DE COLORES -->
+        <div class="info-box" style="margin-top: 20px; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+            <h4 style="margin-bottom: 15px; color: #4a5568;">🎨 Colores para tu marca</h4>
+            <div class="color-palette">
+                ${getColorsForNumber(number)}
+            </div>
+        </div>
         <p style="margin-top: 20px; font-style: italic; color: #667eea;"><strong>Consejo:</strong> ${meaning.advice}</p>
     `;
     
@@ -359,4 +366,68 @@ function getDeviceCategory() {
     if (width <= 768) return 'mobile';
     if (width <= 1024) return 'tablet';
     return 'desktop';
+}
+function getColorsForNumber(number) {
+    const colorData = {
+        1: {
+            colors: ['#FF4444', '#2E86AB', '#A23B72'],
+            names: ['Rojo líder', 'Azul confianza', 'Magenta innovador'],
+            explanation: 'Colores que reflejan tu liderazgo natural y energía pionera.'
+        },
+        2: {
+            colors: ['#67B7DC', '#E8F4FD', '#45B7D1'],
+            names: ['Azul armonía', 'Celeste suave', 'Turquesa equilibrio'], 
+            explanation: 'Tonos que transmiten colaboración y diplomacia.'
+        },
+        3: {
+            colors: ['#FFB800', '#FF6B35', '#F7931E'],
+            names: ['Amarillo creativo', 'Naranja expresivo', 'Dorado comunicativo'],
+            explanation: 'Colores vibrantes que estimulan la creatividad y comunicación.'
+        },
+        4: {
+            colors: ['#2F4858', '#8B4513', '#556B2F'],
+            names: ['Azul sólido', 'Marrón tierra', 'Verde estable'],
+            explanation: 'Colores que proyectan estabilidad y confianza.'
+        },
+        5: {
+            colors: ['#FF6B35', '#17A2B8', '#FFC107'],
+            names: ['Naranja dinámico', 'Turquesa aventura', 'Amarillo energía'],
+            explanation: 'Colores que reflejan tu energía dinámica y adaptable.'
+        },
+        6: {
+            colors: ['#28A745', '#FF69B4', '#CD853F'],
+            names: ['Verde cuidado', 'Rosa servicio', 'Beige calidez'],
+            explanation: 'Colores que transmiten cuidado y responsabilidad.'
+        },
+        7: {
+            colors: ['#6F42C1', '#4A90E2', '#708090'],
+            names: ['Violeta místico', 'Azul sabiduría', 'Gris plateado'],
+            explanation: 'Tonos que reflejan profundidad y conocimiento.'
+        },
+        8: {
+            colors: ['#1C1C1C', '#FFD700', '#B8860B'],
+            names: ['Negro poder', 'Dorado éxito', 'Bronce autoridad'],
+            explanation: 'Colores que proyectan autoridad y éxito material.'
+        },
+        9: {
+            colors: ['#DC3545', '#8A2BE2', '#4B0082'],
+            names: ['Rojo pasión', 'Violeta visión', 'Índigo sabiduría'],
+            explanation: 'Colores que expresan idealismo y visión global.'
+        }
+    };
+    
+    const data = colorData[number] || colorData[5];
+    
+    return `
+        <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+            ${data.colors.map((color, index) => 
+                `<div style="text-align: center; min-width: 80px;">
+                    <div style="width: 50px; height: 50px; background-color: ${color}; border-radius: 6px; margin: 0 auto 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"></div>
+                    <div style="font-size: 0.8em; font-weight: 500; margin-bottom: 2px;">${data.names[index]}</div>
+                    <div style="font-size: 0.7em; color: #666; font-family: monospace;">${color}</div>
+                </div>`
+            ).join('')}
+        </div>
+        <p style="font-size: 0.9em; color: #555; font-style: italic; margin-top: 10px; text-align: center;">${data.explanation}</p>
+    `;
 }
