@@ -103,7 +103,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Liderança, iniciativa, independência, coragem" },
                 { label: "Tipo de negócio", value: "Startups, consultoria, tecnologia, franquias" },
                 { label: "Energia", value: "Dinâmica e empreendedora" },
-                { label: "Potencial", value: "Alto para ser líder de mercado" }
+                { label: "Potencial", value: "Alto para ser líder de mercado" },
+                { label: "Cores para sua marca", value: getColorsForNumber(1) }
             ],
             advice: "Sua empresa tem potencial para liderar. Invista em inovação e seja o primeiro a explorar novos mercados."
         },
@@ -114,7 +115,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Cooperação, diplomacia, sensibilidade, equilíbrio" },
                 { label: "Tipo de negócio", value: "RH, mediação, hospitalidade, serviços ao cliente" },
                 { label: "Energia", value: "Harmoniosa e colaborativa" },
-                { label: "Potencial", value: "Excelente para parcerias estratégicas" }
+                { label: "Potencial", value: "Excelente para parcerias estratégicas" },
+                { label: "Cores para sua marca", value: getColorsForNumber(2) }
             ],
             advice: "Foque na construção de relacionamentos sólidos. Sua força está na capacidade de unir pessoas e criar parcerias."
         },
@@ -125,7 +127,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Criatividade, comunicação, otimismo, inspiração" },
                 { label: "Tipo de negócio", value: "Marketing, design, mídia, entretenimento, moda" },
                 { label: "Energia", value: "Criativa e inspiradora" },
-                { label: "Potencial", value: "Alto para inovação e expressão artística" }
+                { label: "Potencial", value: "Alto para inovação e expressão artística" },
+                { label: "Cores para sua marca", value: getColorsForNumber(3) }
             ],
             advice: "Use a criatividade como seu principal diferencial. Invista em comunicação visual impactante e marketing inovador."
         },
@@ -136,7 +139,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Estabilidade, organização, praticidade, confiabilidade" },
                 { label: "Tipo de negócio", value: "Construção, engenharia, contabilidade, logística" },
                 { label: "Energia", value: "Sólida e confiável" },
-                { label: "Potencial", value: "Excelente para crescimento sustentável" }
+                { label: "Potencial", value: "Excelente para crescimento sustentável" },
+                { label: "Cores para sua marca", value: getColorsForNumber(4) }
             ],
             advice: "Construa uma base sólida para seu negócio. Foque em processos eficientes e crescimento gradual mas consistente."
         },
@@ -147,7 +151,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Versatilidade, liberdade, aventura, dinamismo" },
                 { label: "Tipo de negócio", value: "Turismo, vendas, importação, eventos, tecnologia" },
                 { label: "Energia", value: "Dinâmica e adaptável" },
-                { label: "Potencial", value: "Alto para exploração de novos mercados" }
+                { label: "Potencial", value: "Alto para exploração de novos mercados" },
+                { label: "Cores para sua marca", value: getColorsForNumber(5) }
             ],
             advice: "Mantenha-se flexível e aberto a mudanças. Explore constantemente novos mercados e oportunidades."
         },
@@ -158,7 +163,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Responsabilidade, cuidado, harmonia, serviço" },
                 { label: "Tipo de negócio", value: "Saúde, educação, família, sustentabilidade, ONGs" },
                 { label: "Energia", value: "Carinhosa e responsável" },
-                { label: "Potencial", value: "Excelente para impacto social positivo" }
+                { label: "Potencial", value: "Excelente para impacto social positivo" },
+                { label: "Cores para sua marca", value: getColorsForNumber(6) }
             ],
             advice: "Foque no impacto social positivo. Construa uma marca que as pessoas confiem e admirem pela sua responsabilidade."
         },
@@ -169,7 +175,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Sabedoria, análise, intuição, especialização" },
                 { label: "Tipo de negócio", value: "Pesquisa, consultoria, tecnologia, espiritualidade" },
                 { label: "Energia", value: "Sábia e analítica" },
-                { label: "Potencial", value: "Alto para se tornar referência técnica" }
+                { label: "Potencial", value: "Alto para se tornar referência técnica" },
+                { label: "Cores para sua marca", value: getColorsForNumber(7) }
             ],
             advice: "Posicione-se como especialista no seu campo. Invista em conhecimento e diferenciação técnica."
         },
@@ -180,7 +187,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Ambição, poder, sucesso material, organização" },
                 { label: "Tipo de negócio", value: "Finanças, investimentos, corporações, luxo" },
                 { label: "Energia", value: "Poderosa e ambiciosa" },
-                { label: "Potencial", value: "Muito alto para sucesso financeiro" }
+                { label: "Potencial", value: "Muito alto para sucesso financeiro" },
+                { label: "Cores para sua marca", value: getColorsForNumber(8) }
             ],
             advice: "Pense grande e aja com autoridade. Foque em crescimento e resultados financeiros sólidos."
         },
@@ -191,7 +199,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Humanitarismo, generosidade, visão global, compaixão" },
                 { label: "Tipo de negócio", value: "ONGs, impacto social, educação, sustentabilidade" },
                 { label: "Energia", value: "Humanitária e transformadora" },
-                { label: "Potencial", value: "Excelente para impacto global positivo" }
+                { label: "Potencial", value: "Excelente para impacto global positivo" },
+                { label: "Cores para sua marca", value: getColorsForNumber(9) }
             ],
             advice: "Foque no impacto positivo no mundo. Construa uma missão que inspire e transforme comunidades."
         },
@@ -202,7 +211,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Inspiração, intuição, inovação, liderança visionária" },
                 { label: "Tipo de negócio", value: "Tecnologia inovadora, coaching, arte inspiradora" },
                 { label: "Energia", value: "Inspiradora e visionária" },
-                { label: "Potencial", value: "Extraordinário para mudança paradigmática" }
+                { label: "Potencial", value: "Extraordinário para mudança paradigmática" },
+                { label: "Cores para sua marca", value: getColorsForNumber(11) }
             ],
             advice: "Sua empresa pode inspirar mudanças significativas. Confie na sua intuição e visão inovadora."
         },
@@ -213,7 +223,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Manifestação, construção, visão prática, impacto" },
                 { label: "Tipo de negócio", value: "Grandes projetos, infraestrutura, transformação" },
                 { label: "Energia", value: "Construtora e manifestadora" },
-                { label: "Potencial", value: "Extraordinário para projetos de grande escala" }
+                { label: "Potencial", value: "Extraordinário para projetos de grande escala" },
+                { label: "Cores para sua marca", value: getColorsForNumber(22) }
             ],
             advice: "Sua empresa pode manifestar grandes visões. Foque em projetos ambiciosos com impacto duradouro."
         },
@@ -224,7 +235,8 @@ function getMeaning(number) {
                 { label: "Pontos fortes", value: "Cura, serviço universal, compaixão, transformação" },
                 { label: "Tipo de negócio", value: "Saúde, bem-estar, transformação pessoal" },
                 { label: "Energia", value: "Curadora e transformadora" },
-                { label: "Potencial", value: "Extraordinário para mudança positiva" }
+                { label: "Potencial", value: "Extraordinário para mudança positiva" },
+                { label: "Cores para sua marca", value: getColorsForNumber(33) }
             ],
             advice: "Sua empresa pode curar e transformar vidas. O serviço desinteressado será seu caminho para o sucesso."
         }
@@ -238,14 +250,23 @@ function getMeaning(number) {
         <div class="characteristics">
     `;
     
-    meaning.characteristics.forEach(char => {
+meaning.characteristics.forEach(char => {
+    if (char.label === "Cores para sua marca") {
+        html += `
+            <div class="char-item colors-wide" style="display: block;">
+                <strong>${char.label}</strong>
+                <div style="margin-top: 10px;">${char.value}</div>
+            </div>
+        `;
+    } else {
         html += `
             <div class="char-item">
                 <strong>${char.label}</strong>
                 <span>${char.value}</span>
             </div>
         `;
-    });
+    }
+});
     
     html += `
         </div>
@@ -352,4 +373,68 @@ function getDeviceCategory() {
     if (width <= 768) return 'mobile';
     if (width <= 1024) return 'tablet';
     return 'desktop';
+}
+function getColorsForNumber(number) {
+    const colorData = {
+        1: {
+            colors: ['#FF4444', '#2E86AB', '#A23B72'],
+            names: ['Vermelho líder', 'Azul confiança', 'Magenta inovador'],
+            explanation: 'Cores que refletem sua liderança natural e energia pioneira.'
+        },
+        2: {
+            colors: ['#67B7DC', '#E8F4FD', '#45B7D1'],
+            names: ['Azul harmonia', 'Celeste suave', 'Turquesa equilíbrio'], 
+            explanation: 'Tons que transmitem colaboração e diplomacia.'
+        },
+        3: {
+            colors: ['#FFB800', '#FF6B35', '#F7931E'],
+            names: ['Amarelo criativo', 'Laranja expressivo', 'Dourado comunicativo'],
+            explanation: 'Cores vibrantes que estimulam criatividade e comunicação.'
+        },
+        4: {
+            colors: ['#2F4858', '#8B4513', '#556B2F'],
+            names: ['Azul sólido', 'Marrom terra', 'Verde estável'],
+            explanation: 'Cores que projetam estabilidade e confiança.'
+        },
+        5: {
+            colors: ['#FF6B35', '#17A2B8', '#FFC107'],
+            names: ['Laranja dinâmico', 'Turquesa aventura', 'Amarelo energia'],
+            explanation: 'Cores que refletem sua energia dinâmica e adaptável.'
+        },
+        6: {
+            colors: ['#28A745', '#FF69B4', '#CD853F'],
+            names: ['Verde cuidado', 'Rosa serviço', 'Bege acolhedor'],
+            explanation: 'Cores que transmitem cuidado e responsabilidade.'
+        },
+        7: {
+            colors: ['#6F42C1', '#4A90E2', '#708090'],
+            names: ['Violeta místico', 'Azul sabedoria', 'Cinza prateado'],
+            explanation: 'Tons que refletem profundidade e conhecimento.'
+        },
+        8: {
+            colors: ['#1C1C1C', '#FFD700', '#B8860B'],
+            names: ['Preto poder', 'Dourado sucesso', 'Bronze autoridade'],
+            explanation: 'Cores que projetam autoridade e sucesso material.'
+        },
+        9: {
+            colors: ['#DC3545', '#8A2BE2', '#4B0082'],
+            names: ['Vermelho paixão', 'Violeta visão', 'Índigo sabedoria'],
+            explanation: 'Cores que expressam idealismo e visão global.'
+        }
+    };
+    
+    const data = colorData[number] || colorData[5];
+    
+    return `
+        <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+            ${data.colors.map((color, index) => 
+                `<div style="text-align: center; min-width: 80px;">
+                    <div style="width: 50px; height: 50px; background-color: ${color}; border-radius: 6px; margin: 0 auto 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"></div>
+                    <div style="font-size: 0.8em; font-weight: 500; margin-bottom: 2px;">${data.names[index]}</div>
+                    <div style="font-size: 0.7em; color: #666; font-family: monospace;">${color}</div>
+                </div>`
+            ).join('')}
+        </div>
+        <p style="font-size: 0.9em; color: #555; font-style: italic; margin-top: 10px; text-align: center;">${data.explanation}</p>
+    `;
 }

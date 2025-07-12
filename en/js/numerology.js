@@ -106,7 +106,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Leadership, innovation, independence" },
                 { label: "Business type", value: "Startups, technology, consulting" },
                 { label: "Energy", value: "Dynamic and entrepreneurial" },
-                { label: "Potential", value: "Very high for market leadership" }
+                { label: "Potential", value: "Very high for market leadership" },
+                { label: "Colors for your brand", value: getColorsForNumber(1) }
             ],
             advice: "This company is destined to be number one in its field. Focus on innovation and don't be afraid to take calculated risks."
         },
@@ -117,7 +118,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Cooperation, diplomacy, sensitivity" },
                 { label: "Business type", value: "Services, mediation, partnerships" },
                 { label: "Energy", value: "Harmonious and collaborative" },
-                { label: "Potential", value: "Excellent for strategic alliances" }
+                { label: "Potential", value: "Excellent for strategic alliances" },
+                { label: "Colors for your brand", value: getColorsForNumber(2) }
             ],
             advice: "Leverage the collaborative energy. Partnerships and joint ventures will be key to your success."
         },
@@ -128,7 +130,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Creativity, communication, optimism" },
                 { label: "Business type", value: "Marketing, arts, entertainment" },
                 { label: "Energy", value: "Joyful and expressive" },
-                { label: "Potential", value: "High in creative industries" }
+                { label: "Potential", value: "High in creative industries" },
+                { label: "Colors for your brand", value: getColorsForNumber(3) }
             ],
             advice: "Your company will shine in marketing and communication. Creativity will be your key differentiator."
         },
@@ -139,7 +142,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Stability, organization, reliability" },
                 { label: "Business type", value: "Construction, finance, manufacturing" },
                 { label: "Energy", value: "Solid and trustworthy" },
-                { label: "Potential", value: "Excellent for sustained growth" }
+                { label: "Potential", value: "Excellent for sustained growth" },
+                { label: "Colors for your brand", value: getColorsForNumber(4) }
             ],
             advice: "Build on solid foundations. Trust and quality will be your best marketing tools."
         },
@@ -150,7 +154,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Adaptability, freedom, dynamism" },
                 { label: "Business type", value: "Travel, technology, commerce" },
                 { label: "Energy", value: "Versatile and adaptable" },
-                { label: "Potential", value: "High in changing markets" }
+                { label: "Potential", value: "High in changing markets" },
+                { label: "Colors for your brand", value: getColorsForNumber(5) }
             ],
             advice: "Stay flexible and adaptable. Market changes will be opportunities for you."
         },
@@ -161,7 +166,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Responsibility, care, service" },
                 { label: "Business type", value: "Health, education, family" },
                 { label: "Energy", value: "Nurturing and protective" },
-                { label: "Potential", value: "Very high in human services" }
+                { label: "Potential", value: "Very high in human services" },
+                { label: "Colors for your brand", value: getColorsForNumber(6) }
             ],
             advice: "Focus on customer service and social responsibility. Your company can make a real difference."
         },
@@ -172,7 +178,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Analysis, specialization, precision" },
                 { label: "Business type", value: "Research, technology, consulting" },
                 { label: "Energy", value: "Analytical and specialized" },
-                { label: "Potential", value: "Excellent in specific niches" }
+                { label: "Potential", value: "Excellent in specific niches" },
+                { label: "Colors for your brand", value: getColorsForNumber(7) }
             ],
             advice: "Become the expert in your industry. Deep specialization will be your competitive advantage."
         },
@@ -183,7 +190,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Material success, authority, achievements" },
                 { label: "Business type", value: "Finance, real estate, corporate" },
                 { label: "Energy", value: "Powerful and ambitious" },
-                { label: "Potential", value: "Very high for great achievements" }
+                { label: "Potential", value: "Very high for great achievements" },
+                { label: "Colors for your brand", value: getColorsForNumber(8) }
             ],
             advice: "Think big. Your company has potential for significant material achievements and recognition."
         },
@@ -194,7 +202,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Universal vision, service, compassion" },
                 { label: "Business type", value: "NGOs, social impact, global" },
                 { label: "Energy", value: "Inspiring and universal" },
-                { label: "Potential", value: "High for global impact" }
+                { label: "Potential", value: "High for global impact" },
+                { label: "Colors for your brand", value: getColorsForNumber(9) }
             ],
             advice: "Your company can have a positive impact on the world. Focus on long-term vision and common good."
         },
@@ -205,7 +214,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Inspiration, intuition, spiritual leadership" },
                 { label: "Business type", value: "Coaching, spirituality, innovation" },
                 { label: "Energy", value: "Inspirational and visionary" },
-                { label: "Potential", value: "Extraordinary for inspiring changes" }
+                { label: "Potential", value: "Extraordinary for inspiring changes" },
+                { label: "Colors for your brand", value: getColorsForNumber(11) }
             ],
             advice: "Your company can inspire and transform entire industries. Trust your intuition and unique vision."
         },
@@ -216,7 +226,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Practical vision, construction, materialization" },
                 { label: "Business type", value: "Large projects, infrastructure" },
                 { label: "Energy", value: "Visionary and practical" },
-                { label: "Potential", value: "Extraordinary for great achievements" }
+                { label: "Potential", value: "Extraordinary for great achievements" },
+                { label: "Colors for your brand", value: getColorsForNumber(22) }
             ],
             advice: "Your company can build something that endures over time. Combine your vision with practical action."
         },
@@ -227,7 +238,8 @@ function getMeaning(number) {
                 { label: "Strengths", value: "Healing, universal service, compassion" },
                 { label: "Business type", value: "Health, wellness, transformation" },
                 { label: "Energy", value: "Healing and transformative" },
-                { label: "Potential", value: "Extraordinary for positive change" }
+                { label: "Potential", value: "Extraordinary for positive change" },
+                { label: "Colors for your brand", value: getColorsForNumber(33) }
             ],
             advice: "Your company can heal and transform lives. Selfless service will be your path to success."
         }
@@ -241,14 +253,23 @@ function getMeaning(number) {
         <div class="characteristics">
     `;
     
-    meaning.characteristics.forEach(char => {
+meaning.characteristics.forEach(char => {
+    if (char.label === "Colors for your brand") {
+        html += `
+            <div class="char-item colors-wide" style="display: block;">
+                <strong>${char.label}</strong>
+                <div style="margin-top: 10px;">${char.value}</div>
+            </div>
+        `;
+    } else {
         html += `
             <div class="char-item">
                 <strong>${char.label}</strong>
                 <span>${char.value}</span>
             </div>
         `;
-    });
+    }
+});
     
     html += `
         </div>
@@ -360,4 +381,68 @@ function getDeviceCategory() {
     if (width <= 768) return 'mobile';
     if (width <= 1024) return 'tablet';
     return 'desktop';
+}
+function getColorsForNumber(number) {
+    const colorData = {
+        1: {
+            colors: ['#FF4444', '#2E86AB', '#A23B72'],
+            names: ['Leader red', 'Trust blue', 'Innovative magenta'],
+            explanation: 'Colors that reflect your natural leadership and pioneering energy.'
+        },
+        2: {
+            colors: ['#67B7DC', '#E8F4FD', '#45B7D1'],
+            names: ['Harmony blue', 'Soft sky', 'Balance turquoise'], 
+            explanation: 'Tones that convey collaboration and diplomacy.'
+        },
+        3: {
+            colors: ['#FFB800', '#FF6B35', '#F7931E'],
+            names: ['Creative yellow', 'Expressive orange', 'Communicative gold'],
+            explanation: 'Vibrant colors that stimulate creativity and communication.'
+        },
+        4: {
+            colors: ['#2F4858', '#8B4513', '#556B2F'],
+            names: ['Solid blue', 'Earth brown', 'Stable green'],
+            explanation: 'Colors that project stability and trust.'
+        },
+        5: {
+            colors: ['#FF6B35', '#17A2B8', '#FFC107'],
+            names: ['Dynamic orange', 'Adventure teal', 'Energy yellow'],
+            explanation: 'Colors that reflect your dynamic and adaptable energy.'
+        },
+        6: {
+            colors: ['#28A745', '#FF69B4', '#CD853F'],
+            names: ['Caring green', 'Service pink', 'Warmth beige'],
+            explanation: 'Colors that convey care and responsibility.'
+        },
+        7: {
+            colors: ['#6F42C1', '#4A90E2', '#708090'],
+            names: ['Mystic violet', 'Wisdom blue', 'Silver gray'],
+            explanation: 'Tones that reflect depth and knowledge.'
+        },
+        8: {
+            colors: ['#1C1C1C', '#FFD700', '#B8860B'],
+            names: ['Power black', 'Success gold', 'Authority bronze'],
+            explanation: 'Colors that project authority and material success.'
+        },
+        9: {
+            colors: ['#DC3545', '#8A2BE2', '#4B0082'],
+            names: ['Passion red', 'Vision violet', 'Wisdom indigo'],
+            explanation: 'Colors that express idealism and global vision.'
+        }
+    };
+    
+    const data = colorData[number] || colorData[5];
+    
+    return `
+        <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+            ${data.colors.map((color, index) => 
+                `<div style="text-align: center; min-width: 80px;">
+                    <div style="width: 50px; height: 50px; background-color: ${color}; border-radius: 6px; margin: 0 auto 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"></div>
+                    <div style="font-size: 0.8em; font-weight: 500; margin-bottom: 2px;">${data.names[index]}</div>
+                    <div style="font-size: 0.7em; color: #666; font-family: monospace;">${color}</div>
+                </div>`
+            ).join('')}
+        </div>
+        <p style="font-size: 0.9em; color: #555; font-style: italic; margin-top: 10px; text-align: center;">${data.explanation}</p>
+    `;
 }
