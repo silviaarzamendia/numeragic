@@ -301,7 +301,13 @@ meaning.characteristics.forEach(char => {
     }
 });
     
+    html += `
+        </div>
+       
+        <p style="margin-top: 20px; font-style: italic; color: #667eea;"><strong>Consejo:</strong> ${meaning.advice}</p>
+    `;
     
+    return html;
 }
 
 // Permitir calcular con Enter
