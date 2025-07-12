@@ -283,23 +283,23 @@ function getMeaning(number) {
         <div class="characteristics">
     `;
     
-    meaning.characteristics.forEach(char => {
-        if (char.label === "Colores para tu marca") {
-            html += `
-                <div class="char-item" style="display: block;">
-                    <strong>${char.label}</strong>
-                    <div style="margin-top: 10px;">${char.value}</div>
-                </div>
-            `;
-        } else {
-            html += `
-                <div class="char-item">
-                    <strong>${char.label}</strong>
-                    <span>${char.value}</span>
-                </div>
-            `;
-        }
-    });
+meaning.characteristics.forEach(char => {
+    if (char.label === "Colores para tu marca") {
+        html += `
+            <div class="char-item colors-wide" style="display: block;">
+                <strong>${char.label}</strong>
+                <div style="margin-top: 10px;">${char.value}</div>
+            </div>
+        `;
+    } else {
+        html += `
+            <div class="char-item">
+                <strong>${char.label}</strong>
+                <span>${char.value}</span>
+            </div>
+        `;
+    }
+});
     
     html += `
         </div>
