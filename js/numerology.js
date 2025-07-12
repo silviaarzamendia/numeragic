@@ -136,7 +136,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Liderazgo, innovación, independencia" },
                 { label: "Tipo de negocio", value: "Startups, tecnología, consultoría, emprendimientos innovadores" },
                 { label: "Energía", value: "Dinámica y emprendedora" },
-                { label: "Potencial", value: "Muy alto para liderar mercados" }
+                { label: "Potencial", value: "Muy alto para liderar mercados" },
+                { label: "Colores para tu marca", value: getColorsForNumber(1) }
             ],
             advice: "Tu empresa o emprendimiento está destinado a ser número uno en su campo. Enfócate en la innovación y no temas tomar riesgos calculados."
         },
@@ -147,7 +148,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Cooperación, diplomacia, sensibilidad" },
                 { label: "Tipo de negocio", value: "Servicios, relaciones públicas, mediación" },
                 { label: "Energía", value: "Colaborativa y armoniosa" },
-                { label: "Potencial", value: "Excelente para sociedades y alianzas" }
+                { label: "Potencial", value: "Excelente para sociedades y alianzas" },
+                { label: "Colores para tu marca", value: getColorsForNumber(2) }
             ],
             advice: "El éxito llegará través de la colaboración. Busca socios estratégicos y enfócate en las relaciones humanas."
         },
@@ -158,7 +160,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Creatividad, comunicación, optimismo" },
                 { label: "Tipo de negocio", value: "Medios, arte, entretenimiento, marketing" },
                 { label: "Energía", value: "Creativa y expresiva" },
-                { label: "Potencial", value: "Alto para inspirar y entretener" }
+                { label: "Potencial", value: "Alto para inspirar y entretener" },
+                { label: "Colores para tu marca", value: getColorsForNumber(3) }
             ],
             advice: "Usa tu creatividad para destacar. La comunicación efectiva será tu ventaja competitiva principal."
         },
@@ -169,7 +172,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Estabilidad, metodología, perseverancia" },
                 { label: "Tipo de negocio", value: "Construcción, manufactura, finanzas" },
                 { label: "Energía", value: "Estable y confiable" },
-                { label: "Potencial", value: "Excelente para crecimiento sostenido" }
+                { label: "Potencial", value: "Excelente para crecimiento sostenido" },
+                { label: "Colores para tu marca", value: getColorsForNumber(4) }
             ],
             advice: "La constancia será tu éxito. Construye bases sólidas y mantén la disciplina en tus procesos."
         },
@@ -180,7 +184,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Adaptabilidad, libertad, innovación" },
                 { label: "Tipo de negocio", value: "Tecnología, viajes, emprendimientos digitales, startups disruptivas" },
                 { label: "Energía", value: "Libre y adaptable" },
-                { label: "Potencial", value: "Excelente para mercados cambiantes" }
+                { label: "Potencial", value: "Excelente para mercados cambiantes" },
+                { label: "Colores para tu marca", value: getColorsForNumber(5) }
             ],
             advice: "Tu emprendimiento prosperará con la versatilidad. Mantente flexible y aprovecha las nuevas oportunidades del mercado."
         },
@@ -191,7 +196,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Responsabilidad, cuidado, armonía" },
                 { label: "Tipo de negocio", value: "Salud, educación, servicios familiares" },
                 { label: "Energía", value: "Nutritiva y protectora" },
-                { label: "Potencial", value: "Alto para generar confianza y lealtad" }
+                { label: "Potencial", value: "Alto para generar confianza y lealtad" },
+                { label: "Colores para tu marca", value: getColorsForNumber(6) }
             ],
             advice: "El servicio genuino será tu éxito. Enfócate en cuidar y nutrir a tus clientes como familia."
         },
@@ -202,7 +208,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Sabiduría, análisis, especialización" },
                 { label: "Tipo de negocio", value: "Investigación, consultoría, tecnología" },
                 { label: "Energía", value: "Analítica y especializada" },
-                { label: "Potencial", value: "Excelente para nichos especializados" }
+                { label: "Potencial", value: "Excelente para nichos especializados" },
+                { label: "Colores para tu marca", value: getColorsForNumber(7) }
             ],
             advice: "La especialización será tu ventaja. Enfócate en ser el experto en tu campo específico."
         },
@@ -213,7 +220,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Poder, éxito material, organización" },
                 { label: "Tipo de negocio", value: "Finanzas, bienes raíces, corporaciones" },
                 { label: "Energía", value: "Poderosa y ambiciosa" },
-                { label: "Potencial", value: "Muy alto para éxito financiero" }
+                { label: "Potencial", value: "Muy alto para éxito financiero" },
+                { label: "Colores para tu marca", value: getColorsForNumber(8) }
             ],
             advice: "El éxito material está en tu destino. Mantén la integridad mientras construyes tu imperio."
         },
@@ -224,7 +232,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Humanitarismo, visión global, generosidad" },
                 { label: "Tipo de negocio", value: "ONGs, educación global, sostenibilidad" },
                 { label: "Energía", value: "Humanitaria y visionaria" },
-                { label: "Potencial", value: "Alto para impacto social positivo" }
+                { label: "Potencial", value: "Alto para impacto social positivo" },
+                { label: "Colores para tu marca", value: getColorsForNumber(9) }
             ],
             advice: "Tu misión trasciende el dinero. Enfócate en cómo tu empresa puede mejorar el mundo."
         },
@@ -235,7 +244,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Iluminación, inspiración, intuición" },
                 { label: "Tipo de negocio", value: "Innovación, espiritualidad, liderazgo" },
                 { label: "Energía", value: "Inspiradora e intuitiva" },
-                { label: "Potencial", value: "Extraordinario para transformar industrias" }
+                { label: "Potencial", value: "Extraordinario para transformar industrias" },
+                { label: "Colores para tu marca", value: getColorsForNumber(11) }
             ],
             advice: "Tu empresa puede iluminar nuevos caminos. Confía en tu intuición y lidera con el ejemplo."
         },
@@ -246,7 +256,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Visión práctica, construcción masiva, liderazgo" },
                 { label: "Tipo de negocio", value: "Grandes proyectos, infraestructura, tecnología" },
                 { label: "Energía", value: "Visionaria y práctica" },
-                { label: "Potencial", value: "Extraordinario para proyectos masivos" }
+                { label: "Potencial", value: "Extraordinario para proyectos masivos" },
+                { label: "Colores para tu marca", value: getColorsForNumber(22) }
             ],
             advice: "Puedes construir algo que perdure generaciones. Piensa en grande pero mantén los pies en la tierra."
         },
@@ -257,7 +268,8 @@ function getMeaning(number) {
                 { label: "Fortalezas", value: "Sanación, servicio universal, compasión" },
                 { label: "Tipo de negocio", value: "Salud, bienestar, transformación" },
                 { label: "Energía", value: "Sanadora y transformadora" },
-                { label: "Potencial", value: "Extraordinario para cambio positivo" }
+                { label: "Potencial", value: "Extraordinario para cambio positivo" },
+                { label: "Colores para tu marca", value: getColorsForNumber(33) }
             ],
             advice: "Tu empresa puede sanar y transformar vidas. El servicio desinteresado será tu camino al éxito."
         }
@@ -272,12 +284,21 @@ function getMeaning(number) {
     `;
     
     meaning.characteristics.forEach(char => {
-        html += `
-            <div class="char-item">
-                <strong>${char.label}</strong>
-                <span>${char.value}</span>
-            </div>
-        `;
+        if (char.label === "Colores para tu marca") {
+            html += `
+                <div class="char-item" style="display: block;">
+                    <strong>${char.label}</strong>
+                    <div style="margin-top: 10px;">${char.value}</div>
+                </div>
+            `;
+        } else {
+            html += `
+                <div class="char-item">
+                    <strong>${char.label}</strong>
+                    <span>${char.value}</span>
+                </div>
+            `;
+        }
     });
     
     html += `
