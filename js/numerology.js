@@ -301,19 +301,7 @@ meaning.characteristics.forEach(char => {
     }
 });
     
-    html += `
-        </div>
-        <!-- NUEVA SECCIÓN DE COLORES -->
-        <div class="info-box" style="margin-top: 20px; padding: 15px; background: #f8f9fa; border-radius: 8px;">
-            <h4 style="margin-bottom: 15px; color: #4a5568;">🎨 Colores para tu marca</h4>
-            <div class="color-palette">
-                ${getColorsForNumber(number)}
-            </div>
-        </div>
-        <p style="margin-top: 20px; font-style: italic; color: #667eea;"><strong>Consejo:</strong> ${meaning.advice}</p>
-    `;
     
-    return html;
 }
 
 // Permitir calcular con Enter
