@@ -1,7 +1,7 @@
 <?php
 /**
  * Editor de Posts - Admin Numeragic Blog
- * MEJORADO: Preserva datos del formulario cuando hay errores de validación
+ * VERSIÓN CORREGIDA: Compatible con tu estructura actual de GitHub
  */
 
 // Incluir configuración y clases
@@ -24,7 +24,7 @@ $error_message = '';
 $editing_post = null;
 $post_id = null;
 
-// Variable para preservar datos del formulario en caso de error
+// MEJORA: Variable para preservar datos del formulario en caso de error
 $form_data = [];
 
 if (isset($_GET['id'])) {
@@ -48,8 +48,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
         switch ($action) {
             case 'save_post':
-                // IMPORTANTE: Preservar todos los datos POST para mostrarlos en caso de error
-                $form_data = [
+                // MEJORA: Preservar todos los datos POST para mostrarlos en caso de error
+                $post_data = [
                     'id' => $post_id,
                     'title_es' => trim($_POST['title_es'] ?? ''),
                     'title_en' => trim($_POST['title_en'] ?? ''),
@@ -81,26 +81,30 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     'image_alt_br' => trim($_POST['image_alt_br'] ?? ''),
                 ];
                 
+                // MEJORA: Preservar los datos ingresados para mostrar en caso de error
+                $form_data = $post_data;
+                
                 // Manejar fecha/hora de publicación
-                if ($form_data['status'] === 'scheduled') {
+                if ($post_data['status'] === 'scheduled') {
                     $publish_date = $_POST['publish_date'] ?? '';
                     $publish_time = $_POST['publish_time'] ?? '12:00';
                     
                     if ($publish_date) {
-                        $form_data['published_at'] = $publish_date . ' ' . $publish_time . ':00';
+                        $post_data['published_at'] = $publish_date . ' ' . $publish_time . ':00';
+                        $form_data['published_at'] = $post_data['published_at']; // Preservar también
                     }
-                } elseif ($form_data['status'] === 'published' && !$editing_post) {
-                    $form_data['published_at'] = date('Y-m-d H:i:s');
+                } elseif ($post_data['status'] === 'published' && !$editing_post) {
+                    $post_data['published_at'] = date('Y-m-d H:i:s');
                 }
                 
                 // Intentar guardar
-                $result = $blog_manager->savePost($form_data);
+                $result = $blog_manager->savePost($post_data);
                 
                 if ($result['success']) {
                     $success_message = $result['message'];
                     
                     // Generar archivos si se publicó
-                    if ($form_data['status'] === 'published') {
+                    if ($post_data['status'] === 'published') {
                         $file_result = $file_generator->generatePostFiles($result['post_id']);
                         if (!$file_result['success']) {
                             $error_message = 'Post guardado pero error generando archivos: ' . $file_result['message'];
@@ -119,63 +123,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     
                 } else {
                     $error_message = $result['message'];
-                    // NO borrar $form_data - mantener lo que el usuario ingresó
+                    // IMPORTANTE: NO borrar $form_data - mantener lo que el usuario ingresó
                 }
                 break;
-            case 'auto_save_draft':
-            // Verificar que sea una petición AJAX
-            if (empty($_SERVER['HTTP_X_REQUESTED_WITH']) || strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) !== 'xmlhttprequest') {
-                http_response_code(400);
-                echo json_encode(['success' => false, 'message' => 'Solo peticiones AJAX']);
-                exit;
-            }
-            
-            // Solo auto-guardar si estamos editando un post existente
-            if (!$post_id) {
-                echo json_encode(['success' => false, 'message' => 'Auto-guardado solo para posts existentes']);
-                exit;
-            }
-            
-            // Recopilar datos para auto-guardado
-            $auto_save_data = [
-                'id' => $post_id,
-                'title_es' => trim($_POST['title_es'] ?? ''),
-                'title_en' => trim($_POST['title_en'] ?? ''),
-                'title_br' => trim($_POST['title_br'] ?? ''),
-                'content_es' => trim($_POST['content_es'] ?? ''),
-                'content_en' => trim($_POST['content_en'] ?? ''),
-                'content_br' => trim($_POST['content_br'] ?? ''),
-                'excerpt_es' => trim($_POST['excerpt_es'] ?? ''),
-                'excerpt_en' => trim($_POST['excerpt_en'] ?? ''),
-                'excerpt_br' => trim($_POST['excerpt_br'] ?? ''),
-                'meta_description_es' => trim($_POST['meta_description_es'] ?? ''),
-                'meta_description_en' => trim($_POST['meta_description_en'] ?? ''),
-                'meta_description_br' => trim($_POST['meta_description_br'] ?? ''),
-                'meta_keywords_es' => trim($_POST['meta_keywords_es'] ?? ''),
-                'meta_keywords_en' => trim($_POST['meta_keywords_en'] ?? ''),
-                'meta_keywords_br' => trim($_POST['meta_keywords_br'] ?? ''),
-                'slug_es' => trim($_POST['slug_es'] ?? ''),
-                'slug_en' => trim($_POST['slug_en'] ?? ''),
-                'slug_br' => trim($_POST['slug_br'] ?? ''),
-                'category_id' => intval($_POST['category_id'] ?? 0) ?: null,
-                'tags' => $_POST['tags'] ?? [],
-                'author' => $_POST['author'] ?? 'Numeragic Team',
-                'image_list' => $_POST['image_list'] ?? '',
-                'image_content' => $_POST['image_content'] ?? '',
-                'image_alt_es' => trim($_POST['image_alt_es'] ?? ''),
-                'image_alt_en' => trim($_POST['image_alt_en'] ?? ''),
-                'image_alt_br' => trim($_POST['image_alt_br'] ?? ''),
-                'status' => 'draft' // Forzar a borrador para auto-guardado
-            ];
-            
-            // Intentar auto-guardar
-            $result = $blog_manager->autoSaveDraft($auto_save_data);
-            
-            // Devolver respuesta JSON
-            header('Content-Type: application/json');
-            echo json_encode($result);
-            exit;
-            break;
         }
     }
 }
@@ -195,7 +145,7 @@ if (empty($form_data) && !$editing_post) {
     ];
 }
 
-// Función helper para obtener valor del formulario
+// MEJORA: Función helper para obtener valor del formulario de forma segura
 function getFormValue($key, $form_data, $default = '') {
     return htmlspecialchars($form_data[$key] ?? $default);
 }
@@ -223,16 +173,15 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
     <!-- CSS existente del admin -->
     <link rel="stylesheet" href="assets/admin.css">
     
-    <!-- Estilos adicionales para preservación de datos -->
+    <!-- MEJORA: Estilos adicionales para preservación de datos -->
     <style>
-        .form-preserved {
-            border-left: 3px solid #17a2b8;
-            background: #f8f9fa;
-        }
-        
-        .error-highlight {
-            border-left: 3px solid #dc3545 !important;
-            background: #fff5f5;
+        .preserved-data-notice {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            border-radius: 4px;
+            padding: 0.75rem;
+            margin-bottom: 1rem;
+            color: #0c5460;
         }
         
         .char-counter.over-limit {
@@ -246,13 +195,9 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
             margin-top: 0.25rem;
         }
         
-        .preserved-data-notice {
-            background: #d1ecf1;
-            border: 1px solid #bee5eb;
-            border-radius: 4px;
-            padding: 0.75rem;
-            margin-bottom: 1rem;
-            color: #0c5460;
+        .error-highlight {
+            border-left: 3px solid #dc3545 !important;
+            background: #fff5f5;
         }
     </style>
 </head>
@@ -298,7 +243,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                         ❌ <?php echo htmlspecialchars($error_message); ?>
                     </div>
                     
-                    <!-- Aviso de datos preservados -->
+                    <!-- MEJORA: Aviso de datos preservados -->
                     <div class="preserved-data-notice">
                         📋 <strong>Tus datos se han preservado.</strong> Corrige el error y vuelve a enviar sin perder tu trabajo.
                     </div>
@@ -564,8 +509,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 </div>
                 
                 <input type="file" id="imageListInput" accept="image/*" style="display: none;">
-                <input type="hidden" name="image_list" form="postForm" 
-                       value="<?php echo getFormValue('image_list', $form_data); ?>">
+                <input type="hidden" name="image_list" form="postForm" value="<?php echo getFormValue('image_list', $form_data); ?>">
                 
                 <div class="form-group" style="margin-top: 1rem;">
                     <label>Alt Text por idioma:</label>
@@ -593,16 +537,13 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 </div>
                 
                 <input type="file" id="imageContentInput" accept="image/*" style="display: none;">
-                <input type="hidden" name="image_content" form="postForm" 
-                       value="<?php echo getFormValue('image_content', $form_data); ?>">
+                <input type="hidden" name="image_content" form="postForm" value="<?php echo getFormValue('image_content', $form_data); ?>">
             </div>
         </div>
     </main>
 
-    <!-- JavaScript mejorado para validación y preservación -->
+    <!-- MEJORA: JavaScript para validación y preservación -->
     <script>
-        // === Funcionalidad existente ===
-        
         // Tabs de idiomas
         document.querySelectorAll('.language-tab').forEach(tab => {
             tab.addEventListener('click', function() {
@@ -617,9 +558,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
             });
         });
         
-        // === NUEVA FUNCIONALIDAD: Validación en tiempo real ===
-        
-        // Contadores de caracteres
+        // MEJORA: Contadores de caracteres con validación
         function updateCharCounter(textarea) {
             const counter = document.querySelector(`.char-counter[data-target="${textarea.id}"]`);
             if (counter) {
@@ -644,22 +583,8 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
             textarea.addEventListener('input', () => updateCharCounter(textarea));
         });
         
-        // Validación antes del envío
+        // MEJORA: Validación antes del envío
         document.getElementById('postForm').addEventListener('submit', function(e) {
-
-
-            // Mostrar indicador de guardado
-            const submitBtn = this.querySelector('button[type="submit"]');
-            const originalText = submitBtn.textContent;
-            submitBtn.textContent = '💾 Guardando...';
-            submitBtn.disabled = true;
-            
-            // Restaurar botón si hay error (el éxito redirige o recarga)
-            setTimeout(() => {
-                submitBtn.textContent = originalText;
-                submitBtn.disabled = false;
-            }, 5000);
-            
             let hasErrors = false;
             const errors = [];
             
@@ -724,6 +649,18 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                     return false;
                 }
             }
+            
+            // Mostrar indicador de guardado
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = '💾 Guardando...';
+            submitBtn.disabled = true;
+            
+            // Restaurar botón si hay error (el éxito redirige o recarga)
+            setTimeout(() => {
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            }, 5000);
         });
         
         // Mostrar/ocultar campos de programación
@@ -744,107 +681,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
         document.getElementById('status').addEventListener('change', toggleScheduleFields);
         toggleScheduleFields(); // Ejecutar al cargar
         
-        // Auto-guardar borrador cada 2 minutos
-        let autoSaveInterval;
-        function startAutoSave() {
-    let lastSaveData = '';
-    
-    autoSaveInterval = setInterval(() => {
-        const form = document.getElementById('postForm');
-        const formData = new FormData(form);
-        formData.set('action', 'auto_save_draft');
-        
-        // Convertir a string para comparar si cambió
-        const currentData = Array.from(formData.entries()).join('|');
-        
-        // Solo guardar si hay cambios
-        if (currentData === lastSaveData) {
-            return;
-        }
-        
-        // Agregar header para petición AJAX
-        const xhr = new XMLHttpRequest();
-        xhr.open('POST', window.location.href, true);
-        xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
-        
-        xhr.onload = function() {
-            if (xhr.status === 200) {
-                try {
-                    const response = JSON.parse(xhr.responseText);
-                    if (response.success) {
-                        lastSaveData = currentData;
-                        console.log('✓ Borrador auto-guardado:', new Date().toLocaleTimeString());
-                        showAutoSaveIndicator('success');
-                    } else {
-                        console.log('Auto-guardado omitido:', response.message);
-                    }
-                } catch (e) {
-                    console.log('Error parseando respuesta de auto-guardado:', e);
-                }
-            } else {
-                console.log('Error en auto-guardado. Status:', xhr.status);
-                showAutoSaveIndicator('error');
-            }
-        };
-        
-        xhr.onerror = function() {
-            console.log('Error de red en auto-guardado');
-            showAutoSaveIndicator('error');
-        };
-        
-        xhr.send(formData);
-    }, 120000); // 2 minutos
-}
-        
-        function showAutoSaveIndicator(type = 'success') {
-    let indicator = document.getElementById('autosave-indicator');
-    if (!indicator) {
-        indicator = document.createElement('div');
-        indicator.id = 'autosave-indicator';
-        indicator.style.cssText = `
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            padding: 8px 12px;
-            border-radius: 4px;
-            font-size: 12px;
-            z-index: 1000;
-            opacity: 0;
-            transition: opacity 0.3s;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        `;
-        document.body.appendChild(indicator);
-    }
-    
-    if (type === 'success') {
-        indicator.style.background = '#28a745';
-        indicator.style.color = 'white';
-        indicator.textContent = '✓ Borrador guardado automáticamente';
-    } else {
-        indicator.style.background = '#dc3545';
-        indicator.style.color = 'white';
-        indicator.textContent = '⚠ Error en auto-guardado';
-    }
-    
-    indicator.style.opacity = '1';
-    setTimeout(() => {
-        indicator.style.opacity = '0';
-    }, type === 'success' ? 2000 : 4000);
-}
-        
-        // Iniciar auto-guardado solo si es un post existente
-        <?php if ($editing_post): ?>
-        startAutoSave();
-        <?php endif; ?>
-        
-        // Detener auto-guardado al enviar el formulario
-        document.getElementById('postForm').addEventListener('submit', () => {
-            if (autoSaveInterval) {
-                clearInterval(autoSaveInterval);
-            }
-        });
-        
-        // Generar slugs automáticamente
+        // MEJORA: Generar slugs automáticamente
         function generateSlug(text) {
             return text
                 .toLowerCase()
@@ -876,18 +713,10 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
             }
         });
         
-        // === FUNCIONALIDAD DE IMÁGENES ===
-        
-        // Subida de imágenes
-        function handleImageUpload(inputId, targetType) {
-            const input = document.getElementById(inputId);
-            const hiddenInput = document.querySelector(`input[name="image_${targetType}"]`);
-            const uploadDiv = document.querySelector(`.image-upload[data-type="${targetType}"]`);
-            
-            input.addEventListener('change', function() {
-                const file = this.files[0];
-                if (!file) return;
-                
+        // MEJORA: Subida de imágenes (funcionalidad básica)
+        document.getElementById('imageListInput').addEventListener('change', function() {
+            const file = this.files[0];
+            if (file) {
                 // Validar tipo de archivo
                 if (!file.type.startsWith('image/')) {
                     alert('Por favor selecciona un archivo de imagen válido.');
@@ -900,67 +729,47 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                     return;
                 }
                 
-                // Crear FormData para subir la imagen
-                const formData = new FormData();
-                formData.append('action', 'upload_image');
-                formData.append('image', file);
-                formData.append('type', targetType);
-                formData.append('csrf_token', document.querySelector('input[name="csrf_token"]').value);
-                
-                // Mostrar indicador de carga
+                // Aquí deberías implementar la subida real
+                // Por ahora solo mostrar el nombre del archivo
+                const uploadDiv = document.querySelector('.image-upload[data-type="list"]');
                 uploadDiv.innerHTML = `
-                    <div style="text-align: center; padding: 2rem;">
-                        <div>📤 Subiendo imagen...</div>
-                        <small>Por favor espera</small>
-                    </div>
+                    <div>📤 Archivo seleccionado: ${file.name}</div>
+                    <small>Implementar subida real</small>
                 `;
+            }
+        });
+        
+        document.getElementById('imageContentInput').addEventListener('change', function() {
+            const file = this.files[0];
+            if (file) {
+                // Validar tipo de archivo
+                if (!file.type.startsWith('image/')) {
+                    alert('Por favor selecciona un archivo de imagen válido.');
+                    return;
+                }
                 
-                // Subir imagen
-                fetch('upload-image.php', {
-                    method: 'POST',
-                    body: formData
-                })
-                .then(response => response.json())
-                .then(data => {
-                    if (data.success) {
-                        // Actualizar interfaz con la imagen subida
-                        hiddenInput.value = data.filename;
-                        uploadDiv.innerHTML = `
-                            <img src="/images/blog/${data.filename}" class="image-preview" alt="Preview">
-                            <div class="image-filename">${data.filename}</div>
-                        `;
-                    } else {
-                        alert('Error subiendo imagen: ' + (data.message || 'Error desconocido'));
-                        // Restaurar interfaz original
-                        uploadDiv.innerHTML = `
-                            <div>📷 Click para subir imagen</div>
-                            <small>Para ${targetType === 'list' ? 'la lista de posts' : 'el artículo'}</small>
-                        `;
-                    }
-                })
-                .catch(error => {
-                    console.error('Error:', error);
-                    alert('Error subiendo imagen. Por favor intenta de nuevo.');
-                    // Restaurar interfaz original
-                    uploadDiv.innerHTML = `
-                        <div>📷 Click para subir imagen</div>
-                        <small>Para ${targetType === 'list' ? 'la lista de posts' : 'el artículo'}</small>
-                    `;
-                });
-            });
-        }
+                // Validar tamaño (máximo 5MB)
+                if (file.size > 5 * 1024 * 1024) {
+                    alert('La imagen es muy grande. Máximo 5MB permitido.');
+                    return;
+                }
+                
+                // Aquí deberías implementar la subida real
+                // Por ahora solo mostrar el nombre del archivo
+                const uploadDiv = document.querySelector('.image-upload[data-type="content"]');
+                uploadDiv.innerHTML = `
+                    <div>📤 Archivo seleccionado: ${file.name}</div>
+                    <small>Implementar subida real</small>
+                `;
+            }
+        });
         
-        // Inicializar subida de imágenes
-        handleImageUpload('imageListInput', 'list');
-        handleImageUpload('imageContentInput', 'content');
-        
-        // === ATAJOS DE TECLADO ===
-        
+        // MEJORA: Atajos de teclado
         document.addEventListener('keydown', function(e) {
             // Ctrl + S para guardar
             if (e.ctrlKey && e.key === 's') {
                 e.preventDefault();
-                document.getElementById('postForm').dispatchEvent(new Event('submit'));
+                document.getElementById('postForm').dispatchEvent(new Event('submit', {bubbles: true}));
             }
             
             // Ctrl + 1, 2, 3 para cambiar idiomas
@@ -974,35 +783,14 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
             }
         });
         
-        // Mostrar atajos disponibles
+        // Mostrar atajos disponibles en consola
         console.log(`
-        🚀 Atajos disponibles:
-        • Ctrl + S: Guardar post
-        • Ctrl + 1: Cambiar a Español
-        • Ctrl + 2: Cambiar a Inglés  
-        • Ctrl + 3: Cambiar a Portugués
+🚀 Atajos disponibles:
+• Ctrl + S: Guardar post
+• Ctrl + 1: Cambiar a Español
+• Ctrl + 2: Cambiar a Inglés  
+• Ctrl + 3: Cambiar a Portugués
         `);
-        /**
-         * Función para verificar si es una petición AJAX de auto-guardado
-         */
-        function isAutoSaveRequest() {
-            return isset($_POST['action']) && $_POST['action'] === 'auto_save_draft' &&
-                !empty($_SERVER['HTTP_X_REQUESTED_WITH']) && 
-                strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) === 'xmlhttprequest';
-        }
-
-        /**
-         * Función para manejar respuestas AJAX
-         */
-        function sendAjaxResponse($success, $message, $data = []) {
-            header('Content-Type: application/json');
-            echo json_encode(array_merge([
-                'success' => $success,
-                'message' => $message
-            ], $data));
-            exit;
-        }
     </script>
-    
 </body>
 </html>
