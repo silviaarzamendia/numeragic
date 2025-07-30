@@ -1,12 +1,8 @@
 <?php
 /**
- * Gestor principal del blog multiidioma - MEJORADO
+ * Gestor principal del blog multiidioma
  * Numeragic - Blog System
- * 
- * MEJORAS AGREGADAS:
- * - Auto-guardado de borradores
- * - Mejor manejo de errores de validación
- * - Preservación de datos en errores
+ * VERSIÓN MEJORADA con preservación de datos y mejores validaciones
  */
 
 class BlogManager {
@@ -56,7 +52,7 @@ class BlogManager {
             $this->db->rollback();
             error_log("Error saving post: " . $e->getMessage());
             
-            // Devolver mensaje específico para el usuario
+            // MEJORA: Devolver mensaje específico para el usuario
             $userMessage = $this->getUserFriendlyErrorMessage($e->getMessage());
             
             return ['success' => false, 'message' => $userMessage];
@@ -151,8 +147,16 @@ class BlogManager {
      * MEJORADO: Mensajes de error más amigables
      */
     private function getUserFriendlyErrorMessage($error) {
+        // Si el error ya contiene información específica (como nuestras nuevas validaciones)
+        if (strpos($error, 'descripción meta') !== false || 
+            strpos($error, 'resumen') !== false ||
+            strpos($error, 'título') !== false) {
+            return $error; // Ya es un mensaje amigable
+        }
+        
+        // Para errores genéricos, mejorar el mensaje
         if (strpos($error, 'meta_description') !== false && strpos($error, '160') !== false) {
-            return 'La descripción meta es muy larga. Máximo 160 caracteres permitidos.';
+            return 'Una de las descripciones meta es muy larga. Máximo 160 caracteres permitidos.';
         }
         
         if (strpos($error, 'title') !== false && strpos($error, '300') !== false) {
@@ -172,7 +176,7 @@ class BlogManager {
     }
     
     /**
-     * MEJORADO: Validación más específica
+     * MEJORADO: Validación más específica y amigable
      */
     private function validatePostData($data) {
         $required = ['title_es', 'title_en', 'title_br', 'content_es', 'content_en', 'content_br'];
@@ -183,32 +187,40 @@ class BlogManager {
             }
         }
         
-        // Validar longitud de títulos
+        // MEJORA: Validar longitud de títulos con mensajes específicos
         foreach (['title_es', 'title_en', 'title_br'] as $field) {
             if (strlen($data[$field]) > 300) {
-                return ['valid' => false, 'message' => "El título en " . substr($field, -2) . " no puede exceder 300 caracteres (actual: " . strlen($data[$field]) . ")"];
+                $lang = substr($field, -2);
+                $langNames = ['es' => 'español', 'en' => 'inglés', 'br' => 'portugués'];
+                $currentLength = strlen($data[$field]);
+                $excess = $currentLength - 300;
+                return ['valid' => false, 'message' => "El título en {$langNames[$lang]} es muy largo. Actual: {$currentLength} caracteres (excede por {$excess}). Máximo permitido: 300 caracteres."];
             }
         }
         
-        // MEJORADO: Validar meta descriptions con mensajes específicos
+        // MEJORA: Validar meta descriptions con mensajes específicos y amigables
         foreach (['meta_description_es', 'meta_description_en', 'meta_description_br'] as $field) {
             if (isset($data[$field]) && strlen($data[$field]) > 160) {
                 $lang = substr($field, -2);
                 $langNames = ['es' => 'español', 'en' => 'inglés', 'br' => 'portugués'];
-                return ['valid' => false, 'message' => "La meta descripción en {$langNames[$lang]} no puede exceder 160 caracteres (actual: " . strlen($data[$field]) . ")"];
+                $currentLength = strlen($data[$field]);
+                $excess = $currentLength - 160;
+                return ['valid' => false, 'message' => "La descripción meta en {$langNames[$lang]} es muy larga. Actual: {$currentLength} caracteres (excede por {$excess}). Máximo permitido: 160 caracteres."];
             }
         }
         
-        // Validar excerpts
+        // MEJORA: Validar excerpts
         foreach (['excerpt_es', 'excerpt_en', 'excerpt_br'] as $field) {
             if (isset($data[$field]) && strlen($data[$field]) > 200) {
                 $lang = substr($field, -2);
                 $langNames = ['es' => 'español', 'en' => 'inglés', 'br' => 'portugués'];
-                return ['valid' => false, 'message' => "El resumen en {$langNames[$lang]} no puede exceder 200 caracteres (actual: " . strlen($data[$field]) . ")"];
+                $currentLength = strlen($data[$field]);
+                $excess = $currentLength - 200;
+                return ['valid' => false, 'message' => "El resumen en {$langNames[$lang]} es muy largo. Actual: {$currentLength} caracteres (excede por {$excess}). Máximo permitido: 200 caracteres."];
             }
         }
         
-        // Validar que al menos una meta descripción esté completa si se está publicando
+        // MEJORA: Validar que al menos una meta descripción esté completa si se está publicando
         if (($data['status'] ?? '') === 'published') {
             $hasMetaDescription = false;
             foreach (['meta_description_es', 'meta_description_en', 'meta_description_br'] as $field) {
@@ -218,7 +230,7 @@ class BlogManager {
                 }
             }
             if (!$hasMetaDescription) {
-                return ['valid' => false, 'message' => 'Al menos una meta descripción es requerida para publicar'];
+                return ['valid' => false, 'message' => 'Al menos una meta descripción es requerida para publicar el post'];
             }
         }
         
@@ -586,5 +598,41 @@ class BlogManager {
             error_log("Error auto-publishing posts: " . $e->getMessage());
             return 0;
         }
+    }
+    
+    /**
+     * Obtener mapeos de URLs para headers
+     */
+    public function getLanguageMappings() {
+        $mappings = [
+            'es_to_en' => [], 'es_to_br' => [],
+            'en_to_es' => [], 'en_to_br' => [],
+            'br_to_es' => [], 'br_to_en' => []
+        ];
+        
+        // Obtener posts publicados con categorías
+        $sql = "SELECT p.slug_es, p.slug_en, p.slug_br,
+                       c.slug_es as cat_slug_es, c.slug_en as cat_slug_en, c.slug_br as cat_slug_br
+                FROM posts p
+                LEFT JOIN categories c ON p.category_id = c.id
+                WHERE p.status = 'published'";
+        
+        $posts = $this->db->fetchAll($sql);
+        
+        foreach ($posts as $post) {
+            // Construir URLs completas
+            $es_url = "/blog/" . ($post['cat_slug_es'] ? $post['cat_slug_es'] . "/" : "") . $post['slug_es'];
+            $en_url = "/en/blog/" . ($post['cat_slug_en'] ? $post['cat_slug_en'] . "/" : "") . $post['slug_en'];
+            $br_url = "/br/blog/" . ($post['cat_slug_br'] ? $post['cat_slug_br'] . "/" : "") . $post['slug_br'];
+            
+            $mappings['es_to_en'][$es_url] = $en_url;
+            $mappings['es_to_br'][$es_url] = $br_url;
+            $mappings['en_to_es'][$en_url] = $es_url;
+            $mappings['en_to_br'][$en_url] = $br_url;
+            $mappings['br_to_es'][$br_url] = $es_url;
+            $mappings['br_to_en'][$br_url] = $en_url;
+        }
+        
+        return $mappings;
     }
 }
