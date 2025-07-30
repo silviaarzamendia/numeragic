@@ -86,7 +86,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         break;
                     }
                 } elseif ($post_data['status'] === 'published') {
-                    $post_data['published_at'] = date('Y-m-d H:i:s');
+                    // Para posts publicados, permitir fecha personalizada
+                    $custom_date = $_POST['custom_publish_date'] ?? '';
+                    $custom_time = $_POST['custom_publish_time'] ?? '';
+                    
+                    if ($custom_date && $custom_time) {
+                        $post_data['published_at'] = $custom_date . ' ' . $custom_time . ':00';
+                    } elseif ($custom_date) {
+                        $post_data['published_at'] = $custom_date . ' 10:00:00';
+                    } else {
+                        $post_data['published_at'] = date('Y-m-d H:i:s');
+                    }
                 }
                 
                 // Guardar post
@@ -806,6 +816,22 @@ $csrf_token = generateCSRFToken();
                         </div>
                     </div>
                     
+                    <!-- Campos para fecha personalizada en posts publicados -->
+                    <div class="custom-date-fields" id="customDateFields" style="display: none;">
+                        <div class="form-group">
+                            <label for="custom_publish_date">Fecha de publicación:</label>
+                            <input type="date" id="custom_publish_date" name="custom_publish_date" form="postForm"
+                                   value="<?php echo $editing_post && $editing_post['published_at'] ? date('Y-m-d', strtotime($editing_post['published_at'])) : ''; ?>">
+                            <small>Para posts antiguos, puedes poner la fecha original</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="custom_publish_time">Hora de publicación:</label>
+                            <input type="time" id="custom_publish_time" name="custom_publish_time" form="postForm"
+                                   value="<?php echo $editing_post && $editing_post['published_at'] ? date('H:i', strtotime($editing_post['published_at'])) : '10:00'; ?>">
+                        </div>
+                    </div>
+                    
                     <div class="publish-actions">
                         <button type="submit" form="postForm" class="btn btn-success">
                             💾 Guardar Post
@@ -1013,8 +1039,13 @@ $csrf_token = generateCSRFToken();
         function setupPublishStates() {
             const statusSelect = document.getElementById('status');
             const scheduleFields = document.getElementById('scheduleFields');
+            const customDateFields = document.getElementById('customDateFields');
             
-            function toggleScheduleFields() {
+            function toggleFields() {
+                // Ocultar todos los campos primero
+                scheduleFields.classList.remove('show');
+                customDateFields.style.display = 'none';
+                
                 if (statusSelect.value === 'scheduled') {
                     scheduleFields.classList.add('show');
                     
@@ -1029,13 +1060,24 @@ $csrf_token = generateCSRFToken();
                         document.getElementById('publish_date').value = tomorrow.toISOString().split('T')[0];
                         document.getElementById('publish_time').value = '10:00';
                     }
-                } else {
-                    scheduleFields.classList.remove('show');
+                } else if (statusSelect.value === 'published') {
+                    customDateFields.style.display = 'block';
+                    
+                    // Para posts publicados, permitir cualquier fecha (incluso pasada)
+                    const customDateInput = document.getElementById('custom_publish_date');
+                    customDateInput.removeAttribute('min');
+                    
+                    // Si no hay fecha, poner hoy por defecto
+                    if (!customDateInput.value) {
+                        const today = new Date().toISOString().split('T')[0];
+                        customDateInput.value = today;
+                        document.getElementById('custom_publish_time').value = '10:00';
+                    }
                 }
             }
             
-            statusSelect.addEventListener('change', toggleScheduleFields);
-            toggleScheduleFields();
+            statusSelect.addEventListener('change', toggleFields);
+            toggleFields();
         }
         
         // Subida de imágenes
