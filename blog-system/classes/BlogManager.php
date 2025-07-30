@@ -1,7 +1,12 @@
 <?php
 /**
- * Gestor principal del blog multiidioma
+ * Gestor principal del blog multiidioma - MEJORADO
  * Numeragic - Blog System
+ * 
+ * MEJORAS AGREGADAS:
+ * - Auto-guardado de borradores
+ * - Mejor manejo de errores de validación
+ * - Preservación de datos en errores
  */
 
 class BlogManager {
@@ -13,6 +18,7 @@ class BlogManager {
     
     /**
      * Crear o actualizar un post
+     * MEJORADO: Mejor manejo de errores y preservación de datos
      */
     public function savePost($data) {
         try {
@@ -49,8 +55,174 @@ class BlogManager {
         } catch (Exception $e) {
             $this->db->rollback();
             error_log("Error saving post: " . $e->getMessage());
-            return ['success' => false, 'message' => 'Error al guardar: ' . $e->getMessage()];
+            
+            // Devolver mensaje específico para el usuario
+            $userMessage = $this->getUserFriendlyErrorMessage($e->getMessage());
+            
+            return ['success' => false, 'message' => $userMessage];
         }
+    }
+    
+    /**
+     * NUEVO: Auto-guardar borrador
+     */
+    public function autoSaveDraft($data) {
+        try {
+            // Solo auto-guardar si ya existe el post
+            if (!isset($data['id']) || !$data['id']) {
+                return ['success' => false, 'message' => 'Auto-guardado solo disponible para posts existentes'];
+            }
+            
+            // Forzar status a draft para auto-guardado
+            $data['status'] = 'draft';
+            
+            // Validación mínima para auto-guardado (solo campos no vacíos)
+            $minValidation = $this->validateForAutoSave($data);
+            if (!$minValidation['valid']) {
+                return ['success' => false, 'message' => $minValidation['message']];
+            }
+            
+            // Guardar solo si hay cambios significativos
+            $currentPost = $this->getPost($data['id']);
+            if (!$this->hasSignificantChanges($currentPost, $data)) {
+                return ['success' => true, 'message' => 'Sin cambios para auto-guardar'];
+            }
+            
+            // Auto-generar slugs si están vacíos
+            $data = $this->generateSlugs($data);
+            
+            // Actualizar
+            $this->db->beginTransaction();
+            $post_id = $this->updatePost($data);
+            $this->updatePostTags($post_id, $data['tags'] ?? []);
+            $this->db->commit();
+            
+            // Log discreto
+            logActivity('post_auto_saved', "Post ID: $post_id");
+            
+            return ['success' => true, 'post_id' => $post_id, 'message' => 'Borrador auto-guardado'];
+            
+        } catch (Exception $e) {
+            $this->db->rollback();
+            error_log("Error auto-saving draft: " . $e->getMessage());
+            return ['success' => false, 'message' => 'Error en auto-guardado'];
+        }
+    }
+    
+    /**
+     * NUEVO: Validación mínima para auto-guardado
+     */
+    private function validateForAutoSave($data) {
+        // Solo verificar que al menos un título no esté vacío
+        if (empty($data['title_es']) && empty($data['title_en']) && empty($data['title_br'])) {
+            return ['valid' => false, 'message' => 'Al menos un título debe estar completo'];
+        }
+        
+        return ['valid' => true];
+    }
+    
+    /**
+     * NUEVO: Verificar si hay cambios significativos
+     */
+    private function hasSignificantChanges($currentPost, $newData) {
+        if (!$currentPost) return true;
+        
+        // Campos importantes a verificar
+        $importantFields = [
+            'title_es', 'title_en', 'title_br',
+            'content_es', 'content_en', 'content_br',
+            'excerpt_es', 'excerpt_en', 'excerpt_br',
+            'meta_description_es', 'meta_description_en', 'meta_description_br'
+        ];
+        
+        foreach ($importantFields as $field) {
+            $currentValue = trim($currentPost[$field] ?? '');
+            $newValue = trim($newData[$field] ?? '');
+            
+            if ($currentValue !== $newValue) {
+                return true;
+            }
+        }
+        
+        return false;
+    }
+    
+    /**
+     * MEJORADO: Mensajes de error más amigables
+     */
+    private function getUserFriendlyErrorMessage($error) {
+        if (strpos($error, 'meta_description') !== false && strpos($error, '160') !== false) {
+            return 'La descripción meta es muy larga. Máximo 160 caracteres permitidos.';
+        }
+        
+        if (strpos($error, 'title') !== false && strpos($error, '300') !== false) {
+            return 'Uno de los títulos es muy largo. Máximo 300 caracteres permitidos.';
+        }
+        
+        if (strpos($error, 'Campo requerido') !== false) {
+            return 'Por favor completa todos los campos obligatorios (títulos y contenidos en los 3 idiomas).';
+        }
+        
+        if (strpos($error, 'slug') !== false && strpos($error, 'existe') !== false) {
+            return 'El slug ya existe. Por favor usa uno diferente o déjalo vacío para generarlo automáticamente.';
+        }
+        
+        // Mensaje genérico para errores no específicos
+        return 'Error al guardar: ' . $error;
+    }
+    
+    /**
+     * MEJORADO: Validación más específica
+     */
+    private function validatePostData($data) {
+        $required = ['title_es', 'title_en', 'title_br', 'content_es', 'content_en', 'content_br'];
+        
+        foreach ($required as $field) {
+            if (empty($data[$field])) {
+                return ['valid' => false, 'message' => "Campo requerido: $field"];
+            }
+        }
+        
+        // Validar longitud de títulos
+        foreach (['title_es', 'title_en', 'title_br'] as $field) {
+            if (strlen($data[$field]) > 300) {
+                return ['valid' => false, 'message' => "El título en " . substr($field, -2) . " no puede exceder 300 caracteres (actual: " . strlen($data[$field]) . ")"];
+            }
+        }
+        
+        // MEJORADO: Validar meta descriptions con mensajes específicos
+        foreach (['meta_description_es', 'meta_description_en', 'meta_description_br'] as $field) {
+            if (isset($data[$field]) && strlen($data[$field]) > 160) {
+                $lang = substr($field, -2);
+                $langNames = ['es' => 'español', 'en' => 'inglés', 'br' => 'portugués'];
+                return ['valid' => false, 'message' => "La meta descripción en {$langNames[$lang]} no puede exceder 160 caracteres (actual: " . strlen($data[$field]) . ")"];
+            }
+        }
+        
+        // Validar excerpts
+        foreach (['excerpt_es', 'excerpt_en', 'excerpt_br'] as $field) {
+            if (isset($data[$field]) && strlen($data[$field]) > 200) {
+                $lang = substr($field, -2);
+                $langNames = ['es' => 'español', 'en' => 'inglés', 'br' => 'portugués'];
+                return ['valid' => false, 'message' => "El resumen en {$langNames[$lang]} no puede exceder 200 caracteres (actual: " . strlen($data[$field]) . ")"];
+            }
+        }
+        
+        // Validar que al menos una meta descripción esté completa si se está publicando
+        if (($data['status'] ?? '') === 'published') {
+            $hasMetaDescription = false;
+            foreach (['meta_description_es', 'meta_description_en', 'meta_description_br'] as $field) {
+                if (!empty($data[$field])) {
+                    $hasMetaDescription = true;
+                    break;
+                }
+            }
+            if (!$hasMetaDescription) {
+                return ['valid' => false, 'message' => 'Al menos una meta descripción es requerida para publicar'];
+            }
+        }
+        
+        return ['valid' => true];
     }
     
     /**
@@ -84,14 +256,15 @@ class BlogManager {
             $data['author'] ?? 'Numeragic Team'
         ];
         
-        return $this->db->insert($sql, $params);
+        $this->db->query($sql, $params);
+        return $this->db->lastInsertId();
     }
     
     /**
      * Actualizar post existente
      */
     private function updatePost($data) {
-        $sql = "UPDATE posts SET
+        $sql = "UPDATE posts SET 
             slug_es = ?, slug_en = ?, slug_br = ?,
             title_es = ?, title_en = ?, title_br = ?,
             meta_description_es = ?, meta_description_en = ?, meta_description_br = ?,
@@ -101,8 +274,8 @@ class BlogManager {
             image_list = ?, image_content = ?,
             image_alt_es = ?, image_alt_en = ?, image_alt_br = ?,
             category_id = ?, status = ?, published_at = ?, author = ?,
-            updated_at = NOW()
-            WHERE id = ?";
+            updated_at = CURRENT_TIMESTAMP
+        WHERE id = ?";
         
         $params = [
             $data['slug_es'], $data['slug_en'], $data['slug_br'],
@@ -125,34 +298,7 @@ class BlogManager {
     }
     
     /**
-     * Validar datos del post
-     */
-    private function validatePostData($data) {
-        $required = ['title_es', 'title_en', 'title_br', 'content_es', 'content_en', 'content_br'];
-        
-        foreach ($required as $field) {
-            if (empty($data[$field])) {
-                return ['valid' => false, 'message' => "Campo requerido: $field"];
-            }
-        }
-        
-        // Validar longitud de títulos
-        if (strlen($data['title_es']) > 300 || strlen($data['title_en']) > 300 || strlen($data['title_br']) > 300) {
-            return ['valid' => false, 'message' => 'Los títulos no pueden exceder 300 caracteres'];
-        }
-        
-        // Validar meta descriptions
-        foreach (['meta_description_es', 'meta_description_en', 'meta_description_br'] as $field) {
-            if (isset($data[$field]) && strlen($data[$field]) > 160) {
-                return ['valid' => false, 'message' => 'Las meta descriptions no pueden exceder 160 caracteres'];
-            }
-        }
-        
-        return ['valid' => true];
-    }
-    
-    /**
-     * Generar slugs únicos
+     * MEJORADO: Generar slugs únicos con mejor manejo
      */
     private function generateSlugs($data) {
         if (empty($data['slug_es'])) {
@@ -185,16 +331,16 @@ class BlogManager {
     }
     
     /**
-     * Convertir texto a slug
+     * MEJORADO: Convertir texto a slug con mejor manejo de caracteres especiales
      */
     private function slugify($text) {
         // Caracteres específicos del español y portugués
         $replacements = [
-            'á' => 'a', 'é' => 'e', 'í' => 'i', 'ó' => 'o', 'ú' => 'u',
+            'á' => 'a', 'é' => 'e', 'í' => 'i', 'ó' => 'o', 'ú' => 'u', 'ü' => 'u',
             'à' => 'a', 'è' => 'e', 'ì' => 'i', 'ò' => 'o', 'ù' => 'u',
             'â' => 'a', 'ê' => 'e', 'î' => 'i', 'ô' => 'o', 'û' => 'u',
             'ã' => 'a', 'õ' => 'o', 'ç' => 'c', 'ñ' => 'n',
-            'Á' => 'a', 'É' => 'e', 'Í' => 'i', 'Ó' => 'o', 'Ú' => 'u',
+            'Á' => 'a', 'É' => 'e', 'Í' => 'i', 'Ó' => 'o', 'Ú' => 'u', 'Ü' => 'u',
             'À' => 'a', 'È' => 'e', 'Ì' => 'i', 'Ò' => 'o', 'Ù' => 'u',
             'Â' => 'a', 'Ê' => 'e', 'Î' => 'i', 'Ô' => 'o', 'Û' => 'u',
             'Ã' => 'a', 'Õ' => 'o', 'Ç' => 'c', 'Ñ' => 'n'
@@ -202,9 +348,15 @@ class BlogManager {
         
         $text = strtr($text, $replacements);
         $text = strtolower($text);
-        $text = preg_replace('/[^a-z0-9-]/', '-', $text);
+        $text = preg_replace('/[^a-z0-9\s-]/', '', $text);
+        $text = preg_replace('/\s+/', '-', $text);
         $text = preg_replace('/-+/', '-', $text);
         $text = trim($text, '-');
+        
+        // Asegurar que el slug no esté vacío
+        if (empty($text)) {
+            $text = 'post-' . date('Y-m-d-H-i-s');
+        }
         
         return $text;
     }
@@ -246,70 +398,136 @@ class BlogManager {
      * Obtener post por ID
      */
     public function getPost($id) {
-        $sql = "SELECT p.*, c.name_es as category_name_es, c.name_en as category_name_en, c.name_br as category_name_br,
-                GROUP_CONCAT(pt.tag_id) as tag_ids
+        $sql = "SELECT p.*, c.name_es as category_name, c.slug_es as category_slug
                 FROM posts p
                 LEFT JOIN categories c ON p.category_id = c.id
-                LEFT JOIN post_tags pt ON p.id = pt.post_id
-                WHERE p.id = ?
-                GROUP BY p.id";
+                WHERE p.id = ?";
         
         $post = $this->db->fetch($sql, [$id]);
         
         if ($post) {
-            $post['tag_ids'] = $post['tag_ids'] ? explode(',', $post['tag_ids']) : [];
+            // Obtener tags del post
+            $tags_sql = "SELECT t.id, t.name_es, t.name_en, t.name_br 
+                        FROM tags t 
+                        INNER JOIN post_tags pt ON t.id = pt.tag_id 
+                        WHERE pt.post_id = ?";
+            $post['tags'] = $this->db->fetchAll($tags_sql, [$id]);
+            $post['tag_ids'] = array_column($post['tags'], 'id');
         }
         
         return $post;
     }
     
     /**
-     * Obtener posts con paginación
+     * MEJORADO: Obtener posts con mejor filtrado
      */
-    public function getPosts($page = 1, $per_page = 10, $status = null, $category_id = null, $search = null) {
+    public function getPosts($page = 1, $per_page = 15, $status = null, $category_id = null, $search = null) {
         $offset = ($page - 1) * $per_page;
         
-        $where = [];
+        // Base query
+        $where_conditions = [];
         $params = [];
         
+        // Filtros
         if ($status) {
-            $where[] = "p.status = ?";
+            $where_conditions[] = "p.status = ?";
             $params[] = $status;
         }
         
         if ($category_id) {
-            $where[] = "p.category_id = ?";
+            $where_conditions[] = "p.category_id = ?";
             $params[] = $category_id;
         }
         
         if ($search) {
-            $where[] = "(p.title_es LIKE ? OR p.title_en LIKE ? OR p.title_br LIKE ? OR p.content_es LIKE ?)";
+            $where_conditions[] = "(p.title_es LIKE ? OR p.title_en LIKE ? OR p.title_br LIKE ? OR p.content_es LIKE ?)";
             $search_term = "%$search%";
-            $params = array_merge($params, [$search_term, $search_term, $search_term, $search_term]);
+            $params[] = $search_term;
+            $params[] = $search_term;
+            $params[] = $search_term;
+            $params[] = $search_term;
         }
         
-        $where_clause = $where ? "WHERE " . implode(" AND ", $where) : "";
+        $where_clause = empty($where_conditions) ? "" : "WHERE " . implode(" AND ", $where_conditions);
         
-        // Obtener posts
-        $sql = "SELECT p.*, c.name_es as category_name_es, c.name_en as category_name_en, c.name_br as category_name_br
-                FROM posts p
-                LEFT JOIN categories c ON p.category_id = c.id
-                $where_clause
-                ORDER BY p.created_at DESC
+        // Query principal
+        $sql = "SELECT p.*, c.name_es as category_name 
+                FROM posts p 
+                LEFT JOIN categories c ON p.category_id = c.id 
+                $where_clause 
+                ORDER BY p.updated_at DESC 
                 LIMIT ? OFFSET ?";
         
-        $posts = $this->db->fetchAll($sql, array_merge($params, [$per_page, $offset]));
+        $params[] = $per_page;
+        $params[] = $offset;
         
-        // Obtener total para paginación
+        $posts = $this->db->fetchAll($sql, $params);
+        
+        // Contar total
         $count_sql = "SELECT COUNT(*) FROM posts p $where_clause";
-        $total = $this->db->count($count_sql, $params);
+        $total = $this->db->count($count_sql, array_slice($params, 0, -2));
         
         return [
             'posts' => $posts,
             'total' => $total,
-            'page' => $page,
-            'per_page' => $per_page,
-            'total_pages' => ceil($total / $per_page)
+            'pages' => ceil($total / $per_page),
+            'current_page' => $page
+        ];
+    }
+    
+    /**
+     * NUEVO: Eliminar imágenes huérfanas
+     */
+    public function cleanupOrphanedImages() {
+        try {
+            $imageDir = '../images/blog/';
+            if (!is_dir($imageDir)) return ['success' => true, 'cleaned' => 0];
+            
+            // Obtener todas las imágenes en uso
+            $usedImages = [];
+            $posts = $this->db->fetchAll("SELECT image_list, image_content FROM posts WHERE image_list != '' OR image_content != ''");
+            
+            foreach ($posts as $post) {
+                if ($post['image_list']) $usedImages[] = $post['image_list'];
+                if ($post['image_content']) $usedImages[] = $post['image_content'];
+            }
+            
+            // Obtener archivos del directorio
+            $files = glob($imageDir . 'blog_*');
+            $cleaned = 0;
+            
+            foreach ($files as $file) {
+                $filename = basename($file);
+                if (!in_array($filename, $usedImages)) {
+                    // Verificar que el archivo tiene más de 24 horas (seguridad)
+                    if (time() - filemtime($file) > 86400) {
+                        unlink($file);
+                        $cleaned++;
+                    }
+                }
+            }
+            
+            logActivity('images_cleanup', "Imágenes eliminadas: $cleaned");
+            
+            return ['success' => true, 'cleaned' => $cleaned];
+            
+        } catch (Exception $e) {
+            error_log("Error cleaning images: " . $e->getMessage());
+            return ['success' => false, 'message' => $e->getMessage()];
+        }
+    }
+    
+    /**
+     * NUEVO: Obtener estadísticas del blog
+     */
+    public function getStats() {
+        return [
+            'total_posts' => $this->db->count("SELECT COUNT(*) FROM posts"),
+            'published_posts' => $this->db->count("SELECT COUNT(*) FROM posts WHERE status = 'published'"),
+            'draft_posts' => $this->db->count("SELECT COUNT(*) FROM posts WHERE status = 'draft'"),
+            'scheduled_posts' => $this->db->count("SELECT COUNT(*) FROM posts WHERE status = 'scheduled'"),
+            'total_words' => $this->db->count("SELECT SUM(CHAR_LENGTH(content_es) + CHAR_LENGTH(content_en) + CHAR_LENGTH(content_br)) FROM posts"),
+            'recent_activity' => $this->db->fetchAll("SELECT * FROM activity_log ORDER BY created_at DESC LIMIT 10")
         ];
     }
     
@@ -320,13 +538,13 @@ class BlogManager {
         try {
             $this->db->beginTransaction();
             
-            // Obtener info del post antes de eliminarlo
+            // Obtener datos del post antes de eliminarlo
             $post = $this->getPost($id);
             if (!$post) {
-                throw new Exception("Post no encontrado");
+                throw new Exception('Post no encontrado');
             }
             
-            // Eliminar tags asociados
+            // Eliminar relaciones
             $this->db->query("DELETE FROM post_tags WHERE post_id = ?", [$id]);
             
             // Eliminar post
@@ -334,13 +552,15 @@ class BlogManager {
             
             $this->db->commit();
             
-            logActivity('post_deleted', "Post eliminado ID: $id, Título: " . $post['title_es']);
+            // Log
+            logActivity('post_deleted', "Post ID: $id, Título: " . $post['title_es']);
             
             return ['success' => true, 'message' => 'Post eliminado exitosamente'];
             
         } catch (Exception $e) {
             $this->db->rollback();
-            return ['success' => false, 'message' => 'Error al eliminar: ' . $e->getMessage()];
+            error_log("Error deleting post: " . $e->getMessage());
+            return ['success' => false, 'message' => 'Error eliminando post: ' . $e->getMessage()];
         }
     }
     
@@ -348,67 +568,23 @@ class BlogManager {
      * Publicar posts programados
      */
     public function publishScheduledPosts() {
-        $sql = "UPDATE posts SET status = 'published' 
-                WHERE status = 'scheduled' AND published_at <= NOW()";
-        
-        $stmt = $this->db->query($sql);
-        $count = $stmt->rowCount();
-        
-        if ($count > 0) {
-            logActivity('auto_publish', "Posts auto-publicados: $count");
-        }
-        
-        return $count;
-    }
-    
-    /**
-     * Obtener posts recientes para la home
-     */
-    public function getRecentPostsForHome($lang = 'es', $limit = 3) {
-        $sql = "SELECT id, slug_$lang as slug, title_$lang as title, excerpt_$lang as excerpt, 
-                image_list, published_at, c.slug_$lang as category_slug, c.name_$lang as category_name
-                FROM posts p
-                LEFT JOIN categories c ON p.category_id = c.id
-                WHERE p.status = 'published'
-                ORDER BY p.published_at DESC
-                LIMIT ?";
-        
-        return $this->db->fetchAll($sql, [$limit]);
-    }
-    
-    /**
-     * Generar mapeos automáticos para headers
-     */
-    public function generateURLMappings() {
-        $mappings = [
-            'es_to_en' => [],
-            'es_to_br' => [],
-            'en_to_es' => [],
-            'en_to_br' => [],
-            'br_to_es' => [],
-            'br_to_en' => []
-        ];
-        
-        $posts = $this->db->fetchAll(
-            "SELECT slug_es, slug_en, slug_br, c.slug_es as cat_slug_es, c.slug_en as cat_slug_en, c.slug_br as cat_slug_br
-             FROM posts p
-             LEFT JOIN categories c ON p.category_id = c.id
-             WHERE p.status = 'published'"
-        );
-        
-        foreach ($posts as $post) {
-            $es_url = "/blog/" . ($post['cat_slug_es'] ? $post['cat_slug_es'] . "/" : "") . $post['slug_es'];
-            $en_url = "/en/blog/" . ($post['cat_slug_en'] ? $post['cat_slug_en'] . "/" : "") . $post['slug_en'];
-            $br_url = "/br/blog/" . ($post['cat_slug_br'] ? $post['cat_slug_br'] . "/" : "") . $post['slug_br'];
+        try {
+            $sql = "UPDATE posts 
+                    SET status = 'published' 
+                    WHERE status = 'scheduled' 
+                    AND published_at <= NOW()";
             
-            $mappings['es_to_en'][$es_url] = $en_url;
-            $mappings['es_to_br'][$es_url] = $br_url;
-            $mappings['en_to_es'][$en_url] = $es_url;
-            $mappings['en_to_br'][$en_url] = $br_url;
-            $mappings['br_to_es'][$br_url] = $es_url;
-            $mappings['br_to_en'][$br_url] = $en_url;
+            $affected = $this->db->query($sql);
+            
+            if ($affected > 0) {
+                logActivity('auto_publish', "Posts auto-publicados: $affected");
+            }
+            
+            return $affected;
+            
+        } catch (Exception $e) {
+            error_log("Error auto-publishing posts: " . $e->getMessage());
+            return 0;
         }
-        
-        return $mappings;
     }
 }
