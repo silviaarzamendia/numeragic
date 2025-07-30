@@ -1,0 +1,20 @@
+# Denegar acceso web directo
+<Files "*">
+    Order deny,allow
+    Deny from all
+</Files>
+
+# Permitir solo inclusión desde PHP interno
+<FilesMatch "\.(php)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# Bloquear listado de directorios
+Options -Indexes
+
+# Proteger archivos sensibles
+<FilesMatch "(\.sql|\.log|\.md)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
