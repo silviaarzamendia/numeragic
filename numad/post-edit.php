@@ -912,7 +912,7 @@ $csrf_token = generateCSRFToken();
                         <div class="image-filename"><?php echo $editing_post['image_list']; ?></div>
                     <?php else: ?>
                         <div>📷 Click para subir imagen</div>
-                        <small>Para blog y home (recomendado: 400x250px)</small>
+                        <small>Para blog y home (recomendado: 556×278)</small>
                     <?php endif; ?>
                 </div>
                 
@@ -940,7 +940,7 @@ $csrf_token = generateCSRFToken();
                         <div class="image-filename"><?php echo $editing_post['image_content']; ?></div>
                     <?php else: ?>
                         <div>📷 Click para subir imagen</div>
-                        <small>Para el artículo (recomendado: 800x400px)</small>
+                        <small>Para el artículo (recomendado: 1200×450px)</small>
                     <?php endif; ?>
                 </div>
                 
