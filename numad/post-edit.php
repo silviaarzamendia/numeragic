@@ -1172,6 +1172,135 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
 • Ctrl + 2: Cambiar a Inglés  
 • Ctrl + 3: Cambiar a Portugués
         `);
+
+
+// AGREGAR AL FINAL DEL <script> EN post-edit.php, ANTES DEL 
+
+// ========================================
+// KEEP-ALIVE DE SESIÓN (SOLUCIONA TU PROBLEMA)
+// ========================================
+function startSessionKeepAlive() {
+    console.log('Iniciando keep-alive de sesión...');
+    
+    setInterval(() => {
+        fetch('session_keepalive.php', {
+            method: 'POST',
+            headers: {
+                'X-Requested-With': 'XMLHttpRequest'
+            }
+        }).then(response => response.json())
+        .then(data => {
+            if (!data.authenticated) {
+                // Si la sesión expiró, avisar al usuario
+                alert('Tu sesión ha expirado. Serás redirigido al login. GUARDA tu trabajo primero si puedes copiando el contenido.');
+                
+                // Dar tiempo para que copie el contenido
+                setTimeout(() => {
+                    window.location.href = 'login.php';
+                }, 5000);
+            } else {
+                console.log('Sesión mantenida activa ✅');
+            }
+        }).catch(error => {
+            console.error('Error verificando sesión:', error);
+        });
+    }, 300000); // Cada 5 minutos (300,000 ms)
+}
+
+// ========================================
+// AUTO-GUARDADO (BONUS DE SEGURIDAD)
+// ========================================
+let autoSaveInterval;
+let lastSaveTime = Date.now();
+let formChanged = false;
+
+function startAutoSave() {
+    console.log('Iniciando auto-guardado...');
+    
+    // Detectar cambios en el formulario
+    document.querySelectorAll('input, textarea, select').forEach(element => {
+        element.addEventListener('input', () => {
+            formChanged = true;
+        });
+        element.addEventListener('change', () => {
+            formChanged = true;
+        });
+    });
+    
+    // Auto-guardar cada 2 minutos si hay cambios
+    autoSaveInterval = setInterval(() => {
+        if (formChanged && (Date.now() - lastSaveTime) > 120000) {
+            console.log('Iniciando auto-guardado...');
+            
+            const form = document.getElementById('postForm');
+            if (!form) return;
+            
+            const formData = new FormData(form);
+            
+            // Forzar status como draft para auto-guardado
+            formData.set('status', 'draft');
+            formData.set('action', 'save_post');
+            
+            fetch(window.location.href, {
+                method: 'POST',
+                body: formData
+            }).then(response => response.text())
+            .then(data => {
+                if (data.includes('✅') || data.includes('success')) {
+                    console.log('Auto-guardado completado ✅');
+                    lastSaveTime = Date.now();
+                    formChanged = false;
+                    
+                    // Mostrar notificación discreta
+                    showAutoSaveNotification();
+                } else {
+                    console.error('Error en auto-guardado');
+                }
+            }).catch(error => {
+                console.error('Error en auto-guardado:', error);
+            });
+        }
+    }, 60000); // Verificar cada minuto
+}
+
+function showAutoSaveNotification() {
+    // Crear notificación temporal
+    const notification = document.createElement('div');
+    notification.innerHTML = '💾 Borrador guardado automáticamente';
+    notification.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: #d4edda;
+        color: #155724;
+        padding: 10px 15px;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        z-index: 1000;
+        font-size: 14px;
+        font-family: Arial, sans-serif;
+    `;
+    
+    document.body.appendChild(notification);
+    
+    setTimeout(() => {
+        notification.remove();
+    }, 3000);
+}
+
+// ========================================
+// INICIALIZAR TODO
+// ========================================
+document.addEventListener('DOMContentLoaded', function() {
+    // OBLIGATORIO: Keep-alive para mantener sesión
+    startSessionKeepAlive();
+    
+    // OPCIONAL: Auto-guardado para seguridad extra
+    startAutoSave();
+    
+    console.log('Sistema de keep-alive y auto-guardado iniciado ✅');
+});
+        
     </script>
 </body>
 </html>

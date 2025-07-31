@@ -20,7 +20,7 @@ define('SITE_URL', 'https://numeragic.com');
 
 // Configuración de seguridad
 define('ADMIN_SESSION_NAME', 'numeragic_admin_session');
-define('ADMIN_SESSION_LIFETIME', 3600 * 8); // 8 horas
+define('ADMIN_SESSION_LIFETIME', 3600 * 24); // 24 horas
 define('MAX_LOGIN_ATTEMPTS', 5);
 define('LOGIN_LOCKOUT_TIME', 900); // 15 minutos
 
@@ -34,6 +34,11 @@ define('IMAGES_ABSOLUTE_PATH', $_SERVER['DOCUMENT_ROOT'] . IMAGES_PATH);
 define('CACHE_ENABLED', true);
 define('CACHE_LIFETIME', 3600); // 1 hora
 define('CACHE_PATH', $_SERVER['DOCUMENT_ROOT'] . '/cache/blog/');
+
+// También agregar configuración de PHP para sesiones largas:
+ini_set('session.gc_maxlifetime', ADMIN_SESSION_LIFETIME);
+ini_set('session.cookie_lifetime', ADMIN_SESSION_LIFETIME);
+ini_set('max_execution_time', 300); // 5 minutos para scripts largos
 
 // Timezone
 date_default_timezone_set('America/Asuncion');
