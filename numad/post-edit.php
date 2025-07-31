@@ -1094,56 +1094,152 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
             }
         });
         
-        // MEJORA: Subida de imágenes (funcionalidad básica)
-        document.getElementById('imageListInput').addEventListener('change', function() {
-            const file = this.files[0];
-            if (file) {
-                // Validar tipo de archivo
-                if (!file.type.startsWith('image/')) {
-                    alert('Por favor selecciona un archivo de imagen válido.');
-                    return;
-                }
-                
-                // Validar tamaño (máximo 5MB)
-                if (file.size > 5 * 1024 * 1024) {
-                    alert('La imagen es muy grande. Máximo 5MB permitido.');
-                    return;
-                }
-                
-                // Aquí deberías implementar la subida real
-                // Por ahora solo mostrar el nombre del archivo
-                const uploadDiv = document.querySelector('.image-upload[data-type="list"]');
-                uploadDiv.innerHTML = `
-                    <div>📤 Archivo seleccionado: ${file.name}</div>
-                    <small>Implementar subida real</small>
-                `;
-            }
-        });
+        // REEMPLAZAR el JavaScript de subida de imágenes en post-edit.php
+// Buscar las líneas que dicen "// MEJORA: Subida de imágenes" y reemplazar por esto:
+
+// ========================================
+// SUBIDA DE IMÁGENES QUE SÍ FUNCIONA
+// ========================================
+
+// Subida de imagen para listados
+document.getElementById('imageListInput').addEventListener('change', function() {
+    handleImageUpload(this, 'list');
+});
+
+// Subida de imagen de contenido
+document.getElementById('imageContentInput').addEventListener('change', function() {
+    handleImageUpload(this, 'content');
+});
+
+function handleImageUpload(inputElement, type) {
+    const file = inputElement.files[0];
+    
+    if (!file) return;
+    
+    // Validaciones básicas
+    if (!file.type.startsWith('image/')) {
+        alert('Por favor selecciona un archivo de imagen válido.');
+        inputElement.value = '';
+        return;
+    }
+    
+    if (file.size > 5 * 1024 * 1024) {
+        alert('La imagen es muy grande. Máximo 5MB permitido.');
+        inputElement.value = '';
+        return;
+    }
+    
+    // Preparar FormData para subida
+    const formData = new FormData();
+    formData.append('image', file);
+    formData.append('type', type);
+    formData.append('csrf_token', document.querySelector('input[name="csrf_token"]').value);
+    
+    // Mostrar estado de carga
+    const uploadDiv = document.querySelector(`.image-upload[data-type="${type}"]`);
+    const originalContent = uploadDiv.innerHTML;
+    uploadDiv.innerHTML = `
+        <div style="text-align: center; padding: 20px;">
+            <div>📤 Subiendo imagen...</div>
+            <div style="margin-top: 10px;">
+                <div style="width: 100%; background: #f0f0f0; border-radius: 10px; overflow: hidden;">
+                    <div id="progress-${type}" style="width: 0%; height: 6px; background: #007bff; transition: width 0.3s;"></div>
+                </div>
+            </div>
+        </div>
+    `;
+    
+    // Simular progreso (ya que no podemos trackear progreso real fácilmente)
+    let progress = 0;
+    const progressBar = document.getElementById(`progress-${type}`);
+    const progressInterval = setInterval(() => {
+        progress += Math.random() * 30;
+        if (progress > 90) progress = 90;
+        progressBar.style.width = progress + '%';
+    }, 200);
+    
+    // Hacer la subida AJAX
+    fetch('upload-image.php', {
+        method: 'POST',
+        body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+        clearInterval(progressInterval);
+        progressBar.style.width = '100%';
         
-        document.getElementById('imageContentInput').addEventListener('change', function() {
-            const file = this.files[0];
-            if (file) {
-                // Validar tipo de archivo
-                if (!file.type.startsWith('image/')) {
-                    alert('Por favor selecciona un archivo de imagen válido.');
-                    return;
-                }
-                
-                // Validar tamaño (máximo 5MB)
-                if (file.size > 5 * 1024 * 1024) {
-                    alert('La imagen es muy grande. Máximo 5MB permitido.');
-                    return;
-                }
-                
-                // Aquí deberías implementar la subida real
-                // Por ahora solo mostrar el nombre del archivo
-                const uploadDiv = document.querySelector('.image-upload[data-type="content"]');
+        setTimeout(() => {
+            if (data.success) {
+                // Actualizar vista previa
                 uploadDiv.innerHTML = `
-                    <div>📤 Archivo seleccionado: ${file.name}</div>
-                    <small>Implementar subida real</small>
+                    <img src="/images/blog/${data.filename}" class="image-preview" alt="Preview" style="max-width: 100%; border-radius: 8px;">
+                    <div class="image-filename" style="margin-top: 8px; font-size: 0.8rem; color: #666;">
+                        📷 ${data.filename}
+                    </div>
+                    <div style="font-size: 0.7rem; color: #999; margin-top: 4px;">
+                        ${data.info ? data.info.size + ' • ' + data.info.dimensions : 'Imagen subida'}
+                    </div>
                 `;
+                
+                // Actualizar campo hidden
+                const hiddenInput = document.querySelector(`input[name="image_${type}"]`);
+                if (hiddenInput) {
+                    hiddenInput.value = data.filename;
+                }
+                
+                // Mostrar notificación de éxito
+                showNotification('✅ Imagen subida exitosamente', 'success');
+                
+            } else {
+                // Error en la subida
+                uploadDiv.innerHTML = originalContent;
+                showNotification('❌ Error: ' + data.message, 'error');
             }
-        });
+            
+            // Limpiar input file
+            inputElement.value = '';
+        }, 500);
+    })
+    .catch(error => {
+        clearInterval(progressInterval);
+        console.error('Error uploading image:', error);
+        uploadDiv.innerHTML = originalContent;
+        inputElement.value = '';
+        showNotification('❌ Error de conexión al subir imagen', 'error');
+    });
+}
+
+// Función para mostrar notificaciones
+function showNotification(message, type = 'info') {
+    const notification = document.createElement('div');
+    notification.innerHTML = message;
+    notification.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        padding: 12px 16px;
+        border-radius: 6px;
+        color: white;
+        font-weight: 500;
+        z-index: 1000;
+        min-width: 300px;
+        font-size: 14px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        ${type === 'success' ? 'background: #28a745;' : 
+          type === 'error' ? 'background: #dc3545;' : 
+          'background: #17a2b8;'}
+    `;
+    
+    document.body.appendChild(notification);
+    
+    // Auto-remover después de 4 segundos
+    setTimeout(() => {
+        notification.style.opacity = '0';
+        notification.style.transform = 'translateX(100%)';
+        notification.style.transition = 'all 0.3s ease';
+        setTimeout(() => notification.remove(), 300);
+    }, 4000);
+}
         
         // MEJORA: Atajos de teclado
         document.addEventListener('keydown', function(e) {
