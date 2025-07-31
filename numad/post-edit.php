@@ -126,6 +126,73 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     // IMPORTANTE: NO borrar $form_data - mantener lo que el usuario ingresó
                 }
                 break;
+            case 'upload_image':
+                // Verificar que sea AJAX
+                if (empty($_SERVER['HTTP_X_REQUESTED_WITH']) || strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) != 'xmlhttprequest') {
+                    // Si no es AJAX, devolver JSON de error
+                    header('Content-Type: application/json');
+                    echo json_encode(['success' => false, 'message' => 'Método no permitido']);
+                    exit;
+                }
+                
+                // Verificar que se subió un archivo
+                if (!isset($_FILES['image']) || $_FILES['image']['error'] !== UPLOAD_ERR_OK) {
+                    header('Content-Type: application/json');
+                    echo json_encode(['success' => false, 'message' => 'No se subió ningún archivo']);
+                    exit;
+                }
+                
+                $file = $_FILES['image'];
+                $type = $_POST['type'] ?? 'content';
+                
+                // Validaciones
+                $allowedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/gif', 'image/webp'];
+                if (!in_array($file['type'], $allowedTypes)) {
+                    header('Content-Type: application/json');
+                    echo json_encode(['success' => false, 'message' => 'Tipo de archivo no permitido']);
+                    exit;
+                }
+                
+                if ($file['size'] > 5 * 1024 * 1024) {
+                    header('Content-Type: application/json');
+                    echo json_encode(['success' => false, 'message' => 'Archivo muy grande. Máximo 5MB']);
+                    exit;
+                }
+                
+                // Crear directorio si no existe
+                $uploadDir = $_SERVER['DOCUMENT_ROOT'] . '/images/blog/';
+                if (!is_dir($uploadDir)) {
+                    mkdir($uploadDir, 0755, true);
+                }
+                
+                // Generar nombre único
+                $extension = strtolower(pathinfo($file['name'], PATHINFO_EXTENSION));
+                $filename = 'blog_' . $type . '_' . date('Ymd_His') . '_' . uniqid() . '.' . $extension;
+                $filepath = $uploadDir . $filename;
+                
+                // Mover archivo
+                if (move_uploaded_file($file['tmp_name'], $filepath)) {
+                    // Éxito
+                    header('Content-Type: application/json');
+                    echo json_encode([
+                        'success' => true,
+                        'filename' => $filename,
+                        'message' => 'Imagen subida exitosamente',
+                        'info' => [
+                            'size' => round($file['size'] / 1024, 1) . ' KB',
+                            'type' => $file['type']
+                        ]
+                    ]);
+                    
+                    // Log
+                    logActivity('image_uploaded', "Archivo: $filename, Tipo: $type");
+                    
+                } else {
+                    header('Content-Type: application/json');
+                    echo json_encode(['success' => false, 'message' => 'Error moviendo el archivo']);
+                }
+                exit;
+                break;
         }
     }
 }
@@ -1159,8 +1226,11 @@ function handleImageUpload(inputElement, type) {
     }, 200);
     
     // Hacer la subida AJAX
-    fetch('upload-image.php', {
+    fetch(window.location.href, {
         method: 'POST',
+        headers: {
+            'X-Requested-With': 'XMLHttpRequest'
+        },
         body: formData
     })
     .then(response => response.json())
