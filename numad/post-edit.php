@@ -1239,6 +1239,7 @@ function handleImageUpload(inputElement, type) {
     const formData = new FormData();
     formData.append('image', file);
     formData.append('type', type);
+    formData.append('action', 'upload_image');  // ← AGREGAR ESTA LÍNEA
     formData.append('csrf_token', document.querySelector('input[name="csrf_token"]').value);
     
     // Mostrar estado de carga
