@@ -520,7 +520,7 @@ echo "</div>";
                                 </td>
                                 
                                 <td>
-                                    <?php echo $post['category_name_es'] ? htmlspecialchars($post['category_name_es']) : '<em>Sin categoría</em>'; ?>
+                                    <?php echo $post['category_name'] ? htmlspecialchars($post['category_name']) : '<em>Sin categoría</em>'; ?>
                                 </td>
                                 
                                 <td>
