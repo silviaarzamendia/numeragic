@@ -58,9 +58,9 @@ $csrf_token = generateCSRFToken();
 echo "<div style='background: #fff3cd; padding: 10px; margin: 10px; border: 1px solid #ffeaa7;'>";
 echo "<h4>🔍 DEBUG - Información de categorías</h4>";
 
-// Verificar el post específico
-$debug_post = $db->fetch("SELECT * FROM posts WHERE id = 3");
-echo "<p><strong>Post ID 3:</strong></p>";
+// Verificar el post específico (solo campos importantes)
+$debug_post = $db->fetch("SELECT id, title_es, category_id, status, created_at FROM posts WHERE id = 3");
+echo "<p><strong>Post ID 3 (solo datos básicos):</strong></p>";
 echo "<pre>" . print_r($debug_post, true) . "</pre>";
 
 // Verificar categorías existentes
@@ -68,14 +68,14 @@ $debug_categories = $db->fetchAll("SELECT * FROM categories");
 echo "<p><strong>Categorías en la base de datos:</strong></p>";
 echo "<pre>" . print_r($debug_categories, true) . "</pre>";
 
-// Verificar la consulta específica que usa BlogManager
+// Verificar la consulta específica que usa BlogManager (sin contenido)
 $debug_query = $db->fetch("
-    SELECT p.*, c.name_es as category_name, c.slug_es as category_slug
+    SELECT p.id, p.title_es, p.category_id, p.status, c.name_es as category_name, c.slug_es as category_slug
     FROM posts p
     LEFT JOIN categories c ON p.category_id = c.id
     WHERE p.id = 3
 ");
-echo "<p><strong>Consulta con JOIN del post:</strong></p>";
+echo "<p><strong>Consulta con JOIN del post (sin contenido largo):</strong></p>";
 echo "<pre>" . print_r($debug_query, true) . "</pre>";
 
 echo "</div>";
