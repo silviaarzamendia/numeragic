@@ -2,7 +2,7 @@
 /**
  * Gestor principal del blog multiidioma
  * Numeragic - Blog System
- * VERSIÓN MEJORADA con preservación de datos y mejores validaciones
+ * VERSIÓN CORREGIDA: Fix error de sintaxis + validación multibyte
  */
 
 class BlogManager {
@@ -176,7 +176,7 @@ class BlogManager {
     }
     
     /**
-     * MEJORADO: Validación más específica y amigable
+     * MEJORADO: Validación más específica y amigable con soporte multibyte
      */
     private function validatePostData($data) {
         $required = ['title_es', 'title_en', 'title_br', 'content_es', 'content_en', 'content_br'];
@@ -187,34 +187,34 @@ class BlogManager {
             }
         }
         
-        // MEJORA: Validar longitud de títulos con mensajes específicos
+        // MEJORA: Validar longitud de títulos con mensajes específicos + multibyte
         foreach (['title_es', 'title_en', 'title_br'] as $field) {
-            if (strlen($data[$field]) > 300) {
+            if (mb_strlen($data[$field], 'UTF-8') > 300) {
                 $lang = substr($field, -2);
                 $langNames = ['es' => 'español', 'en' => 'inglés', 'br' => 'portugués'];
-                $currentLength = strlen($data[$field]);
+                $currentLength = mb_strlen($data[$field], 'UTF-8');
                 $excess = $currentLength - 300;
                 return ['valid' => false, 'message' => "El título en {$langNames[$lang]} es muy largo. Actual: {$currentLength} caracteres (excede por {$excess}). Máximo permitido: 300 caracteres."];
             }
         }
         
-        // MEJORA: Validar meta descriptions con mensajes específicos y amigables
+        // MEJORA: Validar meta descriptions con mensajes específicos y multibyte
         foreach (['meta_description_es', 'meta_description_en', 'meta_description_br'] as $field) {
-            if (isset($data[$field]) && strlen($data[$field]) > 160) {
+            if (isset($data[$field]) && mb_strlen($data[$field], 'UTF-8') > 160) {
                 $lang = substr($field, -2);
                 $langNames = ['es' => 'español', 'en' => 'inglés', 'br' => 'portugués'];
-                $currentLength = strlen($data[$field]);
+                $currentLength = mb_strlen($data[$field], 'UTF-8');
                 $excess = $currentLength - 160;
                 return ['valid' => false, 'message' => "La descripción meta en {$langNames[$lang]} es muy larga. Actual: {$currentLength} caracteres (excede por {$excess}). Máximo permitido: 160 caracteres."];
             }
         }
         
-        // MEJORA: Validar excerpts
+        // MEJORA: Validar excerpts con multibyte
         foreach (['excerpt_es', 'excerpt_en', 'excerpt_br'] as $field) {
-            if (isset($data[$field]) && strlen($data[$field]) > 200) {
+            if (isset($data[$field]) && mb_strlen($data[$field], 'UTF-8') > 200) {
                 $lang = substr($field, -2);
                 $langNames = ['es' => 'español', 'en' => 'inglés', 'br' => 'portugués'];
-                $currentLength = strlen($data[$field]);
+                $currentLength = mb_strlen($data[$field], 'UTF-8');
                 $excess = $currentLength - 200;
                 return ['valid' => false, 'message' => "El resumen en {$langNames[$lang]} es muy largo. Actual: {$currentLength} caracteres (excede por {$excess}). Máximo permitido: 200 caracteres."];
             }
@@ -268,15 +268,15 @@ class BlogManager {
             $data['author'] ?? 'Numeragic Team'
         ];
         
-        $this->db->query($sql, $params);
-        return $this->db->lastInsertId();
+        $stmt = $this->db->query($sql, $params);
+        return $this->db->getConnection()->lastInsertId();
     }
     
     /**
      * Actualizar post existente
      */
     private function updatePost($data) {
-        $sql = "UPDATE posts SET 
+        $sql = "UPDATE posts SET
             slug_es = ?, slug_en = ?, slug_br = ?,
             title_es = ?, title_en = ?, title_br = ?,
             meta_description_es = ?, meta_description_en = ?, meta_description_br = ?,
@@ -286,8 +286,8 @@ class BlogManager {
             image_list = ?, image_content = ?,
             image_alt_es = ?, image_alt_en = ?, image_alt_br = ?,
             category_id = ?, status = ?, published_at = ?, author = ?,
-            updated_at = CURRENT_TIMESTAMP
-        WHERE id = ?";
+            updated_at = NOW()
+            WHERE id = ?";
         
         $params = [
             $data['slug_es'], $data['slug_en'], $data['slug_br'],
@@ -310,27 +310,65 @@ class BlogManager {
     }
     
     /**
-     * MEJORADO: Generar slugs únicos con mejor manejo
+     * Generar slugs únicos si no se proporcionan
      */
     private function generateSlugs($data) {
-        if (empty($data['slug_es'])) {
-            $data['slug_es'] = $this->createUniqueSlug($data['title_es'], 'es', $data['id'] ?? null);
-        }
-        if (empty($data['slug_en'])) {
-            $data['slug_en'] = $this->createUniqueSlug($data['title_en'], 'en', $data['id'] ?? null);
-        }
-        if (empty($data['slug_br'])) {
-            $data['slug_br'] = $this->createUniqueSlug($data['title_br'], 'br', $data['id'] ?? null);
+        foreach (['es', 'en', 'br'] as $lang) {
+            $slug_key = "slug_$lang";
+            $title_key = "title_$lang";
+            
+            if (empty($data[$slug_key])) {
+                if (!empty($data[$title_key])) {
+                    $base_slug = $this->createSlug($data[$title_key]);
+                    $data[$slug_key] = $this->makeUniqueSlug($base_slug, $lang, $data['id'] ?? null);
+                }
+            } else {
+                // Limpiar slug proporcionado
+                $data[$slug_key] = $this->createSlug($data[$slug_key]);
+                
+                // Verificar unicidad
+                if ($this->slugExists($data[$slug_key], $lang, $data['id'] ?? null)) {
+                    $data[$slug_key] = $this->makeUniqueSlug($data[$slug_key], $lang, $data['id'] ?? null);
+                }
+            }
         }
         
         return $data;
     }
     
     /**
-     * Crear slug único
+     * Crear un slug base
      */
-    private function createUniqueSlug($title, $lang, $exclude_id = null) {
-        $base_slug = $this->slugify($title);
+    private function createSlug($text) {
+        // Convertir a minúsculas y reemplazar caracteres especiales
+        $text = mb_strtolower($text, 'UTF-8');
+        
+        // Reemplazar caracteres acentuados
+        $text = str_replace(
+            ['á', 'à', 'ä', 'â', 'ã', 'å', 'ā', 'é', 'è', 'ë', 'ê', 'ē', 'í', 'ì', 'ï', 'î', 'ī', 'ó', 'ò', 'ö', 'ô', 'õ', 'ō', 'ú', 'ù', 'ü', 'û', 'ū', 'ñ', 'ç'],
+            ['a', 'a', 'a', 'a', 'a', 'a', 'a', 'e', 'e', 'e', 'e', 'e', 'i', 'i', 'i', 'i', 'i', 'o', 'o', 'o', 'o', 'o', 'o', 'u', 'u', 'u', 'u', 'u', 'n', 'c'],
+            $text
+        );
+        
+        // Reemplazar espacios y caracteres no alfanuméricos con guiones
+        $text = preg_replace('/[^a-z0-9]+/', '-', $text);
+        
+        // Eliminar guiones del inicio y final
+        $text = trim($text, '-');
+        
+        // Truncar si es muy largo
+        if (mb_strlen($text, 'UTF-8') > 100) {
+            $text = mb_substr($text, 0, 100, 'UTF-8');
+            $text = rtrim($text, '-');
+        }
+        
+        return $text;
+    }
+    
+    /**
+     * Hacer slug único
+     */
+    private function makeUniqueSlug($base_slug, $lang, $exclude_id = null) {
         $slug = $base_slug;
         $counter = 1;
         
@@ -339,38 +377,12 @@ class BlogManager {
             $counter++;
         }
         
-        return $slug;
-    }
-    
-    /**
-     * MEJORADO: Convertir texto a slug con mejor manejo de caracteres especiales
-     */
-    private function slugify($text) {
-        // Caracteres específicos del español y portugués
-        $replacements = [
-            'á' => 'a', 'é' => 'e', 'í' => 'i', 'ó' => 'o', 'ú' => 'u', 'ü' => 'u',
-            'à' => 'a', 'è' => 'e', 'ì' => 'i', 'ò' => 'o', 'ù' => 'u',
-            'â' => 'a', 'ê' => 'e', 'î' => 'i', 'ô' => 'o', 'û' => 'u',
-            'ã' => 'a', 'õ' => 'o', 'ç' => 'c', 'ñ' => 'n',
-            'Á' => 'a', 'É' => 'e', 'Í' => 'i', 'Ó' => 'o', 'Ú' => 'u', 'Ü' => 'u',
-            'À' => 'a', 'È' => 'e', 'Ì' => 'i', 'Ò' => 'o', 'Ù' => 'u',
-            'Â' => 'a', 'Ê' => 'e', 'Î' => 'i', 'Ô' => 'o', 'Û' => 'u',
-            'Ã' => 'a', 'Õ' => 'o', 'Ç' => 'c', 'Ñ' => 'n'
-        ];
-        
-        $text = strtr($text, $replacements);
-        $text = strtolower($text);
-        $text = preg_replace('/[^a-z0-9\s-]/', '', $text);
-        $text = preg_replace('/\s+/', '-', $text);
-        $text = preg_replace('/-+/', '-', $text);
-        $text = trim($text, '-');
-        
-        // Asegurar que el slug no esté vacío
-        if (empty($text)) {
-            $text = 'post-' . date('Y-m-d-H-i-s');
+        // Si aún no se puede generar, usar timestamp
+        if ($this->slugExists($slug, $lang, $exclude_id)) {
+            $slug = $base_slug . '-' . date('Y-m-d-H-i-s');
         }
         
-        return $text;
+        return $slug;
     }
     
     /**
@@ -463,21 +475,19 @@ class BlogManager {
         $where_clause = empty($where_conditions) ? "" : "WHERE " . implode(" AND ", $where_conditions);
         
         // Query principal
-        $sql = "SELECT p.*, c.name_es as category_name 
-                FROM posts p 
-                LEFT JOIN categories c ON p.category_id = c.id 
-                $where_clause 
-                ORDER BY p.updated_at DESC 
+        $sql = "SELECT p.*, c.name_es as category_name, c.slug_es as category_slug
+                FROM posts p
+                LEFT JOIN categories c ON p.category_id = c.id
+                $where_clause
+                ORDER BY p.updated_at DESC
                 LIMIT ? OFFSET ?";
         
-        $params[] = $per_page;
-        $params[] = $offset;
+        $posts_params = array_merge($params, [$per_page, $offset]);
+        $posts = $this->db->fetchAll($sql, $posts_params);
         
-        $posts = $this->db->fetchAll($sql, $params);
-        
-        // Contar total
+        // Query para total
         $count_sql = "SELECT COUNT(*) FROM posts p $where_clause";
-        $total = $this->db->count($count_sql, array_slice($params, 0, -2));
+        $total = $this->db->count($count_sql, $params);
         
         return [
             'posts' => $posts,
@@ -488,49 +498,28 @@ class BlogManager {
     }
     
     /**
-     * NUEVO: Eliminar imágenes huérfanas
+     * Obtener posts recientes para la home
      */
-    public function cleanupOrphanedImages() {
-        try {
-            $imageDir = '../images/blog/';
-            if (!is_dir($imageDir)) return ['success' => true, 'cleaned' => 0];
-            
-            // Obtener todas las imágenes en uso
-            $usedImages = [];
-            $posts = $this->db->fetchAll("SELECT image_list, image_content FROM posts WHERE image_list != '' OR image_content != ''");
-            
-            foreach ($posts as $post) {
-                if ($post['image_list']) $usedImages[] = $post['image_list'];
-                if ($post['image_content']) $usedImages[] = $post['image_content'];
-            }
-            
-            // Obtener archivos del directorio
-            $files = glob($imageDir . 'blog_*');
-            $cleaned = 0;
-            
-            foreach ($files as $file) {
-                $filename = basename($file);
-                if (!in_array($filename, $usedImages)) {
-                    // Verificar que el archivo tiene más de 24 horas (seguridad)
-                    if (time() - filemtime($file) > 86400) {
-                        unlink($file);
-                        $cleaned++;
-                    }
-                }
-            }
-            
-            logActivity('images_cleanup', "Imágenes eliminadas: $cleaned");
-            
-            return ['success' => true, 'cleaned' => $cleaned];
-            
-        } catch (Exception $e) {
-            error_log("Error cleaning images: " . $e->getMessage());
-            return ['success' => false, 'message' => $e->getMessage()];
-        }
+    public function getRecentPostsForHome($lang = 'es', $limit = 3) {
+        $sql = "SELECT 
+                    p.id,
+                    p.slug_$lang as slug,
+                    p.title_$lang as title,
+                    p.excerpt_$lang as excerpt,
+                    p.image_list,
+                    p.published_at,
+                    c.slug_$lang as category_slug
+                FROM posts p
+                LEFT JOIN categories c ON p.category_id = c.id
+                WHERE p.status = 'published'
+                ORDER BY p.published_at DESC
+                LIMIT ?";
+        
+        return $this->db->fetchAll($sql, [$limit]);
     }
     
     /**
-     * NUEVO: Obtener estadísticas del blog
+     * Obtener estadísticas del blog
      */
     public function getStats() {
         return [
@@ -538,8 +527,8 @@ class BlogManager {
             'published_posts' => $this->db->count("SELECT COUNT(*) FROM posts WHERE status = 'published'"),
             'draft_posts' => $this->db->count("SELECT COUNT(*) FROM posts WHERE status = 'draft'"),
             'scheduled_posts' => $this->db->count("SELECT COUNT(*) FROM posts WHERE status = 'scheduled'"),
-            'total_words' => $this->db->count("SELECT SUM(CHAR_LENGTH(content_es) + CHAR_LENGTH(content_en) + CHAR_LENGTH(content_br)) FROM posts"),
-            'recent_activity' => $this->db->fetchAll("SELECT * FROM activity_log ORDER BY created_at DESC LIMIT 10")
+            'total_categories' => $this->db->count("SELECT COUNT(*) FROM categories"),
+            'total_tags' => $this->db->count("SELECT COUNT(*) FROM tags")
         ];
     }
     
@@ -586,7 +575,8 @@ class BlogManager {
                     WHERE status = 'scheduled' 
                     AND published_at <= NOW()";
             
-            $affected = $this->db->query($sql);
+            $stmt = $this->db->query($sql);
+            $affected = $stmt->rowCount();
             
             if ($affected > 0) {
                 logActivity('auto_publish', "Posts auto-publicados: $affected");
@@ -601,38 +591,32 @@ class BlogManager {
     }
     
     /**
-     * Obtener mapeos de URLs para headers
+     * Generar mapeos de URL para headers
      */
-    public function getLanguageMappings() {
-        $mappings = [
-            'es_to_en' => [], 'es_to_br' => [],
-            'en_to_es' => [], 'en_to_br' => [],
-            'br_to_es' => [], 'br_to_en' => []
-        ];
+    public function generateURLMappings() {
+        $posts = $this->db->fetchAll(
+            "SELECT slug_es, slug_en, slug_br, 
+                    c.slug_es as cat_es, c.slug_en as cat_en, c.slug_br as cat_br
+             FROM posts p
+             LEFT JOIN categories c ON p.category_id = c.id
+             WHERE p.status = 'published'"
+        );
         
-        // Obtener posts publicados con categorías
-        $sql = "SELECT p.slug_es, p.slug_en, p.slug_br,
-                       c.slug_es as cat_slug_es, c.slug_en as cat_slug_en, c.slug_br as cat_slug_br
-                FROM posts p
-                LEFT JOIN categories c ON p.category_id = c.id
-                WHERE p.status = 'published'";
-        
-        $posts = $this->db->fetchAll($sql);
+        $mappings = [];
         
         foreach ($posts as $post) {
-            // Construir URLs completas
-            $es_url = "/blog/" . ($post['cat_slug_es'] ? $post['cat_slug_es'] . "/" : "") . $post['slug_es'];
-            $en_url = "/en/blog/" . ($post['cat_slug_en'] ? $post['cat_slug_en'] . "/" : "") . $post['slug_en'];
-            $br_url = "/br/blog/" . ($post['cat_slug_br'] ? $post['cat_slug_br'] . "/" : "") . $post['slug_br'];
+            // URLs completas con categoría
+            if ($post['cat_es'] && $post['cat_en'] && $post['cat_br']) {
+                $mappings["/{$post['cat_es']}/{$post['slug_es']}"] = "/{$post['cat_en']}/{$post['slug_en']}";
+                $mappings["/{$post['cat_es']}/{$post['slug_es']}"] = "/{$post['cat_br']}/{$post['slug_br']}";
+            }
             
-            $mappings['es_to_en'][$es_url] = $en_url;
-            $mappings['es_to_br'][$es_url] = $br_url;
-            $mappings['en_to_es'][$en_url] = $es_url;
-            $mappings['en_to_br'][$en_url] = $br_url;
-            $mappings['br_to_es'][$br_url] = $es_url;
-            $mappings['br_to_en'][$br_url] = $en_url;
+            // URLs directas de blog
+            $mappings["/blog/{$post['slug_es']}"] = "/en/blog/{$post['slug_en']}";
+            $mappings["/blog/{$post['slug_es']}"] = "/br/blog/{$post['slug_br']}";
         }
         
         return $mappings;
     }
 }
+?>
