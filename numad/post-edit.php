@@ -105,11 +105,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     break;
                 }
             } elseif ($post_data['status'] === 'published') {
-                // Si es "published" pero no tiene fecha, usar fecha actual
-                if (empty($post_data['published_at'])) {
+                // Si hay fecha personalizada en el formulario, usarla
+                if (!empty($_POST['publish_date'])) {
+                    $publish_date = $_POST['publish_date'];
+                    $publish_time = $_POST['publish_time'] ?? '12:00';
+                    $post_data['published_at'] = $publish_date . ' ' . $publish_time . ':00';
+                    echo "<!-- DEBUG: Usando fecha personalizada para published: " . ($publish_date . ' ' . $publish_time . ':00') . " -->";
+                } elseif (empty($post_data['published_at'])) {
+                    // Si no hay fecha personalizada, usar fecha actual
                     $post_data['published_at'] = date('Y-m-d H:i:s');
                 }
-                // Si ya tiene fecha (por ejemplo, fecha histórica), mantenerla
+                // Si ya tiene fecha y no hay fecha personalizada, mantenerla
             }
             
             // CORRECCIÓN: Debug para verificar tags
