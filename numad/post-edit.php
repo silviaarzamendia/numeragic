@@ -1255,17 +1255,46 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 return;
             }
             
+
+            // Cambiar el label del campo fecha según el estado
+            function updateDateLabels() {
+                const statusSelect = document.getElementById('status');
+                const dateLabel = document.querySelector('label[for="publish_date"]');
+                const timeLabel = document.querySelector('label[for="publish_time"]');
+                
+                if (statusSelect.value === 'published') {
+                    if (dateLabel) dateLabel.textContent = 'Fecha histórica:';
+                    if (timeLabel) timeLabel.textContent = 'Hora histórica:';
+                } else if (statusSelect.value === 'scheduled') {
+                    if (dateLabel) dateLabel.textContent = 'Fecha:';
+                    if (timeLabel) timeLabel.textContent = 'Hora:';
+                }
+            }
+
+            // Llamar updateDateLabels cuando cambie el estado
+            statusSelect.addEventListener('change', function() {
+                toggleScheduleFields();
+                updateDateLabels();
+            });
             // FUNCIÓN PRINCIPAL - Solo una versión
             function toggleScheduleFields() {
                 console.log('Estado seleccionado:', statusSelect.value);
                 
-                if (statusSelect.value === 'scheduled') {
+                // Mostrar campos de fecha para AMBOS: "scheduled" Y "published"
+                if (statusSelect.value === 'scheduled' || statusSelect.value === 'published') {
                     scheduleFields.classList.add('show');
                     console.log('Mostrando campos de fecha');
                     
-                    // Si no hay fecha, solo poner hora por defecto
+                    // Si no hay fecha, poner valores por defecto
                     if (!document.getElementById('publish_date').value) {
-                        document.getElementById('publish_time').value = '10:00';
+                        if (statusSelect.value === 'published') {
+                            // Para "published", sugerir fecha histórica por defecto
+                            document.getElementById('publish_time').value = '10:00';
+                            // No establecer fecha automáticamente, dejar que el usuario elija
+                        } else {
+                            // Para "scheduled", usar fecha futura por defecto
+                            document.getElementById('publish_time').value = '10:00';
+                        }
                     }
                 } else {
                     scheduleFields.classList.remove('show');
