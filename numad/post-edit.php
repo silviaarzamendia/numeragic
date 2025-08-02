@@ -941,7 +941,22 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                         <div class="form-group">
                             <label for="publish_date">Fecha:</label>
                             <input type="date" id="publish_date" name="publish_date" form="postForm"
-                                   value="<?php echo $form_data && isset($form_data['published_at']) && $form_data['published_at'] ? date('Y-m-d', strtotime($form_data['published_at'])) : ''; ?>">
+                                value="<?php 
+                                    if ($form_data && isset($form_data['published_at']) && $form_data['published_at']) {
+                                        echo date('Y-m-d', strtotime($form_data['published_at']));
+                                    } elseif ($editing_post && $editing_post['published_at']) {
+                                        echo date('Y-m-d', strtotime($editing_post['published_at']));
+                                    }
+                                ?>">
+                            <!-- Debug info para fecha -->
+                            <?php if (($editing_post && $editing_post['published_at']) || ($form_data && $form_data['published_at'])): ?>
+                                <small style="color: #6c757d; font-size: 0.8rem;">
+                                    📅 Fecha guardada: <?php 
+                                        $saved_date = $editing_post['published_at'] ?? $form_data['published_at'] ?? '';
+                                        echo $saved_date ? date('d/m/Y H:i', strtotime($saved_date)) : 'No establecida';
+                                    ?>
+                                </small>
+                            <?php endif; ?>
                         </div>
                         
                         <div class="form-group">
@@ -959,6 +974,23 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                         <?php if ($editing_post): ?>
                             <a href="post-edit.php" class="btn btn-secondary">Nuevo Post</a>
                         <?php endif; ?>
+                        <?php if ($editing_post): ?>
+                        <!-- Información de debug de fechas -->
+                        <div style="margin-top: 1rem; font-size: 0.9rem; color: #6c757d; background: #f8f9fa; padding: 10px; border-radius: 5px;">
+                            <strong>📅 Información de Fechas:</strong><br>
+                            <strong>Creado:</strong> <?php echo date('d/m/Y H:i', strtotime($editing_post['created_at'])); ?><br>
+                            <strong>Actualizado:</strong> <?php echo date('d/m/Y H:i', strtotime($editing_post['updated_at'])); ?><br>
+                            
+                            <?php if ($editing_post['published_at']): ?>
+                                <strong>Fecha de Publicación:</strong> <?php echo date('d/m/Y H:i', strtotime($editing_post['published_at'])); ?><br>
+                                <strong>🔍 Debug - published_at (raw):</strong> <code><?php echo htmlspecialchars($editing_post['published_at']); ?></code><br>
+                                <strong>🔍 Estado:</strong> <?php echo $editing_post['status']; ?><br>
+                            <?php endif; ?>
+                            
+                            <strong>🕐 Zona horaria del servidor:</strong> <?php echo date_default_timezone_get(); ?><br>
+                            <strong>🕐 Hora actual del servidor:</strong> <?php echo date('d/m/Y H:i:s'); ?>
+                        </div>
+                    <?php endif; ?>
                     </div>
                 </div>
             </div>
