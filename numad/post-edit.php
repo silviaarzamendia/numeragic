@@ -558,7 +558,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
             gap: 0.5rem;
             margin-bottom: 1rem;
         }
-        
+
         .schedule-fields.show {
             display: grid;
         }
@@ -1207,36 +1207,56 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
             }, 5000);
         });
         
-        // Mostrar/ocultar campos de programación
-        function toggleScheduleFields() {
-            const status = document.getElementById('status').value;
+        document.addEventListener('DOMContentLoaded', function() {
+            // Referencias a elementos
+            const statusSelect = document.getElementById('status');
             const scheduleFields = document.getElementById('scheduleFields');
             
-            if (status === 'scheduled') {
-                scheduleFields.style.display = 'block';
-                // Establecer fecha mínima como hoy
-                const today = new Date().toISOString().split('T')[0];
-                //document.getElementById('publish_date').setAttribute('min', today);
-            } else {
-                scheduleFields.style.display = 'none';
+            if (!statusSelect || !scheduleFields) {
+                console.log('Elementos no encontrados');
+                return;
             }
-        }
-        // AGREGAR: Nueva función para manejar fechas históricas
-        function toggleScheduleFields() {
-            if (statusSelect.value === 'scheduled') {
-                scheduleFields.classList.add('show');
+            
+            // FUNCIÓN PRINCIPAL - Solo una versión
+            function toggleScheduleFields() {
+                console.log('Estado seleccionado:', statusSelect.value);
                 
-                // NUEVO: No establecer fecha mínima para permitir fechas históricas
-                // document.getElementById('publish_date').min = today; // <- Esta línea ya la quitaste
-                
-                // Si no hay fecha, sugerir fecha actual pero no obligar
-                if (!document.getElementById('publish_date').value) {
-                    document.getElementById('publish_time').value = '10:00';
+                if (statusSelect.value === 'scheduled') {
+                    scheduleFields.classList.add('show');
+                    console.log('Mostrando campos de fecha');
+                    
+                    // Si no hay fecha, solo poner hora por defecto
+                    if (!document.getElementById('publish_date').value) {
+                        document.getElementById('publish_time').value = '10:00';
+                    }
+                } else {
+                    scheduleFields.classList.remove('show');
+                    console.log('Ocultando campos de fecha');
                 }
-            } else {
-                scheduleFields.classList.remove('show');
             }
-        }
+            
+            // Event listener
+            statusSelect.addEventListener('change', toggleScheduleFields);
+            
+            // Ejecutar al cargar
+            toggleScheduleFields();
+            
+            // Función para fechas históricas
+            const publishDateInput = document.getElementById('publish_date');
+            if (publishDateInput) {
+                publishDateInput.addEventListener('change', function() {
+                    const selectedDate = new Date(this.value + ' ' + (document.getElementById('publish_time').value || '00:00'));
+                    const now = new Date();
+                    
+                    if (selectedDate < now && statusSelect.value === 'scheduled') {
+                        if (confirm('La fecha seleccionada es anterior a hoy. ¿Quieres cambiar el estado a "Publicado"?')) {
+                            statusSelect.value = 'published';
+                            toggleScheduleFields();
+                        }
+                    }
+                });
+            }
+        });
 
         // AGREGAR: Función para detectar fechas históricas y cambiar estado automáticamente
         document.addEventListener('DOMContentLoaded', function() {
