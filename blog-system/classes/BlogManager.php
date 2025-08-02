@@ -428,7 +428,9 @@ class BlogManager {
         LEFT JOIN categories c ON p.category_id = c.id
         $where_clause
         ORDER BY p.updated_at DESC
-        LIMIT ? OFFSET ?";*/
+        LIMIT ? OFFSET ?";
+        
+        
         $sql = "SELECT p.id, p.title_es, p.status, p.created_at, p.updated_at, p.published_at, 
                p.slug_es, p.category_id, p.author,
                c.name_es as category_name, c.slug_es as category_slug
@@ -437,6 +439,18 @@ class BlogManager {
         $where_clause
         ORDER BY p.updated_at DESC
         LIMIT ? OFFSET ?";
+        
+        */
+
+        
+        
+
+       $sql = "SELECT p.*, c.name_es as category_name, c.slug_es as category_slug
+            FROM posts p
+            LEFT JOIN categories c ON p.category_id = c.id
+            WHERE p.id = ?";
+
+        
         
         $post = $this->db->fetch($sql, [$id]);
         
