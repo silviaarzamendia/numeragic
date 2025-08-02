@@ -78,6 +78,10 @@ $csrf_token = generateCSRFToken();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Categorías - Admin Numeragic Blog</title>
+    <script>
+    // Desactivar Google Analytics en páginas admin
+    window['ga-disable-G-7X77S413P2'] = true;
+    </script>
     <style>
         * {
             margin: 0;

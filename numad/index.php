@@ -57,6 +57,10 @@ if ($auto_published > 0) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard - Admin Numeragic Blog</title>
+    <script>
+    // Desactivar Google Analytics en páginas admin
+    window['ga-disable-G-7X77S413P2'] = true;
+    </script>
     <link rel="stylesheet" href="assets/admin.css">
     <style>
         /* Estilos básicos incluidos */

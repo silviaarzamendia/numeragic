@@ -275,7 +275,10 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo $editing_post ? 'Editar Post' : 'Nuevo Post'; ?> - Admin Numeragic</title>
-    
+    <script>
+    // Desactivar Google Analytics en páginas admin
+    window['ga-disable-G-7X77S413P2'] = true;
+    </script>
     <!-- CSS existente del admin -->
     <style>
         * {
