@@ -422,10 +422,14 @@ class BlogManager {
      * Obtener post por ID
      */
     public function getPost($id) {
-        $sql = "SELECT p.*, c.name_es as category_name, c.slug_es as category_slug
-                FROM posts p
-                LEFT JOIN categories c ON p.category_id = c.id
-                WHERE p.id = ?";
+        $sql = "SELECT p.id, p.title_es, p.status, p.created_at, p.updated_at, p.published_at, 
+               p.slug_es, p.category_id, p.author,
+               c.name_es as category_name, c.slug_es as category_slug
+        FROM posts p
+        LEFT JOIN categories c ON p.category_id = c.id
+        $where_clause
+        ORDER BY p.updated_at DESC
+        LIMIT ? OFFSET ?";
         
         $post = $this->db->fetch($sql, [$id]);
         

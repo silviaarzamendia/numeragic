@@ -501,10 +501,15 @@ $csrf_token = generateCSRFToken();
                                 </td>
                                 
                                 <td>
-                                    <div><?php echo date('d/m/Y', strtotime($post['created_at'])); ?></div>
-                                    <small style="color: #6c757d;">
-                                        <?php echo date('H:i', strtotime($post['created_at'])); ?>
-                                    </small>
+
+                                        
+                                    <?php 
+                                            if ($post['status'] === 'published' && $post['published_at']) {
+                                                    echo date('d/m/Y H:i', strtotime($post['published_at']));
+                                                } else {
+                                                    echo date('d/m/Y H:i', strtotime($post['updated_at']));
+                                                }
+                                            ?>
                                 </td>
                                 
                                 <td>
