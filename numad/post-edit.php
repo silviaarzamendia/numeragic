@@ -144,81 +144,60 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
             break;
             
-                case 'upload_image':
-    // DEBUG: Log que llegamos aquí
-    error_log("DEBUG: Llegó al case upload_image");
-    
-    // Limpiar cualquier output previo
-    if (ob_get_level()) {
-        error_log("DEBUG: Limpiando output buffer");
-        ob_clean();
+    case 'upload_image':
+    // Limpiar cualquier output previo SIN usar ob_clean()
+    while (ob_get_level()) {
+        ob_end_clean();
     }
     
-    // Headers
+    // Headers para JSON
     header('Content-Type: application/json');
     header('Cache-Control: no-cache');
-    
-    // DEBUG: Verificar datos recibidos
-    error_log("DEBUG: FILES = " . print_r($_FILES, true));
-    error_log("DEBUG: POST = " . print_r($_POST, true));
     
     try {
         // Verificar archivo
         if (!isset($_FILES['image'])) {
-            error_log("DEBUG: No se encontró archivo en FILES: " . print_r($_FILES, true));
-            echo json_encode(['success' => false, 'message' => 'No se encontró el archivo', 'debug' => 'FILES_NOT_SET']);
+            echo json_encode(['success' => false, 'message' => 'No se encontró el archivo']);
             exit();
         }
         
         if ($_FILES['image']['error'] !== UPLOAD_ERR_OK) {
-            error_log("DEBUG: Error en upload: " . $_FILES['image']['error']);
-            echo json_encode(['success' => false, 'message' => 'Error en la subida: ' . $_FILES['image']['error'], 'debug' => 'UPLOAD_ERROR']);
+            echo json_encode(['success' => false, 'message' => 'Error en la subida: ' . $_FILES['image']['error']]);
             exit();
         }
         
         $file = $_FILES['image'];
         $type = $_POST['type'] ?? 'content';
         
-        error_log("DEBUG: Archivo válido - Nombre: " . $file['name'] . ", Tipo: " . $file['type'] . ", Tamaño: " . $file['size']);
-        
         // Validaciones
         $allowedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/gif', 'image/webp'];
         if (!in_array($file['type'], $allowedTypes)) {
-            error_log("DEBUG: Tipo no permitido: " . $file['type']);
-            echo json_encode(['success' => false, 'message' => 'Tipo no permitido: ' . $file['type'], 'debug' => 'INVALID_TYPE']);
+            echo json_encode(['success' => false, 'message' => 'Tipo no permitido: ' . $file['type']]);
             exit();
         }
         
         if ($file['size'] > 5 * 1024 * 1024) {
-            error_log("DEBUG: Archivo muy grande: " . $file['size']);
-            echo json_encode(['success' => false, 'message' => 'Archivo muy grande', 'debug' => 'TOO_BIG']);
+            echo json_encode(['success' => false, 'message' => 'Archivo muy grande (máximo 5MB)']);
             exit();
         }
         
         // Crear directorio
         $uploadDir = $_SERVER['DOCUMENT_ROOT'] . '/images/blog/';
-        error_log("DEBUG: Upload dir: " . $uploadDir);
-        
         if (!is_dir($uploadDir)) {
-            error_log("DEBUG: Creando directorio...");
             if (!mkdir($uploadDir, 0755, true)) {
-                error_log("DEBUG: Error creando directorio");
-                echo json_encode(['success' => false, 'message' => 'Error creando directorio', 'debug' => 'MKDIR_FAILED']);
+                echo json_encode(['success' => false, 'message' => 'Error creando directorio']);
                 exit();
             }
         }
         
-        // Generar nombre
+        // Generar nombre único
         $extension = strtolower(pathinfo($file['name'], PATHINFO_EXTENSION));
         $filename = 'blog_' . $type . '_' . date('Ymd_His') . '_' . uniqid() . '.' . $extension;
         $filepath = $uploadDir . $filename;
         
-        error_log("DEBUG: Intentando mover a: " . $filepath);
-        
         // Mover archivo
         if (move_uploaded_file($file['tmp_name'], $filepath)) {
-            error_log("DEBUG: Archivo movido exitosamente");
-            
+            // Respuesta exitosa
             $response = [
                 'success' => true,
                 'filename' => $filename,
@@ -226,25 +205,18 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 'info' => [
                     'size' => round($file['size'] / 1024, 1) . ' KB',
                     'type' => $file['type']
-                ],
-                'debug' => 'SUCCESS'
+                ]
             ];
-            
-            error_log("DEBUG: Enviando respuesta: " . json_encode($response));
             echo json_encode($response);
-            
         } else {
-            error_log("DEBUG: Error moviendo archivo");
-            echo json_encode(['success' => false, 'message' => 'Error moviendo archivo', 'debug' => 'MOVE_FAILED']);
+            echo json_encode(['success' => false, 'message' => 'Error moviendo archivo']);
         }
         
     } catch (Exception $e) {
-        error_log("DEBUG: Excepción: " . $e->getMessage());
-        echo json_encode(['success' => false, 'message' => $e->getMessage(), 'debug' => 'EXCEPTION']);
+        echo json_encode(['success' => false, 'message' => 'Error: ' . $e->getMessage()]);
     }
     
-    error_log("DEBUG: Terminando upload_image");
-    exit();
+    exit(); // IMPORTANTE: Salir aquí para evitar que continúe procesando
     break;
 
 
