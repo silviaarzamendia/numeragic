@@ -94,6 +94,10 @@ class FileGenerator {
      * Generar contenido del archivo del post
      */
     private function generatePostContent($post, $lang, $category = null) {
+        $seo_title_field = "seo_title_$lang";
+        $title_field = "title_$lang";
+        $effective_title = !empty($post[$seo_title_field]) ? $post[$seo_title_field] : $post[$title_field];
+
         $title = $post["title_$lang"];
         $meta_description = $post["meta_description_$lang"] ?: substr(strip_tags($post["excerpt_$lang"]), 0, 160);
         $meta_keywords = $post["meta_keywords_$lang"];
@@ -102,6 +106,10 @@ class FileGenerator {
         $image_content = $post['image_content'];
         $image_alt = $post["image_alt_$lang"];
         $published_date = date('d/m/Y', strtotime($post['published_at']));
+        
+        // Obtener tiempo de lectura
+        $reading_time = $post['reading_time'] ?? 5;
+        $reading_time_text = $this->getReadingTimeText($reading_time, $lang);
         
         // Obtener tags del post
         $tags = $this->db->fetchAll(
@@ -122,9 +130,12 @@ class FileGenerator {
         
         // Generar breadcrumbs
         $breadcrumbs = $this->generateBreadcrumbs($post, $lang, $category);
+
+        // Calcular número de palabras para schema
+        $word_count = $this->estimateWordCount($content);
         
         return "<?php
-\$page_title = \"$title | Numeragic - Blog de Numerología\";
+\$page_title = \"$effective_title | Numeragic - Blog de Numerología\";
 \$page_description = \"$meta_description\";
 \$page_keywords = \"$meta_keywords\";
 \$current_page = \"$current_page\";
@@ -136,6 +147,44 @@ class FileGenerator {
 
 include '" . ($lang === 'es' ? '' : '../') . "includes/header.php';
 ?>
+
+<!-- Datos estructurados JSON-LD mejorados -->
+<script type=\"application/ld+json\">
+{
+    \"@context\": \"https://schema.org\",
+    \"@type\": \"BlogPosting\",
+    \"headline\": \"$effective_title\",
+    \"description\": \"$meta_description\",
+    \"author\": {
+        \"@type\": \"Organization\",
+        \"name\": \"{$post['author']}\"
+    },
+    \"publisher\": {
+        \"@type\": \"Organization\",
+        \"name\": \"Numeragic\",
+        \"logo\": {
+            \"@type\": \"ImageObject\",
+            \"url\": \"" . SITE_URL . "/images/logo.png\"
+        }
+    },
+    \"datePublished\": \"" . date('Y-m-d', strtotime($post['published_at'])) . "\",
+    \"dateModified\": \"" . date('Y-m-d', strtotime($post['updated_at'])) . "\",
+    \"mainEntityOfPage\": {
+        \"@type\": \"WebPage\",
+        \"@id\": \"{$canonical_urls[$lang]}\"
+    },
+    \"wordCount\": \"$word_count\",
+    \"timeRequired\": \"PT{$reading_time}M\"
+    " . ($image_content ? ",
+    \"image\": {
+        \"@type\": \"ImageObject\",
+        \"url\": \"" . SITE_URL . "/images/blog/$image_content\",
+        \"width\": 1200,
+        \"height\": 630
+    }" : "") . "
+}
+</script>
+
 
 <div class=\"blog-post-container\">
     <article class=\"blog-post\">
@@ -149,9 +198,10 @@ include '" . ($lang === 'es' ? '' : '../') . "includes/header.php';
             <h1 class=\"post-title\">$title</h1>
             
             <div class=\"post-meta\">
-                <time datetime=\"" . date('Y-m-d', strtotime($post['published_at'])) . "\">$published_date</time>
-                " . ($category ? "<span class=\"category\"><a href=\"" . $this->getCategoryURL($category, $lang) . "\">" . $category["name_$lang"] . "</a></span>" : "") . "
-                " . ($tags_string ? "<span class=\"tags\">$tags_string</span>" : "") . "
+                <time datetime=\"" . date('Y-m-d', strtotime($post['published_at'])) . "\">📅 $published_date</time>
+                <span class=\"reading-time\">⏱️ $reading_time_text</span>
+                " . ($category ? "<span class=\"category\">🏷️ <a href=\"" . $this->getCategoryURL($category, $lang) . "\">" . $category["name_$lang"] . "</a></span>" : "") . "
+                " . ($tags_string ? "<span class=\"tags\">🔖 $tags_string</span>" : "") . "
             </div>
             
             " . ($excerpt ? "<div class=\"post-excerpt\">$excerpt</div>" : "") . "
@@ -171,9 +221,10 @@ include '" . ($lang === 'es' ? '' : '../') . "includes/header.php';
             
             <div class=\"post-share\">
                 <strong>" . $this->getShareLabel($lang) . ":</strong>
-                <a href=\"https://twitter.com/intent/tweet?url=" . urlencode($canonical_urls[$lang]) . "&text=" . urlencode($title) . "\" target=\"_blank\">Twitter</a>
-                <a href=\"https://www.facebook.com/sharer/sharer.php?u=" . urlencode($canonical_urls[$lang]) . "\" target=\"_blank\">Facebook</a>
-                <a href=\"https://www.linkedin.com/sharing/share-offsite/?url=" . urlencode($canonical_urls[$lang]) . "\" target=\"_blank\">LinkedIn</a>
+                <a href=\"https://twitter.com/intent/tweet?url=" . urlencode($canonical_urls[$lang]) . "&text=" . urlencode($effective_title) . "\" target=\"_blank\" rel=\"noopener\">🐦 Twitter</a>
+                <a href=\"https://www.facebook.com/sharer/sharer.php?u=" . urlencode($canonical_urls[$lang]) . "\" target=\"_blank\" rel=\"noopener\">📘 Facebook</a>
+                <a href=\"https://www.linkedin.com/sharing/share-offsite/?url=" . urlencode($canonical_urls[$lang]) . "\" target=\"_blank\" rel=\"noopener\">💼 LinkedIn</a>
+                <a href=\"https://wa.me/?text=" . urlencode($effective_title . ' ' . $canonical_urls[$lang]) . "\" target=\"_blank\" rel=\"noopener\">💬 WhatsApp</a>
             </div>
         </footer>
     </article>
@@ -187,35 +238,34 @@ include '" . ($lang === 'es' ? '' : '../') . "includes/header.php';
     </section>
 </div>
 
-<!-- Structured Data -->
-<script type=\"application/ld+json\">
-{
-    \"@context\": \"https://schema.org\",
-    \"@type\": \"BlogPosting\",
-    \"headline\": \"$title\",
-    \"description\": \"$meta_description\",
-    \"author\": {
-        \"@type\": \"Organization\",
-        \"name\": \"" . $post['author'] . "\"
-    },
-    \"publisher\": {
-        \"@type\": \"Organization\",
-        \"name\": \"Numeragic\",
-        \"logo\": {
-            \"@type\": \"ImageObject\",
-            \"url\": \"" . SITE_URL . "/images/logo.png\"
-        }
-    },
-    \"datePublished\": \"" . date('Y-m-d', strtotime($post['published_at'])) . "\",
-    \"dateModified\": \"" . date('Y-m-d', strtotime($post['updated_at'])) . "\",
-    \"mainEntityOfPage\": \"" . $canonical_urls[$lang] . "\"" .
-    ($image_content ? ",\n    \"image\": \"" . SITE_URL . "/images/blog/$image_content\"" : "") . "
-}
-</script>
+
 
 <?php include '" . ($lang === 'es' ? '' : '../') . "includes/footer.php'; ?>";
     }
     
+    /**
+     * NUEVO: Método para generar texto de tiempo de lectura
+     */
+    private function getReadingTimeText($minutes, $lang) {
+        $translations = [
+            'es' => 'min de lectura',
+            'en' => 'min read',
+            'br' => 'min de leitura'
+        ];
+        
+        return "$minutes " . ($translations[$lang] ?? $translations['es']);
+    }
+
+    /**
+     * NUEVO: Método para estimar número de palabras
+     */
+    private function estimateWordCount($content) {
+        // Remover HTML tags
+        $text = strip_tags($content);
+        // Contar palabras
+        $wordCount = str_word_count($text);
+        return $wordCount;
+    }
     /**
      * Generar URLs canónicas para hreflang
      */
@@ -374,23 +424,27 @@ include '" . ($lang === 'es' ? '' : '../') . "includes/header.php';
             $url .= $post["slug_$lang"];
             
             $date = date('d/m/Y', strtotime($post['published_at']));
+            $reading_time = $post['reading_time'] ?? 5;
+            $reading_time_text = $this->getReadingTimeText($reading_time, $lang);
             
             $posts_html .= "<article class=\"blog-post-preview\">
-                " . ($post['image_list'] ? "<a href=\"$url\" class=\"post-image\"><img src=\"/images/blog/{$post['image_list']}\" alt=\"{$post["image_alt_$lang"]}\" /></a>" : "") . "
+            " . ($post['image_list'] ? "<a href=\"$url\" class=\"post-image\"><img src=\"/images/blog/{$post['image_list']}\" alt=\"{$post["image_alt_$lang"]}\" loading=\"lazy\" /></a>" : "") . "
                 <div class=\"post-content\">
                     <h2><a href=\"$url\">{$post["title_$lang"]}</a></h2>
                     <div class=\"post-meta\">
-                        <time>$date</time>
-                        " . ($post['category_name'] ? "<span class=\"category\">{$post['category_name']}</span>" : "") . "
+                        <time>📅 $date</time>
+                        <span class=\"reading-time\">⏱️ $reading_time_text</span>
+                        " . ($post['category_name'] ? "<span class=\"category\">🏷️ {$post['category_name']}</span>" : "") . "
                     </div>
                     " . ($post["excerpt_$lang"] ? "<p class=\"excerpt\">{$post["excerpt_$lang"]}</p>" : "") . "
-                    <a href=\"$url\" class=\"read-more\">" . $this->getReadMoreLabel($lang) . "</a>
+                    <a href=\"$url\" class=\"read-more\">" . $this->getReadMoreLabel($lang) . " →</a>
                 </div>
             </article>";
         }
         
         // Generar paginación
         $pagination = $this->generatePagination($page, ceil($this->db->count("SELECT COUNT(*) FROM posts WHERE status = 'published'") / $posts_per_page), $lang);
+    
         
         return "<?php
 \$page_title = \"$title\";
@@ -400,22 +454,42 @@ include '" . ($lang === 'es' ? '' : '../') . "includes/header.php';
 include '" . ($lang === 'es' ? '' : '../') . "includes/header.php';
 ?>
 
-<div class=\"blog-index-container\">
+<div class=\"blog-index\">
     <header class=\"blog-header\">
-        <h1>" . $this->getBlogLabel($lang) . "</h1>
-        <p>" . $this->getBlogSubtitle($lang) . "</p>
+        <h1>" . $this->getBlogIndexTitle($lang) . "</h1>
+        <p>" . $this->getBlogIndexDescription($lang) . "</p>
     </header>
     
-    <div class=\"blog-posts\">
+    <main class=\"posts-grid\">
         $posts_html
-    </div>
+    </main>
     
-    $pagination
+    " . ($pagination ? "<nav class=\"pagination\">$pagination</nav>" : "") . "
 </div>
 
 <?php include '" . ($lang === 'es' ? '' : '../') . "includes/footer.php'; ?>";
-    }
+}
     
+/**
+ * NUEVO: Métodos helper para traducciones
+ */
+private function getBlogIndexTitle($lang) {
+    $titles = [
+        'es' => 'Blog de Numerología - Numeragic',
+        'en' => 'Numerology Blog - Numeragic',
+        'br' => 'Blog de Numerologia - Numeragic'
+    ];
+    return $titles[$lang] ?? $titles['es'];
+}
+
+private function getBlogIndexDescription($lang) {
+    $descriptions = [
+        'es' => 'Descubre los secretos de los números y su influencia en tu vida',
+        'en' => 'Discover the secrets of numbers and their influence on your life',
+        'br' => 'Descubra os segredos dos números e sua influência em sua vida'
+    ];
+    return $descriptions[$lang] ?? $descriptions['es'];
+}
     /**
      * Actualizar homes con posts recientes
      */
