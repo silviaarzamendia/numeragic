@@ -1223,30 +1223,39 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
         });
 
         // FUNCIÓN PRINCIPAL - Solo una versión
-            function toggleScheduleFields() {
-                console.log('Estado seleccionado:', statusSelect.value);
-                
-                // Mostrar campos de fecha para AMBOS: "scheduled" Y "published"
-                if (statusSelect.value === 'scheduled' || statusSelect.value === 'published') {
-                    scheduleFields.classList.add('show');
-                    console.log('Mostrando campos de fecha');
-                    
-                    // Si no hay fecha, poner valores por defecto
-                    if (!document.getElementById('publish_date').value) {
-                        if (statusSelect.value === 'published') {
-                            // Para "published", sugerir fecha histórica por defecto
-                            document.getElementById('publish_time').value = '10:00';
-                            // No establecer fecha automáticamente, dejar que el usuario elija
-                        } else {
-                            // Para "scheduled", usar fecha futura por defecto
-                            document.getElementById('publish_time').value = '10:00';
-                        }
-                    }
-                } else {
-                    scheduleFields.classList.remove('show');
-                    console.log('Ocultando campos de fecha');
-                }
+           function toggleScheduleFields() {
+            // Obtener elementos cada vez que se llama (scope seguro)
+            const statusSelect = document.getElementById('status');
+            const scheduleFields = document.getElementById('scheduleFields');
+            
+            if (!statusSelect || !scheduleFields) {
+                console.log('Elementos no encontrados en toggleScheduleFields');
+                return;
             }
+            
+            console.log('Estado seleccionado:', statusSelect.value);
+            
+            // Mostrar campos de fecha para AMBOS: "scheduled" Y "published"
+            if (statusSelect.value === 'scheduled' || statusSelect.value === 'published') {
+                scheduleFields.classList.add('show');
+                console.log('Mostrando campos de fecha');
+                
+                // Si no hay fecha, poner valores por defecto
+                const publishDate = document.getElementById('publish_date');
+                const publishTime = document.getElementById('publish_time');
+                
+                if (publishDate && !publishDate.value) {
+                    if (statusSelect.value === 'published') {
+                        publishTime.value = '10:00';
+                    } else {
+                        publishTime.value = '10:00';
+                    }
+                }
+            } else {
+                scheduleFields.classList.remove('show');
+                console.log('Ocultando campos de fecha');
+            }
+        }
         
         document.addEventListener('DOMContentLoaded', function() {
             // Referencias a elementos
