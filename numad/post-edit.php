@@ -119,7 +119,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
             
             // CORRECCIÓN: Debug para verificar tags
-            error_log("DEBUG: Tags recibidos: " . print_r($post_data['tags'], true));
+           // error_log("DEBUG: Tags recibidos: " . print_r($post_data['tags'], true));
             
             // Intentar guardar el post
             $result = $blog_manager->savePost($post_data);
@@ -1036,7 +1036,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                     }
                     
                     // Debug: mostrar qué tags están seleccionados
-                    error_log("DEBUG: Tags seleccionados para mostrar: " . print_r($selected_tag_ids, true));
+                   // error_log("DEBUG: Tags seleccionados para mostrar: " . print_r($selected_tag_ids, true));
                     
                     foreach ($available_tags as $tag): 
                     ?>
