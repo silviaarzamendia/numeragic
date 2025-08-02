@@ -48,84 +48,80 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
         switch ($action) {
             case 'save_post':
-                // MEJORA: Preservar todos los datos POST para mostrarlos en caso de error
-                $post_data = [
-                    'id' => $post_id,
-                    'title_es' => trim($_POST['title_es'] ?? ''),
-                    'title_en' => trim($_POST['title_en'] ?? ''),
-                    'title_br' => trim($_POST['title_br'] ?? ''),
-                    'content_es' => trim($_POST['content_es'] ?? ''),
-                    'content_en' => trim($_POST['content_en'] ?? ''),
-                    'content_br' => trim($_POST['content_br'] ?? ''),
-                    'excerpt_es' => trim($_POST['excerpt_es'] ?? ''),
-                    'excerpt_en' => trim($_POST['excerpt_en'] ?? ''),
-                    'excerpt_br' => trim($_POST['excerpt_br'] ?? ''),
-                    'meta_description_es' => trim($_POST['meta_description_es'] ?? ''),
-                    'meta_description_en' => trim($_POST['meta_description_en'] ?? ''),
-                    'meta_description_br' => trim($_POST['meta_description_br'] ?? ''),
-                    'meta_keywords_es' => trim($_POST['meta_keywords_es'] ?? ''),
-                    'meta_keywords_en' => trim($_POST['meta_keywords_en'] ?? ''),
-                    'meta_keywords_br' => trim($_POST['meta_keywords_br'] ?? ''),
-                    'slug_es' => trim($_POST['slug_es'] ?? ''),
-                    'slug_en' => trim($_POST['slug_en'] ?? ''),
-                    'slug_br' => trim($_POST['slug_br'] ?? ''),
-                    'category_id' => intval($_POST['category_id'] ?? 0) ?: null,
-                    'tags' => $_POST['tags'] ?? [],
-                    'status' => $_POST['status'] ?? 'draft',
-                    'published_at' => null,
-                    'author' => $_POST['author'] ?? 'Numeragic Team',
-                    'image_list' => $_POST['image_list'] ?? '',
-                    'image_content' => $_POST['image_content'] ?? '',
-                    'image_alt_es' => trim($_POST['image_alt_es'] ?? ''),
-                    'image_alt_en' => trim($_POST['image_alt_en'] ?? ''),
-                    'image_alt_br' => trim($_POST['image_alt_br'] ?? ''),
-                ];
+            // CORRECCIÓN: Preservar todos los datos POST para mostrarlos en caso de error
+            $post_data = [
+                'id' => $post_id,
+                'title_es' => trim($_POST['title_es'] ?? ''),
+                'title_en' => trim($_POST['title_en'] ?? ''),
+                'title_br' => trim($_POST['title_br'] ?? ''),
+                'content_es' => trim($_POST['content_es'] ?? ''),
+                'content_en' => trim($_POST['content_en'] ?? ''),
+                'content_br' => trim($_POST['content_br'] ?? ''),
+                'excerpt_es' => trim($_POST['excerpt_es'] ?? ''),
+                'excerpt_en' => trim($_POST['excerpt_en'] ?? ''),
+                'excerpt_br' => trim($_POST['excerpt_br'] ?? ''),
+                'meta_description_es' => trim($_POST['meta_description_es'] ?? ''),
+                'meta_description_en' => trim($_POST['meta_description_en'] ?? ''),
+                'meta_description_br' => trim($_POST['meta_description_br'] ?? ''),
+                'meta_keywords_es' => trim($_POST['meta_keywords_es'] ?? ''),
+                'meta_keywords_en' => trim($_POST['meta_keywords_en'] ?? ''),
+                'meta_keywords_br' => trim($_POST['meta_keywords_br'] ?? ''),
+                'slug_es' => trim($_POST['slug_es'] ?? ''),
+                'slug_en' => trim($_POST['slug_en'] ?? ''),
+                'slug_br' => trim($_POST['slug_br'] ?? ''),
+                'category_id' => intval($_POST['category_id'] ?? 0) ?: null, // CORRECCIÓN: Era aquí donde se cortaba
+                'tags' => $_POST['tags'] ?? [], // CORRECCIÓN: Asegurar que los tags se capturen correctamente
+                'status' => $_POST['status'] ?? 'draft',
+                'published_at' => null,
+                'author' => trim($_POST['author'] ?? 'Numeragic Team'),
+                'image_list' => trim($_POST['image_list'] ?? ''),
+                'image_content' => trim($_POST['image_content'] ?? ''),
+                'image_alt_es' => trim($_POST['image_alt_es'] ?? ''),
+                'image_alt_en' => trim($_POST['image_alt_en'] ?? ''),
+                'image_alt_br' => trim($_POST['image_alt_br'] ?? ''),
+            ];
+            
+            // CORRECCIÓN: Manejar fechas de publicación programada
+            if ($post_data['status'] === 'scheduled') {
+                $publish_date = $_POST['publish_date'] ?? '';
+                $publish_time = $_POST['publish_time'] ?? '12:00';
                 
-                // MEJORA: Preservar los datos ingresados para mostrar en caso de error
-                $form_data = $post_data;
-                
-                // Manejar fecha/hora de publicación
-                if ($post_data['status'] === 'scheduled') {
-                    $publish_date = $_POST['publish_date'] ?? '';
-                    $publish_time = $_POST['publish_time'] ?? '12:00';
-                    
-                    if ($publish_date) {
-                        $post_data['published_at'] = $publish_date . ' ' . $publish_time . ':00';
-                        $form_data['published_at'] = $post_data['published_at']; // Preservar también
-                    }
-                } elseif ($post_data['status'] === 'published' && !$editing_post) {
-                    $post_data['published_at'] = date('Y-m-d H:i:s');
-                }
-                
-                // Intentar guardar
-                $result = $blog_manager->savePost($post_data);
-                
-                if ($result['success']) {
-                    $success_message = $result['message'];
-                    
-                    // Generar archivos si se publicó
-                    if ($post_data['status'] === 'published') {
-                        $file_result = $file_generator->generatePostFiles($result['post_id']);
-                        if (!$file_result['success']) {
-                            $error_message = 'Post guardado pero error generando archivos: ' . $file_result['message'];
-                        }
-                    }
-                    
-                    // Si es un post nuevo exitoso, redirigir para evitar reenvío
-                    if (!$editing_post && $result['success']) {
-                        header("Location: post-edit.php?id=" . $result['post_id'] . "&success=1");
-                        exit;
-                    }
-                    
-                    // Actualizar el post para mostrar los datos guardados
-                    $editing_post = $blog_manager->getPost($result['post_id']);
-                    $form_data = $editing_post; // Mostrar los datos tal como se guardaron
-                    
+                if ($publish_date) {
+                    $post_data['published_at'] = $publish_date . ' ' . $publish_time . ':00';
                 } else {
-                    $error_message = $result['message'];
-                    // IMPORTANTE: NO borrar $form_data - mantener lo que el usuario ingresó
+                    $error_message = 'Fecha de publicación requerida para posts programados.';
+                    $form_data = $post_data; // Preservar datos del formulario
+                    break;
                 }
-                break;
+            } elseif ($post_data['status'] === 'published') {
+                $post_data['published_at'] = date('Y-m-d H:i:s');
+            }
+            
+            // CORRECCIÓN: Debug para verificar tags
+            error_log("DEBUG: Tags recibidos: " . print_r($post_data['tags'], true));
+            
+            // Intentar guardar el post
+            $result = $blog_manager->savePost($post_data);
+            
+            if ($result['success']) {
+                $success_message = $result['message'];
+                
+                // Si es un post nuevo, redirigir para editar
+                if (!$post_id) {
+                    $post_id = $result['post_id'];
+                    header("Location: post-edit.php?id=$post_id&success=1");
+                    exit();
+                }
+                
+                // Refrescar datos del post editado
+                $editing_post = $blog_manager->getPost($post_id);
+                $form_data = $editing_post;
+                
+            } else {
+                $error_message = $result['message'];
+                $form_data = $post_data; // CORRECCIÓN: Preservar datos del formulario en caso de error
+            }
+            break;
             
                 case 'upload_image':
     // DEBUG: Log que llegamos aquí
@@ -974,15 +970,58 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 <h3 class="section-title">🏷️ Tags</h3>
                 
                 <div class="tags-container">
-                    <?php foreach ($available_tags as $tag): ?>
+                    <?php 
+                    // CORRECCIÓN: Manejar correctamente los tags seleccionados
+                    $selected_tag_ids = [];
+                    
+                    if ($editing_post && isset($editing_post['tag_ids'])) {
+                        // Si estamos editando y hay tag_ids
+                        $selected_tag_ids = $editing_post['tag_ids'];
+                    } elseif (isset($form_data['tags']) && is_array($form_data['tags'])) {
+                        // Si hay datos del formulario (después de error)
+                        $selected_tag_ids = $form_data['tags'];
+                    }
+                    
+                    // Debug: mostrar qué tags están seleccionados
+                    error_log("DEBUG: Tags seleccionados para mostrar: " . print_r($selected_tag_ids, true));
+                    
+                    foreach ($available_tags as $tag): 
+                    ?>
                         <label class="tag-checkbox">
-                            <input type="checkbox" name="tags[]" value="<?php echo $tag['id']; ?>" form="postForm"
-                                   <?php echo in_array($tag['id'], $selected_tags) ? 'checked' : ''; ?>>
+                            <input type="checkbox" 
+                                name="tags[]" 
+                                value="<?php echo $tag['id']; ?>" 
+                                form="postForm"
+                                <?php echo in_array($tag['id'], $selected_tag_ids) ? 'checked' : ''; ?>>
                             <span><?php echo htmlspecialchars($tag['name_es']); ?></span>
                         </label>
                     <?php endforeach; ?>
                 </div>
+                
+                <small style="color: #6c757d; margin-top: 0.5rem; display: block;">
+                    <a href="tags.php" target="_blank">+ Gestionar tags</a>
+                </small>
             </div>
+
+            <!-- CORRECCIÓN ADICIONAL: Agregar JavaScript para debug -->
+            <script>
+            // Debug: Verificar qué tags se están enviando al submit
+            document.getElementById('postForm').addEventListener('submit', function(e) {
+                const checkedTags = [];
+                const tagCheckboxes = document.querySelectorAll('input[name="tags[]"]:checked');
+                
+                tagCheckboxes.forEach(function(checkbox) {
+                    checkedTags.push(checkbox.value);
+                });
+                
+                console.log('Tags que se están enviando:', checkedTags);
+                
+                // Si no hay tags seleccionados, mostrar alerta (opcional)
+                if (checkedTags.length === 0) {
+                    console.warn('No hay tags seleccionados');
+                }
+            });
+            </script>
             
             <!-- Imagen de Lista -->
             <div class="sidebar-section">
