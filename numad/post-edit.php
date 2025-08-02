@@ -147,14 +147,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 case 'upload_image':
     case 'upload_image':
     // Headers para respuesta JSON
-    header('Content-Type: application/json');
+        header('Content-Type: application/json');
     header('Cache-Control: no-cache');
     
-    // DEBUG: Mostrar que llegamos aquí
-    error_log("DEBUG: Procesando upload_image");
-    
     try {
-        // Verificar que hay archivo
         if (!isset($_FILES['image']) || $_FILES['image']['error'] !== UPLOAD_ERR_OK) {
             echo json_encode(['success' => false, 'message' => 'No se recibió archivo válido']);
             exit;
@@ -221,12 +217,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             echo json_encode(['success' => false, 'message' => 'Error guardando archivo']);
         }
         
-    } catch (Exception $e) {
-        error_log("ERROR en upload_image: " . $e->getMessage());
-        echo json_encode(['success' => false, 'message' => 'Error interno: ' . $e->getMessage()]);
+   } catch (Exception $e) {
+        echo json_encode(['success' => false, 'message' => 'Error: ' . $e->getMessage()]);
     }
     
-    exit; // IMPORTANTE: Terminar aquí
+    exit;
     break;
 
 
@@ -1226,6 +1221,32 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 submitBtn.disabled = false;
             }, 5000);
         });
+
+        // FUNCIÓN PRINCIPAL - Solo una versión
+            function toggleScheduleFields() {
+                console.log('Estado seleccionado:', statusSelect.value);
+                
+                // Mostrar campos de fecha para AMBOS: "scheduled" Y "published"
+                if (statusSelect.value === 'scheduled' || statusSelect.value === 'published') {
+                    scheduleFields.classList.add('show');
+                    console.log('Mostrando campos de fecha');
+                    
+                    // Si no hay fecha, poner valores por defecto
+                    if (!document.getElementById('publish_date').value) {
+                        if (statusSelect.value === 'published') {
+                            // Para "published", sugerir fecha histórica por defecto
+                            document.getElementById('publish_time').value = '10:00';
+                            // No establecer fecha automáticamente, dejar que el usuario elija
+                        } else {
+                            // Para "scheduled", usar fecha futura por defecto
+                            document.getElementById('publish_time').value = '10:00';
+                        }
+                    }
+                } else {
+                    scheduleFields.classList.remove('show');
+                    console.log('Ocultando campos de fecha');
+                }
+            }
         
         document.addEventListener('DOMContentLoaded', function() {
             // Referencias a elementos
@@ -1258,31 +1279,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 toggleScheduleFields();
                 updateDateLabels();
             });
-            // FUNCIÓN PRINCIPAL - Solo una versión
-            function toggleScheduleFields() {
-                console.log('Estado seleccionado:', statusSelect.value);
-                
-                // Mostrar campos de fecha para AMBOS: "scheduled" Y "published"
-                if (statusSelect.value === 'scheduled' || statusSelect.value === 'published') {
-                    scheduleFields.classList.add('show');
-                    console.log('Mostrando campos de fecha');
-                    
-                    // Si no hay fecha, poner valores por defecto
-                    if (!document.getElementById('publish_date').value) {
-                        if (statusSelect.value === 'published') {
-                            // Para "published", sugerir fecha histórica por defecto
-                            document.getElementById('publish_time').value = '10:00';
-                            // No establecer fecha automáticamente, dejar que el usuario elija
-                        } else {
-                            // Para "scheduled", usar fecha futura por defecto
-                            document.getElementById('publish_time').value = '10:00';
-                        }
-                    }
-                } else {
-                    scheduleFields.classList.remove('show');
-                    console.log('Ocultando campos de fecha');
-                }
-            }
+            
             
             // Event listener
             statusSelect.addEventListener('change', toggleScheduleFields);
