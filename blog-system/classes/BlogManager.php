@@ -301,8 +301,7 @@ class BlogManager {
         /*$stmt = $this->db->query($sql, $params);
         return $this->db->getConnection()->lastInsertId();*/
         $this->db->query($sql, $params);
-       // return $this->db->lastInsertId();
-        return $this->db->getConnection()->lastInsertId();
+       return $this->db->lastInsertId();
 
         
     }
