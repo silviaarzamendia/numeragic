@@ -87,14 +87,29 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $publish_time = $_POST['publish_time'] ?? '12:00';
                 
                 if ($publish_date) {
-                    $post_data['published_at'] = $publish_date . ' ' . $publish_time . ':00';
+                    $scheduled_datetime = $publish_date . ' ' . $publish_time . ':00';
+                    $post_data['published_at'] = $scheduled_datetime;
+                    
+                    // NUEVO: Si la fecha programada es anterior a ahora, cambiar a publicado automáticamente
+                    $scheduled_timestamp = strtotime($scheduled_datetime);
+                    $current_timestamp = time();
+                    
+                    if ($scheduled_timestamp <= $current_timestamp) {
+                        $post_data['status'] = 'published';
+                        // Opcional: mostrar mensaje informativo
+                        $success_message = 'Post guardado y publicado automáticamente (fecha anterior detectada).';
+                    }
                 } else {
                     $error_message = 'Fecha de publicación requerida para posts programados.';
-                    $form_data = $post_data; // Preservar datos del formulario
+                    $form_data = $post_data;
                     break;
                 }
             } elseif ($post_data['status'] === 'published') {
-                $post_data['published_at'] = date('Y-m-d H:i:s');
+                // Si es "published" pero no tiene fecha, usar fecha actual
+                if (empty($post_data['published_at'])) {
+                    $post_data['published_at'] = date('Y-m-d H:i:s');
+                }
+                // Si ya tiene fecha (por ejemplo, fecha histórica), mantenerla
             }
             
             // CORRECCIÓN: Debug para verificar tags
@@ -1206,6 +1221,44 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 scheduleFields.style.display = 'none';
             }
         }
+        // AGREGAR: Nueva función para manejar fechas históricas
+        function toggleScheduleFields() {
+            if (statusSelect.value === 'scheduled') {
+                scheduleFields.classList.add('show');
+                
+                // NUEVO: No establecer fecha mínima para permitir fechas históricas
+                // document.getElementById('publish_date').min = today; // <- Esta línea ya la quitaste
+                
+                // Si no hay fecha, sugerir fecha actual pero no obligar
+                if (!document.getElementById('publish_date').value) {
+                    document.getElementById('publish_time').value = '10:00';
+                }
+            } else {
+                scheduleFields.classList.remove('show');
+            }
+        }
+
+        // AGREGAR: Función para detectar fechas históricas y cambiar estado automáticamente
+        document.addEventListener('DOMContentLoaded', function() {
+            const publishDateInput = document.getElementById('publish_date');
+            const statusSelect = document.getElementById('status');
+            
+            if (publishDateInput) {
+                publishDateInput.addEventListener('change', function() {
+                    const selectedDate = new Date(this.value + ' ' + (document.getElementById('publish_time').value || '00:00'));
+                    const now = new Date();
+                    
+                    // Si la fecha seleccionada es anterior a ahora, cambiar estado a "published"
+                    if (selectedDate < now && statusSelect.value === 'scheduled') {
+                        // Preguntar al usuario si quiere publicar inmediatamente
+                        if (confirm('La fecha seleccionada es anterior a hoy. ¿Quieres cambiar el estado a "Publicado"?')) {
+                            statusSelect.value = 'published';
+                            toggleScheduleFields(); // Actualizar la interfaz
+                        }
+                    }
+                });
+            }
+        });
         
         document.getElementById('status').addEventListener('change', toggleScheduleFields);
         toggleScheduleFields(); // Ejecutar al cargar
