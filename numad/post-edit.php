@@ -1386,6 +1386,8 @@ function handleImageUpload(inputElement, type) {
     
     if (!file) return;
     
+    console.log('🔄 Iniciando upload:', file.name, 'Tipo:', type);
+    
     // Validaciones básicas
     if (!file.type.startsWith('image/')) {
         alert('Por favor selecciona un archivo de imagen válido.');
@@ -1403,8 +1405,15 @@ function handleImageUpload(inputElement, type) {
     const formData = new FormData();
     formData.append('image', file);
     formData.append('type', type);
-    formData.append('action', 'upload_image');  // ← AGREGAR ESTA LÍNEA
+    formData.append('action', 'upload_image');
     formData.append('csrf_token', document.querySelector('input[name="csrf_token"]').value);
+    
+    console.log('📤 Enviando datos:', {
+        fileName: file.name,
+        fileSize: file.size,
+        fileType: file.type,
+        uploadType: type
+    });
     
     // Mostrar estado de carga
     const uploadDiv = document.querySelector(`.image-upload[data-type="${type}"]`);
@@ -1420,7 +1429,7 @@ function handleImageUpload(inputElement, type) {
         </div>
     `;
     
-    // Simular progreso (ya que no podemos trackear progreso real fácilmente)
+    // Simular progreso
     let progress = 0;
     const progressBar = document.getElementById(`progress-${type}`);
     const progressInterval = setInterval(() => {
@@ -1429,7 +1438,7 @@ function handleImageUpload(inputElement, type) {
         progressBar.style.width = progress + '%';
     }, 200);
     
-    // Hacer la subida AJAX
+    // Hacer la subida AJAX con debugging extendido
     fetch(window.location.href, {
         method: 'POST',
         headers: {
@@ -1437,13 +1446,42 @@ function handleImageUpload(inputElement, type) {
         },
         body: formData
     })
-    .then(response => response.json())
-    .then(data => {
+    .then(response => {
+        console.log('📡 Respuesta recibida:', response.status, response.statusText);
+        console.log('📋 Headers:', response.headers);
+        
+        // Verificar si la respuesta es JSON
+        const contentType = response.headers.get('content-type');
+        console.log('📄 Content-Type:', contentType);
+        
+        if (!contentType || !contentType.includes('application/json')) {
+            console.error('❌ La respuesta NO es JSON:', contentType);
+            throw new Error('La respuesta del servidor no es JSON válido');
+        }
+        
+        return response.text(); // Primero como texto para debug
+    })
+    .then(responseText => {
+        console.log('📝 Respuesta cruda:', responseText);
+        
+        // Intentar parsear como JSON
+        let data;
+        try {
+            data = JSON.parse(responseText);
+            console.log('✅ JSON parseado:', data);
+        } catch (e) {
+            console.error('❌ Error parseando JSON:', e);
+            console.error('📄 Contenido que causó error:', responseText.substring(0, 500));
+            throw new Error('Error parseando respuesta JSON: ' + e.message);
+        }
+        
         clearInterval(progressInterval);
         progressBar.style.width = '100%';
         
         setTimeout(() => {
             if (data.success) {
+                console.log('🎉 Upload exitoso:', data.filename);
+                
                 // Actualizar vista previa
                 uploadDiv.innerHTML = `
                     <img src="/images/blog/${data.filename}" class="image-preview" alt="Preview" style="max-width: 100%; border-radius: 8px;">
@@ -1451,7 +1489,7 @@ function handleImageUpload(inputElement, type) {
                         📷 ${data.filename}
                     </div>
                     <div style="font-size: 0.7rem; color: #999; margin-top: 4px;">
-                        ${data.info ? data.info.size + ' • ' + data.info.dimensions : 'Imagen subida'}
+                        ${data.info ? `${data.info.size} - ${data.info.type}` : ''}
                     </div>
                 `;
                 
@@ -1459,28 +1497,27 @@ function handleImageUpload(inputElement, type) {
                 const hiddenInput = document.querySelector(`input[name="image_${type}"]`);
                 if (hiddenInput) {
                     hiddenInput.value = data.filename;
+                    console.log('💾 Campo actualizado:', `image_${type}`, '=', data.filename);
                 }
                 
-                // Mostrar notificación de éxito
-                showNotification('✅ Imagen subida exitosamente', 'success');
-                
             } else {
-                // Error en la subida
+                console.error('❌ Error del servidor:', data.message);
+                alert('Error: ' + data.message);
                 uploadDiv.innerHTML = originalContent;
-                showNotification('❌ Error: ' + data.message, 'error');
             }
-            
-            // Limpiar input file
-            inputElement.value = '';
         }, 500);
+        
     })
     .catch(error => {
+        console.error('💥 Error completo:', error);
         clearInterval(progressInterval);
-        console.error('Error uploading image:', error);
+        
+        alert('Error subiendo imagen: ' + error.message + '\n\nRevisa la consola para más detalles.');
         uploadDiv.innerHTML = originalContent;
-        inputElement.value = '';
-        showNotification('❌ Error de conexión al subir imagen', 'error');
     });
+    
+    // Limpiar input
+    inputElement.value = '';
 }
 
 // Función para mostrar notificaciones
