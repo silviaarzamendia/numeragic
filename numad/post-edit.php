@@ -760,7 +760,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                                placeholder="¿Qué es la Numerología? Guía Completa">
                     </div>
 
-                    <div class="form-row">
+                    
                         <div class="form-group">
                             <label for="seo_title_es">
                                 Título SEO (Español):
@@ -776,9 +776,9 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                                 Título que aparecerá en Google y al compartir en redes sociales
                             </small>
                         </div>
-                    </div>
                     
-                    <div class="form-row">
+                    
+                    
                         <div class="form-group">
                             <label for="slug_es">Slug (Español):</label>
                             <input type="text" id="slug_es" name="slug_es"
@@ -786,7 +786,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                                    placeholder="que-es-numerologia-guia-completa">
                             <small>Se genera automáticamente si se deja vacío</small>
                         </div>
-                    </div>
+                    
                     <div class="form-row">
                         <div class="form-group">
                             <label for="author">Autor:</label>
@@ -850,7 +850,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                                placeholder="What is Numerology? Complete Guide">
                     </div>
 
-                    <div class="form-row">
+                    
                         <div class="form-group">
                             <label for="seo_title_en">
                                 SEO Title (English) 
@@ -866,7 +866,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                                 Title for Google and social media sharing
                             </small>
                         </div>
-                    </div>
+                    
                     
                     <div class="form-group">
                         <label for="slug_en">Slug (Inglés):</label>
@@ -916,7 +916,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                                placeholder="O que é Numerologia? Guia Completo">
                     </div>
 
-                    <div class="form-row">
+                    
                         <div class="form-group">
                             <label for="seo_title_br">
                                 Título SEO (Português) 
@@ -932,7 +932,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                                 Título para Google e compartilhamento em redes sociais
                             </small>
                         </div>
-                    </div>
+                    
                     
                     <div class="form-group">
                         <label for="slug_br">Slug (Portugués):</label>
