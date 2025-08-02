@@ -321,7 +321,7 @@ class BlogManager {
             image_list = ?, image_content = ?,
             image_alt_es = ?, image_alt_en = ?, image_alt_br = ?,
             category_id = ?, status = ?, published_at = ?, author = ?, reading_time = ?
-            updated_at = NOW()
+            /*updated_at = NOW()*/
             WHERE id = ?";
         
         $params = [
