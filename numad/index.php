@@ -25,7 +25,7 @@ $stats = [
 
 // Obtener posts recientes
 $recent_posts = $db->fetchAll(
-    "SELECT id, title_es, status, created_at, updated_at 
+    "SELECT id, title_es, status, created_at, updated_at, published_at  
      FROM posts 
      ORDER BY updated_at DESC 
      LIMIT 5"
@@ -374,7 +374,13 @@ if ($auto_published > 0) {
                                         </a>
                                     </div>
                                     <div class="post-meta">
-                                        <?php echo date('d/m/Y H:i', strtotime($post['updated_at'])); ?>
+                                        <?php 
+                                            if ($post['status'] === 'published' && $post['published_at']) {
+                                                echo date('d/m/Y H:i', strtotime($post['published_at']));
+                                            } else {
+                                                echo date('d/m/Y H:i', strtotime($post['updated_at']));
+                                            }
+                                            ?>
                                     </div>
                                 </div>
                                 <span class="status-badge status-<?php echo $post['status']; ?>">
