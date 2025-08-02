@@ -279,7 +279,7 @@ class BlogManager {
             image_list, image_content,
             image_alt_es, image_alt_en, image_alt_br,
             category_id, status, published_at, author, reading_time
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
         
         $params = [
             $data['slug_es'], $data['slug_en'], $data['slug_br'],
@@ -301,8 +301,8 @@ class BlogManager {
         /*$stmt = $this->db->query($sql, $params);
         return $this->db->getConnection()->lastInsertId();*/
         $this->db->query($sql, $params);
-        return $this->db->lastInsertId();
-       // return $this->db->getConnection()->lastInsertId();
+       // return $this->db->lastInsertId();
+        return $this->db->getConnection()->lastInsertId();
 
         
     }
