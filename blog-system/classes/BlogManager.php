@@ -197,6 +197,17 @@ class BlogManager {
                 return ['valid' => false, 'message' => "El título en {$langNames[$lang]} es muy largo. Actual: {$currentLength} caracteres (excede por {$excess}). Máximo permitido: 300 caracteres."];
             }
         }
+
+        // NUEVO: Validar longitud de títulos SEO
+        foreach (['seo_title_es', 'seo_title_en', 'seo_title_br'] as $field) {
+            if (isset($data[$field]) && !empty($data[$field]) && mb_strlen($data[$field], 'UTF-8') > 300) {
+                $lang = substr($field, -2);
+                $langNames = ['es' => 'español', 'en' => 'inglés', 'br' => 'portugués'];
+                $currentLength = mb_strlen($data[$field], 'UTF-8');
+                $excess = $currentLength - 300;
+                return ['valid' => false, 'message' => "El título SEO en {$langNames[$lang]} es muy largo. Actual: {$currentLength} caracteres (excede por {$excess}). Máximo permitido: 300 caracteres."];
+            }
+        }
         
         // MEJORA: Validar meta descriptions con mensajes específicos y multibyte
         foreach (['meta_description_es', 'meta_description_en', 'meta_description_br'] as $field) {
@@ -219,6 +230,14 @@ class BlogManager {
                 return ['valid' => false, 'message' => "El resumen en {$langNames[$lang]} es muy largo. Actual: {$currentLength} caracteres (excede por {$excess}). Máximo permitido: 200 caracteres."];
             }
         }
+
+        // NUEVO: Validar tiempo de lectura
+        if (isset($data['reading_time'])) {
+            $reading_time = intval($data['reading_time']);
+            if ($reading_time < 1 || $reading_time > 999) {
+                return ['valid' => false, 'message' => 'El tiempo de lectura debe estar entre 1 y 999 minutos.'];
+            }
+        }
         
         // MEJORA: Validar que al menos una meta descripción esté completa si se está publicando
         if (($data['status'] ?? '') === 'published') {
@@ -236,6 +255,14 @@ class BlogManager {
         
         return ['valid' => true];
     }
+
+    // 4. MÉTODO HELPER: Obtener título efectivo (SEO o principal)
+    public function getEffectiveTitle($post, $lang) {
+        $seo_field = "seo_title_$lang";
+        $title_field = "title_$lang";
+        
+        return !empty($post[$seo_field]) ? $post[$seo_field] : $post[$title_field];
+    }
     
     /**
      * Crear nuevo post
@@ -244,54 +271,20 @@ class BlogManager {
         $sql = "INSERT INTO posts (
             slug_es, slug_en, slug_br,
             title_es, title_en, title_br,
+            seo_title_es, seo_title_en, seo_title_br,
             meta_description_es, meta_description_en, meta_description_br,
             meta_keywords_es, meta_keywords_en, meta_keywords_br,
             content_es, content_en, content_br,
             excerpt_es, excerpt_en, excerpt_br,
             image_list, image_content,
             image_alt_es, image_alt_en, image_alt_br,
-            category_id, status, published_at, author
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
+            category_id, status, published_at, author, reading_time
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
         
         $params = [
             $data['slug_es'], $data['slug_en'], $data['slug_br'],
             $data['title_es'], $data['title_en'], $data['title_br'],
-            $data['meta_description_es'] ?? '', $data['meta_description_en'] ?? '', $data['meta_description_br'] ?? '',
-            $data['meta_keywords_es'] ?? '', $data['meta_keywords_en'] ?? '', $data['meta_keywords_br'] ?? '',
-            $data['content_es'], $data['content_en'], $data['content_br'],
-            $data['excerpt_es'] ?? '', $data['excerpt_en'] ?? '', $data['excerpt_br'] ?? '',
-            $data['image_list'] ?? '', $data['image_content'] ?? '',
-            $data['image_alt_es'] ?? '', $data['image_alt_en'] ?? '', $data['image_alt_br'] ?? '',
-            $data['category_id'] ?? null,
-            $data['status'] ?? 'draft',
-            $data['published_at'] ?? null,
-            $data['author'] ?? 'Numeragic Team'
-        ];
-        
-        $stmt = $this->db->query($sql, $params);
-        return $this->db->getConnection()->lastInsertId();
-    }
-    
-    /**
-     * Actualizar post existente
-     */
-    private function updatePost($data) {
-        $sql = "UPDATE posts SET
-            slug_es = ?, slug_en = ?, slug_br = ?,
-            title_es = ?, title_en = ?, title_br = ?,
-            meta_description_es = ?, meta_description_en = ?, meta_description_br = ?,
-            meta_keywords_es = ?, meta_keywords_en = ?, meta_keywords_br = ?,
-            content_es = ?, content_en = ?, content_br = ?,
-            excerpt_es = ?, excerpt_en = ?, excerpt_br = ?,
-            image_list = ?, image_content = ?,
-            image_alt_es = ?, image_alt_en = ?, image_alt_br = ?,
-            category_id = ?, status = ?, published_at = ?, author = ?,
-            updated_at = NOW()
-            WHERE id = ?";
-        
-        $params = [
-            $data['slug_es'], $data['slug_en'], $data['slug_br'],
-            $data['title_es'], $data['title_en'], $data['title_br'],
+            $data['seo_title_es'] ?? '', $data['seo_title_en'] ?? '', $data['seo_title_br'] ?? '',
             $data['meta_description_es'] ?? '', $data['meta_description_en'] ?? '', $data['meta_description_br'] ?? '',
             $data['meta_keywords_es'] ?? '', $data['meta_keywords_en'] ?? '', $data['meta_keywords_br'] ?? '',
             $data['content_es'], $data['content_en'], $data['content_br'],
@@ -302,11 +295,56 @@ class BlogManager {
             $data['status'] ?? 'draft',
             $data['published_at'] ?? null,
             $data['author'] ?? 'Numeragic Team',
+            intval($data['reading_time'] ?? 5)
+        ];
+        
+        /*$stmt = $this->db->query($sql, $params);
+        return $this->db->getConnection()->lastInsertId();*/
+        $this->db->query($sql, $params);
+        return $this->db->lastInsertId();
+
+        
+    }
+    
+    /**
+     * Actualizar post existente
+     */
+    private function updatePost($data) {
+        $sql = "UPDATE posts SET
+            slug_es = ?, slug_en = ?, slug_br = ?,
+            title_es = ?, title_en = ?, title_br = ?,
+            seo_title_es = ?, seo_title_en = ?, seo_title_br = ?,
+            meta_description_es = ?, meta_description_en = ?, meta_description_br = ?,
+            meta_keywords_es = ?, meta_keywords_en = ?, meta_keywords_br = ?,
+            content_es = ?, content_en = ?, content_br = ?,
+            excerpt_es = ?, excerpt_en = ?, excerpt_br = ?,
+            image_list = ?, image_content = ?,
+            image_alt_es = ?, image_alt_en = ?, image_alt_br = ?,
+            category_id = ?, status = ?, published_at = ?, author = ?, reading_time = ?
+            updated_at = NOW()
+            WHERE id = ?";
+        
+        $params = [
+            $data['slug_es'], $data['slug_en'], $data['slug_br'],
+            $data['title_es'], $data['title_en'], $data['title_br'],
+            $data['seo_title_es'] ?? '', $data['seo_title_en'] ?? '', $data['seo_title_br'] ?? '',
+            $data['meta_description_es'] ?? '', $data['meta_description_en'] ?? '', $data['meta_description_br'] ?? '',
+            $data['meta_keywords_es'] ?? '', $data['meta_keywords_en'] ?? '', $data['meta_keywords_br'] ?? '',
+            $data['content_es'], $data['content_en'], $data['content_br'],
+            $data['excerpt_es'] ?? '', $data['excerpt_en'] ?? '', $data['excerpt_br'] ?? '',
+            $data['image_list'] ?? '', $data['image_content'] ?? '',
+            $data['image_alt_es'] ?? '', $data['image_alt_en'] ?? '', $data['image_alt_br'] ?? '',
+            $data['category_id'] ?? null,
+            $data['status'] ?? 'draft',
+            $data['published_at'] ?? null,
+            $data['author'] ?? 'Numeragic Team',
+            intval($data['reading_time'] ?? 5),
             $data['id']
         ];
         
         $this->db->query($sql, $params);
         return $data['id'];
+        
     }
     
     /**

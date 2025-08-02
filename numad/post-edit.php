@@ -54,6 +54,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 'title_es' => trim($_POST['title_es'] ?? ''),
                 'title_en' => trim($_POST['title_en'] ?? ''),
                 'title_br' => trim($_POST['title_br'] ?? ''),
+                'seo_title_es' => trim($_POST['seo_title_es'] ?? ''),
+                'seo_title_en' => trim($_POST['seo_title_en'] ?? ''),
+                'seo_title_br' => trim($_POST['seo_title_br'] ?? ''),
                 'content_es' => trim($_POST['content_es'] ?? ''),
                 'content_en' => trim($_POST['content_en'] ?? ''),
                 'content_br' => trim($_POST['content_br'] ?? ''),
@@ -79,6 +82,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 'image_alt_es' => trim($_POST['image_alt_es'] ?? ''),
                 'image_alt_en' => trim($_POST['image_alt_en'] ?? ''),
                 'image_alt_br' => trim($_POST['image_alt_br'] ?? ''),
+                'reading_time' => intval($_POST['reading_time'] ?? 5)
             ];
             
             // CORRECCIÓN: Manejar fechas de publicación programada
@@ -234,6 +238,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 if (empty($form_data) && !$editing_post) {
     $form_data = [
         'title_es' => '', 'title_en' => '', 'title_br' => '',
+        'seo_title_es' => '', 'seo_title_en' => '', 'seo_title_br' => '', 
         'content_es' => '', 'content_en' => '', 'content_br' => '',
         'excerpt_es' => '', 'excerpt_en' => '', 'excerpt_br' => '',
         'meta_description_es' => '', 'meta_description_en' => '', 'meta_description_br' => '',
@@ -242,6 +247,7 @@ if (empty($form_data) && !$editing_post) {
         'category_id' => null, 'tags' => [], 'status' => 'draft',
         'author' => 'Numeragic Team', 'image_list' => '', 'image_content' => '',
         'image_alt_es' => '', 'image_alt_en' => '', 'image_alt_br' => '',
+        'reading_time' => 5 
     ];
 }
 
@@ -753,6 +759,24 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                                value="<?php echo getFormValue('title_es', $form_data); ?>"
                                placeholder="¿Qué es la Numerología? Guía Completa">
                     </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="seo_title_es">
+                                Título SEO (Español):
+                                <span class="char-counter" data-target="seo_title_es">0/300</span>
+                            </label>
+                            <input type="text" 
+                                id="seo_title_es" 
+                                name="seo_title_es" 
+                                maxlength="300"
+                                value="<?php echo getFormValue('seo_title_es', $form_data); ?>"
+                                placeholder="Título optimizado para SEO y redes sociales en español">
+                            <small class="field-help">
+                                Título que aparecerá en Google y al compartir en redes sociales
+                            </small>
+                        </div>
+                    </div>
                     
                     <div class="form-row">
                         <div class="form-group">
@@ -762,11 +786,27 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                                    placeholder="que-es-numerologia-guia-completa">
                             <small>Se genera automáticamente si se deja vacío</small>
                         </div>
-                        
+                    </div>
+                    <div class="form-row">
                         <div class="form-group">
                             <label for="author">Autor:</label>
                             <input type="text" id="author" name="author"
                                    value="<?php echo getFormValue('author', $form_data, 'Numeragic Team'); ?>">
+                        </div>
+                        <div class="form-group">
+                            <label for="reading_time">
+                                ⏱️ Tiempo de Lectura (minutos)
+                            </label>
+                            <input type="number" 
+                                id="reading_time" 
+                                name="reading_time" 
+                                min="1" 
+                                max="999" 
+                                value="<?php echo getFormValue('reading_time', $form_data, '5'); ?>"
+                                placeholder="5">
+                            <small class="field-help">
+                                Tiempo estimado de lectura en minutos (ej: 5, 10, 15)
+                            </small>
                         </div>
                     </div>
                     
@@ -808,6 +848,24 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                         <input type="text" id="title_en" name="title_en" required
                                value="<?php echo getFormValue('title_en', $form_data); ?>"
                                placeholder="What is Numerology? Complete Guide">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="seo_title_en">
+                                SEO Title (English) 
+                                <span class="char-counter" data-target="seo_title_en">0/300</span>
+                            </label>
+                            <input type="text" 
+                                id="seo_title_en" 
+                                name="seo_title_en" 
+                                maxlength="300"
+                                value="<?php echo getFormValue('seo_title_en', $form_data); ?>"
+                                placeholder="SEO optimized title in English">
+                            <small class="field-help">
+                                Title for Google and social media sharing
+                            </small>
+                        </div>
                     </div>
                     
                     <div class="form-group">
@@ -856,6 +914,24 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                         <input type="text" id="title_br" name="title_br" required
                                value="<?php echo getFormValue('title_br', $form_data); ?>"
                                placeholder="O que é Numerologia? Guia Completo">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="seo_title_br">
+                                Título SEO (Português) 
+                                <span class="char-counter" data-target="seo_title_br">0/300</span>
+                            </label>
+                            <input type="text" 
+                                id="seo_title_br" 
+                                name="seo_title_br" 
+                                maxlength="300"
+                                value="<?php echo getFormValue('seo_title_br', $form_data); ?>"
+                                placeholder="Título otimizado para SEO e redes sociais em português">
+                            <small class="field-help">
+                                Título para Google e compartilhamento em redes sociais
+                            </small>
+                        </div>
                     </div>
                     
                     <div class="form-group">
@@ -1713,7 +1789,85 @@ document.addEventListener('DOMContentLoaded', function() {
     
     console.log('Sistema de keep-alive y auto-guardado iniciado ✅');
 });
+       
+
+
+// Contador de caracteres para títulos SEO
+document.addEventListener('DOMContentLoaded', function() {
+    // Configurar contadores para los nuevos campos
+    const seoFields = ['seo_title_es', 'seo_title_en', 'seo_title_br'];
+    
+    seoFields.forEach(fieldId => {
+        const field = document.getElementById(fieldId);
+        const counter = document.querySelector(`[data-target="${fieldId}"]`);
         
+        if (field && counter) {
+            // Función para actualizar contador
+            function updateCounter() {
+                const length = field.value.length;
+                const maxLength = 300;
+                counter.textContent = `${length}/${maxLength}`;
+                
+                // Cambiar color según proximidad al límite
+                counter.classList.remove('warning', 'danger');
+                if (length > maxLength * 0.9) {
+                    counter.classList.add('danger');
+                } else if (length > maxLength * 0.8) {
+                    counter.classList.add('warning');
+                }
+            }
+            
+            // Inicializar contador
+            updateCounter();
+            
+            // Actualizar en tiempo real
+            field.addEventListener('input', updateCounter);
+        }
+    });
+    
+    // Validación del tiempo de lectura
+    const readingTimeField = document.getElementById('reading_time');
+    if (readingTimeField) {
+        readingTimeField.addEventListener('change', function() {
+            const value = parseInt(this.value);
+            if (value < 1) {
+                this.value = 1;
+            } else if (value > 999) {
+                this.value = 999;
+            }
+        });
+    }
+    
+    // Auto-copiar título principal a título SEO si está vacío (función helper)
+    function setupTitleCopy(mainField, seoField) {
+        const main = document.getElementById(mainField);
+        const seo = document.getElementById(seoField);
+        
+        if (main && seo) {
+            // Botón para copiar título
+            const copyBtn = document.createElement('button');
+            copyBtn.type = 'button';
+            copyBtn.className = 'btn-link';
+            copyBtn.innerHTML = '📋 Copiar título principal';
+            copyBtn.style.fontSize = '0.8rem';
+            copyBtn.style.marginLeft = '10px';
+            
+            copyBtn.addEventListener('click', function() {
+                seo.value = main.value;
+                // Disparar evento para actualizar contador
+                seo.dispatchEvent(new Event('input'));
+            });
+            
+            // Insertar botón después del campo SEO
+            seo.parentNode.appendChild(copyBtn);
+        }
+    }
+    
+    // Configurar botones de copia para cada idioma
+    setupTitleCopy('title_es', 'seo_title_es');
+    setupTitleCopy('title_en', 'seo_title_en');
+    setupTitleCopy('title_br', 'seo_title_br');
+});
     </script>
 </body>
 </html>
