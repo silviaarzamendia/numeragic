@@ -1201,7 +1201,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 scheduleFields.style.display = 'block';
                 // Establecer fecha mínima como hoy
                 const today = new Date().toISOString().split('T')[0];
-                document.getElementById('publish_date').setAttribute('min', today);
+                //document.getElementById('publish_date').setAttribute('min', today);
             } else {
                 scheduleFields.style.display = 'none';
             }
