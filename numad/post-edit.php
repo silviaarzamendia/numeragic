@@ -144,7 +144,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
             break;
             
-    case 'upload_image':
+                case 'upload_image':
     // Limpiar cualquier output previo SIN usar ob_clean()
     while (ob_get_level()) {
         ob_end_clean();
