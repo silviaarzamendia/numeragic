@@ -101,7 +101,7 @@ include '../includes/header.php';
     <?php endif; ?>
 </div>
 
-    </div>
+   
 
     <!-- CTA para calculadoras -->
     <section class="related-calculators">
