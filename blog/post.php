@@ -106,7 +106,7 @@ include '../includes/header.php';
         <div class="social-share">
             <h4>Compartir este artículo:</h4>
             <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://numeragic.com/blog/' . $post['slug_es']); ?>" 
-               target="_blank" rel="noopener"><img src="/images/facebook.svg" style="width: 24px; margin-right: 3px"> Facebook</a>
+               target="_blank" rel="noopener"><img src="/images/facebook-f.svg" style="width: 24px; margin-right: 3px"> Facebook</a>
             <a href="https://twitter.com/intent/tweet?url=<?php echo urlencode('https://numeragic.com/blog/' . $post['slug_es']); ?>&text=<?php echo urlencode($post['title_es']); ?>" 
                target="_blank" rel="noopener"><img src="/images/twitter-x.svg" style="width: 24px; margin-right: 3px"> Twitter</a>
             <a href="https://wa.me/?text=<?php echo urlencode($post['title_es'] . ' https://numeragic.com/blog/' . $post['slug_es']); ?>" 
