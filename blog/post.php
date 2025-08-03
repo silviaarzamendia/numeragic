@@ -135,6 +135,10 @@ include '../includes/header.php';
             </div>
         </section>
     <?php endif; ?>
+    <!-- Navegación del blog -->
+    <div style="text-align: center; margin: 40px 0;">
+        <a href="../blog" class="btn">← Volver al blog</a>
+    </div>
 </div>
 
 <?php include '../includes/footer.php'; ?>

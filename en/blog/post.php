@@ -130,6 +130,9 @@ include '../includes/header.php';
             </div>
         </section>
     <?php endif; ?>
+    <div style="text-align: center; margin: 40px 0;">
+        <a href="/" class="btn">← Back to blog</a>
+    </div>
 </div>
 
 <?php include '../includes/footer.php'; ?>
