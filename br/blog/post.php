@@ -41,12 +41,12 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
-        <?php if ($post['category_name']): ?>
-                <span class="article-category">
-                    <?php echo htmlspecialchars($post['category_name']); ?>
-                </span>
+         <?php if ($post['image_content']): ?>
+            
+                <img src="/images/blog/<?php echo $post['image_content']; ?>" 
+                     alt="<?php echo htmlspecialchars($post['image_alt_br']); ?>">
+            
         <?php endif; ?>
-
 
         <!-- Breadcrumbs -->
         <nav class="breadcrumbs">
@@ -59,7 +59,11 @@ include '../includes/header.php';
         </nav>
         
         <header class="article-header">
-            
+            <?php if ($post['category_name']): ?>
+                <span class="article-category">
+                    <?php echo htmlspecialchars($post['category_name']); ?>
+                </span>
+            <?php endif; ?>
             
             <h1><?php echo htmlspecialchars($post['title_br']); ?></h1>
             
@@ -76,13 +80,7 @@ include '../includes/header.php';
             </div>
         </header>
 
-        <?php if ($post['image_content']): ?>
-            <div class="article-hero-image">
-                <img src="/images/blog/<?php echo $post['image_content']; ?>" 
-                     alt="<?php echo htmlspecialchars($post['image_alt_br']); ?>">
-            </div>
-        <?php endif; ?>
-
+       
         <div class="article-content">
             <?php echo $post['content_br']; ?>
         </div>

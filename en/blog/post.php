@@ -47,10 +47,8 @@ include '../includes/header.php';
 <div class="blog-container">
     <article class="article-single">
         <?php if ($post['image_content']): ?>
-            <div class="article-hero-image">
                 <img src="/images/blog/<?php echo $post['image_content']; ?>" 
                      alt="<?php echo htmlspecialchars($post['image_alt_en']); ?>">
-            </div>
         <?php endif; ?>
 
         <!-- Breadcrumbs -->
