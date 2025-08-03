@@ -4,6 +4,21 @@ $page_description = "Discover the secrets of numerology with our complete guides
 $page_keywords = "numerology blog, numerology guides, celebrity numerology, business numerology, numerological advice, numerology articles";
 $current_page = "blog";
 
+// Incluir sistema de blog
+require_once '../../blog-system/config/database.php';
+require_once '../../blog-system/classes/BlogManager.php';
+
+$blog_manager = new BlogManager();
+
+// Parámetros de paginación
+$page = isset($_GET['page']) ? max(1, intval($_GET['page'])) : 1;
+$posts_per_page = 10;
+
+// Obtener posts en inglés
+$posts = $blog_manager->getPublishedPosts('en', $page, $posts_per_page);
+$total_posts = $blog_manager->getTotalPublishedPosts();
+$total_pages = ceil($total_posts / $posts_per_page);
+
 include '../includes/header.php';
 ?>
 
@@ -14,153 +29,77 @@ include '../includes/header.php';
     </header>
 
     <!-- Articles Grid -->
-    <div class="articles-grid">
-
-        <article class="article-card">
-            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/test-compatibilidad-pareja.jpg');">
-                
-            </div>
-            <div class="article-content">
-                <span class="article-category">Relationships and love</span>
-                <h2 class="article-title">
-                    <a href="why-take-couple-compatibility-test-complete-guide">Why Take a Couple Compatibility Test? The Complete Guide to Strengthening Your Relationship</a>
-                </h2>
-                <p class="article-excerpt">
-                    Discover the benefits of taking a couple compatibility test and how to use the results to strengthen your relationship. Includes free numerological compatibility calculator.
-                </p>
-                <div class="article-meta">
-                    <span>📅 July 2025</span>
-                    <a href="why-take-couple-compatibility-test-complete-guide" class="read-more">Read more →</a>
-                </div>
-            </div>
-        </article>
+    <?php if (empty($posts)): ?>
+        <div class="no-posts">
+            <p>Coming soon: interesting content about numerology.</p>
+            <a href="/en/" class="btn btn-primary">Back to home</a>
+        </div>
+    <?php else: ?>
+        <div class="articles-grid">
+            <?php foreach ($posts as $post): ?>
+                <article class="article-card">
+                    <div class="article-image" style="background-image: url('<?php 
+                        if ($post['image_list']) {
+                            echo '/images/blog/' . $post['image_list'];
+                        } else {
+                            echo '/images/blog/default-thumbnail.jpg';
+                        }
+                    ?>');">
+                    </div>
+                    <div class="article-content">
+                        <?php if ($post['category_name']): ?>
+                            <span class="article-category"><?php echo htmlspecialchars($post['category_name']); ?></span>
+                        <?php endif; ?>
+                        <h2 class="article-title">
+                            <a href="<?php echo $post['slug']; ?>"><?php echo htmlspecialchars($post['title']); ?></a>
+                        </h2>
+                        <?php if ($post['excerpt']): ?>
+                            <p class="article-excerpt">
+                                <?php echo htmlspecialchars($post['excerpt']); ?>
+                            </p>
+                        <?php endif; ?>
+                        <div class="article-meta">
+                            <span>📅 <?php 
+                                $months = [
+                                    1 => 'January', 2 => 'February', 3 => 'March', 4 => 'April',
+                                    5 => 'May', 6 => 'June', 7 => 'July', 8 => 'August',
+                                    9 => 'September', 10 => 'October', 11 => 'November', 12 => 'December'
+                                ];
+                                $date = new DateTime($post['published_at']);
+                                echo $months[(int)$date->format('n')] . ' ' . $date->format('Y');
+                            ?></span>
+                            <a href="<?php echo $post['slug']; ?>" class="read-more">Read more →</a>
+                        </div>
+                    </div>
+                </article>
+            <?php endforeach; ?>
+        </div>
         
-        <article class="article-card">
-            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/analisis-numerologia-donald-trump.jpg');">
+        <?php if ($total_pages > 1): ?>
+            <nav class="pagination">
+                <?php if ($page > 1): ?>
+                    <a href="/en/blog/?page=<?php echo $page - 1; ?>" class="pagination-prev">
+                        ← Previous
+                    </a>
+                <?php endif; ?>
                 
-            </div>
-            <div class="article-content">
-                <span class="article-category">Business numerology</span>
-                <h2 class="article-title">
-                    <a href="numerological-analysis-donald-trump-business-empire">Numerological Analysis of Donald Trump: The Numbers Behind the Business Empire</a>
-                </h2>
-                <p class="article-excerpt">
-                    Discover the numerological secrets behind Donald Trump's business success and how he built a multimillion-dollar empire using the energy of his personal numbers.
-                </p>
-                <div class="article-meta">
-                    <span>📅 June 2025</span>
-                    <a href="numerological-analysis-donald-trump-business-empire" class="read-more">Read more →</a>
-                </div>
-            </div>
-        </article>
-
-        <article class="article-card">
-            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/que-es-numerologia.avif');">
+                <?php for ($i = 1; $i <= $total_pages; $i++): ?>
+                    <?php if ($i === $page): ?>
+                        <span class="pagination-current"><?php echo $i; ?></span>
+                    <?php else: ?>
+                        <a href="/en/blog/?page=<?php echo $i; ?>"><?php echo $i; ?></a>
+                    <?php endif; ?>
+                <?php endfor; ?>
                 
-            </div>
-            <div class="article-content">
-                <span class="article-category">Basic guides</span>
-                <h2 class="article-title">
-                    <a href="what-is-numerology-complete-guide">What is numerology? Complete guide for beginners</a>
-                </h2>
-                <p class="article-excerpt">
-                    Discover the fundamentals of numerology, how it works and why millions of people trust numbers to make important decisions in their lives.
-                </p>
-                <div class="article-meta">
-                    <span>📅 June 2025</span>
-                    <a href="what-is-numerology-complete-guide" class="read-more">Read more →</a>
-                </div>
-            </div>
-        </article>
-
-        <article class="article-card">
-            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/nombre-para-tu-empresa.jpg');">
-                
-            </div>
-            <div class="article-content">
-                <span class="article-category">Business numerology</span>
-                <h2 class="article-title">
-                    <a href="how-to-choose-perfect-company-name-numerology">How to choose the perfect company name with numerology</a>
-                </h2>
-                <p class="article-excerpt">
-                    Learn to use numerology to create company names that attract success, customers and prosperity. Step-by-step guide with real examples.
-                </p>
-                <div class="article-meta">
-                    <span>📅 June 2025</span>
-                    <a href="how-to-choose-perfect-company-name-numerology" class="read-more">Read more →</a>
-                </div>
-            </div>
-        </article>
-
-        <article class="article-card">
-            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/compatibilidad-pareja.jpg');"></div>
-            <div class="article-content">
-                <span class="article-category">Relationships and love</span>
-                <h2 class="article-title">
-                    <a href="numerological-compatibility-couples-guide">Numerological compatibility in couples: complete guide</a>
-                </h2>
-                <p class="article-excerpt">
-                    Discover how numerology can reveal compatibility between two people and which numbers work best together in love.
-                </p>
-                <div class="article-meta">
-                    <span>📅 June 2025</span>
-                    <a href="numerological-compatibility-couples-guide" class="read-more">Read more →</a>
-                </div>
-            </div>
-        </article>
-
-        <article class="article-card">
-            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/guia-numerologia2.jpg');"></div>
-            <div class="article-content">
-                <span class="article-category">Basic guides</span>
-                <h2 class="article-title">
-                    <a href="how-to-calculate-life-path-number-step-by-step">How to calculate your life path number step by step</a>
-                </h2>
-                <p class="article-excerpt">
-                    Learn to calculate your life path number easily and discover what it reveals about your path, purpose and the lessons you came to learn.
-                </p>
-                <div class="article-meta">
-                    <span>📅 June 2025</span>
-                    <a href="how-to-calculate-life-path-number-step-by-step" class="read-more">Read more →</a>
-                </div>
-            </div>
-        </article>
-
-        <article class="article-card">
-            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/apple-google-numerologia.jpg');"></div>
-            <div class="article-content">
-                <span class="article-category">Business numerology</span>
-                <h2 class="article-title">
-                    <a href="successful-companies-numerology-apple-google">Numerological analysis: Why are Apple and Google so successful?</a>
-                </h2>
-                <p class="article-excerpt">
-                    We analyze the numerology behind the world's most successful companies and discover the numerical patterns that led them to success.
-                </p>
-                <div class="article-meta">
-                    <span>📅 June 2025</span>
-                    <a href="successful-companies-numerology-apple-google" class="read-more">Read more →</a>
-                </div>
-            </div>
-        </article>
-
-        <article class="article-card">
-            <div class="article-image" style="background-image: url('../../images/blog/thumbnails/numeros-atraen-amor.jpg');"></div>
-            <div class="article-content">
-                <span class="article-category">Relationships and love</span>
-                <h2 class="article-title">
-                    <a href="numbers-that-attract-love-lasting-relationships">Numbers that most attract love and lasting relationships</a>
-                </h2>
-                <p class="article-excerpt">
-                    Discover which destiny and life path numbers have the greatest ability to find true love and build solid, lasting relationships.
-                </p>
-                <div class="article-meta">
-                    <span>📅 June 2025</span>
-                    <a href="numbers-that-attract-love-lasting-relationships" class="read-more">Read more →</a>
-                </div>
-            </div>
-        </article>
-
-    </div>
+                <?php if ($page < $total_pages): ?>
+                    <a href="/en/blog/?page=<?php echo $page + 1; ?>" class="pagination-next">
+                        Next →
+                    </a>
+                <?php endif; ?>
+            </nav>
+        <?php endif; ?>
+    <?php endif; ?>
+</div>
 
     <!-- Related Calculators Section -->
     <div class="related-calculators">

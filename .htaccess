@@ -146,3 +146,7 @@ ServerSignature Off
 # ========== BLOG DINÁMICO ESPAÑOL ==========
 # Redirigir URLs del blog español a post.php
 RewriteRule ^blog/([^/]+)/?$ /blog/post.php [QSA,L]
+
+# ========== BLOG DINÁMICO INGLÉS ==========
+# Redirigir URLs del blog inglés a post.php
+RewriteRule ^en/blog/([^/]+)/?$ /en/blog/post.php [QSA,L]

@@ -60,6 +60,13 @@ include '../includes/header.php';
         </nav>
         
         <header class="article-header">
+            <?php if ($post['image_content']): ?>
+                <div class="article-hero-image">
+                    <img src="/images/blog/<?php echo $post['image_content']; ?>" 
+                        alt="<?php echo htmlspecialchars($post['image_alt_es']); ?>">
+                </div>
+            <?php endif; ?>
+            
             <?php if ($post['category_name']): ?>
                 <span class="article-category">
                     <?php echo htmlspecialchars($post['category_name']); ?>
@@ -81,12 +88,7 @@ include '../includes/header.php';
             </div>
         </header>
 
-        <?php if ($post['image_content']): ?>
-            <div class="article-hero-image">
-                <img src="/images/blog/<?php echo $post['image_content']; ?>" 
-                    alt="<?php echo htmlspecialchars($post['image_alt_es']); ?>">
-            </div>
-        <?php endif; ?>
+        
 
         <div class="article-content">
             <?php echo $post['content_es']; ?>
