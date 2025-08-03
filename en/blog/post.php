@@ -103,7 +103,7 @@ include '../includes/header.php';
             <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://numeragic.com/en/blog/' . $post['slug_en']); ?>" 
                target="_blank" rel="noopener"><img src="/images/facebook.svg" style="width: 24px; margin-right: 3px"> Facebook</a>
             <a href="https://twitter.com/intent/tweet?url=<?php echo urlencode('https://numeragic.com/en/blog/' . $post['slug_en']); ?>&text=<?php echo urlencode($post['title_en']); ?>" 
-               target="_blank" rel="noopener"><img src="/images/twitter-white.svg" style="width: 24px; margin-right: 3px"> Twitter</a>
+               target="_blank" rel="noopener"><img src="/images/twitter-x.svg" style="width: 24px; margin-right: 3px"> Twitter</a>
             <a href="https://wa.me/?text=<?php echo urlencode($post['title_en'] . ' https://numeragic.com/en/blog/' . $post['slug_en']); ?>" 
                target="_blank" rel="noopener"><img src="/images/whatsapp.svg" style="width: 24px; margin-right: 3px"> WhatsApp</a>
         </div>
