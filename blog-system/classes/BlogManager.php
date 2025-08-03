@@ -679,5 +679,107 @@ class BlogManager {
         
         return $mappings;
     }
+
+
+
+    /**
+ * Obtener post por slug
+ */
+public function getPostBySlug($slug, $lang) {
+    $sql = "SELECT p.*, c.name_$lang as category_name, c.slug_$lang as category_slug
+            FROM posts p
+            LEFT JOIN categories c ON p.category_id = c.id
+            WHERE p.slug_$lang = ? AND p.status = 'published'";
+    
+    $post = $this->db->fetch($sql, [$slug]);
+    
+    if ($post) {
+        // Obtener tags del post
+        $tags_sql = "SELECT t.id, t.name_$lang as name 
+                    FROM tags t 
+                    INNER JOIN post_tags pt ON t.id = pt.tag_id 
+                    WHERE pt.post_id = ?";
+        $post['tags'] = $this->db->fetchAll($tags_sql, [$post['id']]);
+    }
+    
+    return $post;
+}
+
+/**
+ * Obtener posts publicados con paginación
+ */
+public function getPublishedPosts($lang, $page = 1, $per_page = 10, $category_id = null) {
+    $offset = ($page - 1) * $per_page;
+    
+    $where_conditions = ["p.status = 'published'"];
+    $params = [];
+    
+    if ($category_id) {
+        $where_conditions[] = "p.category_id = ?";
+        $params[] = $category_id;
+    }
+    
+    $where_clause = 'WHERE ' . implode(' AND ', $where_conditions);
+    
+    $sql = "SELECT p.id, p.title_$lang as title, p.slug_$lang as slug, 
+                   p.excerpt_$lang as excerpt, p.published_at, p.reading_time,
+                   p.image_list, p.image_alt_$lang as image_alt,
+                   c.name_$lang as category_name, c.slug_$lang as category_slug
+            FROM posts p
+            LEFT JOIN categories c ON p.category_id = c.id
+            $where_clause
+            ORDER BY p.published_at DESC
+            LIMIT ? OFFSET ?";
+    
+    $params[] = $per_page;
+    $params[] = $offset;
+    
+    return $this->db->fetchAll($sql, $params);
+}
+
+/**
+ * Obtener total de posts publicados
+ */
+public function getTotalPublishedPosts($category_id = null) {
+    $where_conditions = ["status = 'published'"];
+    $params = [];
+    
+    if ($category_id) {
+        $where_conditions[] = "category_id = ?";
+        $params[] = $category_id;
+    }
+    
+    $where_clause = 'WHERE ' . implode(' AND ', $where_conditions);
+    
+    return $this->db->count("SELECT COUNT(*) FROM posts $where_clause", $params);
+}
+
+/**
+ * Obtener posts relacionados
+ */
+public function getRelatedPosts($post_id, $lang, $category_id = null, $limit = 3) {
+    $where_conditions = ["p.status = 'published'", "p.id != ?"];
+    $params = [$post_id];
+    
+    if ($category_id) {
+        $where_conditions[] = "p.category_id = ?";
+        $params[] = $category_id;
+    }
+    
+    $where_clause = 'WHERE ' . implode(' AND ', $where_conditions);
+    
+    $sql = "SELECT p.id, p.title_$lang as title, p.slug_$lang as slug, 
+                   p.excerpt_$lang as excerpt, p.image_list, p.image_alt_$lang as image_alt,
+                   c.slug_$lang as category_slug
+            FROM posts p
+            LEFT JOIN categories c ON p.category_id = c.id
+            $where_clause
+            ORDER BY p.published_at DESC
+            LIMIT ?";
+    
+    $params[] = $limit;
+    
+    return $this->db->fetchAll($sql, $params);
+}
 }
 ?>
