@@ -4,7 +4,7 @@
     width: 100%;
 }
 /* Meta información del post */
-.article-meta {
+.article-single .article-meta {
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;
@@ -17,8 +17,8 @@
 }
 
 /* Separadores entre elementos (mi código usa spans directos) */
-.article-meta span:not(:last-child)::after,
-.article-meta time:not(:last-child)::after {
+.article-single .article-meta span:not(:last-child)::after,
+.article-single .article-meta time:not(:last-child)::after {
     content: "•";
     margin: 0 0.75rem;
     color: #dee2e6;
@@ -31,12 +31,12 @@
 }
 
 /* Enlaces en meta */
-.article-meta a {
+.article-single .article-meta a {
     color: inherit;
     text-decoration: none;
 }
 
-.article-meta a:hover {
+.article-single .article-meta a:hover {
     color: #007bff;
     text-decoration: underline;
 }
@@ -51,14 +51,14 @@
 
 /* Responsive para móviles */
 @media (max-width: 768px) {
-    .article-meta {
+    .article-single .article-meta {
         flex-direction: column;
         gap: 0.5rem;
         text-align: center;
     }
     
-    .article-meta span:not(:last-child)::after,
-    .article-meta time:not(:last-child)::after {
+    .article-single .article-meta span:not(:last-child)::after,
+    .article-single .article-meta time:not(:last-child)::after {
         display: none;
     }
     
@@ -128,7 +128,7 @@
 
 /* ========== CORREGIDO: Tags del post ========== */
 
-.post-tags {
+.article-tags {
     margin: 2rem 0;
     padding: 1.5rem;
     background: #fff;
@@ -136,7 +136,7 @@
     border-radius: 8px;
 }
 
-.post-tags strong {
+.article-tags strong {
     display: block;
     margin-bottom: 1rem;
     color: #495057;
