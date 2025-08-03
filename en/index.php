@@ -4,6 +4,13 @@ $page_description = "Free numerology calculators to discover your life path, des
 $page_keywords = "free numerology calculator, life path number, destiny number, numerology compatibility, business numerology, lucky numbers calculator";
 $current_page = "home";
 
+// Incluir sistema de blog para posts dinámicos
+require_once '../blog-system/config/database.php';
+require_once '../blog-system/classes/BlogManager.php';
+
+$blog_manager = new BlogManager();
+$recent_posts = $blog_manager->getRecentPostsForHome('en', 4);
+
 include 'includes/header.php';
 ?>
 
@@ -77,48 +84,34 @@ include 'includes/header.php';
             <h2>📚 Latest numerology posts</h2>
             
             <div class="blog-articles">
-                
-                 
-                <a href="/en/blog/why-take-couple-compatibility-test-complete-guide" class="blog-article">
-                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/test-compatibilidad-pareja.jpg');"></div>
-                    <div class="blog-content">
-                        <span class="blog-category">Relationships and love</span>
-                        <h3 class="blog-title">Why Take a Couple Compatibility Test? The Complete Guide to Strengthening Your Relationship</h3>
-                        <p class="blog-excerpt">Discover the benefits of taking a couple compatibility test and how to use the results to strengthen your relationship. Includes free numerological compatibility calculator.</p>
-                        <span class="blog-more">Read more →</span>
+                <?php if (!empty($recent_posts)): ?>
+                    <?php foreach ($recent_posts as $post): ?>
+                        <a href="/en/blog/<?php echo $post['slug']; ?>" class="blog-article">
+                            <div class="blog-image" style="background-image: url('<?php 
+                                if ($post['image_list']) {
+                                    echo '/images/blog/' . $post['image_list'];
+                                } else {
+                                    echo '/images/blog/default-thumbnail.jpg';
+                                }
+                            ?>');"></div>
+                            <div class="blog-content">
+                                <?php if ($post['category_name']): ?>
+                                    <span class="blog-category"><?php echo htmlspecialchars($post['category_name']); ?></span>
+                                <?php endif; ?>
+                                <h3 class="blog-title"><?php echo htmlspecialchars($post['title']); ?></h3>
+                                <?php if ($post['excerpt']): ?>
+                                    <p class="blog-excerpt"><?php echo htmlspecialchars(substr($post['excerpt'], 0, 120)) . '...'; ?></p>
+                                <?php endif; ?>
+                                <span class="blog-more">Read more →</span>
+                            </div>
+                        </a>
+                    <?php endforeach; ?>
+                <?php else: ?>
+                    <!-- Fallback if no posts -->
+                    <div style="text-align: center; padding: 40px; color: #666;">
+                        <p>Coming soon: interesting content about numerology.</p>
                     </div>
-                </a>
-
-                <a href="/en/blog/what-is-numerology-complete-guide" class="blog-article">
-                    <div class="blog-image" style="background-image: url('/images/blog/thumbnails/que-es-numerologia.avif');"></div>
-                    <div class="blog-content">
-                        <span class="blog-category">Basic guides</span>
-                        <h3 class="blog-title">What is numerology? Complete guide for beginners</h3>
-                        <p class="blog-excerpt">Discover the fascinating world of numerology from scratch. Learn what it is, how it works and how you can use it in your daily life.</p>
-                        <span class="blog-more">Read more →</span>
-                    </div>
-                </a>
-
-                
-                <a href="/en/blog/how-to-choose-perfect-company-name-numerology" class="blog-article">
-                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/nombre-para-tu-empresa.jpg');"></div>
-                    <div class="blog-content">
-                        <span class="blog-category">Business numerology</span>
-                        <h3 class="blog-title">How to choose the perfect company name with numerology</h3>
-                        <p class="blog-excerpt">Learn to use numerology to create company names that attract success, customers and prosperity. </p>
-                        <span class="blog-more">Read more →</span>
-                    </div>                    
-                </a>
-
-                <a href="/en/blog/numbers-that-attract-love-lasting-relationships" class="blog-article">
-                    <div class="blog-image" style="background-image: url('../images/blog/thumbnails/compatibilidad-pareja.jpg');"></div>
-                    <div class="blog-content">
-                        <span class="blog-category">Love & relationships</span>
-                        <h3 class="blog-title">Numbers that attract love and lasting relationships</h3>
-                        <p class="blog-excerpt">Discover which numbers have the power to attract love into your life and how to use them to find lasting relationships.</p>
-                        <span class="blog-more">Read more →</span>
-                    </div>                    
-                </a>
+                <?php endif; ?>
             </div>
 
             <div class="blog-footer">
