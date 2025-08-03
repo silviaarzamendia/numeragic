@@ -99,7 +99,7 @@ include '../includes/header.php';
             </nav>
         <?php endif; ?>
     <?php endif; ?>
-</div>
+
 
    
 
