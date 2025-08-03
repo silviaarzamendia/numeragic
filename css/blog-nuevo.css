@@ -288,36 +288,3 @@
         grid-template-columns: 1fr;
     }
 }
-
-/* ========== DARK MODE (OPCIONAL) ========== */
-
-@media (prefers-color-scheme: dark) {
-    .post-meta {
-        background: #2d3748;
-        color: #a0aec0;
-    }
-    
-    .post-share {
-        background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
-    }
-    
-    .post-tags {
-        background: #2d3748;
-        border-color: #4a5568;
-        color: #e2e8f0;
-    }
-    
-    .post-excerpt {
-        background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
-        color: #e2e8f0;
-    }
-    
-    .related-posts {
-        background: #2d3748;
-    }
-    
-    .related-post {
-        background: #4a5568;
-        color: #e2e8f0;
-    }
-}
