@@ -44,7 +44,7 @@ include '../includes/header.php';
          <?php if ($post['image_content']): ?>
             
                 <img src="/images/blog/<?php echo $post['image_content']; ?>" 
-                     alt="<?php echo htmlspecialchars($post['image_alt_br']); ?>">
+                     alt="<?php echo htmlspecialchars($post['image_alt_br']); ?>" class="heroimg">
             
         <?php endif; ?>
 
@@ -98,11 +98,11 @@ include '../includes/header.php';
         <div class="social-share">
             <h4>Compartilhar este artigo:</h4>
             <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://numeragic.com/br/blog/' . $post['slug_br']); ?>" 
-               target="_blank" rel="noopener"><img src="/images/facebook.svg" style="width: 12px; margin-right: 3px"> Facebook</a>
+               target="_blank" rel="noopener"><img src="/images/facebook.svg" style="width: 24px; margin-right: 3px"> Facebook</a>
             <a href="https://twitter.com/intent/tweet?url=<?php echo urlencode('https://numeragic.com/br/blog/' . $post['slug_br']); ?>&text=<?php echo urlencode($post['title_br']); ?>" 
-               target="_blank" rel="noopener"><img src="/images/twitter.svg" style="width: 12px; margin-right: 3px"> Twitter</a>
+               target="_blank" rel="noopener"><img src="/images/twitter.svg" style="width: 24px; margin-right: 3px"> Twitter</a>
             <a href="https://wa.me/?text=<?php echo urlencode($post['title_br'] . ' https://numeragic.com/br/blog/' . $post['slug_br']); ?>" 
-               target="_blank" rel="noopener"><img src="/images/whatsapp.svg" style="width: 12px; margin-right: 3px"> WhatsApp</a>
+               target="_blank" rel="noopener"><img src="/images/whatsapp.svg" style="width: 24px; margin-right: 3px"> WhatsApp</a>
         </div>
     </article>
     

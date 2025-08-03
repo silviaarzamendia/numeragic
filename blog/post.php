@@ -51,7 +51,7 @@ include '../includes/header.php';
     <article class="article-single">
         <?php if ($post['image_content']): ?>
                     <img src="/images/blog/<?php echo $post['image_content']; ?>" 
-                        alt="<?php echo htmlspecialchars($post['image_alt_es']); ?>">
+                        alt="<?php echo htmlspecialchars($post['image_alt_es']); ?>" class="heroimg">
             <?php endif; ?>
         <!-- Breadcrumbs -->
         <nav class="breadcrumbs">
@@ -106,11 +106,11 @@ include '../includes/header.php';
         <div class="social-share">
             <h4>Compartir este artículo:</h4>
             <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://numeragic.com/blog/' . $post['slug_es']); ?>" 
-               target="_blank" rel="noopener">📘 Facebook</a>
+               target="_blank" rel="noopener"><img src="/images/facebook.svg" style="width: 24px; margin-right: 3px"> Facebook</a>
             <a href="https://twitter.com/intent/tweet?url=<?php echo urlencode('https://numeragic.com/blog/' . $post['slug_es']); ?>&text=<?php echo urlencode($post['title_es']); ?>" 
-               target="_blank" rel="noopener">🐦 Twitter</a>
+               target="_blank" rel="noopener"><img src="/images/twitter.svg" style="width: 24px; margin-right: 3px"> Twitter</a>
             <a href="https://wa.me/?text=<?php echo urlencode($post['title_es'] . ' https://numeragic.com/blog/' . $post['slug_es']); ?>" 
-               target="_blank" rel="noopener">💬 WhatsApp</a>
+               target="_blank" rel="noopener"><img src="/images/whatsapp.svg" style="width: 24px; margin-right: 3px"> WhatsApp</a>
         </div>
     </article>
     

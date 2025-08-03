@@ -98,8 +98,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=1.11">
-    <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.1">
+    <link rel="stylesheet" href="/css/styles.css?v=1.12">
+    <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.2">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->

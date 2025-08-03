@@ -590,7 +590,7 @@ body {
     margin-left: auto;
     margin-right: auto;
 }
-.article-single img{
+.article-single img.heroimg{
     border-radius: 16px;
 }
 
