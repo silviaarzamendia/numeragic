@@ -150,3 +150,7 @@ RewriteRule ^blog/([^/]+)/?$ /blog/post.php [QSA,L]
 # ========== BLOG DINÁMICO INGLÉS ==========
 # Redirigir URLs del blog inglés a post.php
 RewriteRule ^en/blog/([^/]+)/?$ /en/blog/post.php [QSA,L]
+
+# ========== BLOG DINÁMICO PORTUGUÉS ==========
+# Redirigir URLs del blog portugués a post.php
+RewriteRule ^br/blog/([^/]+)/?$ /br/blog/post.php [QSA,L]

@@ -113,7 +113,7 @@ if (!isset($current_page)) $current_page = "";
     
     <!-- CSS -->
     <link rel="stylesheet" href="/br/css/styles.css?v=2.11">
-    <link rel="stylesheet" href="/css/blog-nuevo.css">
+    <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.1">
 </head>
 <body class="<?php echo $current_page; ?>">
     <!-- Google Tag Manager (noscript) -->

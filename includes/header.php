@@ -100,7 +100,7 @@
     
     <!-- CSS -->
     <link rel="stylesheet" href="/css/styles.css?v=1.35">
-    <link rel="stylesheet" href="/css/blog-nuevo.css?v=1">
+    <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.1">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
