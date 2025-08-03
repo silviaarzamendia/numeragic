@@ -781,5 +781,8 @@ public function getRelatedPosts($post_id, $lang, $category_id = null, $limit = 3
     
     return $this->db->fetchAll($sql, $params);
 }
+
+
 }
+
 ?>
