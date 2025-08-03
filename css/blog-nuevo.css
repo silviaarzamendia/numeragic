@@ -71,8 +71,7 @@
 
 /* ========== CORREGIDO: Botones de compartir ========== */
 
-/* Cambio: .post-share en lugar de .social-share */
-.post-share {
+.social-share {
     margin: 3rem 0 2rem 0;
     padding: 2rem;
     background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
@@ -80,14 +79,14 @@
     text-align: center;
 }
 
-.post-share strong {
+.social-share strong {
     display: block;
     margin-bottom: 1.5rem;
     color: #495057;
     font-size: 1.1rem;
 }
 
-.post-share a {
+.social-share a {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
@@ -101,29 +100,28 @@
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
-.post-share a:hover {
+.social-share a:hover {
     transform: translateY(-2px);
     box-shadow: 0 4px 8px rgba(0,0,0,0.15);
     text-decoration: none;
 }
 
-/* Colores específicos para cada red social basados en el emoji */
-.post-share a[href*="twitter"] {
+.social-share a[href*="twitter"] {
     background: #1da1f2;
     color: white;
 }
 
-.post-share a[href*="facebook"] {
+.social-share a[href*="facebook"] {
     background: #1877f2;
     color: white;
 }
 
-.post-share a[href*="linkedin"] {
+.social-share a[href*="linkedin"] {
     background: #0077b5;
     color: white;
 }
 
-.post-share a[href*="wa.me"] {
+.social-share a[href*="wa.me"] {
     background: #25d366;
     color: white;
 }
@@ -262,12 +260,12 @@
 /* ========== RESPONSIVE GENERAL ========== */
 
 @media (max-width: 768px) {
-    .post-share {
+    .social-share {
         margin: 2rem 0;
         padding: 1.5rem;
     }
     
-    .post-share a {
+    .social-share a {
         display: block;
         margin: 0.5rem 0;
         text-align: center;

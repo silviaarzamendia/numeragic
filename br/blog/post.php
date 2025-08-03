@@ -28,7 +28,7 @@ if (!$post) {
 }
 
 // Obtener posts relacionados
-$related_posts = $blog_manager->getRelatedPosts($post['id'], 'br', $post['category_id']);
+$related_posts = $blog_manager->getRelatedPosts($post['id'], 'br', $post['category_id'], 2);
 
 // Variables para el header
 $page_title = $post['seo_title_br'] ?: $post['title_br'];
