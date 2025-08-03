@@ -1,5 +1,8 @@
 /* ========== CORREGIDO: Meta información del post ========== */
 
+.article-single img{
+    width: 100%;
+}
 /* Meta información del post */
 .post-meta {
     display: flex;
