@@ -132,7 +132,7 @@ include '../includes/header.php';
         </section>
     <?php endif; ?>
     <div style="text-align: center; margin: 40px 0;">
-        <a href="/" class="btn">← Back to blog</a>
+        <a href="../blog" class="btn">← Back to blog</a>
     </div>
 </div>
 
