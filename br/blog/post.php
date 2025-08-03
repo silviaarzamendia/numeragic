@@ -59,11 +59,7 @@ include '../includes/header.php';
         </nav>
         
         <header class="article-header">
-            <?php if ($post['category_name']): ?>
-                <span class="article-category">
-                    <?php echo htmlspecialchars($post['category_name']); ?>
-                </span>
-            <?php endif; ?>
+            
             
             <h1><?php echo htmlspecialchars($post['title_br']); ?></h1>
             
@@ -74,6 +70,11 @@ include '../includes/header.php';
                 <span class="reading-time">
                     ⏱️ <?php echo $post['reading_time']; ?> min de leitura
                 </span>
+                <?php if ($post['category_name']): ?>
+                    <span class="article-category">
+                        <?php echo htmlspecialchars($post['category_name']); ?>
+                    </span>
+                <?php endif; ?>
                 <span class="article-author">
                     👤 <?php echo htmlspecialchars($post['author']); ?>
                 </span>

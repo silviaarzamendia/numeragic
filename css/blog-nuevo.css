@@ -175,6 +175,17 @@
     line-height: 1.6;
 }
 
+.article-single h1{
+    margin-top: 11px;
+}
+
+.article-author{
+    display: none;
+}
+.article-category{
+    margin-bottom: 0;
+    font-size: 14px;
+}
 /* ========== BREADCRUMBS ========== */
 
 .breadcrumbs {
