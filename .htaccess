@@ -143,3 +143,6 @@ ServerSignature Off
     ExpiresByType text/x-cross-domain-policy "access plus 1 week"
     ExpiresByType image/avif "access plus 1 month"
 </IfModule>
+# ========== BLOG DINÁMICO ESPAÑOL ==========
+# Redirigir URLs del blog español a post.php
+RewriteRule ^blog/([^/]+)/?$ /blog/post.php [QSA,L]

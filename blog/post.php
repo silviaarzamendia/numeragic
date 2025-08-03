@@ -1,0 +1,139 @@
+<?php
+/**
+ * Post Individual - Numeragic Blog
+ * Sistema dinámico que obtiene el post por slug
+ */
+
+// Capturar el slug de la URL
+$request_uri = $_SERVER['REQUEST_URI'];
+$path = parse_url($request_uri, PHP_URL_PATH);
+
+// Extraer slug del path /blog/slug-aqui
+$slug = '';
+if (preg_match('#^/blog/([^/]+)/?$#', $path, $matches)) {
+    $slug = $matches[1];
+}
+
+// Si no hay slug, redireccionar al índice del blog
+if (empty($slug)) {
+    header('Location: /blog/');
+    exit;
+}
+
+// Incluir sistema de blog
+require_once '../blog-system/config/database.php';
+require_once '../blog-system/classes/BlogManager.php';
+
+$blog_manager = new BlogManager();
+$post = $blog_manager->getPostBySlug($slug, 'es');
+
+// Si no existe el post, mostrar 404
+if (!$post) {
+    header('HTTP/1.1 404 Not Found');
+    // Podrías incluir tu página 404 aquí
+    echo "<h1>Post no encontrado</h1>";
+    exit;
+}
+
+// Obtener posts relacionados
+$related_posts = $blog_manager->getRelatedPosts($post['id'], 'es', $post['category_id']);
+
+// Variables para el header
+$page_title = $post['seo_title_es'] ?: $post['title_es'];
+$page_description = $post['meta_description_es'] ?: substr(strip_tags($post['excerpt_es']), 0, 160);
+$page_keywords = $post['meta_keywords_es'];
+$current_page = "blog-post";
+
+include '../includes/header.php';
+?>
+
+<div class="blog-container">
+    <article class="article-single">
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs">
+            <a href="/">Inicio</a> 
+            &raquo; <a href="/blog/">Blog</a>
+            <?php if ($post['category_name']): ?>
+                &raquo; <span><?php echo htmlspecialchars($post['category_name']); ?></span>
+            <?php endif; ?>
+            &raquo; <span><?php echo htmlspecialchars($post['title_es']); ?></span>
+        </nav>
+        
+        <header class="article-header">
+            <?php if ($post['category_name']): ?>
+                <span class="article-category">
+                    <?php echo htmlspecialchars($post['category_name']); ?>
+                </span>
+            <?php endif; ?>
+            
+            <h1><?php echo htmlspecialchars($post['title_es']); ?></h1>
+            
+            <div class="article-meta">
+                <span class="article-date">
+                    📅 <?php echo date('d/m/Y', strtotime($post['published_at'])); ?>
+                </span>
+                <span class="reading-time">
+                    ⏱️ <?php echo $post['reading_time']; ?> min de lectura
+                </span>
+                <span class="article-author">
+                    👤 <?php echo htmlspecialchars($post['author']); ?>
+                </span>
+            </div>
+        </header>
+
+        <?php if ($post['image_content']): ?>
+            <div class="article-hero-image">
+                <img src="/images/blog/<?php echo $post['image_content']; ?>" 
+                    alt="<?php echo htmlspecialchars($post['image_alt_es']); ?>">
+            </div>
+        <?php endif; ?>
+
+        <div class="article-content">
+            <?php echo $post['content_es']; ?>
+        </div>
+        
+        <?php if (!empty($post['tags'])): ?>
+            <div class="article-tags">
+                <h4>Tags:</h4>
+                <?php foreach ($post['tags'] as $tag): ?>
+                    <span class="tag"><?php echo htmlspecialchars($tag['name']); ?></span>
+                <?php endforeach; ?>
+            </div>
+        <?php endif; ?>
+        
+        <!-- Compartir en redes sociales -->
+        <div class="social-share">
+            <h4>Compartir este artículo:</h4>
+            <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://numeragic.com/blog/' . $post['slug_es']); ?>" 
+               target="_blank" rel="noopener">📘 Facebook</a>
+            <a href="https://twitter.com/intent/tweet?url=<?php echo urlencode('https://numeragic.com/blog/' . $post['slug_es']); ?>&text=<?php echo urlencode($post['title_es']); ?>" 
+               target="_blank" rel="noopener">🐦 Twitter</a>
+            <a href="https://wa.me/?text=<?php echo urlencode($post['title_es'] . ' https://numeragic.com/blog/' . $post['slug_es']); ?>" 
+               target="_blank" rel="noopener">💬 WhatsApp</a>
+        </div>
+    </article>
+    
+    <?php if (!empty($related_posts)): ?>
+        <section class="related-posts">
+            <h3>Artículos relacionados</h3>
+            <div class="related-posts-grid">
+                <?php foreach ($related_posts as $related): ?>
+                    <article class="related-post">
+                        <a href="/blog/<?php echo $related['slug']; ?>">
+                            <?php if ($related['image_list']): ?>
+                                <img src="/images/blog/<?php echo $related['image_list']; ?>" 
+                                     alt="<?php echo htmlspecialchars($related['image_alt']); ?>">
+                            <?php endif; ?>
+                            <h4><?php echo htmlspecialchars($related['title']); ?></h4>
+                            <?php if ($related['excerpt']): ?>
+                                <p><?php echo htmlspecialchars(substr($related['excerpt'], 0, 100)) . '...'; ?></p>
+                            <?php endif; ?>
+                        </a>
+                    </article>
+                <?php endforeach; ?>
+            </div>
+        </section>
+    <?php endif; ?>
+</div>
+
+<?php include '../includes/footer.php'; ?>
