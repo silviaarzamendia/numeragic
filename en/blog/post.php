@@ -46,6 +46,13 @@ include '../includes/header.php';
 
 <div class="blog-container">
     <article class="article-single">
+        <?php if ($post['image_content']): ?>
+            <div class="article-hero-image">
+                <img src="/images/blog/<?php echo $post['image_content']; ?>" 
+                     alt="<?php echo htmlspecialchars($post['image_alt_en']); ?>">
+            </div>
+        <?php endif; ?>
+
         <!-- Breadcrumbs -->
         <nav class="breadcrumbs">
             <a href="/en/">Home</a> 
@@ -78,13 +85,7 @@ include '../includes/header.php';
             </div>
         </header>
 
-        <?php if ($post['image_content']): ?>
-            <div class="article-hero-image">
-                <img src="/images/blog/<?php echo $post['image_content']; ?>" 
-                     alt="<?php echo htmlspecialchars($post['image_alt_en']); ?>">
-            </div>
-        <?php endif; ?>
-
+        
         <div class="article-content">
             <?php echo $post['content_en']; ?>
         </div>
