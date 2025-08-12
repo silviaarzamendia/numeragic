@@ -44,6 +44,13 @@ $page_description = $post['meta_description_es'] ?: substr(strip_tags($post['exc
 $page_keywords = $post['meta_keywords_es'];
 $current_page = "blog-post";
 
+// Configurar imagen para Open Graph
+if ($post && $post['image_list']) {
+    $og_image = 'https://numeragic.com/images/blog/' . $post['image_list'];
+} else {
+    $og_image = 'https://numeragic.com/images/numeragic-default-share.jpg';
+}
+
 include '../includes/header.php';
 ?>
 
