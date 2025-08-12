@@ -52,8 +52,7 @@
     <meta name="twitter:title" content="<?php echo isset($page_title) ? $page_title : 'Calculadora de Numerología Gratis | Nombre, Empresa, Pareja - Numeragic'; ?>">
     <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerología para nombres, empresas y compatibilidad de pareja. Descubre tu energía numerológica al instante.'; ?>">
     <meta property="og:locale:alternate" content="en_US">
-    <meta name="twitter:image" content="https://numeragic.com/images/og-image.avif">
-    <meta name="twitter:image" content="https://numeragic.com/images/og-image.jpg">
+    <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image.jpg'; ?>">
     
     <!-- Alternate language versions - CORREGIDO -->
     <link rel="alternate" hreflang="es" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">

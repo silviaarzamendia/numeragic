@@ -52,8 +52,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?php echo isset($page_title) ? $page_title : 'Free Numerology Calculator | Name, Business, Couple - Numeragic'; ?>">
     <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Free numerology calculator for names, businesses and couple compatibility. Discover your numerological energy instantly.'; ?>">
-    <meta name="twitter:image" content="https://numeragic.com/en/images/og-image.avif">
-    <meta name="twitter:image" content="https://numeragic.com/en/images/og-image.jpg">
+    <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image.jpg'; ?>">
     <!-- Alternate language versions -->
     <link rel="alternate" hreflang="en" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
     <link rel="alternate" hreflang="es" href="<?php echo getCurrentPageSpanishUrl(); ?>">

@@ -64,8 +64,7 @@ if (!isset($current_page)) $current_page = "";
     <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerologia para nomes, empresas e compatibilidade de casal. Descubra sua energia numerológica instantaneamente.'; ?>">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="es_ES">
-    <meta name="twitter:image" content="https://numeragic.com/br/images/og-image.avif">
-    <meta name="twitter:image" content="https://numeragic.com/br/images/og-image.jpg">
+    <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image.jpg'; ?>">
     
     <!-- Alternate language versions -->
     <link rel="alternate" hreflang="es" href="<?php echo getCurrentPageSpanishUrl(); ?>">
