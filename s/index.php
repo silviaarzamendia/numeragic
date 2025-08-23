@@ -136,7 +136,53 @@ include '../includes/header.php';
         </div>
     </div>
 
-    <!-- JavaScript para renderizar el resultado -->
+    <style>
+    /* CSS original capturado */
+    <?php echo $shareData['data']['css_styles'] ?? ''; ?>
+    
+    /* Snapshot styling */
+    .shared-calculator-snapshot {
+        position: relative;
+        background: white;
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        margin-bottom: 30px;
+    }
+    
+    .shared-calculator-snapshot::before {
+        content: "📸 Resultado Compartido - Solo Vista";
+        display: block;
+        text-align: center;
+        padding: 10px;
+        background: #f0f9ff;
+        border: 1px solid #0ea5e9;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        font-size: 0.9rem;
+        color: #0369a1;
+        font-weight: 500;
+    }
+    
+    /* Deshabilitar inputs en snapshot */
+    .shared-calculator-snapshot input,
+    .shared-calculator-snapshot select, 
+    .shared-calculator-snapshot button:not(.share-btn),
+    .shared-calculator-snapshot textarea {
+        pointer-events: none !important;
+        opacity: 0.7 !important;
+        cursor: not-allowed !important;
+        background: #f5f5f5 !important;
+    }
+    
+    /* Mantener responsive */
+    @media (max-width: 768px) {
+        .shared-calculator-snapshot {
+            padding: 15px;
+            margin: 15px;
+        }
+    }
+    </style>
     <script>
         // Datos compartidos desde PHP
         const sharedData = <?php echo json_encode($shareData); ?>;

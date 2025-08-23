@@ -916,6 +916,17 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     letter-spacing: 0.5px;
 }
 
+.share-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    margin-top: 15px;
+}
+
 /* Responsive - móvil */
 @media (max-width: 768px) {
     .article-single{
