@@ -4,10 +4,18 @@
  * Ruta: /api/create-share.php
  */
 
+// Headers CORS más permisivos
 header('Content-Type: application/json');
 header('Access-Control-Allow-Origin: *');
-header('Access-Control-Allow-Methods: POST');
-header('Access-Control-Allow-Headers: Content-Type');
+header('Access-Control-Allow-Methods: POST, GET, OPTIONS');
+header('Access-Control-Allow-Headers: Content-Type, Authorization, X-Requested-With');
+header('Access-Control-Max-Age: 3600');
+
+// Manejar preflight OPTIONS request
+if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
+    http_response_code(200);
+    exit;
+}
 
 // Usar tu configuración existente del blog-system
 require_once '../blog-system/config/database.php';
@@ -49,10 +57,16 @@ function encryptData($data) {
     return base64_encode($encrypted);
 }
 
-// Solo permitir POST
+// Solo permitir POST (con mejor debugging)
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    $method = $_SERVER['REQUEST_METHOD'] ?? 'UNKNOWN';
     http_response_code(405);
-    echo json_encode(['error' => 'Método no permitido']);
+    echo json_encode([
+        'error' => 'Método no permitido', 
+        'method_received' => $method,
+        'expected' => 'POST',
+        'debug' => 'API funcionando, pero método incorrecto'
+    ]);
     exit;
 }
 
