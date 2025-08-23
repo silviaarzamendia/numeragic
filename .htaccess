@@ -10,6 +10,13 @@
 # Activar rewrite engine
 RewriteEngine On
 
+# ========== SISTEMA DE SHARING ==========
+# Manejar URLs compartidas: /s/ABC123 -> /s/index.php
+RewriteRule ^s/([a-zA-Z0-9]{6,10})/?$ /s/index.php [QSA,L]
+
+# Permitir acceso directo a /s/index.php (por si acaso)
+RewriteRule ^s/?$ /s/index.php [QSA,L]
+
 # ========== NUEVOS REDIRECTS PARA GOOGLE SEARCH CONSOLE ==========
 # 1. HTTPS y www redirects (siempre primero)
 RewriteCond %{HTTPS} off [OR]
