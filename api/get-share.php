@@ -1,0 +1,110 @@
+<?php
+/**
+ * API: Obtener datos de enlace compartido
+ * Ruta: /api/get-share.php
+ */
+
+header('Content-Type: application/json');
+header('Access-Control-Allow-Origin: *');
+header('Access-Control-Allow-Methods: GET');
+header('Access-Control-Allow-Headers: Content-Type');
+
+// Usar tu configuración existente del blog-system
+require_once '../blog-system/config/database.php';
+
+/**
+ * Desencriptar datos de la calculadora
+ */
+function decryptData($encryptedData) {
+    $key = 'numeragic_sharing_key_2025_secure'; // Misma clave que create-share.php
+    $iv = substr($key, 0, 16); // Mismo IV
+    
+    $decrypted = openssl_decrypt(
+        base64_decode($encryptedData), 
+        'AES-256-CBC', 
+        $key, 
+        0, 
+        $iv
+    );
+    
+    return json_decode($decrypted, true);
+}
+
+// Solo permitir GET
+if ($_SERVER['REQUEST_METHOD'] !== 'GET') {
+    http_response_code(405);
+    echo json_encode(['error' => 'Método no permitido']);
+    exit;
+}
+
+try {
+    // Obtener ID del enlace
+    $shortId = $_GET['id'] ?? '';
+    
+    if (!$shortId) {
+        http_response_code(400);
+        echo json_encode(['error' => 'ID del enlace requerido']);
+        exit;
+    }
+    
+    // Validar formato del ID (solo letras y números)
+    if (!preg_match('/^[a-zA-Z0-9]{6,10}$/', $shortId)) {
+        http_response_code(400);
+        echo json_encode(['error' => 'Formato de ID inválido']);
+        exit;
+    }
+    
+    // Buscar en base de datos
+    $db = getDB();
+    $result = $db->fetch(
+        "SELECT * FROM shared_calculations WHERE short_id = ? AND expires_at > NOW()",
+        [$shortId]
+    );
+    
+    if (!$result) {
+        // Log del intento de acceso a enlace expirado/inexistente
+        logActivity('share_access_failed', "ID: $shortId, IP: " . ($_SERVER['REMOTE_ADDR'] ?? 'unknown'));
+        
+        http_response_code(404);
+        echo json_encode([
+            'error' => 'Link expirado o no encontrado',
+            'code' => 'EXPIRED_OR_NOT_FOUND'
+        ]);
+        exit;
+    }
+    
+    // Incrementar contador de vistas
+    $db->query(
+        "UPDATE shared_calculations SET views = views + 1 WHERE short_id = ?",
+        [$shortId]
+    );
+    
+    // Desencriptar datos
+    $decryptedData = decryptData($result['encrypted_data']);
+    
+    if (!$decryptedData) {
+        error_log("Failed to decrypt data for share ID: $shortId");
+        http_response_code(500);
+        echo json_encode(['error' => 'Error al recuperar datos']);
+        exit;
+    }
+    
+    // Log de acceso exitoso
+    logActivity('share_accessed', "ID: $shortId, Tipo: {$result['calculator_type']}, Vistas: " . ($result['views'] + 1));
+    
+    // Respuesta exitosa
+    echo json_encode([
+        'success' => true,
+        'calculatorType' => $result['calculator_type'],
+        'data' => $decryptedData,
+        'language' => $result['language'],
+        'createdAt' => $result['created_at'],
+        'views' => $result['views'] + 1, // Incluir el incremento
+        'expiresAt' => $result['expires_at']
+    ]);
+    
+} catch (Exception $e) {
+    error_log("Error getting share: " . $e->getMessage());
+    http_response_code(500);
+    echo json_encode(['error' => 'Error interno del servidor']);
+}
