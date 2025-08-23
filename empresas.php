@@ -60,5 +60,6 @@ include 'includes/header.php';
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/numerology.js"></script>
+<script src="js/sharing-system.js"></script>
 </body>
 </html>
