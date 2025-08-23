@@ -1,0 +1,20 @@
+# .htaccess específico para carpeta /api/
+# Este archivo permite que las APIs mantengan la extensión .php
+
+# Desactivar el rewrite del .htaccess principal para esta carpeta
+RewriteEngine On
+
+# Permitir acceso directo a archivos .php sin redirection
+RewriteRule ^(.*)$ - [L]
+
+# Headers CORS para APIs
+<IfModule mod_headers.c>
+    Header always set Access-Control-Allow-Origin "*"
+    Header always set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+    Header always set Access-Control-Allow-Headers "Content-Type, Authorization, X-Requested-With"
+    Header always set Access-Control-Max-Age "3600"
+</IfModule>
+
+# Manejar preflight OPTIONS request
+RewriteCond %{REQUEST_METHOD} OPTIONS
+RewriteRule ^(.*)$ - [R=200,L]
