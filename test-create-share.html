@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+    <meta name="googlebot" content="noindex, nofollow, noarchive">
+    <title>Test Create Share API</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 20px; border-radius: 10px; }
+        button { background: #7c3aed; color: white; padding: 15px 20px; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #6d28d9; }
+        .result { margin-top: 20px; padding: 15px; border-radius: 5px; white-space: pre-wrap; }
+        .success { background: #d1fae5; border: 1px solid #10b981; }
+        .error { background: #fee2e2; border: 1px solid #ef4444; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Test Create Share API</h1>
+        <p>Este test creará un enlace compartido real usando la API.</p>
+        
+        <button onclick="testCreateShare()">🚀 Crear Enlace de Prueba</button>
+        
+        <div id="result"></div>
+    </div>
+
+    <script>
+        async function testCreateShare() {
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = '⏳ Creando enlace...';
+            
+            const testData = {
+                calculatorType: 'compatibility',
+                language: 'es',
+                data: {
+                    person1: {
+                        name: 'Ana García',
+                        birthdate: '1990-05-15'
+                    },
+                    person2: {
+                        name: 'Luis Martínez', 
+                        birthdate: '1988-09-23'
+                    },
+                    results: {
+                        compatibility_score: 85,
+                        life_path_1: 7,
+                        life_path_2: 3,
+                        message: 'Excelente compatibilidad'
+                    }
+                }
+            };
+            
+            try {
+                const response = await fetch('/api/create-share.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(testData)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    resultDiv.className = 'result success';
+                    resultDiv.innerHTML = `✅ ¡Enlace creado exitosamente!
+                    
+📤 URL: ${result.shareUrl}
+🆔 ID: ${result.shortId}
+⏰ Expira: ${result.expiresAt}
+
+🧪 Test el enlace:
+👆 Click aquí: ${result.shareUrl}
+
+🔗 O prueba la API:
+/api/get-share.php?id=${result.shortId}`;
+                } else {
+                    resultDiv.className = 'result error';
+                    resultDiv.innerHTML = `❌ Error: ${result.error}`;
+                }
+                
+            } catch (error) {
+                resultDiv.className = 'result error';
+                resultDiv.innerHTML = `❌ Error de red: ${error.message}`;
+            }
+        }
+    </script>
+</body>
+</html>

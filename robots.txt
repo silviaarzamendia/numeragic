@@ -16,6 +16,8 @@ Disallow: /*.log$
 Disallow: /backup/
 Disallow: /tmp/
 
+Disallow: https://numeragic.com/test-create-share.html
+
 # Permitir explícitamente archivos importantes para SEO
 Allow: /css/
 Allow: /js/
