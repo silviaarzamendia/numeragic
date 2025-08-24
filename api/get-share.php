@@ -57,18 +57,29 @@ try {
     // Buscar en base de datos
     $db = getDB();
     $result = $db->fetch(
-        "SELECT * FROM shared_calculations WHERE short_id = ? AND expires_at > NOW()",
+        "SELECT *, 
+        CASE WHEN expires_at > NOW() THEN 'ACTIVE' ELSE 'EXPIRED' END as status,
+        NOW() as server_time
+        FROM shared_calculations WHERE short_id = ?",
         [$shortId]
     );
     
     if (!$result) {
-        // Log del intento de acceso a enlace expirado/inexistente
         logActivity('share_access_failed', "ID: $shortId, IP: " . ($_SERVER['REMOTE_ADDR'] ?? 'unknown'));
-        
         http_response_code(404);
+        echo json_encode(['error' => 'Link no encontrado', 'code' => 'NOT_FOUND']);
+        exit;
+    }
+
+    // DEBUG: Verificar expiración
+    if ($result['status'] === 'EXPIRED') {
         echo json_encode([
-            'error' => 'Link expirado o no encontrado',
-            'code' => 'EXPIRED_OR_NOT_FOUND'
+            'error' => 'Link expirado',
+            'debug' => [
+                'server_time' => $result['server_time'],
+                'expires_at' => $result['expires_at'],
+                'status' => $result['status']
+            ]
         ]);
         exit;
     }
