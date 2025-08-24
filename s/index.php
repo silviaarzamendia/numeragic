@@ -259,6 +259,8 @@ include '../includes/header.php';
             switch(type) {
                 case 'compatibility':
                     return renderCompatibilityData(data);
+                case 'business':
+                    return renderBusinessData(data);    
                 case 'life-path':
                     return renderLifePathData(data);
                 default:
@@ -289,6 +291,25 @@ include '../includes/header.php';
                 </div>
             `;
         }
+
+        // Renderizar business
+function renderBusinessData(data) {
+    return `
+        <div style="text-align: center; margin-bottom: 20px;">
+            <h3 style="margin: 0 0 10px 0; color: #7c3aed;">🏢 Empresa</h3>
+            <p><strong>Nombre:</strong> ${data.company_name || data.rendered_html || 'N/A'}</p>
+        </div>
+        <div style="text-align: center; padding: 20px; background: white; border-radius: 8px;">
+            <h3 style="color: #10b981; margin: 0 0 10px 0;">
+                Resultado Numerológico
+            </h3>
+            <div style="font-size: 2rem; font-weight: bold; color: #7c3aed; margin: 10px 0;">
+                ${data.main_number || data.result || 'N/A'}
+            </div>
+            <p style="margin: 0;">${data.meaning || data.analysis || 'Análisis numerológico empresarial'}</p>
+        </div>
+    `;
+}
         
         // Renderizar datos genéricos
         function renderGenericData(data) {
