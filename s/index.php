@@ -35,6 +35,7 @@ try {
     ]);
     
     $response = @file_get_contents($apiUrl, false, $context);
+    echo "<!-- DEBUG: " . $response . " -->";
     
     if ($response) {
         $result = json_decode($response, true);
