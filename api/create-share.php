@@ -43,8 +43,8 @@ function generateShortId($length = 8) {
  * Encriptar datos de la calculadora
  */
 function encryptData($data) {
-    $key = 'numeragic_sharing_key_2025_secure'; // Clave de 32 caracteres
-    $iv = substr($key, 0, 16); // IV de 16 caracteres
+    $key = hash('sha256', 'numeragic_sharing_key_2025_secure', true); 
+    $iv = substr(hash('sha256', 'numeragic_iv_2025'), 0, 16);
     
     $encrypted = openssl_encrypt(
         json_encode($data), 

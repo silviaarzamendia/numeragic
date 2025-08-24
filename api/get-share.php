@@ -16,8 +16,8 @@ require_once '../blog-system/config/database.php';
  * Desencriptar datos de la calculadora
  */
 function decryptData($encryptedData) {
-    $key = 'numeragic_sharing_key_2025_secure'; // Misma clave que create-share.php
-    $iv = substr($key, 0, 16); // Mismo IV
+    $key = hash('sha256', 'numeragic_sharing_key_2025_secure', true);
+    $iv = substr(hash('sha256', 'numeragic_iv_2025'), 0, 16);
     
     $decrypted = openssl_decrypt(
         base64_decode($encryptedData), 
