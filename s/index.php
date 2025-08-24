@@ -116,7 +116,7 @@ include '../includes/header.php';
             </div>
             
             <!-- Contenedor del Resultado -->
-            <div id="sharedCalculatorContainer" style="background: white; border-radius: 12px; padding: 0px; margin-bottom: 30px;">
+            <div id="sharedCalculatorContainer" style=" border-radius: 12px; padding: 0px; margin-bottom: 30px;">
                 <div style="text-align: center; padding: 40px; color: #666;">
                     <div style="font-size: 1.5rem; margin-bottom: 10px;">⏳</div>
                     Cargando resultado...
