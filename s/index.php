@@ -109,14 +109,14 @@ include '../includes/header.php';
         <div style="max-width: 800px; margin: 0 auto;">
             
             <!-- Header de Resultado Compartido -->
-            <div style="text-align: center; margin-bottom: 40px; padding: 30px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; color: white;">
+            <div style="text-align: center;margin-bottom: 10px;padding: 0;/* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */border-radius: 12px;color: white;">
                 <div style="font-size: 2rem; margin-bottom: 10px;">📤</div>
                 <h1 style="margin: 0 0 10px 0; font-size: 2rem;">Resultado Compartido</h1>
                 <p style="margin: 0; opacity: 0.9;">Alguien compartió este cálculo numerológico contigo</p>
             </div>
             
             <!-- Contenedor del Resultado -->
-            <div id="sharedCalculatorContainer" style="background: white; border-radius: 12px; padding: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-bottom: 30px;">
+            <div id="sharedCalculatorContainer" style="background: white; border-radius: 12px; padding: 0px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-bottom: 30px;">
                 <div style="text-align: center; padding: 40px; color: #666;">
                     <div style="font-size: 1.5rem; margin-bottom: 10px;">⏳</div>
                     Cargando resultado...
@@ -202,7 +202,7 @@ include '../includes/header.php';
                     <h2 style="color: #333; margin-bottom: 10px;">
                         ${getCalculatorTitle(type, sharedData.language)}
                     </h2>
-                    <p style="color: #666; font-size: 0.9rem;">
+                    <p style="color: #fff; font-size: 0.9rem;">
                         Compartido el ${formatDate(sharedData.createdAt)} • 
                         Visto ${sharedData.views} ${sharedData.views === 1 ? 'vez' : 'veces'}
                     </p>
@@ -296,10 +296,10 @@ include '../includes/header.php';
 function renderBusinessData(data) {
     return `
         <div style="text-align: center; margin-bottom: 20px;">
-            <h3 style="margin: 0 0 10px 0; color: #7c3aed;">🏢 Empresa</h3>
+            
             <p><strong>Nombre:</strong> ${data.company_name || data.rendered_html || 'N/A'}</p>
         </div>
-        <div style="text-align: center; padding: 20px; background: white; border-radius: 8px;">
+        <div style="text-align: center; padding: 0px; background: white; border-radius: 8px;">
             <h3 style="color: #10b981; margin: 0 0 10px 0;">
                 Resultado Numerológico
             </h3>
