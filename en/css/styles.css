@@ -916,16 +916,6 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     letter-spacing: 0.5px;
 }
 
-.share-btn {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 25px;
-    cursor: pointer;
-    font-weight: 500;
-    margin-top: 15px;
-}
 /* Modal de Sharing */
 .share-modal-overlay {
     position: fixed;
@@ -1054,7 +1044,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 
 /* Botón de compartir */
 .share-btn {
-    display: inline-flex;
+        display: block;
     align-items: center;
     gap: 8px;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -1066,7 +1056,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     font-size: 0.9rem;
     font-weight: 500;
     transition: all 0.3s ease;
-    margin-top: 15px;
+    margin: 25px auto 15px auto;
     box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
 }
 
