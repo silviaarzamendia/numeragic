@@ -98,7 +98,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=1.40">
+    <link rel="stylesheet" href="/css/styles.css?v=<?php echo time(); ?>">
     <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.8">
 </head>
 <body>
