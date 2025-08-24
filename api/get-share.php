@@ -19,13 +19,28 @@ function decryptData($encryptedData) {
     $key = hash('sha256', 'numeragic_sharing_key_2025_secure', true);
     $iv = substr(hash('sha256', 'numeragic_iv_2025'), 0, 16);
     
-    $decrypted = openssl_decrypt(
-        base64_decode($encryptedData), 
-        'AES-256-CBC', 
-        $key, 
-        0, 
-        $iv
-    );
+    // DEBUG COMPLETO
+    error_log("=== DECRYPT DEBUG ===");
+    error_log("Raw encrypted data length: " . strlen($encryptedData));
+    error_log("Base64 decoded length: " . strlen(base64_decode($encryptedData)));
+    error_log("Key length: " . strlen($key));
+    error_log("IV length: " . strlen($iv));
+    
+    $decoded = base64_decode($encryptedData);
+    if ($decoded === false) {
+        error_log("Base64 decode failed");
+        return null;
+    }
+    
+    $decrypted = openssl_decrypt($decoded, 'AES-256-CBC', $key, 0, $iv);
+    
+    if ($decrypted === false) {
+        error_log("OpenSSL decrypt failed: " . openssl_error_string());
+        return null;
+    }
+    
+    error_log("Decrypted data length: " . strlen($decrypted));
+    error_log("First 100 chars of decrypted: " . substr($decrypted, 0, 100));
     
     return json_decode($decrypted, true);
 }
