@@ -93,7 +93,7 @@ include '../includes/header.php';
         <div style="max-width: 500px; margin: 0 auto; background: white; border-radius: 12px; padding: 20px;">
             <div style="font-size: 4rem; margin-bottom: 20px;">⏰</div>
             <h1 style="color: #ef4444; margin-bottom: 20px;">Enlace Expirado</h1>
-            <p style="color: #fff; margin-bottom: 30px; font-size: 1.1rem;">
+            <p style="color: #666; margin-bottom: 30px; font-size: 1.1rem;">
                 Este enlace compartido ya no está disponible. Los enlaces expiran después de 7 días por motivos de privacidad.
             </p>
             <a href="/" style="display: inline-block; background: #7c3aed; color: white; padding: 15px 30px; text-decoration: none; border-radius: 8px; font-weight: 500;">
