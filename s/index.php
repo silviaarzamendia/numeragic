@@ -116,7 +116,7 @@ include '../includes/header.php';
             </div>
             
             <!-- Contenedor del Resultado -->
-            <div id="sharedCalculatorContainer" style="background: white; border-radius: 12px; padding: 0px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-bottom: 30px;">
+            <div id="sharedCalculatorContainer" style="background: white; border-radius: 12px; padding: 0px; margin-bottom: 30px;">
                 <div style="text-align: center; padding: 40px; color: #666;">
                     <div style="font-size: 1.5rem; margin-bottom: 10px;">⏳</div>
                     Cargando resultado...
@@ -199,16 +199,14 @@ include '../includes/header.php';
             // Crear HTML base del resultado
             let html = `
                 <div style="text-align: center; margin-bottom: 30px;">
-                    <h2 style="color: #333; margin-bottom: 10px;">
-                        ${getCalculatorTitle(type, sharedData.language)}
-                    </h2>
+                    
                     <p style="color: #fff; font-size: 0.9rem;">
                         Compartido el ${formatDate(sharedData.createdAt)} • 
                         Visto ${sharedData.views} ${sharedData.views === 1 ? 'vez' : 'veces'}
                     </p>
                 </div>
                 
-                <div style="background: #f8fafc; padding: 25px; border-radius: 8px; border-left: 4px solid #7c3aed;">
+                <div style=" border-radius: 8px; ">
                     ${renderCalculatorData(type, data)}
                 </div>
             `;
@@ -299,7 +297,7 @@ function renderBusinessData(data) {
             
             <p><strong>Nombre:</strong> ${data.company_name || data.rendered_html || 'N/A'}</p>
         </div>
-        <div style="text-align: center; padding: 0px; background: white; border-radius: 8px;">
+        <div style="text-align: center; padding: 0px;  border-radius: 8px;">
             <h3 style="color: #10b981; margin: 0 0 10px 0;">
                 Resultado Numerológico
             </h3>
