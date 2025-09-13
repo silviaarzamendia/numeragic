@@ -67,8 +67,8 @@ include '../includes/header.php';
                 <span class="article-date" style="display: flex; align-items: center;">
                     <img src="/images/calendar.png" style="width: 20px" /> <?php echo date('d/m/Y', strtotime($post['published_at'])); ?>
                 </span>
-                <span class="reading-time">
-                    ⏱️ <?php echo $post['reading_time']; ?> min de leitura
+                <span class="reading-time" style="display: flex; align-items: center;">
+                    <img src="/images/stopwatch.png" style="width: 20px" /> <?php echo $post['reading_time']; ?> min de leitura
                 </span>
                 <?php if ($post['category_name']): ?>
                     <span class="article-category">
