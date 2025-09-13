@@ -213,9 +213,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
 
 <?php
+if (!function_exists('getDB')) {
+    @include_once __DIR__ . '/../../numad/config/database.php';
+}
 // Función para obtener la URL en inglés de la página actual
 function getCurrentPageEnglishUrl() {
-    $currentPath = $_SERVER['REQUEST_URI'];
+   $currentPath = $_SERVER['REQUEST_URI'];
+    
+    // Si estamos en un post de blog PORTUGUÉS, buscar en BD
+    if (preg_match('/\/br\/blog\/([^\/]+)$/', $currentPath, $matches)) {
+        $current_slug = $matches[1];
+        $db = getDB();
+        $post = $db->fetch("SELECT slug_en FROM posts WHERE slug_br = ? AND status = 'published'", [$current_slug]);
+        if ($post) {
+            return "/en/blog/" . $post['slug_en'];
+        }
+    }
     
     // Mapeo de páginas brasileño -> inglés
     $pageMapping = [
@@ -233,15 +246,8 @@ function getCurrentPageEnglishUrl() {
         '/br/politica-cookies' => '/en/cookie-policy',
         '/br/termos-uso' => '/en/terms-of-use',
         '/br/aviso-legal' => '/en/legal-notice',
-        // NUEVOS: Blog posts específicos brasileño -> inglés
-        '/br/blog/o-que-e-numerologia-guia-completo' => '/en/blog/what-is-numerology-complete-guide',
-        '/br/blog/como-escolher-nome-empresa-numerologia' => '/en/blog/how-to-choose-perfect-company-name-numerology',
-        '/br/blog/compatibilidade-numerologica-casais-guia' => '/en/blog/numerological-compatibility-couples-guide',
-        '/br/blog/como-calcular-numero-vida-passo-passo' => '/en/blog/how-to-calculate-life-path-number-step-by-step',
-        '/br/blog/empresas-bem-sucedidas-numerologia-apple-google' => '/en/blog/successful-companies-numerology-apple-google',
-        '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros' => '/en/blog/numbers-that-attract-love-lasting-relationships',
-        '/br/blog/analise-numerologica-donald-trump-imperio-empresarial' => '/en/blog/numerological-analysis-donald-trump-business-empire',
-        '/br/blog/por-que-fazer-teste-compatibilidade-casal-guia-completo' => '/en/blog/why-take-couple-compatibility-test-complete-guide'
+        // Blog posts específicos español -> brasileño
+        
     ];
     
     // Si existe mapeo directo, usarlo
@@ -256,6 +262,16 @@ function getCurrentPageEnglishUrl() {
 // Función para obtener la URL en español de la página actual  
 function getCurrentPageSpanishUrl() {
     $currentPath = $_SERVER['REQUEST_URI'];
+    
+    // Si estamos en un post de blog PORTUGUÉS, buscar en BD
+    if (preg_match('/\/br\/blog\/([^\/]+)$/', $currentPath, $matches)) {
+        $current_slug = $matches[1];
+        $db = getDB();
+        $post = $db->fetch("SELECT slug_es FROM posts WHERE slug_br = ? AND status = 'published'", [$current_slug]);
+        if ($post) {
+            return "/blog/" . $post['slug_es'];
+        }
+    }
     
     // Mapeo de páginas brasileño -> español
     $pageMapping = [
@@ -273,15 +289,7 @@ function getCurrentPageSpanishUrl() {
         '/br/politica-cookies' => '/politica-cookies',
         '/br/termos-uso' => '/terminos-uso',
         '/br/aviso-legal' => '/aviso-legal',
-        // NUEVOS: Blog posts específicos brasileño -> español
-        '/br/blog/o-que-e-numerologia-guia-completo' => '/blog/que-es-numerologia-guia-completa',
-        '/br/blog/como-escolher-nome-empresa-numerologia' => '/blog/como-elegir-nombre-empresa-numerologia',
-        '/br/blog/compatibilidade-numerologica-casais-guia' => '/blog/compatibilidad-numerologica-parejas-guia',
-        '/br/blog/como-calcular-numero-vida-passo-passo' => '/blog/como-calcular-numero-vida-paso-paso',
-        '/br/blog/empresas-bem-sucedidas-numerologia-apple-google' => '/blog/empresas-exitosas-numerologia-apple-google',
-        '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros' => '/blog/numeros-atraen-amor-relaciones',
-        '/br/blog/analise-numerologica-donald-trump-imperio-empresarial' => '/blog/analisis-numerologico-donald-trump-imperio-empresarial',
-        '/br/blog/por-que-fazer-teste-compatibilidade-casal-guia-completo' => '/blog/test-compatibilidad-pareja'
+        // Blog posts específicos
     ];
     
     // Si existe mapeo directo, usarlo
