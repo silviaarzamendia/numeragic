@@ -38,6 +38,12 @@ include 'includes/header.php';
                             <td>1 año</td>
                             <td>Propia</td>
                         </tr>
+                        <tr>
+                            <td>survey_closed_es/en/br</td>
+                            <td>Recordar si cerraste el banner de encuesta (por idioma)</td>
+                            <td>30 días</td>
+                            <td>Propia</td>
+                        </tr>
                     </tbody>
                 </table>
             </div>

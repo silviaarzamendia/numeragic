@@ -46,6 +46,18 @@ include 'includes/header.php';
         <li><strong>Tipo de dispositivo y navegador:</strong> Para mejorar la experiencia</li>
         <li><strong>Páginas visitadas:</strong> Para entender el uso del sitio</li>
         <li><strong>Cookies:</strong> Ver nuestra <a href="/politica-cookies">Política de Cookies</a></li>
+        <li><strong>Respuestas de encuestas:</strong> Solo a través de Google Forms (anónimas)</li>
+        <li><strong>Preferencias del banner:</strong> Cookies para recordar si cerraste la encuesta</li>
+    </ul>
+
+    <h3>2.4 Datos de Encuestas de Satisfacción:</h3>
+    <h3>Encuestas anónimas:</h3>
+    <ul>
+        <li><strong>Plataforma:</strong> Google Forms</li>
+        <li><strong>Anonimato:</strong> No recopilamos emails ni datos personales</li>
+        <li><strong>Finalidad:</strong> Mejorar nuestros servicios y contenido</li>
+        <li><strong>Voluntariedad:</strong> Participación completamente opcional</li>
+        <li><strong>Datos recopilados:</strong> Solo opiniones sobre satisfacción y sugerencias</li>
     </ul>
     
     <div class="important-notice">
