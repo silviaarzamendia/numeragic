@@ -202,9 +202,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
 
 <?php
+
+if (!function_exists('getDB')) {
+    require_once __DIR__ . '/../numad/config/database.php';
+}
+
 // Función para obtener la URL en inglés de la página actual
 function getCurrentPageEnglishUrl() {
+    
     $currentPath = $_SERVER['REQUEST_URI'];
+
+    // Si estamos en un post de blog ESPAÑOL, buscar en BD
+    if (preg_match('/\/blog\/([^\/]+)$/', $currentPath, $matches)) {
+        $current_slug = $matches[1];
+        $db = getDB();
+        $post = $db->fetch("SELECT slug_en FROM posts WHERE slug_es = ? AND status = 'published'", [$current_slug]);
+        if ($post) {
+            return "/en/blog/" . $post['slug_en'];
+        }
+    }
+    
+    // Si estamos en un post de blog PORTUGUÉS, buscar en BD
+    if (preg_match('/\/br\/blog\/([^\/]+)$/', $currentPath, $matches)) {
+        $current_slug = $matches[1];
+        $db = getDB();
+        $post = $db->fetch("SELECT slug_en FROM posts WHERE slug_br = ? AND status = 'published'", [$current_slug]);
+        if ($post) {
+            return "/en/blog/" . $post['slug_en'];
+        }
+    }
     
     // Mapeo de páginas español -> inglés
     $pageMapping = [
@@ -223,14 +249,7 @@ function getCurrentPageEnglishUrl() {
         '/terminos-uso' => '/en/terms-of-use',
         '/aviso-legal' => '/en/legal-notice',
         // Blog posts específicos
-        '/blog/que-es-numerologia-guia-completa' => '/en/blog/what-is-numerology-complete-guide',
-        '/blog/como-elegir-nombre-empresa-numerologia' => '/en/blog/how-to-choose-perfect-company-name-numerology',
-        '/blog/compatibilidad-numerologica-parejas-guia' => '/en/blog/numerological-compatibility-couples-guide',
-        '/blog/como-calcular-numero-vida-paso-paso' => '/en/blog/how-to-calculate-life-path-number-step-by-step',
-        '/blog/empresas-exitosas-numerologia-apple-google' => '/en/blog/successful-companies-numerology-apple-google',
-        '/blog/numeros-atraen-amor-relaciones' => '/en/blog/numbers-that-attract-love-lasting-relationships',
-        '/blog/analisis-numerologico-donald-trump-imperio-empresarial' => '/en/blog/numerological-analysis-donald-trump-business-empire',
-        '/blog/test-compatibilidad-pareja' => '/en/blog/why-take-couple-compatibility-test-complete-guide'
+        
     ];
     
     // Si existe mapeo directo, usarlo
@@ -294,9 +313,7 @@ function getCurrentPageSpanishUrl() {
 
 // Función para obtener la URL en portugués brasileño de la página actual
 function getCurrentPageBrazilianUrl() {
-    if (!function_exists('getDB')) {
-        require_once __DIR__ . '/../numad/config/database.php';
-    }
+   
    $currentPath = $_SERVER['REQUEST_URI'];
 
     if (preg_match('/\/blog\/([^\/]+)$/', $currentPath, $matches)) {
