@@ -106,6 +106,60 @@
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W9W5GXHD"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+
+<script>
+// URLs de encuestas (reemplazar con las reales)
+const surveyUrls = {
+    'es': 'https://forms.gle/9ci6nFRgAumb4Kf79',
+    'en': 'https://forms.gle/bvm5rSfdiA4Vw8oc7', 
+    'br': 'https://forms.gle/9ENxoWbDcmWQCRW16'
+};
+
+function showSurveyBanner() {
+    if (!getCookie('survey_closed_numeragic')) {
+        document.getElementById('survey-banner').style.display = 'block';
+    }
+}
+
+function openSurvey() {
+    let currentLang = 'es';
+    if (window.location.pathname.includes('/en/')) currentLang = 'en';
+    if (window.location.pathname.includes('/br/')) currentLang = 'br';
+    window.open(surveyUrls[currentLang], '_blank');
+}
+
+function closeSurvey() {
+    document.getElementById('survey-banner').style.display = 'none';
+    setCookie('survey_closed_numeragic', 'true', 30);
+}
+
+function setCookie(name, value, days) {
+    let expires = "";
+    if (days) {
+        let date = new Date();
+        date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+        expires = "; expires=" + date.toUTCString();
+    }
+    document.cookie = name + "=" + value + expires + "; path=/";
+}
+
+function getCookie(name) {
+    let nameEQ = name + "=";
+    let ca = document.cookie.split(';');
+    for(let i = 0; i < ca.length; i++) {
+        let c = ca[i];
+        while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+        if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+    }
+    return null;
+}
+
+document.addEventListener('DOMContentLoaded', showSurveyBanner);
+</script>
+
+
+
     <!-- Menú de Navegación -->
     <nav class="main-nav">
         <div class="nav-container">
@@ -314,3 +368,52 @@ function getCurrentPageBrazilianUrl() {
     return '/br' . $currentPath;
 }
 ?>
+<script>
+// URLs de encuestas (reemplazar con las reales)
+const surveyUrls = {
+    'es': 'TU-ENLACE-ESPAÑOL',
+    'en': 'TU-ENLACE-INGLÉS', 
+    'br': 'TU-ENLACE-PORTUGUÉS'
+};
+
+function showSurveyBanner() {
+    if (!getCookie('survey_closed_numeragic')) {
+        document.getElementById('survey-banner').style.display = 'block';
+    }
+}
+
+function openSurvey() {
+    let currentLang = 'es';
+    if (window.location.pathname.includes('/en/')) currentLang = 'en';
+    if (window.location.pathname.includes('/br/')) currentLang = 'br';
+    window.open(surveyUrls[currentLang], '_blank');
+}
+
+function closeSurvey() {
+    document.getElementById('survey-banner').style.display = 'none';
+    setCookie('survey_closed_numeragic', 'true', 30);
+}
+
+function setCookie(name, value, days) {
+    let expires = "";
+    if (days) {
+        let date = new Date();
+        date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+        expires = "; expires=" + date.toUTCString();
+    }
+    document.cookie = name + "=" + value + expires + "; path=/";
+}
+
+function getCookie(name) {
+    let nameEQ = name + "=";
+    let ca = document.cookie.split(';');
+    for(let i = 0; i < ca.length; i++) {
+        let c = ca[i];
+        while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+        if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+    }
+    return null;
+}
+
+document.addEventListener('DOMContentLoaded', showSurveyBanner);
+</script>
