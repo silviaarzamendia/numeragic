@@ -13,6 +13,29 @@ require_once '../blog-system/classes/CategoryTagManager.php';
 $auth = requireAuth();
 $db = getDB();
 
+$success_message = '';
+$error_message = '';
+
+// Procesar acciones POST
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    if (!verifyCSRFToken($_POST['csrf_token'] ?? '')) {
+        $error_message = 'Token de seguridad inválido.';
+    } else {
+        $action = $_POST['action'] ?? '';
+        
+        // ✅ NUEVA ACCIÓN: Regenerar mapeos manualmente
+        if ($action === 'regenerate_mappings') {
+            try {
+                $blog_manager = new BlogManager();
+                $blog_manager->regenerateURLMappings();
+                $success_message = '🔄 Mapeos de URL regenerados exitosamente. El archivo header.php ha sido actualizado.';
+            } catch (Exception $e) {
+                $error_message = 'Error regenerando mapeos: ' . $e->getMessage();
+            }
+        }
+    }
+}
+
 // Obtener estadísticas
 $stats = [
     'total_posts' => $db->count("SELECT COUNT(*) FROM posts"),
@@ -333,6 +356,11 @@ if ($auto_published > 0) {
                 <?php echo htmlspecialchars($success_message); ?>
             </div>
         <?php endif; ?>
+        <?php if ($error_message): ?>
+            <div class="alert alert-error">
+                <?php echo htmlspecialchars($error_message); ?>
+            </div>
+        <?php endif; ?>
         
         <!-- Estadísticas -->
         <div class="dashboard-grid">
@@ -354,6 +382,34 @@ if ($auto_published > 0) {
             <div class="stat-card">
                 <div class="stat-number"><?php echo $stats['scheduled_posts']; ?></div>
                 <div class="stat-label">Programados</div>
+            </div>
+        </div>
+
+        <!-- ✅ NUEVA SECCIÓN: Herramientas de Mantenimiento -->
+        <div class="content-section" style="margin-bottom: 2rem;">
+            <h2 class="section-title">🔧 Herramientas de Mantenimiento</h2>
+            
+            <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border: 1px solid #e9ecef;">
+                <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+                    <div>
+                        <h4 style="margin: 0 0 0.5rem 0; color: #495057;">Mapeos de URL</h4>
+                        <p style="margin: 0; font-size: 0.9rem; color: #6c757d;">
+                            Actualiza las funciones de mapeo en header.php con todos los posts publicados. 
+                            Se ejecuta automáticamente al publicar, pero puedes forzar la actualización aquí.
+                        </p>
+                    </div>
+                    
+                    <form method="POST" style="display: inline;">
+                        <input type="hidden" name="csrf_token" value="<?= generateCSRFToken() ?>">
+                        <input type="hidden" name="action" value="regenerate_mappings">
+                        <button type="submit" 
+                                class="btn btn-secondary" 
+                                onclick="return confirm('¿Regenerar todos los mapeos de URL?\\n\\nEsto actualizará header.php con las URLs de todos los posts publicados.')"
+                                style="white-space: nowrap;">
+                            🔄 Regenerar Mapeos
+                        </button>
+                    </form>
+                </div>
             </div>
         </div>
         
