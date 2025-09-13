@@ -110,17 +110,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 <!-- BANNER DE ENCUESTA - AGREGAR AQUÍ -->
-    <div id="survey-banner" style="background: #2dd4bf; color: white; padding: 12px 0; text-align: center; position: fixed; display: none; width: 100%; z-index: 2000; top:0">
-        <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative;">
-            <span>🎯 <strong>Tu opinión nos ayuda a mejorar Numeragic</strong> - Solo 2 minutos</span>
-            <button onclick="openSurvey()" style="background: white; color: #2dd4bf; border: none; padding: 6px 12px; margin-left: 15px; border-radius: 4px; cursor: pointer; font-weight: bold;">
-                Responder encuesta
-            </button>
-            <button onclick="closeSurvey()" style="position: absolute; right: 0; top: 50%; transform: translateY(-50%); background: none; border: none; color: white; font-size: 18px; cursor: pointer;">
-                ×
-            </button>
-        </div>
+   <div id="survey-banner" style="background: #2dd4bf; color: white; padding: 8px 0; text-align: center; position: fixed; display: none; width: 100%; z-index: 2000; top: 0; font-size: 14px;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative;">
+        <span>🎯 <strong>Tu opinión nos ayuda a mejorar Numeragic</strong> - Solo 2 min</span>
+        <button onclick="openSurvey()" style="background: white; color: #2dd4bf; border: none; padding: 4px 10px; margin-left: 12px; border-radius: 3px; cursor: pointer; font-weight: bold; font-size: 13px;">
+            Responder
+        </button>
+        <button onclick="closeSurvey()" style="position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: none; border: none; color: white; font-size: 16px; cursor: pointer; padding: 2px 6px;">
+            ×
+        </button>
     </div>
+</div>
 
 
     <!-- Menú de Navegación -->
