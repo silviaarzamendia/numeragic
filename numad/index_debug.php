@@ -1,131 +1,151 @@
 <?php
-ini_set('display_errors', 1);
-error_reporting(E_ALL);
-
-echo "PASO 1: Incluyendo archivos...<br>";
+// Todo el PHP del debug que funciona
 require_once '../blog-system/config/database.php';
 require_once '../blog-system/classes/Auth.php';
 require_once '../blog-system/classes/BlogManager.php';
 require_once '../blog-system/classes/CategoryTagManager.php';
-echo "✅ PASO 1 completado<br><br>";
 
-echo "PASO 2: Verificando autenticación...<br>";
 $auth = requireAuth();
 $db = getDB();
-echo "✅ PASO 2 completado<br><br>";
-
-echo "PASO 3: Inicializando variables...<br>";
 $success_message = '';
 $error_message = '';
 $blog_manager = new BlogManager();
-echo "✅ PASO 3 completado<br><br>";
 
-echo "PASO 4: Procesando POST (si existe)...<br>";
+// Procesar POST
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    echo "POST detectado<br>";
     if (!verifyCSRFToken($_POST['csrf_token'] ?? '')) {
         $error_message = 'Token de seguridad inválido.';
-        echo "Token inválido<br>";
     } else {
         $action = $_POST['action'] ?? '';
-        echo "Acción: $action<br>";
-        
         if ($action === 'regenerate_mappings') {
-            echo "Ejecutando regenerate_mappings...<br>";
             try {
                 $blog_manager->regenerateURLMappings();
-                $success_message = 'Mapeos regenerados exitosamente.';
-                echo "Mapeos regenerados exitosamente<br>";
+                $success_message = '🔄 Mapeos regenerados exitosamente.';
             } catch (Exception $e) {
-                $error_message = 'Error regenerando mapeos: ' . $e->getMessage();
-                echo "Error en mapeos: " . $e->getMessage() . "<br>";
+                $error_message = 'Error: ' . $e->getMessage();
             }
         }
     }
-} else {
-    echo "No hay POST<br>";
-}
-echo "✅ PASO 4 completado<br><br>";
-
-echo "PASO 5: Obteniendo estadísticas...<br>";
-try {
-    $stats = [
-        'total_posts' => $db->count("SELECT COUNT(*) FROM posts"),
-        'published_posts' => $db->count("SELECT COUNT(*) FROM posts WHERE status = 'published'"),
-        'draft_posts' => $db->count("SELECT COUNT(*) FROM posts WHERE status = 'draft'"),
-        'scheduled_posts' => $db->count("SELECT COUNT(*) FROM posts WHERE status = 'scheduled'"),
-        'total_categories' => $db->count("SELECT COUNT(*) FROM categories"),
-        'total_tags' => $db->count("SELECT COUNT(*) FROM tags")
-    ];
-    echo "✅ PASO 5 completado - Stats obtenidas<br><br>";
-} catch (Exception $e) {
-    echo "❌ ERROR EN PASO 5: " . $e->getMessage() . "<br>";
-    echo "Archivo: " . $e->getFile() . " Línea: " . $e->getLine() . "<br><br>";
-    die("TERMINANDO AQUÍ");
 }
 
-echo "PASO 6: Obteniendo posts recientes...<br>";
-try {
-    $recent_posts = $db->fetchAll(
-        "SELECT id, title_es, status, created_at, updated_at, published_at  
-         FROM posts 
-         ORDER BY updated_at DESC 
-         LIMIT 5"
-    );
-    echo "✅ PASO 6 completado - " . count($recent_posts) . " posts encontrados<br><br>";
-} catch (Exception $e) {
-    echo "❌ ERROR EN PASO 6: " . $e->getMessage() . "<br>";
-    echo "Archivo: " . $e->getFile() . " Línea: " . $e->getLine() . "<br><br>";
-    die("TERMINANDO AQUÍ");
+// Obtener datos
+$stats = [
+    'total_posts' => $db->count("SELECT COUNT(*) FROM posts"),
+    'published_posts' => $db->count("SELECT COUNT(*) FROM posts WHERE status = 'published'"),
+    'draft_posts' => $db->count("SELECT COUNT(*) FROM posts WHERE status = 'draft'"),
+    'scheduled_posts' => $db->count("SELECT COUNT(*) FROM posts WHERE status = 'scheduled'"),
+    'total_categories' => $db->count("SELECT COUNT(*) FROM categories"),
+    'total_tags' => $db->count("SELECT COUNT(*) FROM tags")
+];
+
+$recent_posts = $db->fetchAll(
+    "SELECT id, title_es, status, created_at, updated_at, published_at FROM posts ORDER BY updated_at DESC LIMIT 5"
+);
+
+$scheduled_posts = $db->fetchAll(
+    "SELECT id, title_es, published_at FROM posts WHERE status = 'scheduled' AND published_at > NOW() ORDER BY published_at ASC LIMIT 5"
+);
+
+$session_info = $auth->getSessionInfo();
+$auto_published = $blog_manager->publishScheduledPosts();
+
+if ($auto_published > 0) {
+    $success_message = "Se auto-publicaron $auto_published posts.";
 }
-
-echo "PASO 7: Obteniendo posts programados...<br>";
-try {
-    $scheduled_posts = $db->fetchAll(
-        "SELECT id, title_es, published_at 
-         FROM posts 
-         WHERE status = 'scheduled' AND published_at > NOW()
-         ORDER BY published_at ASC 
-         LIMIT 5"
-    );
-    echo "✅ PASO 7 completado - " . count($scheduled_posts) . " posts programados<br><br>";
-} catch (Exception $e) {
-    echo "❌ ERROR EN PASO 7: " . $e->getMessage() . "<br>";
-    echo "Archivo: " . $e->getFile() . " Línea: " . $e->getLine() . "<br><br>";
-    die("TERMINANDO AQUÍ");
-}
-
-echo "PASO 8: Obteniendo información de sesión...<br>";
-try {
-    $session_info = $auth->getSessionInfo();
-    echo "✅ PASO 8 completado<br><br>";
-} catch (Exception $e) {
-    echo "❌ ERROR EN PASO 8: " . $e->getMessage() . "<br>";
-    die("TERMINANDO AQUÍ");
-}
-
-echo "PASO 9: Procesando auto-publicación...<br>";
-try {
-    $auto_published = $blog_manager->publishScheduledPosts();
-    if ($auto_published > 0) {
-        $success_message = "Se han auto-publicado $auto_published posts programados.";
-    }
-    echo "✅ PASO 9 completado - $auto_published posts auto-publicados<br><br>";
-} catch (Exception $e) {
-    echo "❌ ERROR EN PASO 9: " . $e->getMessage() . "<br>";
-    echo "Archivo: " . $e->getFile() . " Línea: " . $e->getLine() . "<br><br>";
-    die("TERMINANDO AQUÍ");
-}
-
-echo "<h2>🎉 TODOS LOS PASOS COMPLETADOS EXITOSAMENTE</h2>";
-echo "<p>Si llegaste hasta aquí, el problema debe estar en el HTML del index.php original.</p>";
-echo "<p><strong>Estadísticas:</strong></p>";
-echo "<ul>";
-echo "<li>Total posts: " . $stats['total_posts'] . "</li>";
-echo "<li>Publicados: " . $stats['published_posts'] . "</li>";
-echo "<li>Borradores: " . $stats['draft_posts'] . "</li>";
-echo "<li>Programados: " . $stats['scheduled_posts'] . "</li>";
-echo "</ul>";
-
-echo "<p><a href='index.php'>← Volver al index original</a></p>";
 ?>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Admin Numeragic Blog</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+        .stat-card { background: #e3f2fd; padding: 15px; border-radius: 6px; text-align: center; }
+        .stat-number { font-size: 24px; font-weight: bold; color: #1976d2; }
+        .btn { padding: 8px 16px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        .btn:hover { background: #0056b3; }
+        .alert { padding: 10px; border-radius: 4px; margin: 10px 0; }
+        .alert-success { background: #d4edda; color: #155724; }
+        .alert-error { background: #f8d7da; color: #721c24; }
+        nav a { display: inline-block; margin: 5px 10px; padding: 8px 15px; background: #6c757d; color: white; text-decoration: none; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔮 Admin Numeragic Blog</h1>
+        
+        <nav>
+            <a href="index.php">Dashboard</a>
+            <a href="posts.php">Posts</a>
+            <a href="post-edit.php">Nuevo Post</a>
+            <a href="categories.php">Categorías</a>
+            <a href="tags.php">Tags</a>
+            <a href="logout.php">Cerrar Sesión</a>
+        </nav>
+        
+        <?php if ($success_message): ?>
+            <div class="alert alert-success"><?= htmlspecialchars($success_message) ?></div>
+        <?php endif; ?>
+        
+        <?php if ($error_message): ?>
+            <div class="alert alert-error"><?= htmlspecialchars($error_message) ?></div>
+        <?php endif; ?>
+        
+        <!-- Estadísticas -->
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number"><?= $stats['total_posts'] ?></div>
+                <div>Total Posts</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number"><?= $stats['published_posts'] ?></div>
+                <div>Publicados</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number"><?= $stats['draft_posts'] ?></div>
+                <div>Borradores</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number"><?= $stats['scheduled_posts'] ?></div>
+                <div>Programados</div>
+            </div>
+        </div>
+        
+        <!-- Botón de regenerar mapeos -->
+        <div style="background: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0;">
+            <h3>🔧 Herramientas de Mantenimiento</h3>
+            <p>Actualizar mapeos de URL en header.php:</p>
+            <form method="POST" style="display: inline;">
+                <input type="hidden" name="csrf_token" value="<?= generateCSRFToken() ?>">
+                <input type="hidden" name="action" value="regenerate_mappings">
+                <button type="submit" class="btn" onclick="return confirm('¿Regenerar mapeos?')">
+                    🔄 Regenerar Mapeos
+                </button>
+            </form>
+        </div>
+        
+        <!-- Posts Recientes -->
+        <h3>Posts Recientes</h3>
+        <?php if (empty($recent_posts)): ?>
+            <p>No hay posts.</p>
+        <?php else: ?>
+            <ul>
+                <?php foreach ($recent_posts as $post): ?>
+                    <li>
+                        <a href="post-edit.php?id=<?= $post['id'] ?>">
+                            <?= htmlspecialchars($post['title_es']) ?>
+                        </a>
+                        - <?= $post['status'] ?>
+                    </li>
+                <?php endforeach; ?>
+            </ul>
+        <?php endif; ?>
+        
+        <p><strong>IP:</strong> <?= htmlspecialchars($_SERVER['REMOTE_ADDR']) ?></p>
+        <p><strong>PHP:</strong> <?= PHP_VERSION ?></p>
+    </div>
+</body>
+</html>
