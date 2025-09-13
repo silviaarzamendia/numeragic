@@ -924,7 +924,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .btn {
-    background: linear-gradient(135deg, #2E86AB 0%, #A23B72 100%);
+    background: #2E86AB;
     color: white;
     padding: 15px 40px;
     border: none;
@@ -1888,7 +1888,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 
 /* Botón principal - usando tus gradientes */
 .oracle-btn {
-    background: linear-gradient(135deg, #2E86AB 0%, #A23B72 100%);
+    background: #2E86AB;
     color: white;
     border: none;
     padding: 18px 45px;
