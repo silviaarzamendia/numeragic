@@ -12,6 +12,10 @@ body {
     padding-top: 100px; /* Espacio para el menú fijo */
 }
 
+button {
+    font-family: "Urbanist", sans-serif;
+}
+
 /* ========== MENÚ DE NAVEGACIÓN ========== */
 .main-nav {
     position: fixed;
@@ -75,20 +79,20 @@ body {
 }
 
 .nav-link:hover {
-    background: rgba(102, 126, 234, 0.1);
-    color: #667eea;
+    background: rgba(46,134,171, 0.1);
+    color: #2E86AB;
     transform: translateY(-2px);
 }
 
 .nav-link.active {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #2E86AB;
     color: white;
-    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 4px 15px rgba(46,134,171, 0.3);
 }
 
 .nav-link.active:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 6px 20px rgba(46,134,171, 0.4);
 }
 
 .nav-icon {
@@ -584,6 +588,7 @@ body {
     font-size: 2.5em;
     margin-bottom: 10px;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    font-weight: 600;
 }
 
 .blog-header p {
@@ -994,7 +999,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 .footer {
     text-align: center;
     color: white;
-    margin-top: 30px;
+    margin-top: 0px;
     opacity: 0.8;
 }
 
@@ -1059,21 +1064,21 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .language-link:hover {
-    background: rgba(102, 126, 234, 0.1);
-    color: #667eea;
+    background: rgba(46,134,171, 0.1);
+    color: #2E86AB;
     transform: translateY(-1px);
 }
 
 .language-link.active {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #2E86AB;
     color: white;
-    border-color: #667eea;
-    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+    border-color: #2E86AB;
+    box-shadow: 0 2px 8px rgba(46,134,171,0.3);
 }
 
 .language-link.active:hover {
     transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 4px 12px rgba(46,134,171, 0.4);
 }
 
 .flag-icon {
