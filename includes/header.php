@@ -294,7 +294,20 @@ function getCurrentPageSpanishUrl() {
 
 // Función para obtener la URL en portugués brasileño de la página actual
 function getCurrentPageBrazilianUrl() {
-    $currentPath = $_SERVER['REQUEST_URI'];
+    if (!function_exists('getDB')) {
+        require_once __DIR__ . '/../numad/config/database.php';
+    }
+   $currentPath = $_SERVER['REQUEST_URI'];
+
+    if (preg_match('/\/blog\/([^\/]+)$/', $currentPath, $matches)) {
+        $current_slug = $matches[1];
+        // Consultar BD para obtener el slug en portugués
+        $db = getDB();
+        $post = $db->fetch("SELECT slug_br FROM posts WHERE slug_es = ? AND status = 'published'", [$current_slug]);
+        if ($post) {
+            return "/br/blog/" . $post['slug_br'];
+        }
+    }
     
     // Mapeo de páginas español -> brasileño
     $pageMapping = [
@@ -313,14 +326,7 @@ function getCurrentPageBrazilianUrl() {
         '/terminos-uso' => '/br/termos-uso',
         '/aviso-legal' => '/br/aviso-legal',
         // Blog posts específicos español -> brasileño
-        '/blog/que-es-numerologia-guia-completa' => '/br/blog/o-que-e-numerologia-guia-completo',
-        '/blog/como-elegir-nombre-empresa-numerologia' => '/br/blog/como-escolher-nome-empresa-numerologia',
-        '/blog/compatibilidad-numerologica-parejas-guia' => '/br/blog/compatibilidade-numerologica-casais-guia',
-        '/blog/como-calcular-numero-vida-paso-paso' => '/br/blog/como-calcular-numero-vida-passo-passo',
-        '/blog/empresas-exitosas-numerologia-apple-google' => '/br/blog/empresas-bem-sucedidas-numerologia-apple-google',
-        '/blog/numeros-atraen-amor-relaciones' => '/br/blog/numeros-que-atraem-amor-relacionamentos-duradouros',
-        '/blog/analisis-numerologico-donald-trump-imperio-empresarial' => '/br/blog/analise-numerologica-donald-trump-imperio-empresarial',
-        '/blog/test-compatibilidad-pareja' => '/br/blog/por-que-fazer-teste-compatibilidade-casal-guia-completo'
+        
     ];
     
     // Si existe mapeo directo, usarlo

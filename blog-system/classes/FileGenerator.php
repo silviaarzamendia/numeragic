@@ -671,7 +671,7 @@ private function getBlogIndexDescription($lang) {
     /**
      * Actualizar mapeos español -> portugués
      */
-    private function updateBrazilianMappings($content, $mappings) {
+        private function updateBrazilianMappings($content, $mappings) {
         $new_mappings = '';
         if (!empty($mappings['es_to_br'])) {
             foreach ($mappings['es_to_br'] as $es_url => $br_url) {
