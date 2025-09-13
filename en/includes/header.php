@@ -200,6 +200,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
 
 <?php
+
+if (!function_exists('getDB')) {
+    require_once __DIR__ . '/../../numad/config/database.php';
+}
+
 // Function to get English URL of current page
 function getCurrentPageEnglishUrl() {
     $currentPath = $_SERVER['REQUEST_URI'];
@@ -225,15 +230,8 @@ function getCurrentPageEnglishUrl() {
         '/politica-cookies' => '/en/cookie-policy',
         '/terminos-uso' => '/en/terms-of-use',
         '/aviso-legal' => '/en/legal-notice',
-        // Specific blog posts
-        '/blog/que-es-numerologia-guia-completa' => '/en/blog/what-is-numerology-complete-guide',
-        '/blog/como-elegir-nombre-empresa-numerologia' => '/en/blog/how-to-choose-perfect-company-name-numerology',
-        '/blog/compatibilidad-numerologica-parejas-guia' => '/en/blog/numerological-compatibility-couples-guide',
-        '/blog/como-calcular-numero-vida-paso-paso' => '/en/blog/how-to-calculate-life-path-number-step-by-step',
-        '/blog/empresas-exitosas-numerologia-apple-google' => '/en/blog/successful-companies-numerology-apple-google',
-        '/blog/numeros-atraen-amor-relaciones' => '/en/blog/numbers-that-attract-love-lasting-relationships',
-        '/blog/analisis-numerologico-donald-trump-imperio-empresarial' => '/en/blog/numerological-analysis-donald-trump-business-empire',
-        '/blog/test-compatibilidad-pareja' => '/en/blog/why-take-couple-compatibility-test-complete-guide'
+        // Blog posts específicos
+        
     ];
     
     // If direct mapping exists, use it
@@ -248,6 +246,16 @@ function getCurrentPageEnglishUrl() {
 // Function to get Spanish URL of current page
 function getCurrentPageSpanishUrl() {
     $currentPath = $_SERVER['REQUEST_URI'];
+    
+    // Si estamos en un post de blog INGLÉS, buscar en BD
+    if (preg_match('/\/en\/blog\/([^\/]+)$/', $currentPath, $matches)) {
+        $current_slug = $matches[1];
+        $db = getDB();
+        $post = $db->fetch("SELECT slug_es FROM posts WHERE slug_en = ? AND status = 'published'", [$current_slug]);
+        if ($post) {
+            return "/blog/" . $post['slug_es'];
+        }
+    }
     
     // Mapping from English -> Spanish pages
     $pageMapping = [
@@ -265,15 +273,8 @@ function getCurrentPageSpanishUrl() {
         '/en/cookie-policy' => '/politica-cookies',
         '/en/terms-of-use' => '/terminos-uso',
         '/en/legal-notice' => '/aviso-legal',
-        // Specific blog posts
-        '/en/blog/what-is-numerology-complete-guide' => '/blog/que-es-numerologia-guia-completa',
-        '/en/blog/how-to-choose-perfect-company-name-numerology' => '/blog/como-elegir-nombre-empresa-numerologia',
-        '/en/blog/numerological-compatibility-couples-guide' => '/blog/compatibilidad-numerologica-parejas-guia',
-        '/en/blog/how-to-calculate-life-path-number-step-by-step' => '/blog/como-calcular-numero-vida-paso-paso',
-        '/en/blog/successful-companies-numerology-apple-google' => '/blog/empresas-exitosas-numerologia-apple-google',
-        '/en/blog/numbers-that-attract-love-lasting-relationships' => '/blog/numeros-atraen-amor-relaciones',
-        '/en/blog/numerological-analysis-donald-trump-business-empire' => '/blog/analisis-numerologico-donald-trump-imperio-empresarial',
-        '/en/blog/why-take-couple-compatibility-test-complete-guide' => '/blog/test-compatibilidad-pareja'
+        // Blog posts específicos
+        
     ];
     
     // If direct mapping exists, use it
@@ -294,6 +295,16 @@ function getCurrentPageSpanishUrl() {
 function getCurrentPageBrazilianUrl() {
     $currentPath = $_SERVER['REQUEST_URI'];
     
+    // Si estamos en un post de blog INGLÉS, buscar en BD
+    if (preg_match('/\/en\/blog\/([^\/]+)$/', $currentPath, $matches)) {
+        $current_slug = $matches[1];
+        $db = getDB();
+        $post = $db->fetch("SELECT slug_br FROM posts WHERE slug_en = ? AND status = 'published'", [$current_slug]);
+        if ($post) {
+            return "/br/blog/" . $post['slug_br'];
+        }
+    }
+    
     // Mapping from English -> Brazilian pages
     $pageMapping = [
         '/en/' => '/br/',
@@ -310,15 +321,8 @@ function getCurrentPageBrazilianUrl() {
         '/en/cookie-policy' => '/br/politica-cookies',
         '/en/terms-of-use' => '/br/termos-uso',
         '/en/legal-notice' => '/br/aviso-legal',
-        // Blog posts específicos (inglés -> brasileño)
-        '/en/blog/what-is-numerology-complete-guide' => '/br/blog/o-que-e-numerologia-guia-completo',
-        '/en/blog/how-to-choose-perfect-company-name-numerology' => '/br/blog/como-escolher-nome-empresa-numerologia',
-        '/en/blog/numerological-compatibility-couples-guide' => '/br/blog/compatibilidade-numerologica-casais-guia',
-        '/en/blog/how-to-calculate-life-path-number-step-by-step' => '/br/blog/como-calcular-numero-caminho-vida-passo-passo',
-        '/en/blog/successful-companies-numerology-apple-google' => '/br/blog/empresas-exitosas-numerologia-apple-google',
-        '/en/blog/numbers-that-attract-love-lasting-relationships' => '/br/blog/numeros-que-atraem-amor-relacionamentos',
-        '/en/blog/numerological-analysis-donald-trump-business-empire' => '/br/blog/analise-numerologica-donald-trump-imperio-empresarial',
-        '/en/blog/why-take-couple-compatibility-test-complete-guide' => '/br/blog/por-que-fazer-teste-compatibilidade-casal-guia-completo'
+        // Blog posts específicos español -> brasileño
+        
     ];
     
      // Si existe mapeo directo, usarlo
