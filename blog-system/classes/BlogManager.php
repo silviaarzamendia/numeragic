@@ -67,7 +67,7 @@ class BlogManager {
     /**
      * ✅ NUEVO: Regenerar mapeos automáticamente
      */
-    private function regenerateURLMappings() {
+    public function regenerateURLMappings() {
         try {
             // Incluir FileGenerator si no está disponible
             
