@@ -97,7 +97,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=1.12">
+    <link rel="stylesheet" href="/css/styles.css?v=1.13">
     <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.6">
 </head>
 <body>
