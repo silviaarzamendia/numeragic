@@ -85,7 +85,7 @@
         "@type": "Organization",
         "name": "Numeragic",
         "url": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>",
-        "logo": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>/images/numeragic.svg"
+        "logo": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>/images/numeragic-logo.svg"
       }
     }
     </script>
@@ -126,7 +126,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="nav-container">
             <div class="nav-logo">
                 <a href="/en/" title="Go to Numeragic homepage - Numerology calculator">
-                    <img src="/images/numeragic.svg" 
+                    <img src="/images/numeragic-logo.svg" 
                          alt="Numeragic - Numerology calculator for business names and lucky numbers" 
                          class="logo">
                 </a>

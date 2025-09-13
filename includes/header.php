@@ -86,7 +86,7 @@
         "@type": "Organization",
         "name": "Numeragic",
         "url": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>",
-        "logo": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>/images/numeragic.svg"
+        "logo": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>/images/numeragic-logo.svg"
       }
     }
     </script>
@@ -129,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="nav-container">
             <div class="nav-logo">
                 <a href="/" title="Ir a la página principal de Numeragic - Calculadora de numerología">
-                    <img src="/images/numeragic.svg" 
+                    <img src="/images/numeragic-logo.svg" 
                          alt="Numeragic - Números de la Suerte y Calculadoras de Numerología" 
                          class="logo">
                 </a>
