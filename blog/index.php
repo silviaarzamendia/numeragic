@@ -60,7 +60,7 @@ include '../includes/header.php';
                             </p>
                         <?php endif; ?>
                         <div class="article-meta">
-                            <span>📅 <?php 
+                            <span><img src="/images/calendario.png" /> <?php 
                                 // Formato de fecha como en tu ejemplo "Julio 2025"
                                 $meses = [
                                     1 => 'Enero', 2 => 'Febrero', 3 => 'Marzo', 4 => 'Abril',
@@ -105,7 +105,7 @@ include '../includes/header.php';
 
     <!-- Sección de Calculadoras Relacionadas -->
     <div class="related-calculators">
-        <h3>🧮 Prueba nuestras calculadoras numerológicas</h3>
+        <h3>Prueba nuestras calculadoras numerológicas</h3>
         <div class="calculator-links">
             <a href="../empresas" class="calculator-link">🏢 Numerología empresas</a>
             <a href="../nombres-personales" class="calculator-link">🎯 Número de destino</a>
