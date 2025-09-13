@@ -15,7 +15,7 @@ $db = getDB();
 
 $success_message = '';
 $error_message = '';
-
+$blog_manager = new BlogManager();
 // Procesar acciones POST
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (!verifyCSRFToken($_POST['csrf_token'] ?? '')) {
@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         // ✅ NUEVA ACCIÓN: Regenerar mapeos manualmente
         if ($action === 'regenerate_mappings') {
             try {
-                $blog_manager = new BlogManager();
+                //$blog_manager = new BlogManager();
                 $blog_manager->regenerateURLMappings();
                 $success_message = '🔄 Mapeos de URL regenerados exitosamente. El archivo header.php ha sido actualizado.';
             } catch (Exception $e) {
@@ -67,7 +67,7 @@ $scheduled_posts = $db->fetchAll(
 $session_info = $auth->getSessionInfo();
 
 // Procesar auto-publicación
-$blog_manager = new BlogManager();
+//$blog_manager = new BlogManager();
 $auto_published = $blog_manager->publishScheduledPosts();
 
 if ($auto_published > 0) {
