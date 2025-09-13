@@ -10,7 +10,7 @@ include 'includes/header.php';
 <div class="legal-container">
     <div class="legal-content">
         <h1>Termos de Uso</h1>
-        <p class="last-updated">Última atualização: <?php echo date('d/m/Y'); ?></p>
+        <p class="last-updated">Última atualização: 13/SET/2025</p>
         
         <div class="legal-section">
             <h2>1. Informações Gerais</h2>
