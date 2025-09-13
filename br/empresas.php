@@ -128,7 +128,7 @@ include 'includes/header.php';
     </div>
 </section>
 
-<footer class="disclaimer">
+<footer class="disclaimer" style="color: white">
     <p><strong>📌 Importante:</strong> A numerologia é uma ferramenta de autoconhecimento e reflexão empresarial. Use-a como guia complementar junto com sua experiência de negócios, pesquisa de mercado e análise financeira. O sucesso empresarial depende principalmente da qualidade do produto/serviço, estratégia de mercado e dedicação.</p>
 </footer>
 
