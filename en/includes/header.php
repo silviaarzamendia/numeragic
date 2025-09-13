@@ -202,7 +202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <?php
 
 if (!function_exists('getDB')) {
-    require_once __DIR__ . '/../../numad/config/database.php';
+    @include_once __DIR__ . '/../../numad/config/database.php';
 }
 
 // Function to get English URL of current page
