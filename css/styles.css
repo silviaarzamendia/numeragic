@@ -2308,7 +2308,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .blog-footer a {
-    background: linear-gradient(135deg, #2E86AB 0%, #A23B72 100%);
+    background: #2E86AB;
     color: white;
     padding: 12px 25px;
     border-radius: 25px;
