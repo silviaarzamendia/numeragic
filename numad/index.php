@@ -10,7 +10,13 @@ require_once '../blog-system/classes/BlogManager.php';
 require_once '../blog-system/classes/CategoryTagManager.php';
 
 // Verificar autenticación
-$auth = requireAuth();
+try {
+    $auth = requireAuth();
+} catch (Exception $e) {
+    error_log("Auth error: " . $e->getMessage());
+    header('Location: login.php');
+    exit;
+}
 $db = getDB();
 
 $success_message = '';
