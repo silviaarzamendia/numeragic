@@ -99,7 +99,7 @@ if (!isset($current_page)) $current_page = "";
         "@type": "Organization",
         "name": "Numeragic",
         "url": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>",
-        "logo": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>/br/images/numeragic-logo.svg"
+        "logo": "<?php echo 'https://' . $_SERVER['HTTP_HOST']; ?>/br/images/logo-numeragic.svg"
       }
     }
     </script>
@@ -139,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="nav-container">
             <div class="nav-logo">
                 <a href="/br/numeros-sorte" title="Ir para a página principal do Numeragic - Calculadora de numerologia">
-                    <img src="/images/numeragic-logo.svg" 
+                    <img src="/images/logo-numeragic.svg" 
                          alt="Numeragic - Números da Sorte e Calculadoras de Numerologia" 
                          class="logo">
                 </a>
