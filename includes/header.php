@@ -108,55 +108,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
 
-<script>
-// URLs de encuestas (reemplazar con las reales)
-const surveyUrls = {
-    'es': 'https://forms.gle/9ci6nFRgAumb4Kf79',
-    'en': 'https://forms.gle/bvm5rSfdiA4Vw8oc7', 
-    'br': 'https://forms.gle/9ENxoWbDcmWQCRW16'
-};
 
-function showSurveyBanner() {
-    if (!getCookie('survey_closed_numeragic')) {
-        document.getElementById('survey-banner').style.display = 'block';
-    }
-}
-
-function openSurvey() {
-    let currentLang = 'es';
-    if (window.location.pathname.includes('/en/')) currentLang = 'en';
-    if (window.location.pathname.includes('/br/')) currentLang = 'br';
-    window.open(surveyUrls[currentLang], '_blank');
-}
-
-function closeSurvey() {
-    document.getElementById('survey-banner').style.display = 'none';
-    setCookie('survey_closed_numeragic', 'true', 30);
-}
-
-function setCookie(name, value, days) {
-    let expires = "";
-    if (days) {
-        let date = new Date();
-        date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
-        expires = "; expires=" + date.toUTCString();
-    }
-    document.cookie = name + "=" + value + expires + "; path=/";
-}
-
-function getCookie(name) {
-    let nameEQ = name + "=";
-    let ca = document.cookie.split(';');
-    for(let i = 0; i < ca.length; i++) {
-        let c = ca[i];
-        while (c.charAt(0) == ' ') c = c.substring(1, c.length);
-        if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
-    }
-    return null;
-}
-
-document.addEventListener('DOMContentLoaded', showSurveyBanner);
-</script>
+<!-- BANNER DE ENCUESTA - AGREGAR AQUÍ -->
+    <div id="survey-banner" style="background: #2dd4bf; color: white; padding: 12px 0; text-align: center; position: relative; display: none; width: 100%;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative;">
+            <span>🎯 <strong>Tu opinión nos ayuda a mejorar Numeragic</strong> - Solo 2 minutos</span>
+            <button onclick="openSurvey()" style="background: white; color: #2dd4bf; border: none; padding: 6px 12px; margin-left: 15px; border-radius: 4px; cursor: pointer; font-weight: bold;">
+                Responder encuesta
+            </button>
+            <button onclick="closeSurvey()" style="position: absolute; right: 0; top: 50%; transform: translateY(-50%); background: none; border: none; color: white; font-size: 18px; cursor: pointer;">
+                ×
+            </button>
+        </div>
+    </div>
 
 
 
@@ -368,12 +332,14 @@ function getCurrentPageBrazilianUrl() {
     return '/br' . $currentPath;
 }
 ?>
+
+
 <script>
 // URLs de encuestas (reemplazar con las reales)
 const surveyUrls = {
-    'es': 'TU-ENLACE-ESPAÑOL',
-    'en': 'TU-ENLACE-INGLÉS', 
-    'br': 'TU-ENLACE-PORTUGUÉS'
+    'es': 'https://forms.gle/9ci6nFRgAumb4Kf79',
+    'en': 'https://forms.gle/bvm5rSfdiA4Vw8oc7', 
+    'br': 'https://forms.gle/9ENxoWbDcmWQCRW16'
 };
 
 function showSurveyBanner() {
