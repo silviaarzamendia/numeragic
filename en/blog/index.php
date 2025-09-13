@@ -59,7 +59,7 @@ include '../includes/header.php';
                             </p>
                         <?php endif; ?>
                         <div class="article-meta">
-                            <span>📅 <?php 
+                            <span style="display: flex; align-items: center;"><img src="/images/calendar.png" style="width: 20px" /> <?php 
                                 $months = [
                                     1 => 'January', 2 => 'February', 3 => 'March', 4 => 'April',
                                     5 => 'May', 6 => 'June', 7 => 'July', 8 => 'August',
