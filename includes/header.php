@@ -331,10 +331,8 @@ function getCurrentPageBrazilianUrl() {
     return '/br' . $currentPath;
 }
 ?>
-
-
 <script>
-// URLs de encuestas (reemplazar con las reales)
+// URLs de encuestas
 const surveyUrls = {
     'es': 'https://forms.gle/9ci6nFRgAumb4Kf79',
     'en': 'https://forms.gle/bvm5rSfdiA4Vw8oc7', 
@@ -342,7 +340,15 @@ const surveyUrls = {
 };
 
 function showSurveyBanner() {
-     if (!getCookie('survey_closed_numeragic')) {
+    // Detectar idioma actual
+    let currentLang = 'es';
+    if (window.location.pathname.includes('/en/')) currentLang = 'en';
+    if (window.location.pathname.includes('/br/')) currentLang = 'br';
+    
+    // Verificar cookie específica del idioma
+    const cookieName = `survey_closed_${currentLang}`;
+    
+    if (!getCookie(cookieName)) {
         const banner = document.getElementById('survey-banner');
         const nav = document.querySelector('.main-nav');
         banner.style.display = 'block';
@@ -362,11 +368,19 @@ function openSurvey() {
 }
 
 function closeSurvey() {
+    // Detectar idioma actual
+    let currentLang = 'es';
+    if (window.location.pathname.includes('/en/')) currentLang = 'en';
+    if (window.location.pathname.includes('/br/')) currentLang = 'br';
+    
+    // Cookie específica por idioma
+    const cookieName = `survey_closed_${currentLang}`;
+    
     const banner = document.getElementById('survey-banner');
     const nav = document.querySelector('.main-nav');
     
     banner.style.display = 'none';
-    setCookie('survey_closed_numeragic', 'true', 30);
+    setCookie(cookieName, 'true', 30);
     
     // Restaurar posición del nav
     if (nav) {
@@ -396,5 +410,4 @@ function getCookie(name) {
 }
 
 document.addEventListener('DOMContentLoaded', showSurveyBanner);
-
 </script>
