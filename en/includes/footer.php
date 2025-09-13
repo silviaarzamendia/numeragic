@@ -7,6 +7,7 @@
         <a href="/en/cookie-policy">Cookies</a>  
         <a href="/en/terms-of-use">Terms of Use</a>
         <a href="/en/legal-notice">Legal Notice</a>
+        <a href="https://forms.gle/bvm5rSfdiA4Vw8oc7" target="_blank">🎯 Survey</a>
     </footer>
 
     <script>
