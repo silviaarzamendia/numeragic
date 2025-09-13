@@ -26,7 +26,7 @@ button {
     backdrop-filter: blur(10px);
     z-index: 1000;
     box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
-    border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+    border-bottom: 1px solid rgba(46, 134, 171, 0.1);
 }
 
 .nav-container {
@@ -45,7 +45,7 @@ button {
 }
 
 .nav-logo a {
-    color: #667eea;
+    color: #2E86AB;
     text-decoration: none;
     transition: all 0.3s ease;
 }
@@ -138,7 +138,7 @@ button {
     visibility: hidden;
     transform: translateX(-50%) translateY(-10px);
     transition: all 0.3s ease;
-    border: 1px solid rgba(102, 126, 234, 0.1);
+    border: 1px solid rgba(46, 134, 171, 0.1);
     margin-top: 8px;
 }
 
@@ -160,8 +160,8 @@ button {
 }
 
 .dropdown-item:hover {
-    background: rgba(102, 126, 234, 0.1);
-    color: #667eea;
+    background: rgba(46, 134, 171, 0.1);
+    color: #2E86AB;
     transform: translateX(4px);
 }
 
@@ -175,7 +175,7 @@ button {
 .nav-toggle span {
     width: 25px;
     height: 3px;
-    background: #667eea;
+    background: #2E86AB;
     margin: 3px 0;
     transition: 0.3s;
     border-radius: 2px;
@@ -312,7 +312,7 @@ button {
     display: block;
     align-items: center;
     gap: 8px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #2E86AB 0%, #764ba2 100%);
     color: white;
     padding: 12px 20px;
     border: none;
@@ -322,12 +322,12 @@ button {
     font-weight: 500;
     transition: all 0.3s ease;
     margin: 25px auto 15px auto;
-    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 4px 15px rgba(46, 134, 171, 0.3);
 }
 
 .share-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 6px 20px rgba(46, 134, 171, 0.4);
 }
 
 .share-btn:active {
@@ -401,15 +401,15 @@ button {
     /* Estilos hover y active */
     .nav-menu > a.nav-link:hover,
     .nav-menu > .nav-dropdown:hover {
-        background: rgba(102, 126, 234, 0.1) !important;
-        color: #667eea !important;
+        background: rgba(46, 134, 171, 0.1) !important;
+        color: #2E86AB !important;
         transform: translateY(-2px) !important;
     }
 
     .nav-menu > a.nav-link.active {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+        background: linear-gradient(135deg, #2E86AB 0%, #764ba2 100%) !important;
         color: white !important;
-        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3) !important;
+        box-shadow: 0 4px 15px rgba(46, 134, 171, 0.3) !important;
     }
 
     /* Iconos y texto */
@@ -433,7 +433,7 @@ button {
         gap: 15px !important;
         margin-top: 15px !important; /* ← REDUCIDO: menos margen para centrado */
         padding: 15px 0 !important;
-        border-top: 1px solid rgba(102, 126, 234, 0.1) !important;
+        border-top: 1px solid rgba(46, 134, 171, 0.1) !important;
         width: 100% !important;
         order: 10 !important;
     }
@@ -475,7 +475,7 @@ button {
         visibility: visible !important;
         transform: none !important;
         box-shadow: none !important;
-        background: rgba(102, 126, 234, 0.05) !important;
+        background: rgba(46, 134, 171, 0.05) !important;
         margin-top: 8px !important;
         width: 100% !important;
         border-radius: 8px !important;
@@ -485,7 +485,7 @@ button {
         text-align: center !important;
         margin: 0 !important;
         border-radius: 0 !important;
-        border-bottom: 1px solid rgba(102, 126, 234, 0.1) !important;
+        border-bottom: 1px solid rgba(46, 134, 171, 0.1) !important;
         padding: 8px 12px !important;
         font-size: 0.75em !important;
         display: block !important;
@@ -498,8 +498,8 @@ button {
     }
 
     .dropdown-item:hover {
-        background: rgba(102, 126, 234, 0.1) !important;
-        color: #667eea !important;
+        background: rgba(46, 134, 171, 0.1) !important;
+        color: #2E86AB !important;
     }
 
     /* Para pantallas muy pequeñas */
@@ -547,7 +547,7 @@ button {
 .nav-toggle span {
     width: 25px;
     height: 3px;
-    background: #667eea;
+    background: #2E86AB;
     margin: 3px 0;
     transition: 0.3s;
     border-radius: 2px;
@@ -617,7 +617,7 @@ button {
 .category-tab:hover,
 .category-tab.active {
     background: white;
-    color: #667eea;
+    color: #2E86AB;
     transform: translateY(-2px);
     box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
@@ -700,8 +700,8 @@ button {
 }
 
 .article-category {
-    background: rgba(102, 126, 234, 0.1);
-    color: #667eea;
+    background: rgba(46, 134, 171, 0.1);
+    color: #2E86AB;
     padding: 6px 12px;
     border-radius: 20px;
     font-size: 0.85em;
@@ -724,7 +724,7 @@ button {
 }
 
 .article-title a:hover {
-    color: #667eea;
+    color: #2E86AB;
 }
 
 .article-excerpt {
@@ -742,7 +742,7 @@ button {
 }
 
 .read-more {
-    color: #667eea;
+    color: #2E86AB;
     text-decoration: none;
     font-weight: 600;
     transition: all 0.3s ease;
@@ -786,7 +786,7 @@ button {
 }
 
 .article-single h2 {
-    color: #667eea;
+    color: #2E86AB;
     margin: 30px 0 15px 0;
     font-size: 1.5em;
 }
@@ -820,11 +820,11 @@ button {
     padding: 25px;
     border-radius: 12px;
     margin: 30px 0;
-    border-left: 4px solid #667eea;
+    border-left: 4px solid #2E86AB;
 }
 
 .related-calculators h3 {
-    color: #667eea;
+    color: #2E86AB;
     margin-bottom: 15px;
 }
 
@@ -835,7 +835,7 @@ button {
 }
 
 .calculator-link {
-    background: #667eea;
+    background: #2E86AB;
     color: white;
     padding: 10px 18px;
     border-radius: 25px;
@@ -848,7 +848,7 @@ button {
 .calculator-link:hover {
     background: #764ba2;
     transform: translateY(-2px);
-    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 4px 15px rgba(46, 134, 171, 0.3);
 }
 
 /* ========== ESTILOS EXISTENTES ========== */
@@ -918,12 +918,12 @@ input[type="text"], input[type="number"], select {
 
 input[type="text"]:focus, input[type="number"]:focus, select:focus {
     outline: none;
-    border-color: #667eea;
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    border-color: #2E86AB;
+    box-shadow: 0 0 0 3px rgba(46, 134, 171, 0.1);
 }
 
 .btn {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #2E86AB 0%, #764ba2 100%);
     color: white;
     padding: 15px 40px;
     border: none;
@@ -937,7 +937,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 
 .btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 5px 15px rgba(46, 134, 171, 0.4);
 }
 
 .result {
@@ -954,7 +954,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 .number-display {
     font-size: 4em;
     font-weight: bold;
-    color: #667eea;
+    color: #2E86AB;
     margin: 20px 0;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
 }
@@ -991,7 +991,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .char-item strong {
-    color: #667eea;
+    color: #2E86AB;
     display: block;
     margin-bottom: 5px;
 }
@@ -1104,7 +1104,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
         width: 100%;
         justify-content: center;
         padding: 10px 0;
-        border-top: 1px solid rgba(102, 126, 234, 0.1);
+        border-top: 1px solid rgba(46, 134, 171, 0.1);
         margin-top: 20px;
         gap: 15px;
     }
@@ -1163,11 +1163,11 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .legal-content h1 {
-    color: #667eea;
+    color: #2E86AB;
     font-size: 2.5em;
     margin-bottom: 10px;
     text-align: center;
-    border-bottom: 3px solid #667eea;
+    border-bottom: 3px solid #2E86AB;
     padding-bottom: 15px;
 }
 
@@ -1196,7 +1196,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     font-size: 1.4em;
     margin-bottom: 15px;
     padding-left: 15px;
-    border-left: 4px solid #667eea;
+    border-left: 4px solid #2E86AB;
     background: #f8fafc;
     padding-top: 10px;
     padding-bottom: 10px;
@@ -1233,7 +1233,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .legal-section a {
-    color: #667eea;
+    color: #2E86AB;
     text-decoration: underline;
     transition: color 0.3s ease;
 }
@@ -1321,11 +1321,11 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     background: #f7fafc;
     padding: 20px;
     border-radius: 10px;
-    border-left: 4px solid #667eea;
+    border-left: 4px solid #2E86AB;
 }
 
 .thanks-message {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #2E86AB 0%, #764ba2 100%);
     color: white;
     padding: 25px;
     border-radius: 15px;
@@ -1387,7 +1387,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .cookie-table th {
-    background: #667eea;
+    background: #2E86AB;
     color: white;
     padding: 12px 15px;
     text-align: left;
@@ -1416,7 +1416,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .cookie-btn {
-    background: #667eea;
+    background: #2E86AB;
     color: white;
     padding: 12px 24px;
     border: none;
@@ -1431,7 +1431,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 .cookie-btn:hover {
     background: #764ba2;
     transform: translateY(-2px);
-    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 4px 15px rgba(46, 134, 171, 0.3);
     color: white;
     text-decoration: none;
 }
@@ -1674,19 +1674,19 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 /* ========== CONTENEDORES PARA PERSON-INPUT EN COMPATIBILIDAD ========== */
 
 .person-input {
-    background: rgba(102, 126, 234, 0.03) !important; /* Lilita muy suave */
-    border: 1px solid rgba(102, 126, 234, 0.08) !important;
+    background: rgba(46, 134, 171, 0.03) !important; /* Lilita muy suave */
+    border: 1px solid rgba(46, 134, 171, 0.08) !important;
     border-radius: 16px !important;
     padding: 20px !important;
     transition: all 0.3s ease !important;
-    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.04) !important;
+    box-shadow: 0 2px 8px rgba(46, 134, 171, 0.04) !important;
 }
 
 /* Efecto hover sutil */
 .person-input:hover {
-    background: rgba(102, 126, 234, 0.05) !important;
-    border-color: rgba(102, 126, 234, 0.12) !important;
-    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.08) !important;
+    background: rgba(46, 134, 171, 0.05) !important;
+    border-color: rgba(46, 134, 171, 0.12) !important;
+    box-shadow: 0 4px 12px rgba(46, 134, 171, 0.08) !important;
     transform: translateY(-1px) !important;
 }
 
@@ -1695,7 +1695,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     margin-top: 0 !important;
     margin-bottom: 15px !important;
     padding-bottom: 8px !important;
-    border-bottom: 1px solid rgba(102, 126, 234, 0.1) !important;
+    border-bottom: 1px solid rgba(46, 134, 171, 0.1) !important;
     font-weight: 600 !important;
 }
 
@@ -1715,7 +1715,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     padding: 12px !important;
     background: rgba(255, 255, 255, 0.5) !important;
     border-radius: 8px !important;
-    border: 1px solid rgba(102, 126, 234, 0.06) !important;
+    border: 1px solid rgba(46, 134, 171, 0.06) !important;
 }
 
 /* Responsive para móvil - más padding y espacios */
@@ -1803,7 +1803,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     left: -2px;
     right: -2px;
     bottom: -2px;
-    background: linear-gradient(45deg, #667eea, #764ba2, #f093fb, #f5576c);
+    background: linear-gradient(45deg, #2E86AB, #764ba2, #f093fb, #f5576c);
     border-radius: 25px;
     z-index: -1;
     animation: oracleBorderGlow 4s ease-in-out infinite alternate;
@@ -1865,8 +1865,8 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 
 .oracle-select:focus {
     outline: none;
-    border-color: #667eea;
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    border-color: #2E86AB;
+    box-shadow: 0 0 0 3px rgba(46, 134, 171, 0.1);
 }
 
 /* Prompt de pregunta */
@@ -1875,7 +1875,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     padding: 25px;
     border-radius: 15px;
     margin: 30px 0;
-    border-left: 5px solid #667eea;
+    border-left: 5px solid #2E86AB;
 }
 
 .oracle-question-prompt p {
@@ -1887,7 +1887,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 
 /* Botón principal - usando tus gradientes */
 .oracle-btn {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #2E86AB 0%, #764ba2 100%);
     color: white;
     border: none;
     padding: 18px 45px;
@@ -1896,14 +1896,14 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     border-radius: 30px;
     cursor: pointer;
     transition: all 0.3s ease;
-    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 8px 25px rgba(46, 134, 171, 0.3);
     position: relative;
     overflow: hidden;
 }
 
 .oracle-btn:hover {
     transform: translateY(-3px);
-    box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 15px 35px rgba(46, 134, 171, 0.4);
 }
 
 .oracle-btn:active {
@@ -1972,10 +1972,10 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     transform: translate(-50%, -50%);
     font-size: 3em;
     font-weight: bold;
-    color: #667eea;
+    color: #2E86AB;
     opacity: 0;
     transition: all 0.5s ease;
-    text-shadow: 0 0 20px rgba(102, 126, 234, 0.5);
+    text-shadow: 0 0 20px rgba(46, 134, 171, 0.5);
 }
 
 .oracle-number-reveal.show {
@@ -2120,7 +2120,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 /* Para mantener consistencia con tus colores */
-.oracle-primary-color { color: #667eea; }
+.oracle-primary-color { color: #2E86AB; }
 .oracle-secondary-color { color: #764ba2; }
 .oracle-accent-color { color: #f093fb; }
 
@@ -2159,7 +2159,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .calculator-card h3 {
-    color: #667eea;
+    color: #2E86AB;
     font-size: 1.4em;
     margin-bottom: 12px;
     font-weight: 600;
@@ -2173,7 +2173,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .calculator-badge {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #2E86AB 0%, #764ba2 100%);
     color: white;
     padding: 8px 16px;
     border-radius: 20px;
@@ -2232,7 +2232,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .blog-section h2 {
-    color: #667eea;
+    color: #2E86AB;
     font-size: 2em;
     margin-bottom: 30px;
     text-align: center;
@@ -2254,7 +2254,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .blog-article:hover {
-    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.2);
+    box-shadow: 0 8px 25px rgba(46, 134, 171, 0.2);
     transform: translateY(-3px);
 }
 
@@ -2271,7 +2271,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 
 .blog-category {
     background: #f7fafc;
-    color: #667eea;
+    color: #2E86AB;
     padding: 4px 12px;
     border-radius: 12px;
     font-size: 0.8em;
@@ -2296,7 +2296,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .blog-more {
-    color: #667eea;
+    color: #2E86AB;
     font-weight: 500;
     font-size: 0.9em;
 }
@@ -2307,7 +2307,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 .blog-footer a {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #2E86AB 0%, #764ba2 100%);
     color: white;
     padding: 12px 25px;
     border-radius: 25px;
@@ -2318,7 +2318,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 
 .blog-footer a:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 8px 20px rgba(46, 134, 171, 0.3);
 }
 
 /* Responsive para nueva home */
