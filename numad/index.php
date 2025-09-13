@@ -90,7 +90,6 @@ if ($auto_published > 0) {
     // Desactivar Google Analytics en páginas admin
     window['ga-disable-G-7X77S413P2'] = true;
     </script>
-    <link rel="stylesheet" href="assets/admin.css">
     <style>
         /* Estilos básicos incluidos */
         * {
