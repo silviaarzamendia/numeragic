@@ -140,7 +140,12 @@ include '../includes/header.php';
     <style>
     /* CSS original capturado */
     <?php echo $shareData['data']['css_styles'] ?? ''; ?>
-    
+
+    /* oculto el boton de sharing del snapshot */
+    .share-btn{
+        display: none;
+    }
+
     /* Snapshot styling */
     .shared-calculator-snapshot {
         position: relative;

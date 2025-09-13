@@ -314,3 +314,69 @@ function getCurrentPageBrazilianUrl() {
     return '/br' . $currentPath;
 }
 ?>
+
+<!-- Banner de encuesta - Poner DESPUÉS de <body> o al final del <header> -->
+<div id="survey-banner" style="background: #2dd4bf; color: white; padding: 12px 0; text-align: center; position: relative; display: none; z-index: 1000;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+        <span>🎯 <strong>Tu opinión nos ayuda a mejorar Numeragic</strong> - Solo 2 minutos</span>
+        <button onclick="openSurvey()" style="background: white; color: #2dd4bf; border: none; padding: 6px 12px; margin-left: 15px; border-radius: 4px; cursor: pointer; font-weight: bold;">
+            Responder encuesta
+        </button>
+        <button onclick="closeSurvey()" style="position: absolute; right: 20px; background: none; border: none; color: white; font-size: 18px; cursor: pointer; top: 50%; transform: translateY(-50%);">
+            ×
+        </button>
+    </div>
+</div>
+
+<script>
+// URLs de los formularios (reemplazar con los reales)
+const surveyUrls = {
+    'es': 'https://forms.gle/9ci6nFRgAumb4Kf79',
+    'en': 'https://forms.gle/bvm5rSfdiA4Vw8oc7', 
+    'br': 'https://forms.gle/9ENxoWbDcmWQCRW16'
+};
+
+function showSurveyBanner() {
+    if (!getCookie('survey_closed_numeragic')) {
+        document.getElementById('survey-banner').style.display = 'block';
+    }
+}
+
+function openSurvey() {
+    // Detectar idioma por URL
+    let currentLang = 'es';
+    if (window.location.pathname.includes('/en/')) currentLang = 'en';
+    if (window.location.pathname.includes('/br/')) currentLang = 'br';
+    
+    window.open(surveyUrls[currentLang], '_blank');
+}
+
+function closeSurvey() {
+    document.getElementById('survey-banner').style.display = 'none';
+    setCookie('survey_closed_numeragic', 'true', 30);
+}
+
+function setCookie(name, value, days) {
+    let expires = "";
+    if (days) {
+        let date = new Date();
+        date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+        expires = "; expires=" + date.toUTCString();
+    }
+    document.cookie = name + "=" + value + expires + "; path=/";
+}
+
+function getCookie(name) {
+    let nameEQ = name + "=";
+    let ca = document.cookie.split(';');
+    for(let i = 0; i < ca.length; i++) {
+        let c = ca[i];
+        while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+        if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+    }
+    return null;
+}
+
+// Mostrar banner cuando cargue la página
+document.addEventListener('DOMContentLoaded', showSurveyBanner);
+</script>
