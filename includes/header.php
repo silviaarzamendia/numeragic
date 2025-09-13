@@ -110,7 +110,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 <!-- BANNER DE ENCUESTA - AGREGAR AQUÍ -->
-    <div id="survey-banner" style="background: #2dd4bf; color: white; padding: 12px 0; text-align: center; position: relative; display: none; width: 100%;">
+    <div id="survey-banner" style="background: #2dd4bf; color: white; padding: 12px 0; text-align: center; position: relative; display: none; width: 100%; z-index: 2000;">
         <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative;">
             <span>🎯 <strong>Tu opinión nos ayuda a mejorar Numeragic</strong> - Solo 2 minutos</span>
             <button onclick="openSurvey()" style="background: white; color: #2dd4bf; border: none; padding: 6px 12px; margin-left: 15px; border-radius: 4px; cursor: pointer; font-weight: bold;">
@@ -121,7 +121,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </button>
         </div>
     </div>
-
 
 
     <!-- Menú de Navegación -->
@@ -343,8 +342,15 @@ const surveyUrls = {
 };
 
 function showSurveyBanner() {
-    if (!getCookie('survey_closed_numeragic')) {
-        document.getElementById('survey-banner').style.display = 'block';
+     if (!getCookie('survey_closed_numeragic')) {
+        const banner = document.getElementById('survey-banner');
+        const nav = document.querySelector('.main-nav');
+        banner.style.display = 'block';
+        
+        // Ajustar posición del nav
+        if (nav) {
+            nav.style.top = banner.offsetHeight + 'px';
+        }
     }
 }
 
@@ -356,8 +362,16 @@ function openSurvey() {
 }
 
 function closeSurvey() {
-    document.getElementById('survey-banner').style.display = 'none';
+    const banner = document.getElementById('survey-banner');
+    const nav = document.querySelector('.main-nav');
+    
+    banner.style.display = 'none';
     setCookie('survey_closed_numeragic', 'true', 30);
+    
+    // Restaurar posición del nav
+    if (nav) {
+        nav.style.top = '0px';
+    }
 }
 
 function setCookie(name, value, days) {
