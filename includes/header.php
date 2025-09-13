@@ -396,4 +396,11 @@ function getCookie(name) {
 }
 
 document.addEventListener('DOMContentLoaded', showSurveyBanner);
+
+// Agregar esto temporalmente al final del script:
+console.log('Para mostrar encuesta de nuevo, ejecuta: resetSurveyBanner()');
+window.resetSurveyBanner = function() {
+    setCookie('survey_closed_numeragic', '', -1); // Borrar cookie
+    showSurveyBanner(); // Mostrar banner
+};
 </script>
