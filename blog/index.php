@@ -60,7 +60,7 @@ include '../includes/header.php';
                             </p>
                         <?php endif; ?>
                         <div class="article-meta">
-                            <span><img src="/images/calendario.png" /> <?php 
+                            <span style="display: flex; align-items: center;"><img src="/images/calendar.png" style="width: 20px" /> <?php 
                                 // Formato de fecha como en tu ejemplo "Julio 2025"
                                 $meses = [
                                     1 => 'Enero', 2 => 'Febrero', 3 => 'Marzo', 4 => 'Abril',
