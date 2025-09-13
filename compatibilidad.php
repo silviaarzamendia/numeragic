@@ -8,7 +8,7 @@ include 'includes/header.php';
 ?>
 
 <header class="header">
-    <h1>✨ Compatibilidad según la Numerología ✨</h1>
+    <h1>✨ Compatibilidad según<br> la Numerología ✨</h1>
     <p>Descubre la compatibilidad entre dos personas y su potencial de relación según la numerología</p>
 </header>
 

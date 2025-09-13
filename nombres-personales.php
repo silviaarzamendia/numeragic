@@ -8,7 +8,7 @@ include 'includes/header.php';
 ?>
 
 <header class="header">
-    <h1>✨ Numerología de Nombres Personales ✨</h1>
+    <h1>✨ Numerología de<br>Nombres Personales ✨</h1>
     <p>Descubre tu número de destino y las características de tu personalidad</p>
 </header>
 
