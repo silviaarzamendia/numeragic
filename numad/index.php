@@ -357,7 +357,7 @@ if ($auto_published > 0) {
     </nav>
     
     <main class="admin-content">
-        <?php if (isset($success_message)): ?>
+        <?php if ($success_message): ?>
             <div class="alert alert-success">
                 <?php echo htmlspecialchars($success_message); ?>
             </div>
