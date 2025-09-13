@@ -312,7 +312,8 @@ button {
     display: block;
     align-items: center;
     gap: 8px;
-    background: linear-gradient(135deg, #2E86AB 0%, #A23B72 100%);
+   /* background: linear-gradient(135deg, #2E86AB 0%, #A23B72 100%);*/
+   background: #2E86AB;
     color: white;
     padding: 12px 20px;
     border: none;
