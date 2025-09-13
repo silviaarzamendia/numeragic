@@ -72,8 +72,7 @@ class BlogManager {
             // Incluir FileGenerator si no está disponible
             
 
-            // BYPASS TEMPORAL - comentar todo el FileGenerator
-        /*
+            
             if (!class_exists('FileGenerator')) {
                 require_once __DIR__ . '/FileGenerator.php';
             }
@@ -116,7 +115,7 @@ class BlogManager {
             
             // Actualizar archivos de mapeo
             $file_generator->updateHeaderMappings($mappings);
-            */
+            
             logActivity('mappings_updated', 'Mapeos de URL actualizados automáticamente');
             
         } catch (Exception $e) {
