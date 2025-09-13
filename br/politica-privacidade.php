@@ -51,7 +51,26 @@ include 'includes/header.php';
         <li><strong>Tipo de dispositivo e navegador:</strong> Para melhorar a experiência</li>
         <li><strong>Páginas visitadas:</strong> Para entender o uso do site</li>
         <li><strong>Cookies:</strong> Veja nossa <a href="/br/politica-cookies">Política de Cookies</a></li>
+        <li><strong>Respostas de pesquisas:</strong> Apenas através do Google Forms (anônimas)</li>
+        <li><strong>Preferências do banner:</strong> Cookies para lembrar se você fechou a pesquisa</li>
     </ul>
+  
+
+    <div class="legal-section">
+        <h2>2.4 Dados de Pesquisas de Satisfação</h2>
+        
+        <h3>Pesquisas anônimas:</h3>
+        <ul>
+            <li><strong>Plataforma:</strong> Google Forms</li>
+            <li><strong>Anonimato:</strong> Não coletamos emails nem dados pessoais</li>
+            <li><strong>Finalidade:</strong> Melhorar nossos serviços e conteúdo</li>
+            <li><strong>Voluntariedade:</strong> Participação completamente opcional</li>
+            <li><strong>Dados coletados:</strong> Apenas opiniões sobre satisfação e sugestões</li>
+        </ul>
+        
+        <h3>Gerenciado pelo Google:</h3>
+        <p>As respostas são processadas de acordo com a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
+    </div>
     
     <div class="important-notice">
         <h4>🔒 Importante sobre Privacidade</h4>

@@ -46,7 +46,24 @@ include 'includes/header.php';
         <li><strong>Device and browser type:</strong> To improve experience</li>
         <li><strong>Pages visited:</strong> To understand site usage</li>
         <li><strong>Cookies:</strong> See our <a href="/en/cookie-policy">Cookie Policy</a></li>
-    </ul>
+        <li><strong>Survey responses:</strong> Only through Google Forms (anonymous)</li>
+        <li><strong>Banner preferences:</strong> Cookies to remember if you closed the survey</li>
+    </ul> 
+    <div class="legal-section">
+        <h2>2.4 Satisfaction Survey Data</h2>
+        
+        <h3>Anonymous surveys:</h3>
+        <ul>
+            <li><strong>Platform:</strong> Google Forms</li>
+            <li><strong>Anonymity:</strong> We do not collect emails or personal data</li>
+            <li><strong>Purpose:</strong> Improve our services and content</li>
+            <li><strong>Voluntary:</strong> Participation is completely optional</li>
+            <li><strong>Data collected:</strong> Only opinions about satisfaction and suggestions</li>
+        </ul>
+        
+        <h3>Managed by Google:</h3>
+        <p>Responses are processed according to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+    </div>
     
     <div class="important-notice">
         <h4>🔒 Important about Privacy</h4>

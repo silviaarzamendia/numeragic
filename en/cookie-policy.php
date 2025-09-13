@@ -30,13 +30,19 @@ include 'includes/header.php';
                             <th>Duration</th>
                             <th>Type</th>
                         </tr>
-                    </thead>
+                    </thead> 
                     <tbody>
                         <tr>
                             <td>cookies_accepted</td>
                             <td>Remember your cookie preference</td>
                             <td>1 year</td>
                             <td>Own</td>
+                        </tr>
+                        <tr>
+                            <td>survey_closed_es/en/br</td>
+                            <td>Lembrar se você fechou o banner da pesquisa (por idioma)</td>
+                            <td>30 dias</td>
+                            <td>Próprio</td>
                         </tr>
                     </tbody>
                 </table>
