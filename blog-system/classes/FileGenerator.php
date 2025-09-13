@@ -680,10 +680,10 @@ private function getBlogIndexDescription($lang) {
         }
         
         // Similar lógica para getCurrentPageBrazilianUrl
-        $pattern = '/(function getCurrentPageBrazilianUrl.*?\/\/ Blog posts específicos.*?)(        \/\/.*?\n)?(.*?)(\s+\];)/s';
+        $pattern = '/(\/\/ Blog posts específicos español -> brasileño\n)(.*?)(\n\s+\];)/s';
         
         if (preg_match($pattern, $content)) {
-            $replacement = "$1        // Blog posts específicos (auto-generado)\n$new_mappings$4";
+            $replacement = "$1$new_mappings$3";
             $content = preg_replace($pattern, $replacement, $content);
         }
         
