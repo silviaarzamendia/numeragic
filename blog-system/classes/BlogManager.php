@@ -41,6 +41,11 @@ class BlogManager {
             $this->updatePostTags($post_id, $data['tags'] ?? []);
             
             $this->db->commit();
+
+             // ✅ NUEVO: Regenerar mapeos si el post está publicado
+            if ($data['status'] === 'published') {
+                $this->regenerateURLMappings();
+            }
             
             // Log de la acción
             $action = isset($data['id']) ? 'post_updated' : 'post_created';
@@ -59,6 +64,64 @@ class BlogManager {
         }
     }
     
+    /**
+     * ✅ NUEVO: Regenerar mapeos automáticamente
+     */
+    private function regenerateURLMappings() {
+        try {
+            // Incluir FileGenerator si no está disponible
+            if (!class_exists('FileGenerator')) {
+                require_once __DIR__ . '/FileGenerator.php';
+            }
+            
+            $file_generator = new FileGenerator();
+            
+            // Obtener todos los posts publicados con sus slugs
+            $posts = $this->db->fetchAll(
+                "SELECT slug_es, slug_en, slug_br 
+                FROM posts 
+                WHERE status = 'published' 
+                AND slug_es IS NOT NULL 
+                AND slug_en IS NOT NULL 
+                AND slug_br IS NOT NULL"
+            );
+            
+            // Generar mapeos
+            $mappings = [
+                'es_to_en' => [],
+                'es_to_br' => [],
+                'en_to_es' => [],
+                'en_to_br' => [],
+                'br_to_es' => [],
+                'br_to_en' => []
+            ];
+            
+            foreach ($posts as $post) {
+                // Español -> otros idiomas
+                $mappings['es_to_en']["/blog/{$post['slug_es']}"] = "/en/blog/{$post['slug_en']}";
+                $mappings['es_to_br']["/blog/{$post['slug_es']}"] = "/br/blog/{$post['slug_br']}";
+                
+                // Inglés -> otros idiomas  
+                $mappings['en_to_es']["/en/blog/{$post['slug_en']}"] = "/blog/{$post['slug_es']}";
+                $mappings['en_to_br']["/en/blog/{$post['slug_en']}"] = "/br/blog/{$post['slug_br']}";
+                
+                // Portugués -> otros idiomas
+                $mappings['br_to_es']["/br/blog/{$post['slug_br']}"] = "/blog/{$post['slug_es']}";
+                $mappings['br_to_en']["/br/blog/{$post['slug_br']}"] = "/en/blog/{$post['slug_en']}";
+            }
+            
+            // Actualizar archivos de mapeo
+            $file_generator->updateHeaderMappings($mappings);
+            
+            logActivity('mappings_updated', 'Mapeos de URL actualizados automáticamente');
+            
+        } catch (Exception $e) {
+            // No fallar si hay error en los mapeos, solo loguearlo
+            error_log("Error regenerating URL mappings: " . $e->getMessage());
+            logActivity('mappings_error', 'Error actualizando mapeos: ' . $e->getMessage());
+        }
+    }
+
     /**
      * NUEVO: Auto-guardar borrador
      */
@@ -641,6 +704,8 @@ class BlogManager {
             
             if ($affected > 0) {
                 logActivity('auto_publish', "Posts auto-publicados: $affected");
+                // ✅ NUEVO: Regenerar mapeos después de auto-publicar
+                $this->regenerateURLMappings();
             }
             
             return $affected;

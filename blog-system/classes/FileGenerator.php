@@ -572,19 +572,122 @@ private function getBlogIndexDescription($lang) {
     }
     
     /**
-     * Actualizar mapeos en headers
+     * Actualizar mapeos en header.php
+     * CORREGIDO: Ruta absoluta para funcionar desde el admin
      */
-    private function updateHeaderMappings() {
-        $mappings = $this->blog_manager->generateURLMappings();
+    public function updateHeaderMappings($mappings) {
+        try {
+            // CAMBIO: Usar ruta absoluta desde document root
+            $header_path = $this->root_path . '/includes/header.php';
+            
+            if (!file_exists($header_path)) {
+                throw new Exception("Archivo header.php no encontrado en: $header_path");
+            }
+            
+            $content = file_get_contents($header_path);
+            if ($content === false) {
+                throw new Exception("No se pudo leer el archivo header.php");
+            }
+            
+            // Crear backup
+            $backup_path = $header_path . '.backup.' . date('Y-m-d-H-i-s');
+            file_put_contents($backup_path, $content);
+            
+            // Actualizar función getCurrentPageEnglishUrl
+            $content = $this->updateEnglishMappings($content, $mappings);
+            
+            // Actualizar función getCurrentPageSpanishUrl  
+            $content = $this->updateSpanishMappings($content, $mappings);
+            
+            // Actualizar función getCurrentPageBrazilianUrl
+            $content = $this->updateBrazilianMappings($content, $mappings);
+            
+            // Escribir archivo actualizado
+            $result = file_put_contents($header_path, $content);
+            if ($result === false) {
+                throw new Exception("No se pudo escribir el archivo header.php");
+            }
+            
+            logActivity('header_updated', "Header.php actualizado con nuevos mapeos. Backup: $backup_path");
+            return true;
+            
+        } catch (Exception $e) {
+            error_log("Error updating header mappings: " . $e->getMessage());
+            throw $e;
+        }
+    }
+
+    /**
+     * Actualizar mapeos español -> inglés
+     */
+    private function updateEnglishMappings($content, $mappings) {
+        $new_mappings = '';
+        if (!empty($mappings['es_to_en'])) {
+            foreach ($mappings['es_to_en'] as $es_url => $en_url) {
+                $new_mappings .= "        '$es_url' => '$en_url',\n";
+            }
+        }
         
-        // Actualizar header principal (español)
-        $this->updateHeaderFile('/includes/header.php', $mappings, 'es');
+        // Buscar la sección de blog posts en getCurrentPageEnglishUrl
+        $pattern = '/(\/\/ Blog posts específicos.*?)(        \/\/.*?\n)(.*?)(\];)/s';
         
-        // Actualizar header inglés
-        $this->updateHeaderFile('/en/includes/header.php', $mappings, 'en');
+        if (preg_match($pattern, $content)) {
+            $replacement = "$1        // Blog posts específicos (auto-generado)\n$new_mappings$4";
+            $content = preg_replace($pattern, $replacement, $content);
+        } else {
+            // Si no encuentra el patrón, buscar el cierre del array y añadir antes
+            $pattern = '/(\$pageMapping = \[.*?)(    \];)/s';
+            if (preg_match($pattern, $content)) {
+                $replacement = "$1        // Blog posts específicos (auto-generado)\n$new_mappings$2";
+                $content = preg_replace($pattern, $replacement, $content);
+            }
+        }
         
-        // Actualizar header brasileño
-        $this->updateHeaderFile('/br/includes/header.php', $mappings, 'br');
+        return $content;
+    }
+
+    /**
+     * Actualizar mapeos inglés -> español
+     */
+    private function updateSpanishMappings($content, $mappings) {
+        $new_mappings = '';
+        if (!empty($mappings['en_to_es'])) {
+            foreach ($mappings['en_to_es'] as $en_url => $es_url) {
+                $new_mappings .= "        '$en_url' => '$es_url',\n";
+            }
+        }
+        
+        // Similar lógica para getCurrentPageSpanishUrl
+        $pattern = '/(function getCurrentPageSpanishUrl.*?\/\/ Blog posts específicos.*?)(        \/\/.*?\n)?(.*?)(\s+\];)/s';
+        
+        if (preg_match($pattern, $content)) {
+            $replacement = "$1        // Blog posts específicos (auto-generado)\n$new_mappings$4";
+            $content = preg_replace($pattern, $replacement, $content);
+        }
+        
+        return $content;
+    }
+
+    /**
+     * Actualizar mapeos español -> portugués
+     */
+    private function updateBrazilianMappings($content, $mappings) {
+        $new_mappings = '';
+        if (!empty($mappings['es_to_br'])) {
+            foreach ($mappings['es_to_br'] as $es_url => $br_url) {
+                $new_mappings .= "        '$es_url' => '$br_url',\n";
+            }
+        }
+        
+        // Similar lógica para getCurrentPageBrazilianUrl
+        $pattern = '/(function getCurrentPageBrazilianUrl.*?\/\/ Blog posts específicos.*?)(        \/\/.*?\n)?(.*?)(\s+\];)/s';
+        
+        if (preg_match($pattern, $content)) {
+            $replacement = "$1        // Blog posts específicos (auto-generado)\n$new_mappings$4";
+            $content = preg_replace($pattern, $replacement, $content);
+        }
+        
+        return $content;
     }
     
     /**
