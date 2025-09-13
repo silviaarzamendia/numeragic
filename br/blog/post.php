@@ -64,8 +64,8 @@ include '../includes/header.php';
             <h1><?php echo htmlspecialchars($post['title_br']); ?></h1>
             
             <div class="article-meta">
-                <span class="article-date">
-                    📅 <?php echo date('d/m/Y', strtotime($post['published_at'])); ?>
+                <span class="article-date" style="display: flex; align-items: center;">
+                    <img src="/images/calendar.png" style="width: 20px" /> <?php echo date('d/m/Y', strtotime($post['published_at'])); ?>
                 </span>
                 <span class="reading-time">
                     ⏱️ <?php echo $post['reading_time']; ?> min de leitura
