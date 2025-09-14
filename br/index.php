@@ -9,7 +9,7 @@ require_once '../blog-system/config/database.php';
 require_once '../blog-system/classes/BlogManager.php';
 
 $blog_manager = new BlogManager();
-$recent_posts = $blog_manager->getRecentPostsForHome('br', 4);
+$recent_posts = $blog_manager->getRecentPostsForHome('br', 2);
 
 include 'includes/header.php';
 ?>
