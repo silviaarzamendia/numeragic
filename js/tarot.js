@@ -198,11 +198,10 @@ class TarotCalculator {
     }
 
     getCardDisplayName(card) {
-        if (card.type === 'major') {
-            return `${card.number}. ${card.name} (Arcanos Mayores)`;
+       if (card.type === 'major') {
+            return `${card.number}. ${card.name}`;
         } else {
-            const suitDisplay = this.getSuitDisplayName(card.suit);
-            return `${card.name} (${suitDisplay})`;
+            return `${card.name}`;
         }
     }
 
