@@ -72,11 +72,11 @@ include 'includes/header.php';
             </a>
         </section>
 
-        <!-- Sección del Oráculo (menos prominente) -->
+        <!-- Sección del Tarot -->
         <section class="oracle-section" data-calculator="oraculo">
-            <h2>🔮 Oráculo Numerológico</h2>
-            <p>¿Tienes una pregunta específica? Consulta nuestro oráculo numerológico único</p>
-            <a href="/oraculo-numerologia" class="oracle-btn">Ver Oráculo</a>
+            <h2>🔮 Guía de Tarot Rider-Waite</h2>
+            <p>¿Quieres aprender tarot o consultar una carta específica? Descubre el significado de las 78 cartas del tarot más popular del mundo</p>
+            <a href="/tarot" class="oracle-btn">Ver Tarot</a>
         </section>
 
         <!-- Sección del Blog -->
