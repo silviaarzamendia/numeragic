@@ -105,7 +105,7 @@ include 'includes/header.php';
 
         <h4>📚 Other numerology calculators:</h4>
         <p><strong>Destiny Number:</strong> Your life purpose according to your name. <a href="personal-names" class="link">→ Calculate here</a></p>
-        <p><strong>Life Path Number:</strong> Your path according to your birth date. <a href="life-path-number" class="link">→ Calculate here</a></p>
+        <p><strong>Life Path Number:</strong> Your path according to your birth date. <a href="life-path" class="link">→ Calculate here</a></p>
         <p><strong>Compatibility:</strong> Analyze harmony between two people. <a href="compatibility" class="link">→ Calculate here</a></p>
     </aside>
 </div>

@@ -73,7 +73,7 @@ include 'includes/header.php';
         </section>
 
         <!-- Sección del Tarot -->
-        <section class="oracle-section" data-calculator="oraculo">
+        <section class="oracle-section" data-calculator="tarot">
             <h2>🔮 Guía de Tarot Rider-Waite</h2>
             <p>¿Quieres aprender tarot o consultar una carta específica? Descubre el significado de las 78 cartas del tarot más popular del mundo</p>
             <a href="/tarot" class="oracle-btn">Ver Tarot</a>

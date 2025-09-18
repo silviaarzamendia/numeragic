@@ -73,10 +73,10 @@ include 'includes/header.php';
         </section>
 
         <!-- Oracle Section (less prominent) -->
-        <section class="oracle-section" data-calculator="oraculo">
-            <h2>🔮 Numerological Oracle</h2>
-            <p>Do you have a specific question? Consult our unique numerological oracle</p>
-            <a href="/en/numerology-oracle" class="oracle-btn">View Oracle</a>
+        <section class="oracle-section" data-calculator="tarot">
+            <h2>🔮 Rider-Waite Tarot Guide</h2>
+            <p>Want to learn tarot or consult a specific card? Discover the meaning of the 78 cards from the world's most popular tarot deck</p>
+            <a href="tarot" class="oracle-btn">View Tarot</a>
         </section>
 
         <!-- Blog Section -->

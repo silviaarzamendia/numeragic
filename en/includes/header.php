@@ -163,9 +163,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <span class="nav-icon">💕</span>
                     <span class="nav-text">Compatibility</span>
                 </a>
-                <a href="/en/numerology-oracle" class="nav-link <?php echo ($current_page == 'numerology-oracle') ? 'active' : ''; ?>">
+                <a href="/en/tarot" class="nav-link <?php echo ($current_page == 'tarot') ? 'active' : ''; ?>">
                     <span class="nav-icon">🔮</span>
-                    <span class="nav-text">Oracle</span>
+                    <span class="nav-text">Tarot</span>
                 </a>
                 
                 <a href="/en/blog" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
@@ -217,7 +217,7 @@ function getCurrentPageEnglishUrl() {
     // Mapping from Spanish -> English pages
     $pageMapping = [
         '/' => '/en/',
-        '/oraculo-numerologia' => '/en/numerology-oracle',
+        '/tarot' => '/en/tarot',
         '/numeros-suerte' => '/en/lucky-numbers',
         '/nombres-personales' => '/en/personal-names',
         '/numero-vida' => '/en/life-path',
@@ -260,7 +260,7 @@ function getCurrentPageSpanishUrl() {
     // Mapping from English -> Spanish pages
     $pageMapping = [
         '/en/' => '/',
-        '/en/numerology-oracle' => '/oraculo-numerologia',
+        '/en/tarot' => '/tarot',
         '/en/lucky-numbers' => '/numeros-suerte',
         '/en/personal-names' => '/nombres-personales',
         '/en/life-path' => '/numero-vida',
@@ -308,7 +308,7 @@ function getCurrentPageBrazilianUrl() {
     // Mapping from English -> Brazilian pages
     $pageMapping = [
         '/en/' => '/br/',
-        '/en/numerology-oracle' => '/br/oraculo-numerologia',
+        '/en/tarot' => '/br/tarot',
         '/en/lucky-numbers' => '/br/numeros-sorte',
         '/en/business' => '/br/empresas',
         '/en/personal-names' => '/br/nomes-pessoais',
