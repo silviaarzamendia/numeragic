@@ -33,9 +33,11 @@ include 'includes/header.php';
                 </div>
             </div>
 
+            <h2>ó elige tu carta del día</h2>
+
             <div class="button-group">
                 <button type="button" id="randomCard" class="btn-secondary tarot-btn">
-                    🎲 Carta del Día
+                    🎲 Sorpréndeme
                 </button>
                 <button type="button" id="clearSearch" class="btn-outline" style="display: none;">
                     ✖️ Limpiar
