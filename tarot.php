@@ -7,7 +7,7 @@ $current_page = "tarot";
 include 'includes/header.php';
 
 ?>
-<link rel="stylesheet" href="/css/tarot.css?v=1.4">
+<link rel="stylesheet" href="/css/tarot.css?v=1.5">
 <div class="container">
     <!-- Header Principal -->
     <header class="header">
