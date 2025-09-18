@@ -1,0 +1,504 @@
+{
+  "majors": {
+    "0": {
+      "name": "El Loco",
+      "keywords": "Nuevos comienzos, espontaneidad, fe en lo desconocido",
+      "upright": "El Loco representa nuevos comienzos llenos de optimismo y potencial. Es tiempo de dar un salto de fe y embarcarte en una nueva aventura. Confía en tu intuición y mantén una mente abierta. Este es el momento perfecto para empezar algo completamente nuevo, sin miedo al fracaso. Tu espontaneidad y inocencia te abrirán puertas inesperadas.",
+      "reversed": "Imprudencia, riesgo innecesario, falta de dirección. Puedes estar actuando de manera irresponsable o tomando decisiones sin pensar en las consecuencias. Es importante encontrar equilibrio entre la espontaneidad y la prudencia.",
+      "image": "fool"
+    },
+    "1": {
+      "name": "El Mago",
+      "keywords": "Poder personal, habilidad, concentración, manifestación",
+      "upright": "Tienes todas las herramientas necesarias para alcanzar tus objetivos. El Mago indica que posees el poder, la habilidad y la concentración para manifestar tus deseos en la realidad. Es momento de actuar con confianza y determinación. Tu fuerza de voluntad y creatividad te permitirán transformar tus ideas en logros tangibles. El universo está alineado a tu favor.",
+      "reversed": "Manipulación, falta de energía, metas poco claras. Puedes estar usando tus habilidades de manera incorrecta o sintiendo que no tienes el poder para cambiar tu situación. Reconecta con tu propósito interior.",
+      "image": "magician"
+    },
+    "2": {
+      "name": "La Sacerdotisa",
+      "keywords": "Intuición, sabiduría interior, misterio, conocimiento oculto",
+      "upright": "La Sacerdotisa te invita a confiar en tu intuición y sabiduría interior. Es tiempo de escuchar tu voz interna y prestar atención a los mensajes de tu subconsciente. Los secretos y conocimientos ocultos están disponibles para ti si te tomas el tiempo para reflexionar en silencio. Mantén la calma y permite que las respuestas lleguen naturalmente.",
+      "reversed": "Ignorar la intuición, secretos revelados, falta de conexión interior. Puedes estar demasiado enfocado en lo externo y desconectado de tu sabiduría interna. Es momento de hacer una pausa y reconectarte contigo mismo.",
+      "image": "high-priestess"
+    },
+    "3": {
+      "name": "La Emperatriz",
+      "keywords": "Fertilidad, feminidad, abundancia, naturaleza, creatividad",
+      "upright": "La Emperatriz simboliza abundancia, creatividad y conexión con la naturaleza. Es un momento de gran fertilidad en todas las áreas de tu vida - proyectos, relaciones, y crecimiento personal florecerán. Tu lado nurturante y creativo está especialmente fuerte. Disfruta de los placeres de la vida y permite que tu creatividad fluya libremente.",
+      "reversed": "Dependencia, sofocación, falta de crecimiento. Puedes estar siendo demasiado dependiente de otros o sintiendo que tu creatividad está bloqueada. Busca tu independencia y encuentra formas de expresarte auténticamente.",
+      "image": "empress"
+    },
+    "4": {
+      "name": "El Emperador",
+      "keywords": "Autoridad, estructura, control, estabilidad, liderazgo",
+      "upright": "El Emperador representa liderazgo, autoridad y estructura. Es tiempo de tomar control de tu vida y establecer orden y disciplina. Tu experiencia y sabiduría te han preparado para liderar y tomar decisiones importantes. Establece límites claros y mantén la estabilidad en tu entorno. Tu capacidad de organización será clave para el éxito.",
+      "reversed": "Abuso de poder, falta de disciplina, tiranía. Puedes estar siendo demasiado rígido o controlador, o al contrario, careciendo de la estructura necesaria en tu vida. Busca equilibrio entre autoridad y flexibilidad.",
+      "image": "emperor"
+    },
+    "5": {
+      "name": "El Hierofante",
+      "keywords": "Tradición, espiritualidad, educación, conformidad, búsqueda de significado",
+      "upright": "El Hierofante representa la sabiduría tradicional y la búsqueda espiritual. Es momento de aprender de las enseñanzas establecidas y buscar guía de mentores sabios. Tu crecimiento espiritual y educativo está favorecido. Considera unirte a una comunidad o institución que comparta tus valores y creencias fundamentales.",
+      "reversed": "Rebelión contra la tradición, búsqueda de caminos alternativos. Puedes estar cuestionando las enseñanzas tradicionales y buscando tu propia verdad espiritual. Es válido forjar tu propio camino, pero hazlo con sabiduría.",
+      "image": "hierophant"
+    },
+    "6": {
+      "name": "Los Enamorados",
+      "keywords": "Amor, relaciones, elecciones, armonía, valores personales",
+      "upright": "Los Enamorados simbolizan amor profundo, armonía en las relaciones y elecciones importantes del corazón. Es un momento de conexión auténtica con otros y contigo mismo. Una decisión relacionada con el amor o los valores personales requerirá tu atención. Confía en tu corazón pero también usa tu sabiduría para elegir sabiamente.",
+      "reversed": "Desamor, malas decisiones, conflicto de valores. Puedes estar experimentando desarmonia en tus relaciones o luchando con decisiones que van contra tus valores fundamentales. Es importante realinear tus acciones con tus creencias.",
+      "image": "lovers"
+    },
+    "7": {
+      "name": "El Carro",
+      "keywords": "Victoria, determinación, control, fuerza de voluntad, éxito",
+      "upright": "El Carro indica que el éxito está a tu alcance a través de la determinación y el control. Has superado obstáculos internos y ahora tienes la fuerza de voluntad necesaria para triunfar. Mantén el enfoque y la disciplina mientras avanzas hacia tus objetivos. Tu confianza y perseverancia te llevarán a la victoria que mereces.",
+      "reversed": "Falta de control, dirección perdida, derrota interna. Puedes estar luchando con impulsos contradictorios o sintiendo que has perdido el rumbo. Es momento de recuperar el control y refocalizarte en tus metas verdaderas.",
+      "image": "chariot"
+    },
+    "8": {
+      "name": "La Fuerza",
+      "keywords": "Coraje, paciencia, control interno, compasión, fuerza interior",
+      "upright": "La Fuerza representa el triunfo de la compasión y la paciencia sobre la fuerza bruta. Tienes la capacidad de superar desafíos no con agresión, sino con comprensión y determinación gentil. Tu fuerza interior y courage te permitirán domar cualquier 'bestia' interna. Actúa con amor y paciencia, especialmente contigo mismo.",
+      "reversed": "Debilidad, falta de confianza, control perdido. Puedes estar siendo demasiado duro contigo mismo o sintiendo que has perdido tu fuerza interior. Es momento de tratarte con más compasión y recuperar tu confianza natural.",
+      "image": "strength"
+    },
+    "9": {
+      "name": "El Ermitaño",
+      "keywords": "Búsqueda interior, soledad, guía espiritual, introspección, sabiduría",
+      "upright": "El Ermitaño te invita a un período de introspección y búsqueda interior. Es momento de retirarte temporalmente del ruido externo para conectar con tu sabiduría interna. La soledad constructiva te ayudará a encontrar las respuestas que buscas. Confía en tu guía interior y permite que tu luz interna ilumine el camino hacia la verdad.",
+      "reversed": "Aislamiento excesivo, soledad no deseada, rechazo a la guía. Puedes estar evitando la introspección necesaria o sintiéndote demasiado aislado. Busca equilibrio entre soledad constructiva y conexión con otros.",
+      "image": "hermit"
+    },
+    "10": {
+      "name": "La Rueda de la Fortuna",
+      "keywords": "Destino, ciclos, cambio, buena suerte, karma, oportunidades",
+      "upright": "La Rueda de la Fortuna indica que un giro positivo del destino está llegando a tu vida. Los ciclos naturales están trabajando a tu favor y nuevas oportunidades aparecerán. Es momento de estar abierto al cambio y confiar en que el universo está conspirando para tu bien. Tu karma positivo está regresando multiplicado.",
+      "reversed": "Mala suerte, resistencia al cambio, ciclos negativos. Puedes estar experimentando un período difícil o resistiéndote a cambios necesarios. Recuerda que las ruedas siempre giran - los tiempos difíciles son temporales.",
+      "image": "wheel"
+    },
+    "11": {
+      "name": "La Justicia",
+      "keywords": "Justicia, equilibrio, verdad, karma, decisiones justas",
+      "upright": "La Justicia indica que la verdad y el equilibrio prevalecerán. Es momento de tomar decisiones basadas en la equidad y la integridad moral. Las acciones del pasado están recibiendo las consecuencias apropiadas - si has actuado con honor, serás recompensado. Busca la verdad en todas las situaciones y actúa con imparcialidad.",
+      "reversed": "Injusticia, desequilibrio, falta de responsabilidad. Puedes estar experimentando injusticias o evitando asumir responsabilidad por tus acciones. Es momento de restablecer el equilibrio y actuar con mayor integridad.",
+      "image": "justice"
+    },
+    "12": {
+      "name": "El Colgado",
+      "keywords": "Pausa, sacrificio, nueva perspectiva, espera, entrega",
+      "upright": "El Colgado te invita a hacer una pausa y ver la situación desde una nueva perspectiva. Aunque puedas sentirte en suspenso, este período de espera es necesario para tu crecimiento. A veces necesitamos sacrificar algo en el presente para obtener algo mejor en el futuro. Entrégate al proceso y confía en el timing perfecto del universo.",
+      "reversed": "Resistencia al cambio, impaciencia, evitar sacrificios necesarios. Puedes estar luchando contra una situación que requiere tu paciencia y aceptación. Es momento de fluir con las circunstancias en lugar de resistirte.",
+      "image": "hanged"
+    },
+    "13": {
+      "name": "La Muerte",
+      "keywords": "Transformación, final de ciclo, renacimiento, cambio profundo",
+      "upright": "La Muerte simboliza transformación profunda y el final de un ciclo importante en tu vida. Aunque los cambios puedan parecer desafiantes, son necesarios para tu evolución. Algo viejo debe 'morir' para que algo nuevo y mejor pueda nacer. Abraza esta transformación con coraje - es el camino hacia una versión renovada de ti mismo.",
+      "reversed": "Resistencia al cambio, transformación incompleta, miedo al final. Puedes estar aferrándote a situaciones que ya no te sirven por miedo a lo desconocido. Es momento de soltar y permitir que la transformación natural ocurra.",
+      "image": "death"
+    },
+    "14": {
+      "name": "La Templanza",
+      "keywords": "Equilibrio, moderación, paciencia, armonía, sanación",
+      "upright": "La Templanza te enseña la importancia del equilibrio y la moderación en todos los aspectos de tu vida. Es momento de encontrar armonía entre extremos opuestos y practicar la paciencia. Tu capacidad de crear síntesis y unir elementos diversos será clave para tu éxito. La sanación gradual y el progreso constante están favorecidos.",
+      "reversed": "Desequilibrio, impaciencia, excesos. Puedes estar oscilando entre extremos o siendo demasiado impaciente con el proceso natural de las cosas. Es momento de encontrar tu centro y practicar la moderación.",
+      "image": "temperance"
+    },
+    "15": {
+      "name": "El Diablo",
+      "keywords": "Tentación, materialismo, adicciones, ilusiones, liberación necesaria",
+      "upright": "El Diablo revela las cadenas autoimpuestas que te limitan - adicciones, miedos, o patrones destructivos. Aunque puedas sentirte atrapado, recuerda que tienes el poder de liberarte. Es momento de confrontar tus sombras y romper con aquello que te mantiene prisionero. La libertad requiere courage para enfrentar la verdad sobre ti mismo.",
+      "reversed": "Liberación, romper cadenas, superación de adicciones. Estás en proceso de liberarte de patrones limitantes y recuperando tu poder personal. Continúa con este proceso de sanación y autoconocimiento.",
+      "image": "devil"
+    },
+    "16": {
+      "name": "La Torre",
+      "keywords": "Cambio súbito, revelación, destrucción necesaria, despertar",
+      "upright": "La Torre indica un cambio súbito e inesperado que, aunque disruptivo, es necesario para tu crecimiento. Las estructuras falsas en tu vida están colapsando para hacer espacio a algo más auténtico. Este 'despertar' puede ser impactante, pero te liberará de ilusiones y te acercará a tu verdad. Confía en que este caos es el preludio de algo mejor.",
+      "reversed": "Evitar cambios necesarios, resistencia a la verdad, cambios internos graduales. Puedes estar resistiéndote a transformaciones que son inevitables. Es mejor fluir con los cambios que luchar contra ellos.",
+      "image": "tower"
+    },
+    "17": {
+      "name": "La Estrella",
+      "keywords": "Esperanza, inspiración, sanación, orientación divina, renovación",
+      "upright": "La Estrella trae esperanza y renovación después de tiempos difíciles. Tu fe se está restaurando y puedes ver claramente el camino hacia tus sueños. Es un momento de sanación profunda y conexión espiritual. Confía en la guía divina que recibes a través de tu intuición. Tu luz interior está brillando fuertemente e inspirando a otros.",
+      "reversed": "Pérdida de fe, desesperanza, desconexión espiritual. Puedes estar pasando por un período de duda o sintiendo que has perdido tu dirección. Es momento de reconectar con tu propósito más elevado y recuperar la esperanza.",
+      "image": "star"
+    },
+    "18": {
+      "name": "La Luna",
+      "keywords": "Ilusión, intuición, sueños, subconsciente, confusión",
+      "upright": "La Luna indica que no todo es lo que parece - ilusiones y engaños pueden estar nublando tu percepción. Confía en tu intuición para navegar a través de la incertidumbre. Tus sueños y subconsciente están tratando de comunicarte mensajes importantes. Es un momento para explorar tus miedos ocultos y trabajar con las energías de tu psique profunda.",
+      "reversed": "Claridad después de confusión, liberación de ilusiones, superación de miedos. Las verdades ocultas están saliendo a la luz y puedes ver las situaciones con mayor claridad. Es momento de confiar más en tu lógica que en fantasías.",
+      "image": "moon"
+    },
+    "19": {
+      "name": "El Sol",
+      "keywords": "Alegría, éxito, vitalidad, claridad, optimismo, celebración",
+      "upright": "El Sol trae alegría pura, éxito y vitalidad a tu vida. Es momento de celebrar tus logros y disfrutar de la vida con optimismo genuino. Tu energía está radiante y atraes positividad hacia ti. Los proyectos florecen bajo esta influencia y las relaciones se llenan de calidez. Todo se ve claro y prometedor en tu camino.",
+      "reversed": "Pesimismo temporal, éxito retrasado, falta de energía. Puedes estar pasando por un momento de menor vitalidad o sintiendo que tu alegría natural está opacada. Recuerda que esta fase es temporal - el sol siempre vuelve a salir.",
+      "image": "sun"
+    },
+    "20": {
+      "name": "El Juicio",
+      "keywords": "Renacimiento, llamado superior, perdón, evaluación, despertar",
+      "upright": "El Juicio indica un despertar espiritual y un llamado a tu propósito superior. Es momento de evaluar tu pasado con compasión y perdón, tanto hacia ti mismo como hacia otros. Una nueva fase de tu vida está comenzando, una en la que puedes expresar tu verdadera esencia. Responde al llamado de tu alma con courage y autenticidad.",
+      "reversed": "Evitar el llamado interior, falta de perdón, juicio severo hacia uno mismo. Puedes estar resistiéndote a cambios que tu alma está pidiendo o siendo demasiado crítico contigo mismo. Es momento de ser más compasivo y abrirte al perdón.",
+      "image": "judgment"
+    },
+    "21": {
+      "name": "El Mundo",
+      "keywords": "Completación, logro, realización, éxito total, integración",
+      "upright": "El Mundo representa la completación exitosa de un ciclo importante y la realización de tus objetivos más significativos. Has integrado las lecciones de tu viaje y alcanzado un nivel de sabiduría y madurez extraordinario. Es momento de celebrar tus logros y prepararte para el siguiente nivel de tu evolución. El éxito que has alcanzado es duradero y satisfactorio.",
+      "reversed": "Completación retrasada, falta de cierre, objetivos no alcanzados. Puedes estar cerca del éxito pero algo está impidiendo la completación final. Revisa qué elementos faltan por integrar o resolver para alcanzar tu objetivo.",
+      "image": "world"
+    }
+  },
+  "minors": {
+    "wands": {
+      "1": {
+        "name": "As de Bastos",
+        "keywords": "Nuevo proyecto, creatividad, inspiración, potencial",
+        "upright": "Un nuevo proyecto creativo o oportunidad profesional está surgiendo. Tu energía creativa está en su punto más alto y es el momento perfecto para comenzar algo que te apasione. Confía en tu inspiración y da el primer paso hacia la manifestación de tus ideas.",
+        "reversed": "Falta de dirección, proyectos retrasados, energía bloqueada. Puedes estar sintiendo frustración creativa o postergando el inicio de algo importante. Es momento de encontrar tu motivación interior."
+      },
+      "2": {
+        "name": "2 de Bastos",
+        "keywords": "Planificación, perspectiva futura, decisiones, control",
+        "upright": "Estás en una posición de poder para tomar decisiones importantes sobre tu futuro. Tienes una visión clara de hacia dónde quieres dirigirte y los recursos necesarios para llegar allí. Es momento de hacer planes concretos y tomar el control de tu destino.",
+        "reversed": "Falta de planificación, indecisión, miedo al cambio. Puedes estar postergando decisiones importantes o sintiéndote abrumado por las opciones. Es momento de clarificar tus prioridades."
+      },
+      "3": {
+        "name": "3 de Bastos",
+        "keywords": "Expansión, previsión, comercio, exploración",
+        "upright": "Tus planes están comenzando a dar frutos y puedes ver oportunidades de expansión en el horizonte. Es momento de pensar en grande y considerar nuevos mercados o territorios. Tu visión a largo plazo te está guiando hacia el éxito.",
+        "reversed": "Retrasos en planes, falta de previsión, oportunidades perdidas. Puedes estar siendo demasiado impaciente o no viendo el panorama completo. Es momento de ajustar tu estrategia."
+      },
+      "4": {
+        "name": "4 de Bastos",
+        "keywords": "Celebración, armonía, hogar, estabilidad, logros",
+        "upright": "Es momento de celebrar tus logros y disfrutar de la estabilidad que has creado. Tu hogar y relaciones están en armonía, y hay razones para sentirse orgulloso de lo que has construido. Comparte tu alegría con los seres queridos.",
+        "reversed": "Falta de estabilidad, conflictos familiares, celebraciones postergadas. Puedes estar experimentando tensiones en el hogar o sintiendo que tus logros no son reconocidos. Es momento de trabajar en la armonía."
+      },
+      "5": {
+        "name": "5 de Bastos",
+        "keywords": "Competencia, conflicto, desafíos, rivalidad",
+        "upright": "Te encuentras en medio de competencia o conflictos que, aunque desafiantes, te están ayudando a crecer y mejorar. No todos los desacuerdos son destructivos - algunos te empujan a dar lo mejor de ti. Mantén tu integridad mientras navegas estos desafíos.",
+        "reversed": "Conflictos evitados, competencia desleal, falta de motivación para luchar. Puedes estar evitando confrontaciones necesarias o sintiendo que la competencia es demasiado intensa. Encuentra tu fortaleza interior."
+      },
+      "6": {
+        "name": "6 de Bastos",
+        "keywords": "Victoria, reconocimiento, éxito público, liderazgo",
+        "upright": "¡Victoria! Tus esfuerzos están siendo reconocidos públicamente y estás recibiendo el crédito que mereces. Es un momento de triunfo y liderazgo donde otros buscan tu guía. Disfruta de este éxito pero mantente humilde.",
+        "reversed": "Falta de reconocimiento, éxito privado, arrogancia. Puedes estar sintiendo que tus logros no son valorados o, al contrario, siendo demasiado arrogante con el éxito. Busca equilibrio."
+      },
+      "7": {
+        "name": "7 de Bastos",
+        "keywords": "Defensa, perseverancia, posición ventajosa, resistencia",
+        "upright": "Estás en una posición ventajosa pero necesitas defenderla. Los desafíos que enfrentas requieren que mantengas tu terreno con courage y determinación. Tu perseverancia será recompensada si no te rindes ante la presión.",
+        "reversed": "Sentirse abrumado, ceder ante la presión, falta de confianza. Puedes estar sintiendo que los desafíos son demasiado grandes o dudando de tu capacidad para mantener tu posición. Recupera tu fortaleza."
+      },
+      "8": {
+        "name": "8 de Bastos",
+        "keywords": "Velocidad, comunicación rápida, progreso acelerado, viajes",
+        "upright": "Las cosas se están moviendo rápidamente en tu vida. Comunicaciones importantes, viajes, o progreso acelerado en proyectos están sucediendo. Es un momento dinámico donde debes estar atento y listo para actuar con rapidez.",
+        "reversed": "Retrasos, comunicación lenta, impaciencia. Las cosas no se están moviendo tan rápido como esperabas, lo cual puede causar frustración. Es momento de tener paciencia y confiar en el timing perfecto."
+      },
+      "9": {
+        "name": "9 de Bastos",
+        "keywords": "Resistencia, perseverancia, última defensa, fortaleza",
+        "upright": "Estás cerca de tu objetivo final pero enfrentas los últimos obstáculos. Tu resistencia y perseverancia están siendo puestas a prueba. Aunque puedas sentirte cansado, tienes la fortaleza necesaria para completar tu misión. No te rindas ahora.",
+        "reversed": "Agotamiento, paranoia, rendirse antes del final. Puedes estar sintiendo que ya no puedes más o siendo excesivamente defensivo. Es momento de evaluar si vale la pena continuar esta lucha."
+      },
+      "10": {
+        "name": "10 de Bastos",
+        "keywords": "Sobrecarga, responsabilidad excesiva, carga pesada, finalización",
+        "upright": "Estás cargando con muchas responsabilidades y puedes sentirte abrumado. Aunque la carga es pesada, estás cerca de completar tus objetivos. Es momento de evaluar qué responsabilidades realmente necesitas cargar y cuáles puedes delegar o soltar.",
+        "reversed": "Liberación de cargas, delegación, trabajar más inteligentemente. Estás aprendiendo a manejar mejor tus responsabilidades o finalmente liberándote de cargas innecesarias. Es un proceso de aprendizaje valioso."
+      },
+      "page": {
+        "name": "Paje de Bastos",
+        "keywords": "Entusiasmo, exploración, noticias, nuevo aprendizaje",
+        "upright": "Una nueva oportunidad de aprendizaje o aventura se presenta ante ti. Tu entusiasmo y curiosidad te llevarán a explorar territorios desconocidos. Es momento de ser valiente y probar cosas nuevas con la energía fresca de un principiante.",
+        "reversed": "Falta de dirección, impulsividad, noticias retrasadas. Puedes estar sintiendo entusiasmo sin dirección clara o siendo demasiado impulsivo. Es momento de enfocar tu energía de manera más constructiva."
+      },
+      "knight": {
+        "name": "Caballero de Bastos",
+        "keywords": "Acción impulsiva, aventura, pasión, impaciencia",
+        "upright": "Es momento de actuar con pasión y determinación. Tu energía está alta y tienes el impulso necesario para perseguir aventuras y nuevas experiencias. Sin embargo, asegúrate de que tu entusiasmo no te lleve a actuar de manera imprudente.",
+        "reversed": "Impulsividad destructiva, agresión, falta de dirección. Puedes estar actuando sin pensar en las consecuencias o sintiendo frustración por la falta de acción. Es momento de encontrar equilibrio entre pasión y prudencia."
+      },
+      "queen": {
+        "name": "Reina de Bastos",
+        "keywords": "Confianza, determinación, independencia, liderazgo carismático",
+        "upright": "Encarnas el liderazgo carismático y la confianza en ti mismo. Tu determinación e independencia te permiten lograr tus objetivos mientras inspiras a otros. Eres una fuerza de naturaleza positiva que puede manifestar grandes cosas.",
+        "reversed": "Dominancia excesiva, temperamento, celos. Puedes estar siendo demasiado controlador o permitiendo que los celos afecten tu juicio. Es momento de canalizar tu fuerza de manera más constructiva."
+      },
+      "king": {
+        "name": "Rey de Bastos",
+        "keywords": "Liderazgo natural, visión empresarial, honor, logros",
+        "upright": "Eres un líder nato con una visión clara y la capacidad de inspirar a otros hacia el éxito. Tu honor e integridad te han ganado el respeto de quienes te rodean. Es momento de usar tu influencia para crear cambios positivos.",
+        "reversed": "Abuso de poder, temperamento violento, tiranía. Puedes estar usando tu poder de manera destructiva o siendo demasiado agresivo en tu liderazgo. Es momento de liderar con más compasión y sabiduría."
+      }
+    },
+    "cups": {
+      "1": {
+        "name": "As de Copas",
+        "keywords": "Nuevo amor, intuición, espiritualidad, emociones puras",
+        "upright": "Un nuevo comienzo emocional o espiritual está llegando a tu vida. Tu corazón está abierto para recibir amor, ya sea romántico, familiar, o amor propio. Tu intuición está especialmente fuerte y te está guiando hacia experiencias que nutrirán tu alma.",
+        "reversed": "Bloqueo emocional, amor no correspondido, intuición bloqueada. Puedes estar cerrando tu corazón por miedo o experimentando desilusión. Es momento de sanar y abrirte nuevamente al amor."
+      },
+      "2": {
+        "name": "2 de Copas",
+        "keywords": "Asociación, amor mutuo, armonía, conexión profunda",
+        "upright": "Una conexión profunda y mutuamente beneficiosa está floreciendo en tu vida. Ya sea romántica, de amistad, o profesional, esta relación está basada en respeto mutuo, comprensión, y objetivos compartidos. Es un momento de armonía relacional.",
+        "reversed": "Desbalance en relaciones, comunicación deficiente, conflictos. La armonía en tus relaciones puede estar siendo desafiada. Es momento de trabajar en la comunicación y buscar equilibrio mutuo."
+      },
+      "3": {
+        "name": "3 de Copas",
+        "keywords": "Celebración, amistad, comunidad, alegría compartida",
+        "upright": "Es momento de celebrar con amigos y comunidad. La alegría se multiplica cuando se comparte, y tus relaciones sociales están trayendo felicidad y satisfacción a tu vida. Disfruta de los buenos momentos con quienes aprecias.",
+        "reversed": "Aislamiento social, conflictos con amigos, celebraciones arruinadas. Puedes estar sintiendo desconexión de tu círculo social o experimentando drama en tus amistades. Es momento de sanar estas relaciones."
+      },
+      "4": {
+        "name": "4 de Copas",
+        "keywords": "Apatía, descontento, oportunidades perdidas, introversión",
+        "upright": "Te sientes descontento con tu situación actual y puede que estés ignorando oportunidades que se presentan ante ti. Es natural pasar por períodos de reflexión, pero no permitas que la apatía te impida ver las posibilidades que te rodean.",
+        "reversed": "Nueva motivación, aprovechar oportunidades, salir del estancamiento. Estás comenzando a salir de un período de apatía y reconociendo las oportunidades que tienes disponibles. Es momento de actuar."
+      },
+      "5": {
+        "name": "5 de Copas",
+        "keywords": "Pérdida, dolor, duelo, desilusión, recuperación emocional",
+        "upright": "Estás experimentando dolor o desilusión, pero es importante recordar que no todo está perdido. Aunque algunas 'copas' se han derramado, otras permanecen en pie. Es momento de procesar tu dolor pero también de reconocer lo que aún tienes.",
+        "reversed": "Recuperación emocional, aceptación, perdón, movimiento hacia adelante. Estás sanando de pérdidas pasadas y encontrando la fortaleza para seguir adelante. El proceso de duelo está llegando a su fin."
+      },
+      "6": {
+        "name": "6 de Copas",
+        "keywords": "Nostalgia, recuerdos, inocencia, regalos del pasado",
+        "upright": "El pasado está influyendo positivamente en tu presente, ya sea través de recuerdos felices, reuniones con viejos amigos, o lecciones aprendidas. Tu niño interior necesita atención y cuidado. Es momento de honrar de dónde vienes.",
+        "reversed": "Vivir en el pasado, nostalgia excesiva, negarse a crecer. Puedes estar aferrándote demasiado al pasado o negándote a madurar. Es momento de honrar tu historia pero vivir en el presente."
+      },
+      "7": {
+        "name": "7 de Copas",
+        "keywords": "Ilusiones, fantasías, opciones múltiples, falta de realismo",
+        "upright": "Te enfrentas a múltiples opciones pero algunas pueden ser ilusiones. Es importante distinguir entre sueños realistas y fantasías escapistas. Toma tiempo para evaluar cada opción cuidadosamente antes de decidir.",
+        "reversed": "Claridad, decisiones realistas, enfoque. Estás comenzando a ver las situaciones con mayor claridad y distinguir entre opciones reales y fantasías. Es momento de tomar decisiones basadas en la realidad."
+      },
+      "8": {
+        "name": "8 de Copas",
+        "keywords": "Abandono, búsqueda espiritual, insatisfacción, nueva dirección",
+        "upright": "Aunque puedes haber logrado cierto éxito, sientes que algo falta en tu vida. Es momento de dejar atrás lo que ya no te satisface y buscar un propósito más profundo. Esta búsqueda espiritual te llevará a nuevos descubrimientos sobre ti mismo.",
+        "reversed": "Miedo al cambio, conformismo, evitar el crecimiento espiritual. Puedes estar resistiéndote a cambios que tu alma está pidiendo o conformándote con menos de lo que mereces. Es momento de encontrar courage para crecer."
+      },
+      "9": {
+        "name": "9 de Copas",
+        "keywords": "Satisfacción, contentamiento, deseos cumplidos, abundancia emocional",
+        "upright": "La 'carta de los deseos' indica que tus anhelos más profundos están siendo cumplidos. Te encuentras en un estado de satisfacción y contentamiento genuino. Es momento de disfrutar de la abundancia emocional que has creado.",
+        "reversed": "Materialismo, deseos superficiales, insatisfacción a pesar del éxito. Puedes estar enfocándote en deseos superficiales o sintiendo vacío a pesar de tener lo que pensabas que querías. Es momento de conectar con deseos más auténticos."
+      },
+      "10": {
+        "name": "10 de Copas",
+        "keywords": "Felicidad familiar, armonía, realización emocional, legado",
+        "upright": "Has alcanzado la realización emocional completa, especialmente en el ámbito familiar. Existe armonía, amor, y satisfacción en tus relaciones más importantes. Es momento de apreciar y proteger la felicidad que has construido.",
+        "reversed": "Disfunción familiar, valores desalineados, falta de conexión. Puede haber tensiones en tus relaciones familiares o una desconexión con tus valores fundamentales. Es momento de trabajar en sanar estas dinámicas."
+      },
+      "page": {
+        "name": "Paje de Copas",
+        "keywords": "Sensibilidad, intuición emergente, mensajes emocionales, creatividad",
+        "upright": "Tu sensibilidad e intuición están despertando a nuevos niveles. Puedes estar recibiendo mensajes a través de sueños, sincronías, o sentimientos profundos. Es momento de honrar tu naturaleza empática y creativa.",
+        "reversed": "Hipersensibilidad, emociones bloqueadas, inmadurez emocional. Puedes estar siendo abrumado por las emociones o teniendo dificultad para expresar tus sentimientos. Es momento de encontrar equilibrio emocional."
+      },
+      "knight": {
+        "name": "Caballero de Copas",
+        "keywords": "Romance, encanto, propuestas, seguir el corazón",
+        "upright": "Un enfoque romántico e idealista está influyendo en tus decisiones. Puedes estar siguiendo tu corazón en lugar de tu cabeza, lo cual puede traerte experiencias hermosas pero también requerirá discernimiento.",
+        "reversed": "Ilusiones románticas, promesas vacías, manipulación emocional. Puedes estar siendo engañado por apariencias románticas o siendo demasiado idealista. Es momento de ver las situaciones con mayor realismo."
+      },
+      "queen": {
+        "name": "Reina de Copas",
+        "keywords": "Intuición madura, compasión, sanación emocional, sabiduría del corazón",
+        "upright": "Encarnas la sabiduría emocional y la compasión madura. Tu intuición te guía sabiamente y tienes la capacidad de sanar tanto tu corazón como el de otros. Eres un refugio de comprensión y apoyo emocional.",
+        "reversed": "Codependencia, manipulación emocional, falta de límites. Puedes estar siendo demasiado absorbente de las emociones ajenas o usando tus habilidades emocionales de manera manipulativa. Es momento de establecer límites saludables."
+      },
+      "king": {
+        "name": "Rey de Copas",
+        "keywords": "Equilibrio emocional, diplomacia, control de emociones, liderazgo compasivo",
+        "upright": "Has logrado el equilibrio perfecto entre el corazón y la mente. Tu liderazgo está caracterizado por la compasión y la diplomacia, y puedes mantener la calma emocional incluso en situaciones desafiantes.",
+        "reversed": "Represión emocional, manipulación, volatilidad. Puedes estar reprimiendo tus emociones de manera poco saludable o usando tu inteligencia emocional para manipular otros. Es momento de ser más auténtico emocionalmente."
+      }
+    },
+    "swords": {
+      "1": {
+        "name": "As de Espadas",
+        "keywords": "Nueva idea, claridad mental, verdad, comunicación poderosa",
+        "upright": "Una nueva idea poderosa o momento de claridad mental está llegando a tu vida. Tu mente está especialmente aguda y puedes ver la verdad de las situaciones con precisión. Es momento de comunicar tus ideas con confianza y actuar sobre tus insights.",
+        "reversed": "Confusión mental, ideas bloqueadas, comunicación deficiente. Puedes estar experimentando falta de claridad o teniendo dificultad para expresar tus pensamientos. Es momento de buscar perspectiva y clarificar tu mente."
+      },
+      "2": {
+        "name": "2 de Espadas",
+        "keywords": "Indecisión, equilibrio difícil, evitar la verdad, punto muerto",
+        "upright": "Te encuentras en un punto muerto donde ninguna opción parece claramente correcta. Estás tratando de mantener un equilibrio difícil, posiblemente evitando tomar una decisión necesaria. Es momento de reunir más información o confrontar la verdad que estás evitando.",
+        "reversed": "Información revelada, decisión tomada, fin del estancamiento. La información que necesitabas para tomar una decisión está siendo revelada. Es momento de actuar sobre esta nueva claridad."
+      },
+      "3": {
+        "name": "3 de Espadas",
+        "keywords": "Dolor del corazón, traición, separación, pena profunda",
+        "upright": "Estás experimentando dolor emocional profundo, posiblemente debido a traición, separación, o pérdida. Aunque el dolor es real e intenso, es importante procesarlo completamente para poder sanar. No evites sentir lo que necesitas sentir.",
+        "reversed": "Sanación del corazón, perdón, recuperación de traición. Estás en proceso de sanar de dolor emocional profundo. El proceso de perdón - hacia otros y hacia ti mismo - está comenzando."
+      },
+      "4": {
+        "name": "4 de Espadas",
+        "keywords": "Descanso, meditación, recuperación, pausa necesaria",
+        "upright": "Es momento de tomar un descanso y permitir que tu mente se recupere. La meditación, el retiro, o simplemente tomarte tiempo para ti mismo es exactamente lo que necesitas ahora. Esta pausa te preparará para los desafíos que vienen.",
+        "reversed": "Inquietud, insomnio, evitar el descanso necesario. Puedes estar resistiéndote al descanso que necesitas o experimentando ansiedad que no te permite relajarte. Es importante encontrar formas de calmar tu mente."
+      },
+      "5": {
+        "name": "5 de Espadas",
+        "keywords": "Conflicto, victoria vacía, derrota, tácticas cuestionables",
+        "upright": "Has 'ganado' un conflicto, pero la victoria se siente vacía porque vino a costa de relaciones o principios importantes. Es momento de reflexionar sobre si vale la pena ganar cuando todos pierden algo en el proceso.",
+        "reversed": "Reconciliación, aprender de derrotas, buscar resolución. Estás aprendiendo de conflictos pasados y buscando formas más constructivas de manejar los desacuerdos. Es momento de buscar la paz."
+      },
+      "6": {
+        "name": "6 de Espadas",
+        "keywords": "Transición, mudanza, aguas calmadas después de la tormenta",
+        "upright": "Estás en transición hacia un lugar más pacífico, tanto literal como metafóricamente. Después de un período turbulento, estás encontrando aguas más calmadas. Esta mudanza o cambio te llevará a un estado mental más sereno.",
+        "reversed": "Dificultad para dejar el pasado, transición retrasada, resistencia al cambio. Puedes estar teniendo dificultad para moverte hacia adelante o aferrándote a situaciones que ya no te sirven. Es momento de soltar y avanzar."
+      },
+      "7": {
+        "name": "7 de Espadas",
+        "keywords": "Engaño, estrategia, actuar solo, tácticas cuestionables",
+        "upright": "Puede ser necesario usar estrategia o actuar de manera independiente para lograr tus objetivos. Sin embargo, asegúrate de que tus métodos sean éticos y no dañen a otros. A veces necesitamos ser astutos, pero siempre con integridad.",
+        "reversed": "Engaño revelado, confesión, actuar con integridad. Los engaños están siendo revelados o estás decidiendo actuar con mayor honestidad. Es momento de enfrentar las consecuencias y actuar con integridad."
+      },
+      "8": {
+        "name": "8 de Espadas",
+        "keywords": "Restricción, limitación autoimpuesta, víctima, escape posible",
+        "upright": "Te sientes atrapado por circunstancias o limitaciones, muchas de las cuales pueden ser autoimpuestas. Aunque la situación parece desesperanzadora, hay más opciones disponibles de las que puedes ver. Es momento de cambiar tu perspectiva.",
+        "reversed": "Liberación, nueva perspectiva, escape de limitaciones. Estás encontrando formas de liberarte de restricciones que te tenían atrapado. Tu nueva perspectiva te está mostrando opciones que no veías antes."
+      },
+      "9": {
+        "name": "9 de Espadas",
+        "keywords": "Ansiedad, pesadillas, preocupación excesiva, tortura mental",
+        "upright": "La ansiedad y preocupación excesiva están afectando tu bienestar mental. Muchas de tus preocupaciones pueden ser peores en tu mente que en la realidad. Es momento de buscar apoyo y perspectiva para calmar tu mente.",
+        "reversed": "Liberación de ansiedad, esperanza renovada, pesadillas terminando. Estás encontrando alivio de preocupaciones que te han estado atormentando. La luz está comenzando a entrar en los lugares oscuros de tu mente."
+      },
+      "10": {
+        "name": "10 de Espadas",
+        "keywords": "Final doloroso, traición profunda, punto más bajo, nuevo amanecer",
+        "upright": "Has llegado al punto más bajo de una situación dolorosa. Aunque el dolor es intenso, también marca el final de este ciclo difícil. Como una noche oscura del alma, este final doloroso precede un nuevo amanecer.",
+        "reversed": "Recuperación, resiliencia, levantarse después de la caída. Estás mostrando increíble resiliencia al recuperarte de una situación devastadora. Tu capacidad de sanación y renovación es extraordinaria."
+      },
+      "page": {
+        "name": "Paje de Espadas",
+        "keywords": "Curiosidad intelectual, comunicación directa, vigilancia, nuevas ideas",
+        "upright": "Tu curiosidad intelectual está llevándote a explorar nuevas ideas y formas de comunicación. Eres directo en tu comunicación y vigilante ante nuevas oportunidades de aprendizaje. Es momento de usar tu mente aguda para explorar.",
+        "reversed": "Chismes, comunicación imprudente, falta de enfoque mental. Puedes estar usando tu inteligencia de manera destructiva o teniendo dificultad para enfocar tu mente. Es momento de usar tus habilidades mentales más constructivamente."
+      },
+      "knight": {
+        "name": "Caballero de Espadas",
+        "keywords": "Acción rápida, impulsividad, comunicación directa, cambio súbito",
+        "upright": "Estás actuando con velocidad y determinación, posiblemente siendo muy directo en tu comunicación. Aunque tu energía es poderosa, asegúrate de que tu rapidez no te lleve a ser imprudente o hiriente con otros.",
+        "reversed": "Impulsividad destructiva, agresión verbal, acciones sin pensar. Tu tendencia a actuar rápidamente puede estar causando problemas. Es momento de pausar y pensar antes de actuar o hablar."
+      },
+      "queen": {
+        "name": "Reina de Espadas",
+        "keywords": "Claridad mental, comunicación directa, independencia, sabiduría práctica",
+        "upright": "Encarnas la claridad mental y la comunicación directa. Tu independencia y sabiduría práctica te permiten ver las situaciones objetivamente y comunicar verdades difíciles con compasión. Eres una fuente de sabiduría intelectual.",
+        "reversed": "Frialdad emocional, crítica excesiva, aislamiento. Puedes estar siendo demasiado crítica o fría en tus interacciones. Es momento de equilibrar tu claridad mental con compasión emocional."
+      },
+      "king": {
+        "name": "Rey de Espadas",
+        "keywords": "Autoridad intelectual, justicia, liderazgo mental, poder de decisión",
+        "upright": "Posees autoridad intelectual y la capacidad de tomar decisiones justas basadas en lógica y principios éticos. Tu liderazgo mental es respetado y puedes cortar a través de la confusión para encontrar la verdad.",
+        "reversed": "Abuso de poder intelectual, decisiones injustas, tiranía mental. Puedes estar usando tu inteligencia para manipular o siendo demasiado rígido en tu pensamiento. Es momento de liderar con más sabiduría y compasión."
+      }
+    },
+    "pentacles": {
+      "1": {
+        "name": "As de Oros",
+        "keywords": "Nueva oportunidad financiera, abundancia, manifestación material",
+        "upright": "Una nueva oportunidad financiera o material se está presentando ante ti. Es el momento perfecto para plantar las semillas de la abundancia futura. Tu capacidad para manifestar prosperidad está especialmente fuerte ahora.",
+        "reversed": "Oportunidades perdidas, falta de recursos, manifestación bloqueada. Puedes estar perdiendo oportunidades materiales o sintiendo que no tienes los recursos necesarios. Es momento de cambiar tu mentalidad sobre la abundancia."
+      },
+      "2": {
+        "name": "2 de Oros",
+        "keywords": "Equilibrio de recursos, multitareas, adaptabilidad, prioridades",
+        "upright": "Estás haciendo malabarismos con múltiples responsabilidades financieras o proyectos. Tu adaptabilidad te está ayudando a mantener todo en equilibrio, pero es importante establecer prioridades claras para no agotarte.",
+        "reversed": "Desequilibrio financiero, mala gestión, abrumado por responsabilidades. Puedes estar luchando para mantener todo en orden o tomando más de lo que puedes manejar. Es momento de reorganizar tus prioridades."
+      },
+      "3": {
+        "name": "3 de Oros",
+        "keywords": "Colaboración, trabajo en equipo, habilidad reconocida, construcción",
+        "upright": "Tu habilidad y experiencia están siendo reconocidas por otros. El trabajo en equipo y la colaboración están trayendo excelentes resultados. Es momento de compartir tus talentos y aprender de otros profesionales.",
+        "reversed": "Falta de reconocimiento, trabajo en equipo deficiente, habilidades subestimadas. Puedes estar sintiendo que tu trabajo no es valorado o teniendo dificultades para trabajar efectivamente con otros."
+      },
+      "4": {
+        "name": "4 de Oros",
+        "keywords": "Seguridad financiera, ahorro, posesividad, control material",
+        "upright": "Has logrado cierta estabilidad financiera y estás enfocado en mantenerla. Aunque la seguridad es importante, asegúrate de no volvertie demasiado posesivo o rígido con tus recursos. El equilibrio entre ahorrar y disfrutar es clave.",
+        "reversed": "Avaricia, gastos excesivos, inseguridad financiera. Puedes estar siendo demasiado tacaño o, al contrario, gastando sin control. Es momento de encontrar un equilibrio saludable con el dinero."
+      },
+      "5": {
+        "name": "5 de Oros",
+        "keywords": "Dificultades financieras, exclusión, necesidad, orgullo que impide pedir ayuda",
+        "upright": "Estás pasando por dificultades financieras o sintiéndote excluido de alguna manera. Aunque la situación es desafiante, recuerda que la ayuda está disponible si tienes el coraje de pedirla. No dejes que el orgullo te impida recibir apoyo.",
+        "reversed": "Recuperación financiera, ayuda recibida, mejora de circunstancias. Las dificultades financieras están comenzando a mejorar o estás recibiendo la ayuda que necesitabas. La situación está tomando un giro positivo."
+      },
+      "6": {
+        "name": "6 de Oros",
+        "keywords": "Generosidad, reciprocidad, caridad, equilibrio en el dar y recibir",
+        "upright": "Estás en posición de dar o recibir ayuda de manera equilibrada. Tu generosidad hacia otros está siendo recompensada, o estás recibiendo apoyo cuando lo necesitas. Es un momento de flujo positivo de recursos y energía.",
+        "reversed": "Desequilibrio en dar/recibir, caridad mal dirigida, deudas emocionales. Puedes estar dando demasiado sin recibir reciprocidad o sintiendo que tienes deudas emocionales con otros. Es momento de establecer límites más claros."
+      },
+      "7": {
+        "name": "7 de Oros",
+        "keywords": "Paciencia, inversión a largo plazo, evaluación, cosecha retrasada",
+        "upright": "Has plantado las semillas de tu éxito y ahora necesitas tener paciencia mientras crecen. Es momento de evaluar tu progreso y hacer ajustes si es necesario. La perseverancia será recompensada, pero requiere tiempo.",
+        "reversed": "Impaciencia, resultados pobres, trabajo mal invertido. Puedes estar siendo demasiado impaciente con los resultados o dándote cuenta de que tu trabajo no está dando los frutos esperados. Es momento de reevaluar tu estrategia."
+      },
+      "8": {
+        "name": "8 de Oros",
+        "keywords": "Maestría, dedicación, perfeccionamiento de habilidades, trabajo duro",
+        "upright": "Estás dedicado a perfeccionar tu arte o habilidades profesionales. Tu trabajo duro y atención al detalle están siendo notados y recompensados. Es momento de continuar desarrollando tu maestría en tu campo.",
+        "reversed": "Falta de enfoque, trabajo de mala calidad, pereza. Puedes estar siendo descuidado en tu trabajo o faltándote la dedicación necesaria para alcanzar la excelencia. Es momento de renovar tu compromiso con la calidad."
+      },
+      "9": {
+        "name": "9 de Oros",
+        "keywords": "Abundancia personal, independencia financiera, lujo merecido, autosuficiencia",
+        "upright": "Has alcanzado un nivel de abundancia e independencia financiera que te permite disfrutar de los lujos de la vida. Tu trabajo duro ha dado frutos y ahora puedes disfrutar de la seguridad y comodidad que has creado.",
+        "reversed": "Inseguridad financiera a pesar del éxito, aislamiento en la abundancia, valores materialistas. Puedes estar sintiendo inseguridad a pesar de tener recursos o siendo demasiado materialista en tu enfoque de vida."
+      },
+      "10": {
+        "name": "10 de Oros",
+        "keywords": "Riqueza familiar, legado, tradición, seguridad multigeneracional",
+        "upright": "Has logrado crear riqueza y seguridad no solo para ti, sino para las generaciones futuras. Existe una sensación de continuidad y tradición en tu éxito. Es momento de disfrutar y preservar el legado que has construido.",
+        "reversed": "Inestabilidad familiar, herencia perdida, disputas financieras. Puede haber conflictos relacionados con dinero familiar o riesgo de perder riqueza generacional. Es momento de proteger y unificar los intereses familiares."
+      },
+      "page": {
+        "name": "Paje de Oros",
+        "keywords": "Oportunidad de estudio, nueva habilidad, mensaje sobre dinero, ambición",
+        "upright": "Una oportunidad de aprender nuevas habilidades o recibir educación que mejorará tu situación financiera se presenta ante ti. Tu ambición y disposición para estudiar te abrirán puertas hacia mayor prosperidad.",
+        "reversed": "Falta de aplicación, oportunidades educativas perdidas, mensaje retrasado. Puedes estar posponiendo oportunidades de aprendizaje o no aplicando completamente tu potencial. Es momento de ser más disciplinado en tu desarrollo."
+      },
+      "knight": {
+        "name": "Caballero de Oros",
+        "keywords": "Trabajo duro, perseverancia, responsabilidad, progreso constante",
+        "upright": "Tu enfoque metódico y trabajador está llevándote hacia el éxito de manera constante. Aunque el progreso puede parecer lento, tu perseverancia y responsabilidad asegurarán que alcances tus objetivos financieros.",
+        "reversed": "Pereza, falta de ambición, trabajo sin progreso. Puedes estar estancado en rutinas que no te llevan a ningún lado o faltándote la motivación para mejorar tu situación. Es momento de renovar tu ambición."
+      },
+      "queen": {
+        "name": "Reina de Oros",
+        "keywords": "Abundancia práctica, generosidad, cuidado del hogar, prosperidad compartida",
+        "upright": "Encarnas la abundancia práctica y la capacidad de crear prosperidad mientras cuidas de otros. Tu generosidad y habilidad para manejar recursos beneficia no solo a ti, sino a toda tu comunidad.",
+        "reversed": "Codicia, descuido del hogar, generosidad mal dirigida. Puedes estar siendo demasiado enfocada en la acumulación material o descuidando aspectos importantes de tu vida por perseguir riqueza."
+      },
+      "king": {
+        "name": "Rey de Oros",
+        "keywords": "Éxito empresarial, liderazgo financiero, abundancia establecida, filantropía",
+        "upright": "Has alcanzado el éxito empresarial y posees liderazgo financiero sólido. Tu abundancia establecida te permite ser generoso con otros y crear oportunidades para que también prosperen. Eres un modelo de éxito ético.",
+        "reversed": "Corrupción, avaricia, éxito sin ética, materialismo excesivo. Puedes estar usando métodos cuestionables para mantener tu riqueza o siendo excesivamente materialista. Es momento de reconectar con valores éticos."
+      }
+    }
+  }
+}
