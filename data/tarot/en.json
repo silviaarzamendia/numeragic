@@ -1,0 +1,158 @@
+{
+  "majors": {
+    "0": {
+      "name": "The Fool",
+      "keywords": "New beginnings, spontaneity, faith in the unknown",
+      "upright": "The Fool represents new beginnings filled with optimism and potential. It's time to take a leap of faith and embark on a new adventure. Trust your intuition and keep an open mind. This is the perfect moment to start something completely new, without fear of failure. Your spontaneity and innocence will open unexpected doors.",
+      "reversed": "Recklessness, unnecessary risk, lack of direction. You may be acting irresponsibly or making decisions without thinking about the consequences. It's important to find balance between spontaneity and prudence.",
+      "image": "fool"
+    },
+    "1": {
+      "name": "The Magician",
+      "keywords": "Personal power, skill, concentration, manifestation",
+      "upright": "You have all the necessary tools to achieve your goals. The Magician indicates that you possess the power, skill, and concentration to manifest your desires into reality. It's time to act with confidence and determination. Your willpower and creativity will allow you to transform your ideas into tangible achievements. The universe is aligned in your favor.",
+      "reversed": "Manipulation, lack of energy, unclear goals. You may be using your skills incorrectly or feeling that you don't have the power to change your situation. Reconnect with your inner purpose.",
+      "image": "magician"
+    },
+    "2": {
+      "name": "The High Priestess",
+      "keywords": "Intuition, inner wisdom, mystery, hidden knowledge",
+      "upright": "The High Priestess invites you to trust your intuition and inner wisdom. It's time to listen to your inner voice and pay attention to messages from your subconscious. Secrets and hidden knowledge are available to you if you take time to reflect in silence. Stay calm and allow answers to come naturally.",
+      "reversed": "Ignoring intuition, secrets revealed, lack of inner connection. You may be too focused on external things and disconnected from your inner wisdom. It's time to pause and reconnect with yourself.",
+      "image": "high-priestess"
+    },
+    "3": {
+      "name": "The Empress",
+      "keywords": "Fertility, femininity, abundance, nature, creativity",
+      "upright": "The Empress symbolizes abundance, creativity, and connection with nature. This is a time of great fertility in all areas of your life - projects, relationships, and personal growth will flourish. Your nurturing and creative side is especially strong. Enjoy life's pleasures and allow your creativity to flow freely.",
+      "reversed": "Dependence, suffocation, lack of growth. You may be too dependent on others or feeling that your creativity is blocked. Seek your independence and find ways to express yourself authentically.",
+      "image": "empress"
+    },
+    "4": {
+      "name": "The Emperor",
+      "keywords": "Authority, structure, control, stability, leadership",
+      "upright": "The Emperor represents leadership, authority, and structure. It's time to take control of your life and establish order and discipline. Your experience and wisdom have prepared you to lead and make important decisions. Set clear boundaries and maintain stability in your environment. Your organizational capacity will be key to success.",
+      "reversed": "Abuse of power, lack of discipline, tyranny. You may be too rigid or controlling, or conversely, lacking the necessary structure in your life. Seek balance between authority and flexibility.",
+      "image": "emperor"
+    },
+    "5": {
+      "name": "The Hierophant",
+      "keywords": "Tradition, spirituality, education, conformity, search for meaning",
+      "upright": "The Hierophant represents traditional wisdom and spiritual search. It's time to learn from established teachings and seek guidance from wise mentors. Your spiritual and educational growth is favored. Consider joining a community or institution that shares your fundamental values and beliefs.",
+      "reversed": "Rebellion against tradition, seeking alternative paths. You may be questioning traditional teachings and seeking your own spiritual truth. It's valid to forge your own path, but do so with wisdom.",
+      "image": "hierophant"
+    },
+    "6": {
+      "name": "The Lovers",
+      "keywords": "Love, relationships, choices, harmony, personal values",
+      "upright": "The Lovers symbolize deep love, harmony in relationships, and important choices of the heart. This is a moment of authentic connection with others and with yourself. A decision related to love or personal values will require your attention. Trust your heart but also use your wisdom to choose wisely.",
+      "reversed": "Heartbreak, bad decisions, conflict of values. You may be experiencing disharmony in your relationships or struggling with decisions that go against your fundamental values. It's important to realign your actions with your beliefs.",
+      "image": "lovers"
+    },
+    "7": {
+      "name": "The Chariot",
+      "keywords": "Victory, determination, control, willpower, success",
+      "upright": "The Chariot indicates that success is within your reach through determination and control. You have overcome internal obstacles and now have the necessary willpower to triumph. Maintain focus and discipline as you move toward your goals. Your confidence and perseverance will lead you to the victory you deserve.",
+      "reversed": "Lack of control, lost direction, internal defeat. You may be struggling with contradictory impulses or feeling that you've lost your way. It's time to regain control and refocus on your true goals.",
+      "image": "chariot"
+    },
+    "8": {
+      "name": "Strength",
+      "keywords": "Courage, patience, inner control, compassion, inner strength",
+      "upright": "Strength represents the triumph of compassion and patience over brute force. You have the capacity to overcome challenges not with aggression, but with understanding and gentle determination. Your inner strength and courage will allow you to tame any inner 'beast'. Act with love and patience, especially with yourself.",
+      "reversed": "Weakness, lack of confidence, lost control. You may be being too hard on yourself or feeling that you've lost your inner strength. It's time to treat yourself with more compassion and recover your natural confidence.",
+      "image": "strength"
+    },
+    "9": {
+      "name": "The Hermit",
+      "keywords": "Inner search, solitude, spiritual guidance, introspection, wisdom",
+      "upright": "The Hermit invites you to a period of introspection and inner search. It's time to temporarily withdraw from external noise to connect with your inner wisdom. Constructive solitude will help you find the answers you seek. Trust your inner guidance and allow your inner light to illuminate the path to truth.",
+      "reversed": "Excessive isolation, unwanted loneliness, rejection of guidance. You may be avoiding necessary introspection or feeling too isolated. Seek balance between constructive solitude and connection with others.",
+      "image": "hermit"
+    },
+    "10": {
+      "name": "Wheel of Fortune",
+      "keywords": "Destiny, cycles, change, good luck, karma, opportunities",
+      "upright": "The Wheel of Fortune indicates that a positive turn of destiny is coming to your life. Natural cycles are working in your favor and new opportunities will appear. It's time to be open to change and trust that the universe is conspiring for your good. Your positive karma is returning multiplied.",
+      "reversed": "Bad luck, resistance to change, negative cycles. You may be experiencing a difficult period or resisting necessary changes. Remember that wheels always turn - difficult times are temporary.",
+      "image": "wheel"
+    },
+    "11": {
+      "name": "Justice",
+      "keywords": "Justice, balance, truth, karma, fair decisions",
+      "upright": "Justice indicates that truth and balance will prevail. It's time to make decisions based on equity and moral integrity. Past actions are receiving appropriate consequences - if you've acted with honor, you'll be rewarded. Seek truth in all situations and act with impartiality.",
+      "reversed": "Injustice, imbalance, lack of responsibility. You may be experiencing injustices or avoiding taking responsibility for your actions. It's time to restore balance and act with greater integrity.",
+      "image": "justice"
+    },
+    "12": {
+      "name": "The Hanged Man",
+      "keywords": "Pause, sacrifice, new perspective, waiting, surrender",
+      "upright": "The Hanged Man invites you to pause and see the situation from a new perspective. Although you may feel suspended, this waiting period is necessary for your growth. Sometimes we need to sacrifice something in the present to get something better in the future. Surrender to the process and trust in the universe's perfect timing.",
+      "reversed": "Resistance to change, impatience, avoiding necessary sacrifices. You may be fighting against a situation that requires your patience and acceptance. It's time to flow with circumstances instead of resisting.",
+      "image": "hanged"
+    },
+    "13": {
+      "name": "Death",
+      "keywords": "Transformation, end of cycle, rebirth, profound change",
+      "upright": "Death symbolizes profound transformation and the end of an important cycle in your life. Although changes may seem challenging, they are necessary for your evolution. Something old must 'die' so that something new and better can be born. Embrace this transformation with courage - it's the path to a renewed version of yourself.",
+      "reversed": "Resistance to change, incomplete transformation, fear of endings. You may be clinging to situations that no longer serve you out of fear of the unknown. It's time to let go and allow natural transformation to occur.",
+      "image": "death"
+    },
+    "14": {
+      "name": "Temperance",
+      "keywords": "Balance, moderation, patience, harmony, healing",
+      "upright": "Temperance teaches you the importance of balance and moderation in all aspects of your life. It's time to find harmony between opposing extremes and practice patience. Your ability to create synthesis and unite diverse elements will be key to your success. Gradual healing and constant progress are favored.",
+      "reversed": "Imbalance, impatience, excesses. You may be swinging between extremes or being too impatient with the natural process of things. It's time to find your center and practice moderation.",
+      "image": "temperance"
+    },
+    "15": {
+      "name": "The Devil",
+      "keywords": "Temptation, materialism, addictions, illusions, necessary liberation",
+      "upright": "The Devil reveals the self-imposed chains that limit you - addictions, fears, or destructive patterns. Although you may feel trapped, remember that you have the power to free yourself. It's time to confront your shadows and break with what keeps you prisoner. Freedom requires courage to face the truth about yourself.",
+      "reversed": "Liberation, breaking chains, overcoming addictions. You are in the process of freeing yourself from limiting patterns and recovering your personal power. Continue with this process of healing and self-knowledge.",
+      "image": "devil"
+    },
+    "16": {
+      "name": "The Tower",
+      "keywords": "Sudden change, revelation, necessary destruction, awakening",
+      "upright": "The Tower indicates a sudden and unexpected change that, although disruptive, is necessary for your growth. False structures in your life are collapsing to make room for something more authentic. This 'awakening' may be shocking, but it will free you from illusions and bring you closer to your truth. Trust that this chaos is the prelude to something better.",
+      "reversed": "Avoiding necessary changes, resistance to truth, gradual internal changes. You may be resisting transformations that are inevitable. It's better to flow with changes than fight against them.",
+      "image": "tower"
+    },
+    "17": {
+      "name": "The Star",
+      "keywords": "Hope, inspiration, healing, divine guidance, renewal",
+      "upright": "The Star brings hope and renewal after difficult times. Your faith is being restored and you can clearly see the path to your dreams. This is a time of deep healing and spiritual connection. Trust in the divine guidance you receive through your intuition. Your inner light is shining brightly and inspiring others.",
+      "reversed": "Loss of faith, despair, spiritual disconnection. You may be going through a period of doubt or feeling that you've lost your direction. It's time to reconnect with your higher purpose and recover hope.",
+      "image": "star"
+    },
+    "18": {
+      "name": "The Moon",
+      "keywords": "Illusion, intuition, dreams, subconscious, confusion",
+      "upright": "The Moon indicates that not everything is as it seems - illusions and deceptions may be clouding your perception. Trust your intuition to navigate through uncertainty. Your dreams and subconscious are trying to communicate important messages to you. This is a time to explore your hidden fears and work with the energies of your deep psyche.",
+      "reversed": "Clarity after confusion, liberation from illusions, overcoming fears. Hidden truths are coming to light and you can see situations with greater clarity. It's time to trust more in your logic than in fantasies.",
+      "image": "moon"
+    },
+    "19": {
+      "name": "The Sun",
+      "keywords": "Joy, success, vitality, clarity, optimism, celebration",
+      "upright": "The Sun brings pure joy, success, and vitality to your life. It's time to celebrate your achievements and enjoy life with genuine optimism. Your energy is radiant and you attract positivity toward you. Projects flourish under this influence and relationships fill with warmth. Everything looks clear and promising on your path.",
+      "reversed": "Temporary pessimism, delayed success, lack of energy. You may be going through a time of lower vitality or feeling that your natural joy is overshadowed. Remember that this phase is temporary - the sun always rises again.",
+      "image": "sun"
+    },
+    "20": {
+      "name": "Judgement",
+      "keywords": "Rebirth, higher calling, forgiveness, evaluation, awakening",
+      "upright": "Judgement indicates a spiritual awakening and a call to your higher purpose. It's time to evaluate your past with compassion and forgiveness, both toward yourself and others. A new phase of your life is beginning, one in which you can express your true essence. Answer your soul's call with courage and authenticity.",
+      "reversed": "Avoiding the inner call, lack of forgiveness, harsh self-judgment. You may be resisting changes your soul is asking for or being too critical of yourself. It's time to be more compassionate and open to forgiveness.",
+      "image": "judgment"
+    },
+    "21": {
+      "name": "The World",
+      "keywords": "Completion, achievement, fulfillment, total success, integration",
+      "upright": "The World represents the successful completion of an important cycle and the realization of your most significant goals. You have integrated the lessons of your journey and reached an extraordinary level of wisdom and maturity. It's time to celebrate your achievements and prepare for the next level of your evolution. The success you have achieved is lasting and satisfying.",
+      "reversed": "Delayed completion, lack of closure, unachieved goals. You may be close to success but something is preventing final completion. Review what elements are missing to integrate or resolve to achieve your goal.",
+      "image": "world"
+    }
+  }
+}
