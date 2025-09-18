@@ -32,9 +32,12 @@ include 'includes/header.php';
                 </div>
             </div>
 
+            <h2>or choose your daily card</h2>
+            <p>We always draw it in upright position, <br>but we show both meanings: upright and reversed.</p>
+
             <div class="button-group">
                 <button type="button" id="randomCard" class="btn-secondary">
-                    🎲 Daily Card
+                    🔮 Surprise Me
                 </button>
                 <button type="button" id="clearSearch" class="btn-outline" style="display: none;">
                     ✖️ Clear
@@ -92,7 +95,7 @@ include 'includes/header.php';
                 <h5>🃏 Minor Arcana (56 cards)</h5>
                 <p>Represent everyday situations and are divided into 4 suits:</p>
                 <ul>
-                    <li><strong>💧 Cups:</strong> Emotions, love, relationships</li>
+                    <li><strong>🏆 Cups:</strong> Emotions, love, relationships</li>
                     <li><strong>⚔️ Swords:</strong> Mind, communication, conflicts</li>
                     <li><strong>🔥 Wands:</strong> Action, work, energy</li>
                     <li><strong>💰 Pentacles:</strong> Money, material resources, career</li>
@@ -101,11 +104,14 @@ include 'includes/header.php';
         </div>
 
         <h4>📚 Other numerology calculators:</h4>
-        <p><strong>Destiny Number:</strong> Your life purpose according to your name. <a href="../personal-names" class="link">→ Calculate here</a></p>
-        <p><strong>Life Path Number:</strong> Your path according to your birth date. <a href="../life-path-number" class="link">→ Calculate here</a></p>
-        <p><strong>Compatibility:</strong> Analyze harmony between two people. <a href="../compatibility" class="link">→ Calculate here</a></p>
+        <p><strong>Destiny Number:</strong> Your life purpose according to your name. <a href="personal-names" class="link">→ Calculate here</a></p>
+        <p><strong>Life Path Number:</strong> Your path according to your birth date. <a href="life-path-number" class="link">→ Calculate here</a></p>
+        <p><strong>Compatibility:</strong> Analyze harmony between two people. <a href="compatibility" class="link">→ Calculate here</a></p>
     </aside>
 </div>
 
 <?php include 'includes/footer.php'; ?>
+
+
+
 <script src="js/tarot.js"></script>

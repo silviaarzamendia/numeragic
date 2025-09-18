@@ -1,0 +1,192 @@
+{
+  "majors": {
+    "0": {
+      "name": "O Louco",
+      "keywords": "Novos começos, espontaneidade, fé no desconhecido",
+      "upright": "O Louco representa novos começos cheios de otimismo e potencial. É hora de dar um salto de fé e embarcar numa nova aventura. Confie na sua intuição e mantenha a mente aberta. Este é o momento perfeito para começar algo completamente novo, sem medo do fracasso. Sua espontaneidade e inocência abrirão portas inesperadas.",
+      "reversed": "Imprudência, risco desnecessário, falta de direção. Você pode estar agindo de forma irresponsável ou tomando decisões sem pensar nas consequências. É importante encontrar equilíbrio entre espontaneidade e prudência.",
+      "image": "fool"
+    },
+    "1": {
+      "name": "O Mago",
+      "keywords": "Poder pessoal, habilidade, concentração, manifestação",
+      "upright": "Você tem todas as ferramentas necessárias para alcançar seus objetivos. O Mago indica que você possui o poder, habilidade e concentração para manifestar seus desejos na realidade. É momento de agir com confiança e determinação. Sua força de vontade e criatividade permitirão transformar suas ideias em conquistas tangíveis. O universo está alinhado a seu favor.",
+      "reversed": "Manipulação, falta de energia, metas pouco claras. Você pode estar usando suas habilidades de maneira incorreta ou sentindo que não tem poder para mudar sua situação. Reconecte-se com seu propósito interior.",
+      "image": "magician"
+    },
+    "2": {
+      "name": "A Sacerdotisa",
+      "keywords": "Intuição, sabedoria interior, mistério, conhecimento oculto",
+      "upright": "A Sacerdotisa convida você a confiar na sua intuição e sabedoria interior. É hora de escutar sua voz interna e prestar atenção às mensagens do seu subconsciente. Segredos e conhecimentos ocultos estão disponíveis para você se dedicar tempo para reflexão em silêncio. Mantenha a calma e permita que as respostas cheguem naturalmente.",
+      "reversed": "Ignorar a intuição, segredos revelados, falta de conexão interior. Você pode estar muito focado no externo e desconectado da sua sabedoria interna. É momento de fazer uma pausa e se reconectar consigo mesmo.",
+      "image": "high-priestess"
+    },
+    "3": {
+      "name": "A Imperatriz",
+      "keywords": "Fertilidade, feminilidade, abundância, natureza, criatividade",
+      "upright": "A Imperatriz simboliza abundância, criatividade e conexão com a natureza. É um momento de grande fertilidade em todas as áreas da sua vida - projetos, relacionamentos e crescimento pessoal florescerão. Seu lado nutriente e criativo está especialmente forte. Desfrute dos prazeres da vida e permita que sua criatividade flua livremente.",
+      "reversed": "Dependência, sufocação, falta de crescimento. Você pode estar sendo muito dependente dos outros ou sentindo que sua criatividade está bloqueada. Busque sua independência e encontre formas de se expressar autenticamente.",
+      "image": "empress"
+    },
+    "4": {
+      "name": "O Imperador",
+      "keywords": "Autoridade, estrutura, controle, estabilidade, liderança",
+      "upright": "O Imperador representa liderança, autoridade e estrutura. É hora de tomar controle da sua vida e estabelecer ordem e disciplina. Sua experiência e sabedoria prepararam você para liderar e tomar decisões importantes. Estabeleça limites claros e mantenha estabilidade no seu ambiente. Sua capacidade de organização será chave para o sucesso.",
+      "reversed": "Abuso de poder, falta de disciplina, tirania. Você pode estar sendo rígido ou controlador demais, ou ao contrário, carecendo da estrutura necessária na sua vida. Busque equilíbrio entre autoridade e flexibilidade.",
+      "image": "emperor"
+    },
+    "5": {
+      "name": "O Hierofante",
+      "keywords": "Tradição, espiritualidade, educação, conformidade, busca de significado",
+      "upright": "O Hierofante representa a sabedoria tradicional e a busca espiritual. É momento de aprender com ensinamentos estabelecidos e buscar orientação de mentores sábios. Seu crescimento espiritual e educacional está favorecido. Considere se juntar a uma comunidade ou instituição que compartilhe seus valores e crenças fundamentais.",
+      "reversed": "Rebelião contra tradição, busca de caminhos alternativos. Você pode estar questionando ensinamentos tradicionais e buscando sua própria verdade espiritual. É válido forjar seu próprio caminho, mas faça-o com sabedoria.",
+      "image": "hierophant"
+    },
+    "6": {
+      "name": "Os Enamorados",
+      "keywords": "Amor, relacionamentos, escolhas, harmonia, valores pessoais",
+      "upright": "Os Enamorados simbolizam amor profundo, harmonia nos relacionamentos e escolhas importantes do coração. É um momento de conexão autêntica com outros e consigo mesmo. Uma decisão relacionada ao amor ou valores pessoais requerirá sua atenção. Confie no seu coração mas também use sua sabedoria para escolher sabiamente.",
+      "reversed": "Desamor, más decisões, conflito de valores. Você pode estar experimentando desarmonia nos seus relacionamentos ou lutando com decisões que vão contra seus valores fundamentais. É importante realinhar suas ações com suas crenças.",
+      "image": "lovers"
+    },
+    "7": {
+      "name": "A Carruagem",
+      "keywords": "Vitória, determinação, controle, força de vontade, sucesso",
+      "upright": "A Carruagem indica que o sucesso está ao seu alcance através da determinação e controle. Você superou obstáculos internos e agora tem a força de vontade necessária para triunfar. Mantenha o foco e disciplina enquanto avança em direção aos seus objetivos. Sua confiança e perseverança levarão à vitória que merece.",
+      "reversed": "Falta de controle, direção perdida, derrota interna. Você pode estar lutando com impulsos contraditórios ou sentindo que perdeu o rumo. É momento de recuperar o controle e refocalizar nas suas metas verdadeiras.",
+      "image": "chariot"
+    },
+    "8": {
+      "name": "A Força",
+      "keywords": "Coragem, paciência, controle interno, compaixão, força interior",
+      "upright": "A Força representa o triunfo da compaixão e paciência sobre a força bruta. Você tem a capacidade de superar desafios não com agressão, mas com compreensão e determinação gentil. Sua força interior e coragem permitirão domar qualquer 'besta' interna. Aja com amor e paciência, especialmente consigo mesmo.",
+      "reversed": "Fraqueza, falta de confiança, controle perdido. Você pode estar sendo duro demais consigo mesmo ou sentindo que perdeu sua força interior. É momento de se tratar com mais compaixão e recuperar sua confiança natural.",
+      "image": "strength"
+    },
+    "9": {
+      "name": "O Ermitão",
+      "keywords": "Busca interior, solidão, guia espiritual, introspecção, sabedoria",
+      "upright": "O Ermitão convida você a um período de introspecção e busca interior. É momento de se retirar temporariamente do ruído externo para conectar com sua sabedoria interna. A solidão construtiva ajudará a encontrar as respostas que busca. Confie na sua orientação interior e permita que sua luz interna ilumine o caminho para a verdade.",
+      "reversed": "Isolamento excessivo, solidão indesejada, rejeição à orientação. Você pode estar evitando a introspecção necessária ou se sentindo isolado demais. Busque equilíbrio entre solidão construtiva e conexão com outros.",
+      "image": "hermit"
+    },
+    "10": {
+      "name": "A Roda da Fortuna",
+      "keywords": "Destino, ciclos, mudança, boa sorte, karma, oportunidades",
+      "upright": "A Roda da Fortuna indica que uma virada positiva do destino está chegando à sua vida. Os ciclos naturais estão trabalhando a seu favor e novas oportunidades aparecerão. É momento de estar aberto à mudança e confiar que o universo está conspirando para seu bem. Seu karma positivo está retornando multiplicado.",
+      "reversed": "Má sorte, resistência à mudança, ciclos negativos. Você pode estar experimentando um período difícil ou resistindo a mudanças necessárias. Lembre-se que as rodas sempre giram - tempos difíceis são temporários.",
+      "image": "wheel"
+    },
+    "11": {
+      "name": "A Justiça",
+      "keywords": "Justiça, equilíbrio, verdade, karma, decisões justas",
+      "upright": "A Justiça indica que a verdade e equilíbrio prevalecerão. É momento de tomar decisões baseadas na equidade e integridade moral. Ações do passado estão recebendo consequências apropriadas - se agiu com honra, será recompensado. Busque a verdade em todas as situações e aja com imparcialidade.",
+      "reversed": "Injustiça, desequilíbrio, falta de responsabilidade. Você pode estar experimentando injustiças ou evitando assumir responsabilidade por suas ações. É momento de restabelecer o equilíbrio e agir com maior integridade.",
+      "image": "justice"
+    },
+    "12": {
+      "name": "O Enforcado",
+      "keywords": "Pausa, sacrifício, nova perspectiva, espera, entrega",
+      "upright": "O Enforcado convida você a fazer uma pausa e ver a situação de uma nova perspectiva. Embora possa se sentir em suspense, este período de espera é necessário para seu crescimento. Às vezes precisamos sacrificar algo no presente para obter algo melhor no futuro. Entregue-se ao processo e confie no timing perfeito do universo.",
+      "reversed": "Resistência à mudança, impaciência, evitar sacrifícios necessários. Você pode estar lutando contra uma situação que requer sua paciência e aceitação. É momento de fluir com as circunstâncias em vez de resistir.",
+      "image": "hanged"
+    },
+    "13": {
+      "name": "A Morte",
+      "keywords": "Transformação, fim de ciclo, renascimento, mudança profunda",
+      "upright": "A Morte simboliza transformação profunda e o fim de um ciclo importante na sua vida. Embora as mudanças possam parecer desafiadoras, são necessárias para sua evolução. Algo velho deve 'morrer' para que algo novo e melhor possa nascer. Abrace esta transformação com coragem - é o caminho para uma versão renovada de si mesmo.",
+      "reversed": "Resistência à mudança, transformação incompleta, medo do fim. Você pode estar se agarrando a situações que já não servem por medo do desconhecido. É momento de soltar e permitir que a transformação natural ocorra.",
+      "image": "death"
+    },
+    "14": {
+      "name": "A Temperança",
+      "keywords": "Equilíbrio, moderação, paciência, harmonia, cura",
+      "upright": "A Temperança ensina a importância do equilíbrio e moderação em todos os aspectos da sua vida. É momento de encontrar harmonia entre extremos opostos e praticar paciência. Sua capacidade de criar síntese e unir elementos diversos será chave para seu sucesso. A cura gradual e progresso constante estão favorecidos.",
+      "reversed": "Desequilíbrio, impaciência, excessos. Você pode estar oscilando entre extremos ou sendo impaciente demais com o processo natural das coisas. É momento de encontrar seu centro e praticar moderação.",
+      "image": "temperance"
+    },
+    "15": {
+      "name": "O Diabo",
+      "keywords": "Tentação, materialismo, vícios, ilusões, liberação necessária",
+      "upright": "O Diabo revela as correntes auto-impostas que limitam você - vícios, medos ou padrões destrutivos. Embora possa se sentir aprisionado, lembre-se que tem o poder de se libertar. É momento de confrontar suas sombras e romper com aquilo que mantém você prisioneiro. A liberdade requer coragem para enfrentar a verdade sobre si mesmo.",
+      "reversed": "Libertação, quebrar correntes, superar vícios. Você está no processo de se libertar de padrões limitantes e recuperando seu poder pessoal. Continue com este processo de cura e autoconhecimento.",
+      "image": "devil"
+    },
+    "16": {
+      "name": "A Torre",
+      "keywords": "Mudança súbita, revelação, destruição necessária, despertar",
+      "upright": "A Torre indica uma mudança súbita e inesperada que, embora disruptiva, é necessária para seu crescimento. Estruturas falsas na sua vida estão desmoronando para fazer espaço para algo mais autêntico. Este 'despertar' pode ser impactante, mas libertará você de ilusões e aproximará da sua verdade. Confie que este caos é o prelúdio de algo melhor.",
+      "reversed": "Evitar mudanças necessárias, resistência à verdade, mudanças internas graduais. Você pode estar resistindo a transformações inevitáveis. É melhor fluir com as mudanças do que lutar contra elas.",
+      "image": "tower"
+    },
+    "17": {
+      "name": "A Estrela",
+      "keywords": "Esperança, inspiração, cura, orientação divina, renovação",
+      "upright": "A Estrela traz esperança e renovação depois de tempos difíceis. Sua fé está sendo restaurada e você pode ver claramente o caminho para seus sonhos. É um momento de cura profunda e conexão espiritual. Confie na orientação divina que recebe através da sua intuição. Sua luz interior está brilhando fortemente e inspirando outros.",
+      "reversed": "Perda de fé, desespero, desconexão espiritual. Você pode estar passando por um período de dúvida ou sentindo que perdeu sua direção. É momento de se reconectar com seu propósito mais elevado e recuperar a esperança.",
+      "image": "star"
+    },
+    "18": {
+      "name": "A Lua",
+      "keywords": "Ilusão, intuição, sonhos, subconsciente, confusão",
+      "upright": "A Lua indica que nem tudo é o que parece - ilusões e enganos podem estar nublando sua percepção. Confie na sua intuição para navegar através da incerteza. Seus sonhos e subconsciente estão tentando comunicar mensagens importantes. É um momento para explorar seus medos ocultos e trabalhar com as energias da sua psique profunda.",
+      "reversed": "Clareza depois da confusão, libertação de ilusões, superação de medos. Verdades ocultas estão vindo à luz e você pode ver as situações com maior clareza. É momento de confiar mais na sua lógica do que em fantasias.",
+      "image": "moon"
+    },
+    "19": {
+      "name": "O Sol",
+      "keywords": "Alegria, sucesso, vitalidade, clareza, otimismo, celebração",
+      "upright": "O Sol traz alegria pura, sucesso e vitalidade à sua vida. É momento de celebrar suas conquistas e desfrutar da vida com otimismo genuíno. Sua energia está radiante e atrai positividade para você. Projetos florescem sob esta influência e relacionamentos se enchem de calor. Tudo parece claro e promissor no seu caminho.",
+      "reversed": "Pessimismo temporário, sucesso atrasado, falta de energia. Você pode estar passando por um momento de menor vitalidade ou sentindo que sua alegria natural está ofuscada. Lembre-se que esta fase é temporária - o sol sempre volta a nascer.",
+      "image": "sun"
+    },
+    "20": {
+      "name": "O Julgamento",
+      "keywords": "Renascimento, chamado superior, perdão, avaliação, despertar",
+      "upright": "O Julgamento indica um despertar espiritual e um chamado ao seu propósito superior. É momento de avaliar seu passado com compaixão e perdão, tanto para si mesmo quanto para outros. Uma nova fase da sua vida está começando, uma na qual pode expressar sua verdadeira essência. Responda ao chamado da sua alma com coragem e autenticidade.",
+      "reversed": "Evitar o chamado interior, falta de perdão, julgamento severo consigo mesmo. Você pode estar resistindo a mudanças que sua alma está pedindo ou sendo crítico demais consigo mesmo. É momento de ser mais compassivo e se abrir ao perdão.",
+      "image": "judgment"
+    },
+    "21": {
+      "name": "O Mundo",
+      "keywords": "Completação, conquista, realização, sucesso total, integração",
+      "upright": "O Mundo representa a completação bem-sucedida de um ciclo importante e a realização dos seus objetivos mais significativos. Você integrou as lições da sua jornada e alcançou um nível extraordinário de sabedoria e maturidade. É momento de celebrar suas conquistas e se preparar para o próximo nível da sua evolução. O sucesso que alcançou é duradouro e satisfatório.",
+      "reversed": "Completação atrasada, falta de fechamento, objetivos não alcançados. Você pode estar perto do sucesso mas algo está impedindo a completação final. Revise que elementos faltam ser integrados ou resolvidos para alcançar seu objetivo.",
+      "image": "world"
+    }
+  },
+  "minors": {
+    "wands": {
+      "1": {
+        "name": "Ás de Paus",
+        "keywords": "Novo projeto, criatividade, inspiração, potencial",
+        "upright": "Um novo projeto criativo ou oportunidade profissional está surgindo. Sua energia criativa está no seu ponto mais alto e é o momento perfeito para começar algo que te apaixone. Confie na sua inspiração e dê o primeiro passo para a manifestação das suas ideias.",
+        "reversed": "Falta de direção, projetos atrasados, energia bloqueada. Você pode estar sentindo frustração criativa ou adiando o início de algo importante. É momento de encontrar sua motivação interior."
+      }
+    },
+    "cups": {
+      "1": {
+        "name": "Ás de Copas",
+        "keywords": "Novo amor, intuição, espiritualidade, emoções puras",
+        "upright": "Um novo começo emocional ou espiritual está chegando à sua vida. Seu coração está aberto para receber amor, seja romântico, familiar ou amor próprio. Sua intuição está especialmente forte e está guiando você para experiências que nutrirão sua alma.",
+        "reversed": "Bloqueio emocional, amor não correspondido, intuição bloqueada. Você pode estar fechando seu coração por medo ou experimentando desilusão. É momento de curar e se abrir novamente ao amor."
+      }
+    },
+    "swords": {
+      "1": {
+        "name": "Ás de Espadas",
+        "keywords": "Nova ideia, clareza mental, verdade, comunicação poderosa",
+        "upright": "Uma nova ideia poderosa ou momento de clareza mental está chegando à sua vida. Sua mente está especialmente aguçada e você pode ver a verdade das situações com precisão. É momento de comunicar suas ideias com confiança e agir sobre seus insights.",
+        "reversed": "Confusão mental, ideias bloqueadas, comunicação deficiente. Você pode estar experimentando falta de clareza ou tendo dificuldade para expressar seus pensamentos. É momento de buscar perspectiva e clarificar sua mente."
+      }
+    },
+    "pentacles": {
+      "1": {
+        "name": "Ás de Ouros",
+        "keywords": "Nova oportunidade financeira, abundância, manifestação material",
+        "upright": "Uma nova oportunidade financeira ou material está se apresentando para você. É o momento perfeito para plantar as sementes da abundância futura. Sua capacidade de manifestar prosperidade está especialmente forte agora.",
+        "reversed": "Oportunidades perdidas, falta de recursos, manifestação bloqueada. Você pode estar perdendo oportunidades materiais ou sentindo que não tem os recursos necessários. É momento de mudar sua mentalidade sobre abundância."
+      }
+    }
+  }
+}
