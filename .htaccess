@@ -63,6 +63,12 @@ RewriteRule ^business/?$ /en/business [R=301,L]
 # Redirect de blog posts en inglés (sin /en/) a versión inglesa
 RewriteRule ^blog/numbers-that-attract-love-lasting-relationships/?$ /en/blog/numbers-that-attract-love-lasting-relationships [R=301,L]
 
+
+RewriteRule ^en/blog/numerological-analysis-donald-trump-business-empire/?$ /en/blog/ [R=301,L]
+RewriteRule ^br/blog/analise-numerologica-donald-trump-imperio-empresarial/?$ /br/blog/ [R=301,L]
+RewriteRule ^blog/analisis-numerologico-donald-trump-imperio-empresarial/?$ /blog/ [R=301,L]
+
+
 # Otros redirects similares que podrías necesitar
 RewriteRule ^en/politica-privacidad/?$ /en/privacy-policy [R=301,L]
 RewriteRule ^en/terminos-uso/?$ /en/terms-of-use [R=301,L]
