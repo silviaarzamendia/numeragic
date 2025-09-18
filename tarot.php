@@ -38,7 +38,7 @@ include 'includes/header.php';
 
             <div class="button-group">
                 <button type="button" id="randomCard" class="btn-secondary tarot-btn">
-                    🎲 Sorpréndeme
+                    🔮 Sorpréndeme
                 </button>
                 <button type="button" id="clearSearch" class="btn-outline" style="display: none;">
                     ✖️ Limpiar
