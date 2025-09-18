@@ -104,9 +104,9 @@ include 'includes/header.php';
         </div>
 
         <h4>📚 Outras calculadoras numerológicas:</h4>
-        <p><strong>Número do Destino:</strong> Seu propósito de vida segundo seu nome. <a href="../nomes-pessoais" class="link">→ Calcular aqui</a></p>
-        <p><strong>Número do Caminho de Vida:</strong> Seu caminho segundo sua data de nascimento. <a href="../caminho-vida" class="link">→ Calcular aqui</a></p>
-        <p><strong>Compatibilidade:</strong> Analise a harmonia entre duas pessoas. <a href="../compatibilidade" class="link">→ Calcular aqui</a></p>
+        <p><strong>Número do Destino:</strong> Seu propósito de vida segundo seu nome. <a href="nomes-pessoais" class="link">→ Calcular aqui</a></p>
+        <p><strong>Número do Caminho de Vida:</strong> Seu caminho segundo sua data de nascimento. <a href="caminho-vida" class="link">→ Calcular aqui</a></p>
+        <p><strong>Compatibilidade:</strong> Analise a harmonia entre duas pessoas. <a href="compatibilidade" class="link">→ Calcular aqui</a></p>
     </aside>
 </div>
 

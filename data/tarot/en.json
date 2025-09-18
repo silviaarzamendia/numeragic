@@ -154,5 +154,351 @@
       "reversed": "Delayed completion, lack of closure, unachieved goals. You may be close to success but something is preventing final completion. Review what elements are missing to integrate or resolve to achieve your goal.",
       "image": "world"
     }
+  },
+  "minors": {
+    "wands": {
+      "1": {
+        "name": "Ace of Wands",
+        "keywords": "New project, creativity, inspiration, potential",
+        "upright": "A new creative project or professional opportunity is emerging. Your creative energy is at its highest point and it's the perfect time to start something you're passionate about. Trust your inspiration and take the first step towards manifesting your ideas.",
+        "reversed": "Lack of direction, delayed projects, blocked energy. You may be feeling creative frustration or postponing the start of something important. It's time to find your inner motivation."
+      },
+      "2": {
+        "name": "2 of Wands",
+        "keywords": "Planning, future perspective, decisions, control",
+        "upright": "You're in a position of power to make important decisions about your future. You have a clear vision of where you want to go and the necessary resources to get there. It's time to make concrete plans and take control of your destiny.",
+        "reversed": "Lack of planning, indecision, fear of change. You may be postponing important decisions or feeling overwhelmed by options. It's time to clarify your priorities."
+      },
+      "3": {
+        "name": "3 of Wands",
+        "keywords": "Expansion, foresight, trade, exploration",
+        "upright": "Your plans are beginning to bear fruit and you can see expansion opportunities on the horizon. It's time to think big and consider new markets or territories. Your long-term vision is guiding you towards success.",
+        "reversed": "Plan delays, lack of foresight, missed opportunities. You may be being too impatient or not seeing the complete picture. It's time to adjust your strategy."
+      },
+      "4": {
+        "name": "4 of Wands",
+        "keywords": "Celebration, harmony, home, stability, achievements",
+        "upright": "It's time to celebrate your achievements and enjoy the stability you've created. Your home and relationships are in harmony, and there are reasons to feel proud of what you've built. Share your joy with loved ones.",
+        "reversed": "Lack of stability, family conflicts, postponed celebrations. You may be experiencing tensions at home or feeling that your achievements aren't recognized. It's time to work on harmony."
+      },
+      "5": {
+        "name": "5 of Wands",
+        "keywords": "Competition, conflict, challenges, rivalry",
+        "upright": "You find yourself in the midst of competition or conflicts that, although challenging, are helping you grow and improve. Not all disagreements are destructive - some push you to give your best. Maintain your integrity while navigating these challenges.",
+        "reversed": "Avoided conflicts, unfair competition, lack of motivation to fight. You may be avoiding necessary confrontations or feeling that the competition is too intense. Find your inner strength."
+      },
+      "6": {
+        "name": "6 of Wands",
+        "keywords": "Victory, recognition, public success, leadership",
+        "upright": "Victory! Your efforts are being publicly recognized and you're receiving the credit you deserve. It's a moment of triumph and leadership where others seek your guidance. Enjoy this success but stay humble.",
+        "reversed": "Lack of recognition, private success, arrogance. You may be feeling that your achievements aren't valued or, conversely, being too arrogant with success. Seek balance."
+      },
+      "7": {
+        "name": "7 of Wands",
+        "keywords": "Defense, perseverance, advantageous position, resistance",
+        "upright": "You're in an advantageous position but need to defend it. The challenges you face require you to hold your ground with courage and determination. Your perseverance will be rewarded if you don't give up under pressure.",
+        "reversed": "Feeling overwhelmed, giving in to pressure, lack of confidence. You may be feeling that the challenges are too big or doubting your ability to maintain your position. Recover your strength."
+      },
+      "8": {
+        "name": "8 of Wands",
+        "keywords": "Speed, rapid communication, accelerated progress, travel",
+        "upright": "Things are moving quickly in your life. Important communications, travel, or accelerated progress in projects are happening. It's a dynamic moment where you must be alert and ready to act swiftly.",
+        "reversed": "Delays, slow communication, impatience. Things aren't moving as fast as you expected, which may cause frustration. It's time to have patience and trust in perfect timing."
+      },
+      "9": {
+        "name": "9 of Wands",
+        "keywords": "Resistance, perseverance, last defense, fortitude",
+        "upright": "You're close to your final goal but face the last obstacles. Your resistance and perseverance are being put to the test. Although you may feel tired, you have the necessary fortitude to complete your mission. Don't give up now.",
+        "reversed": "Exhaustion, paranoia, giving up before the end. You may be feeling that you can't go on or being excessively defensive. It's time to evaluate if it's worth continuing this fight."
+      },
+      "10": {
+        "name": "10 of Wands",
+        "keywords": "Overload, excessive responsibility, heavy burden, completion",
+        "upright": "You're carrying many responsibilities and may feel overwhelmed. Although the burden is heavy, you're close to completing your goals. It's time to evaluate which responsibilities you really need to carry and which you can delegate or release.",
+        "reversed": "Release of burdens, delegation, working smarter. You're learning to better manage your responsibilities or finally freeing yourself from unnecessary burdens. It's a valuable learning process."
+      },
+      "page": {
+        "name": "Page of Wands",
+        "keywords": "Enthusiasm, exploration, news, new learning",
+        "upright": "A new learning opportunity or adventure presents itself to you. Your enthusiasm and curiosity will lead you to explore unknown territories. It's time to be brave and try new things with the fresh energy of a beginner.",
+        "reversed": "Lack of direction, impulsiveness, delayed news. You may be feeling enthusiasm without clear direction or being too impulsive. It's time to focus your energy more constructively."
+      },
+      "knight": {
+        "name": "Knight of Wands",
+        "keywords": "Impulsive action, adventure, passion, impatience",
+        "upright": "It's time to act with passion and determination. Your energy is high and you have the necessary impulse to pursue adventures and new experiences. However, make sure your enthusiasm doesn't lead you to act imprudently.",
+        "reversed": "Destructive impulsiveness, aggression, lack of direction. You may be acting without thinking about consequences or feeling frustration from lack of action. It's time to find balance between passion and prudence."
+      },
+      "queen": {
+        "name": "Queen of Wands",
+        "keywords": "Confidence, determination, independence, charismatic leadership",
+        "upright": "You embody charismatic leadership and self-confidence. Your determination and independence allow you to achieve your goals while inspiring others. You're a positive force of nature that can manifest great things.",
+        "reversed": "Excessive dominance, temperament, jealousy. You may be being too controlling or allowing jealousy to affect your judgment. It's time to channel your strength more constructively."
+      },
+      "king": {
+        "name": "King of Wands",
+        "keywords": "Natural leadership, business vision, honor, achievements",
+        "upright": "You're a natural leader with a clear vision and the ability to inspire others toward success. Your honor and integrity have earned the respect of those around you. It's time to use your influence to create positive changes.",
+        "reversed": "Abuse of power, violent temperament, tyranny. You may be using your power destructively or being too aggressive in your leadership. It's time to lead with more compassion and wisdom."
+      }
+    },
+    "cups": {
+      "1": {
+        "name": "Ace of Cups",
+        "keywords": "New love, intuition, spirituality, pure emotions",
+        "upright": "A new emotional or spiritual beginning is coming to your life. Your heart is open to receive love, whether romantic, familial, or self-love. Your intuition is especially strong and guiding you toward experiences that will nourish your soul.",
+        "reversed": "Emotional blockage, unrequited love, blocked intuition. You may be closing your heart out of fear or experiencing disillusionment. It's time to heal and open yourself to love again."
+      },
+      "2": {
+        "name": "2 of Cups",
+        "keywords": "Partnership, mutual love, harmony, deep connection",
+        "upright": "A deep and mutually beneficial connection is flourishing in your life. Whether romantic, friendship, or professional, this relationship is based on mutual respect, understanding, and shared goals. It's a moment of relational harmony.",
+        "reversed": "Relationship imbalance, poor communication, conflicts. Harmony in your relationships may be being challenged. It's time to work on communication and seek mutual balance."
+      },
+      "3": {
+        "name": "3 of Cups",
+        "keywords": "Celebration, friendship, community, shared joy",
+        "upright": "It's time to celebrate with friends and community. Joy multiplies when shared, and your social relationships are bringing happiness and satisfaction to your life. Enjoy good times with those you appreciate.",
+        "reversed": "Social isolation, conflicts with friends, ruined celebrations. You may be feeling disconnection from your social circle or experiencing drama in your friendships. It's time to heal these relationships."
+      },
+      "4": {
+        "name": "4 of Cups",
+        "keywords": "Apathy, discontent, missed opportunities, introversion",
+        "upright": "You feel discontent with your current situation and may be ignoring opportunities presented to you. It's natural to go through periods of reflection, but don't let apathy prevent you from seeing the possibilities around you.",
+        "reversed": "New motivation, seizing opportunities, emerging from stagnation. You're beginning to emerge from a period of apathy and recognizing the opportunities you have available. It's time to act."
+      },
+      "5": {
+        "name": "5 of Cups",
+        "keywords": "Loss, grief, sorrow, disillusionment, emotional recovery",
+        "upright": "You're experiencing grief or disillusionment, but it's important to remember that not everything is lost. Although some 'cups' have spilled, others remain standing. It's time to process your grief but also recognize what you still have.",
+        "reversed": "Emotional recovery, acceptance, forgiveness, moving forward. You're healing from past losses and finding the strength to move forward. The grieving process is coming to an end."
+      },
+      "6": {
+        "name": "6 of Cups",
+        "keywords": "Nostalgia, memories, innocence, gifts from the past",
+        "upright": "The past is positively influencing your present, whether through happy memories, reunions with old friends, or lessons learned. Your inner child needs attention and care. It's time to honor where you come from.",
+        "reversed": "Living in the past, excessive nostalgia, refusing to grow. You may be clinging too much to the past or refusing to mature. It's time to honor your history but live in the present."
+      },
+      "7": {
+        "name": "7 of Cups",
+        "keywords": "Illusions, fantasies, multiple options, lack of realism",
+        "upright": "You face multiple options but some may be illusions. It's important to distinguish between realistic dreams and escapist fantasies. Take time to carefully evaluate each option before deciding.",
+        "reversed": "Clarity, realistic decisions, focus. You're beginning to see situations with greater clarity and distinguish between real options and fantasies. It's time to make reality-based decisions."
+      },
+      "8": {
+        "name": "8 of Cups",
+        "keywords": "Abandonment, spiritual search, dissatisfaction, new direction",
+        "upright": "Although you may have achieved some success, you feel something is missing in your life. It's time to leave behind what no longer satisfies you and seek a deeper purpose. This spiritual search will lead you to new discoveries about yourself.",
+        "reversed": "Fear of change, conformism, avoiding spiritual growth. You may be resisting changes your soul is asking for or conforming to less than you deserve. It's time to find courage to grow."
+      },
+      "9": {
+        "name": "9 of Cups",
+        "keywords": "Satisfaction, contentment, wishes fulfilled, emotional abundance",
+        "upright": "The 'wish card' indicates that your deepest desires are being fulfilled. You find yourself in a state of genuine satisfaction and contentment. It's time to enjoy the emotional abundance you've created.",
+        "reversed": "Materialism, superficial desires, dissatisfaction despite success. You may be focusing on superficial desires or feeling empty despite having what you thought you wanted. It's time to connect with more authentic desires."
+      },
+      "10": {
+        "name": "10 of Cups",
+        "keywords": "Family happiness, harmony, emotional fulfillment, legacy",
+        "upright": "You've achieved complete emotional fulfillment, especially in the family realm. There's harmony, love, and satisfaction in your most important relationships. It's time to appreciate and protect the happiness you've built.",
+        "reversed": "Family dysfunction, misaligned values, lack of connection. There may be tensions in your family relationships or disconnection from your fundamental values. It's time to work on healing these dynamics."
+      },
+      "page": {
+        "name": "Page of Cups",
+        "keywords": "Sensitivity, emerging intuition, emotional messages, creativity",
+        "upright": "Your sensitivity and intuition are awakening to new levels. You may be receiving messages through dreams, synchronicities, or deep feelings. It's time to honor your empathetic and creative nature.",
+        "reversed": "Hypersensitivity, blocked emotions, emotional immaturity. You may be overwhelmed by emotions or having difficulty expressing your feelings. It's time to find emotional balance."
+      },
+      "knight": {
+        "name": "Knight of Cups",
+        "keywords": "Romance, charm, proposals, following the heart",
+        "upright": "A romantic and idealistic approach is influencing your decisions. You may be following your heart instead of your head, which can bring beautiful experiences but also requires discernment.",
+        "reversed": "Romantic illusions, empty promises, emotional manipulation. You may be deceived by romantic appearances or being too idealistic. It's time to see situations with greater realism."
+      },
+      "queen": {
+        "name": "Queen of Cups",
+        "keywords": "Mature intuition, compassion, emotional healing, heart wisdom",
+        "upright": "You embody emotional wisdom and mature compassion. Your intuition guides you wisely and you have the ability to heal both your heart and others'. You're a refuge of understanding and emotional support.",
+        "reversed": "Codependency, emotional manipulation, lack of boundaries. You may be too absorbing of others' emotions or using your emotional skills manipulatively. It's time to establish healthy boundaries."
+      },
+      "king": {
+        "name": "King of Cups",
+        "keywords": "Emotional balance, diplomacy, emotion control, compassionate leadership",
+        "upright": "You've achieved the perfect balance between heart and mind. Your leadership is characterized by compassion and diplomacy, and you can maintain emotional calm even in challenging situations.",
+        "reversed": "Emotional repression, manipulation, volatility. You may be repressing your emotions unhealthily or using your emotional intelligence to manipulate others. It's time to be more emotionally authentic."
+      }
+    },
+    "swords": {
+      "1": {
+        "name": "Ace of Swords",
+        "keywords": "New idea, mental clarity, truth, powerful communication",
+        "upright": "A powerful new idea or moment of mental clarity is coming to your life. Your mind is especially sharp and you can see the truth of situations with precision. It's time to communicate your ideas with confidence and act on your insights.",
+        "reversed": "Mental confusion, blocked ideas, poor communication. You may be experiencing lack of clarity or having difficulty expressing your thoughts. It's time to seek perspective and clarify your mind."
+      },
+      "2": {
+        "name": "2 of Swords",
+        "keywords": "Indecision, difficult balance, avoiding truth, stalemate",
+        "upright": "You find yourself at a stalemate where no option seems clearly correct. You're trying to maintain a difficult balance, possibly avoiding making a necessary decision. It's time to gather more information or confront the truth you're avoiding.",
+        "reversed": "Information revealed, decision made, end of stagnation. The information you needed to make a decision is being revealed. It's time to act on this new clarity."
+      },
+      "3": {
+        "name": "3 of Swords",
+        "keywords": "Heartbreak, betrayal, separation, deep sorrow",
+        "upright": "You're experiencing deep emotional pain, possibly due to betrayal, separation, or loss. Although the pain is real and intense, it's important to process it completely in order to heal. Don't avoid feeling what you need to feel.",
+        "reversed": "Heart healing, forgiveness, recovery from betrayal. You're in the process of healing from deep emotional pain. The process of forgiveness - toward others and yourself - is beginning."
+      },
+      "4": {
+        "name": "4 of Swords",
+        "keywords": "Rest, meditation, recovery, necessary pause",
+        "upright": "It's time to take a break and allow your mind to recover. Meditation, retreat, or simply taking time for yourself is exactly what you need now. This pause will prepare you for the challenges ahead.",
+        "reversed": "Restlessness, insomnia, avoiding necessary rest. You may be resisting the rest you need or experiencing anxiety that doesn't allow you to relax. It's important to find ways to calm your mind."
+      },
+      "5": {
+        "name": "5 of Swords",
+        "keywords": "Conflict, empty victory, defeat, questionable tactics",
+        "upright": "You've 'won' a conflict, but the victory feels empty because it came at the cost of important relationships or principles. It's time to reflect on whether it's worth winning when everyone loses something in the process.",
+        "reversed": "Reconciliation, learning from defeats, seeking resolution. You're learning from past conflicts and seeking more constructive ways to handle disagreements. It's time to seek peace."
+      },
+      "6": {
+        "name": "6 of Swords",
+        "keywords": "Transition, moving on, calmer waters after storm",
+        "upright": "You're in transition toward a more peaceful place, both literally and metaphorically. After a turbulent period, you're finding calmer waters. This move or change will lead you to a more serene state of mind.",
+        "reversed": "Difficulty leaving the past, delayed transition, resistance to change. You may be having difficulty moving forward or clinging to situations that no longer serve you. It's time to let go and move forward."
+      },
+      "7": {
+        "name": "7 of Swords",
+        "keywords": "Deception, strategy, acting alone, questionable tactics",
+        "upright": "It may be necessary to use strategy or act independently to achieve your goals. However, make sure your methods are ethical and don't harm others. Sometimes we need to be cunning, but always with integrity.",
+        "reversed": "Deception revealed, confession, acting with integrity. Deceptions are being revealed or you're deciding to act with greater honesty. It's time to face consequences and act with integrity."
+      },
+      "8": {
+        "name": "8 of Swords",
+        "keywords": "Restriction, self-imposed limitation, victim, possible escape",
+        "upright": "You feel trapped by circumstances or limitations, many of which may be self-imposed. Although the situation seems hopeless, there are more options available than you can see. It's time to change your perspective.",
+        "reversed": "Liberation, new perspective, escape from limitations. You're finding ways to free yourself from restrictions that had you trapped. Your new perspective is showing you options you didn't see before."
+      },
+      "9": {
+        "name": "9 of Swords",
+        "keywords": "Anxiety, nightmares, excessive worry, mental torture",
+        "upright": "Anxiety and excessive worry are affecting your mental wellbeing. Many of your concerns may be worse in your mind than in reality. It's time to seek support and perspective to calm your mind.",
+        "reversed": "Release from anxiety, renewed hope, nightmares ending. You're finding relief from worries that have been tormenting you. Light is beginning to enter the dark places of your mind."
+      },
+      "10": {
+        "name": "10 of Swords",
+        "keywords": "Painful ending, deep betrayal, rock bottom, new dawn",
+        "upright": "You've reached the lowest point of a painful situation. Although the pain is intense, it also marks the end of this difficult cycle. Like a dark night of the soul, this painful ending precedes a new dawn.",
+        "reversed": "Recovery, resilience, rising after the fall. You're showing incredible resilience by recovering from a devastating situation. Your capacity for healing and renewal is extraordinary."
+      },
+      "page": {
+        "name": "Page of Swords",
+        "keywords": "Intellectual curiosity, direct communication, vigilance, new ideas",
+        "upright": "Your intellectual curiosity is leading you to explore new ideas and forms of communication. You're direct in your communication and vigilant for new learning opportunities. It's time to use your sharp mind to explore.",
+        "reversed": "Gossip, imprudent communication, lack of mental focus. You may be using your intelligence destructively or having difficulty focusing your mind. It's time to use your mental skills more constructively."
+      },
+      "knight": {
+        "name": "Knight of Swords",
+        "keywords": "Quick action, impulsiveness, direct communication, sudden change",
+        "upright": "You're acting with speed and determination, possibly being very direct in your communication. Although your energy is powerful, make sure your speed doesn't lead you to be imprudent or hurtful to others.",
+        "reversed": "Destructive impulsiveness, verbal aggression, thoughtless actions. Your tendency to act quickly may be causing problems. It's time to pause and think before acting or speaking."
+      },
+      "queen": {
+        "name": "Queen of Swords",
+        "keywords": "Mental clarity, direct communication, independence, practical wisdom",
+        "upright": "You embody mental clarity and direct communication. Your independence and practical wisdom allow you to see situations objectively and communicate difficult truths with compassion. You're a source of intellectual wisdom.",
+        "reversed": "Emotional coldness, excessive criticism, isolation. You may be too critical or cold in your interactions. It's time to balance your mental clarity with emotional compassion."
+      },
+      "king": {
+        "name": "King of Swords",
+        "keywords": "Intellectual authority, justice, mental leadership, decision power",
+        "upright": "You possess intellectual authority and the ability to make fair decisions based on logic and ethical principles. Your mental leadership is respected and you can cut through confusion to find truth.",
+        "reversed": "Abuse of intellectual power, unfair decisions, mental tyranny. You may be using your intelligence to manipulate or being too rigid in your thinking. It's time to lead with more wisdom and compassion."
+      }
+    },
+    "pentacles": {
+      "1": {
+        "name": "Ace of Pentacles",
+        "keywords": "New financial opportunity, abundance, material manifestation",
+        "upright": "A new financial or material opportunity is presenting itself to you. It's the perfect time to plant the seeds of future abundance. Your ability to manifest prosperity is especially strong now.",
+        "reversed": "Missed opportunities, lack of resources, blocked manifestation. You may be missing material opportunities or feeling that you don't have the necessary resources. It's time to change your mindset about abundance."
+      },
+      "2": {
+        "name": "2 of Pentacles",
+        "keywords": "Resource balance, multitasking, adaptability, priorities",
+        "upright": "You're juggling multiple financial responsibilities or projects. Your adaptability is helping you keep everything in balance, but it's important to establish clear priorities so you don't exhaust yourself.",
+        "reversed": "Financial imbalance, poor management, overwhelmed by responsibilities. You may be struggling to keep everything in order or taking on more than you can handle. It's time to reorganize your priorities."
+      },
+      "3": {
+        "name": "3 of Pentacles",
+        "keywords": "Collaboration, teamwork, recognized skill, construction",
+        "upright": "Your skill and experience are being recognized by others. Teamwork and collaboration are bringing excellent results. It's time to share your talents and learn from other professionals.",
+        "reversed": "Lack of recognition, poor teamwork, undervalued skills. You may be feeling that your work isn't valued or having difficulties working effectively with others."
+      },
+      "4": {
+        "name": "4 of Pentacles",
+        "keywords": "Financial security, saving, possessiveness, material control",
+        "upright": "You've achieved some financial stability and are focused on maintaining it. Although security is important, make sure not to become too possessive or rigid with your resources. Balance between saving and enjoying is key.",
+        "reversed": "Greed, excessive spending, financial insecurity. You may be too stingy or, conversely, spending without control. It's time to find a healthy balance with money."
+      },
+      "5": {
+        "name": "5 of Pentacles",
+        "keywords": "Financial hardship, exclusion, need, pride preventing help",
+        "upright": "You're going through financial difficulties or feeling excluded in some way. Although the situation is challenging, remember that help is available if you have the courage to ask for it. Don't let pride prevent you from receiving support.",
+        "reversed": "Financial recovery, help received, improved circumstances. Financial difficulties are beginning to improve or you're receiving the help you needed. The situation is taking a positive turn."
+      },
+      "6": {
+        "name": "6 of Pentacles",
+        "keywords": "Generosity, reciprocity, charity, balance in giving and receiving",
+        "upright": "You're in a position to give or receive help in a balanced way. Your generosity toward others is being rewarded, or you're receiving support when you need it. It's a moment of positive flow of resources and energy.",
+        "reversed": "Imbalance in giving/receiving, misdirected charity, emotional debts. You may be giving too much without receiving reciprocity or feeling you have emotional debts to others. It's time to establish clearer boundaries."
+      },
+      "7": {
+        "name": "7 of Pentacles",
+        "keywords": "Patience, long-term investment, evaluation, delayed harvest",
+        "upright": "You've planted the seeds of your success and now need to have patience while they grow. It's time to evaluate your progress and make adjustments if necessary. Perseverance will be rewarded, but it requires time.",
+        "reversed": "Impatience, poor results, poorly invested work. You may be too impatient with results or realizing that your work isn't yielding expected fruits. It's time to reevaluate your strategy."
+      },
+      "8": {
+        "name": "8 of Pentacles",
+        "keywords": "Mastery, dedication, skill perfection, hard work",
+        "upright": "You're dedicated to perfecting your art or professional skills. Your hard work and attention to detail are being noticed and rewarded. It's time to continue developing your mastery in your field.",
+        "reversed": "Lack of focus, poor quality work, laziness. You may be careless in your work or lacking the dedication necessary to achieve excellence. It's time to renew your commitment to quality."
+      },
+      "9": {
+        "name": "9 of Pentacles",
+        "keywords": "Personal abundance, financial independence, deserved luxury, self-sufficiency",
+        "upright": "You've reached a level of abundance and financial independence that allows you to enjoy life's luxuries. Your hard work has paid off and now you can enjoy the security and comfort you've created.",
+        "reversed": "Financial insecurity despite success, isolation in abundance, materialistic values. You may be feeling insecurity despite having resources or being too materialistic in your life approach."
+      },
+      "10": {
+        "name": "10 of Pentacles",
+        "keywords": "Family wealth, legacy, tradition, multigenerational security",
+        "upright": "You've managed to create wealth and security not only for yourself, but for future generations. There's a sense of continuity and tradition in your success. It's time to enjoy and preserve the legacy you've built.",
+        "reversed": "Family instability, lost inheritance, financial disputes. There may be conflicts related to family money or risk of losing generational wealth. It's time to protect and unify family interests."
+      },
+      "page": {
+        "name": "Page of Pentacles",
+        "keywords": "Study opportunity, new skill, money message, ambition",
+        "upright": "An opportunity to learn new skills or receive education that will improve your financial situation is presenting itself to you. Your ambition and willingness to study will open doors toward greater prosperity.",
+        "reversed": "Lack of application, missed educational opportunities, delayed message. You may be postponing learning opportunities or not fully applying your potential. It's time to be more disciplined in your development."
+      },
+      "knight": {
+        "name": "Knight of Pentacles",
+        "keywords": "Hard work, perseverance, responsibility, steady progress",
+        "upright": "Your methodical and hardworking approach is steadily leading you toward success. Although progress may seem slow, your perseverance and responsibility will ensure you reach your financial goals.",
+        "reversed": "Laziness, lack of ambition, work without progress. You may be stuck in routines that don't lead anywhere or lacking the motivation to improve your situation. It's time to renew your ambition."
+      },
+      "queen": {
+        "name": "Queen of Pentacles",
+        "keywords": "Practical abundance, generosity, home care, shared prosperity",
+        "upright": "You embody practical abundance and the ability to create prosperity while caring for others. Your generosity and skill in managing resources benefits not only you, but your entire community.",
+        "reversed": "Greed, home neglect, misdirected generosity. You may be too focused on material accumulation or neglecting important aspects of your life to pursue wealth."
+      },
+      "king": {
+        "name": "King of Pentacles",
+        "keywords": "Business success, financial leadership, established abundance, philanthropy",
+        "upright": "You've achieved business success and possess solid financial leadership. Your established abundance allows you to be generous with others and create opportunities for them to prosper too. You're a model of ethical success.",
+        "reversed": "Corruption, greed, success without ethics, excessive materialism. You may be using questionable methods to maintain your wealth or being excessively materialistic. It's time to reconnect with ethical values."
+      }
+    }
   }
 }
