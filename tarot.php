@@ -7,7 +7,7 @@ $current_page = "tarot";
 include 'includes/header.php';
 
 ?>
-<link rel="stylesheet" href="/css/tarot.css">
+<link rel="stylesheet" href="/css/tarot.css?v=1.1">
 <div class="container">
     <!-- Header Principal -->
     <header class="header">
@@ -34,7 +34,7 @@ include 'includes/header.php';
             </div>
 
             <div class="button-group">
-                <button type="button" id="randomCard" class="btn-secondary">
+                <button type="button" id="randomCard" class="btn-secondary tarot-btn">
                     🎲 Carta del Día
                 </button>
                 <button type="button" id="clearSearch" class="btn-outline" style="display: none;">

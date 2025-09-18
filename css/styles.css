@@ -1886,7 +1886,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 }
 
 /* Botón principal - usando tus gradientes */
-.oracle-btn {
+.oracle-btn { 
     background: #2E86AB;
     color: white;
     border: none;
@@ -2146,11 +2146,11 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
     color: inherit;
     display: block;
 }
-
+/*
 .calculator-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 20px 40px rgba(0,0,0,0.3);
-}
+}*/
 
 .calculator-icon {
     font-size: 3em;
