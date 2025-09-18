@@ -166,20 +166,23 @@
 }
 
  .tarot-btn {
-    background: rgba(255,255,255,0.2);
+    background: #2E86AB;
     color: white;
-    padding: 15px 30px;
-    border: 2px solid rgba(255,255,255,0.3);
-    border-radius: 25px;
-    text-decoration: none;
-    font-weight: 600;
+    border: none;
+    padding: 18px 45px;
+    font-size: 1.3em;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
     transition: all 0.3s ease;
-    display: inline-block;
+    box-shadow: 0 8px 25px rgba(46, 134, 171, 0.3);
+    position: relative;
+    overflow: hidden;
 }
 
 .tarot-btn:hover {
-    background: rgba(255,255,255,0.3);
-    transform: translateY(-2px);
+     transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(46, 134, 171, 0.4);
 }
 
 /* Responsive */
