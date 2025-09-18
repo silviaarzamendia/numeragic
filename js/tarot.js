@@ -301,7 +301,8 @@ class TarotCalculator {
         const randomCard = allCards[randomIndex];
         
         // Actualizar input con nombre de la carta
-        document.getElementById('cardSearch').value = randomCard.name;
+        //document.getElementById('cardSearch').value = randomCard.name;
+        document.getElementById('cardSearch').value = '';
         
         this.displayCard(randomCard);
     }

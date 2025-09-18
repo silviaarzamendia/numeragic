@@ -34,6 +34,7 @@ include 'includes/header.php';
             </div>
 
             <h2>ó elige tu carta del día</h2>
+            <p>La lanzamos siempre en posición normal, pero mostramos el significado normal e invertido.</p>
 
             <div class="button-group">
                 <button type="button" id="randomCard" class="btn-secondary tarot-btn">
