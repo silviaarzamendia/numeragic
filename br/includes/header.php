@@ -176,9 +176,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <span class="nav-icon">💕</span>
                     <span class="nav-text">Compatibilidade</span>
                 </a>
-                <a href="/br/oraculo-numerologia" class="nav-link <?php echo ($current_page == 'oraculo-numerologia') ? 'active' : ''; ?>">
+                <a href="/br/tarot" class="nav-link <?php echo ($current_page == 'tarot') ? 'active' : ''; ?>">
                     <span class="nav-icon">🔮</span>
-                    <span class="nav-text">Oráculo</span>
+                    <span class="nav-text">Tarot</span>
                 </a>
                 
                 <a href="/br/blog" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
@@ -233,7 +233,7 @@ function getCurrentPageEnglishUrl() {
     // Mapeo de páginas brasileño -> inglés
     $pageMapping = [
         '/br/' => '/en/',
-        '/br/oraculo-numerologia' => '/en/numerology-oracle',
+        '/br/tarot' => '/en/tarot',
         '/br/numeros-sorte' => '/en/lucky-numbers',
         '/br/empresas' => '/en/business',
         '/br/nomes-pessoais' => '/en/personal-names',
@@ -276,7 +276,7 @@ function getCurrentPageSpanishUrl() {
     // Mapeo de páginas brasileño -> español
     $pageMapping = [
         '/br/' => '/',
-        '/br/oraculo-numerologia' => '/oraculo-numerologia',
+        '/br/tarot' => '/tarot',
         '/br/numeros-sorte' => '/numeros-suerte',
         '/br/empresas' => '/empresas',
         '/br/nomes-pessoais' => '/nombres-personales',

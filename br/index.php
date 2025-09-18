@@ -73,10 +73,10 @@ include 'includes/header.php';
         </section>
 
         <!-- Seção do Oráculo (menos proeminente) -->
-        <section class="oracle-section" data-calculator="oraculo">
-            <h2>🔮 Oráculo Numerológico</h2>
-            <p>Tem uma pergunta específica? Consulte nosso oráculo numerológico único</p>
-            <a href="/br/oraculo-numerologia" class="oracle-btn">Ver Oráculo</a>
+        <section class="oracle-section" data-calculator="tarot">
+            <h2>🔮 Guia de Tarot Rider-Waite</h2>
+            <p>Quer aprender tarot ou consultar uma carta específica? Descubra o significado das 78 cartas do tarot mais popular do mundo</p>
+            <a href="tarot" class="oracle-btn">Ver Tarot</a>
         </section>
 
         <!-- Seção do Blog -->
