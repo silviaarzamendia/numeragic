@@ -95,7 +95,7 @@ include 'includes/header.php';
                 <h5>🃏 Arcanos Menores (56 cartas)</h5>
                 <p>Representan situaciones cotidianas y están divididos en 4 palos:</p>
                 <ul>
-                    <li><strong>💧 Copas:</strong> Emociones, amor, relaciones</li>
+                    <li><strong>🏆 Copas:</strong> Emociones, amor, relaciones</li>
                     <li><strong>⚔️ Espadas:</strong> Mente, comunicación, conflictos</li>
                     <li><strong>🔥 Bastos:</strong> Acción, trabajo, energía</li>
                     <li><strong>💰 Oros:</strong> Dinero, recursos materiales, carrera</li>

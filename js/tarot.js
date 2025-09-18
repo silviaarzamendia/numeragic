@@ -198,7 +198,7 @@ class TarotCalculator {
     }
 
     getCardDisplayName(card) {
-       if (card.type === 'major') {
+        if (card.type === 'major') {
             return `${card.number}. ${card.name}`;
         } else {
             return `${card.name}`;
@@ -331,8 +331,15 @@ class TarotCalculator {
         resultCard.style.display = 'block';
         document.getElementById('clearSearch').style.display = 'inline-block';
 
-        // Scroll suave al resultado
-        resultCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        // Scroll suave al resultado con offset para el navbar
+        const navbarHeight = 80; // Ajusta según la altura de tu navbar
+        const elementPosition = resultCard.getBoundingClientRect().top + window.pageYOffset;
+        const offsetPosition = elementPosition - navbarHeight;
+
+        window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+        });
     }
 
     getImagePath(card) {
