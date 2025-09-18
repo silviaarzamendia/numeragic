@@ -36,7 +36,7 @@ include 'includes/header.php';
             <p>We always draw it in upright position, <br>but we show both meanings: upright and reversed.</p>
 
             <div class="button-group">
-                <button type="button" id="randomCard" class="btn-secondary">
+                <button type="button" id="randomCard" class="btn-secondary tarot-btn">
                     🔮 Surprise Me
                 </button>
                 <button type="button" id="clearSearch" class="btn-outline" style="display: none;">
