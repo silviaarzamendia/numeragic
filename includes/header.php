@@ -99,7 +99,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=2.6">
+    <link rel="stylesheet" href="/css/styles.css?v=2.7">
     <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.8">
 </head>
 <body>
@@ -136,42 +136,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <div class="nav-menu" id="navMenu">
                 <a href="/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🏠</span>
+                    <span class="nav-icon"><img src="/images/inicio.svg" /></span>
                     <span class="nav-text">Inicio</span>
                 </a>
                <a href="/empresas" class="nav-link <?php echo ($current_page == 'empresas') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🏢</span>
+                    <span class="nav-icon"><img src="/images/empresas.svg" /></span>
                     <span class="nav-text">Empresas</span>
                 </a>
                 <a href="/numeros-suerte" class="nav-link <?php echo ($current_page == 'numeros-suerte') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🍀</span>
+                    <span class="nav-icon"><img src="/images/suerte.svg" /></span>
                     <span class="nav-text">Suerte</span>
                     </a>
                     
                 <a href="/nombres-personales" class="nav-link <?php echo ($current_page == 'nombres-personales') ? 'active' : ''; ?>">
-                    <span class="nav-icon">✨</span>
+                    <span class="nav-icon"><img src="/images/nombres.svg" /></span>
                     <span class="nav-text">Nombres</span>
                 </a>
                 <a href="/numero-vida" class="nav-link <?php echo ($current_page == 'numero-vida') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🛤️</span>
+                    <span class="nav-icon"><img src="/images/camino.svg" /></span>
                     <span class="nav-text">Camino</span>
                 </a>
                 <a href="/numero-personalidad" class="nav-link <?php echo ($current_page == 'numero-personalidad') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🎭</span>
+                    <span class="nav-icon"><img src="/images/personalidad.svg" /></span>
                     <span class="nav-text">Personalidad</span>
                 </a>
                 <a href="/compatibilidad" class="nav-link <?php echo ($current_page == 'compatibilidad') ? 'active' : ''; ?>">
-                    <span class="nav-icon">💕</span>
+                    <span class="nav-icon"><img src="/images/compatibilidad.svg" /></span>
                     <span class="nav-text">Compatibilidad</span>
                 </a>
                  <a href="/tarot" class="nav-link <?php echo ($current_page == 'tarot') ? 'active' : ''; ?>">
-                    <span class="nav-icon">🔮</span>
+                    <span class="nav-icon"><img src="/images/tarot.svg" /></span>
                     <span class="nav-text">Tarot</span>
                 </a>
                 
                 
                 <a href="/blog" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
-                    <span class="nav-icon">📚</span>
+                    <span class="nav-icon"><img src="/images/blog.svg" /></span>
                     <span class="nav-text">Blog</span>
                 </a>
                 
