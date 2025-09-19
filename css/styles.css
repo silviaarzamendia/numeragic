@@ -16,6 +16,12 @@ button {
     font-family: "Urbanist", sans-serif;
 }
 
+.logo-home{
+     width: 100%; 
+     max-width: 430px; 
+     margin-bottom: 30px
+}
+
 /* ========== MENÚ DE NAVEGACIÓN ========== */
 .main-nav {
     position: fixed;

@@ -17,7 +17,7 @@ include 'includes/header.php';
 <div class="container">
         <!-- Header Principal -->
         <header class="header">
-            <img src="/images/logo-numeragic-blanco.svg" alt="Numeragic" class="logo" style=" width: 100%; max-width: 460px;">
+            <img src="/images/logo-numeragic-blanco.svg" alt="Numeragic" class="logo-home" >
             <p>Calculadoras de numerología gratuitas para descubrir tu energía numerológica</p>
         </header>
 
