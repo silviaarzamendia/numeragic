@@ -464,6 +464,11 @@ button {
         display: block !important;
     }
 
+    .language-selector .flag-icon img{
+        width: 100%;
+        max-width: 20px;
+    }
+
     .language-selector .lang-text {
         font-size: 1em !important;
         display: block !important;

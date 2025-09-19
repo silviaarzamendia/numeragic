@@ -112,7 +112,7 @@ if (!isset($current_page)) $current_page = "";
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=2.7">
+    <link rel="stylesheet" href="/css/styles.css?v=2.8">
     <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.6">
 </head>
 <body class="<?php echo $current_page; ?>">
@@ -189,15 +189,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <!-- Seletor de idiomas -->
                 <div class="language-selector"> 
                     <a href="<?php echo getCurrentPageEnglishUrl(); ?>" class="language-link" title="English version">
-                        <span class="flag-icon">🇺🇸</span>
+                        <span class="flag-icon"><img src="/images/en.svg" /></span>
                         <span class="lang-text">EN</span>
                     </a>
                     <a href="<?php echo getCurrentPageSpanishUrl(); ?>" class="language-link" title="Versión en español">
-                        <span class="flag-icon">🇪🇸</span>
+                        <span class="flag-icon"><img src="/images/es.svg" /></span>
                         <span class="lang-text">ES</span>
                     </a>
                     <a href="<?php echo getCurrentPageBrazilianUrl(); ?>" class="language-link active" title="Versão em português">
-                        <span class="flag-icon">🇧🇷</span>
+                        <span class="flag-icon"><img src="/images/br.svg" /></span>
                         <span class="lang-text">BR</span>
                     </a>
                 </div>
