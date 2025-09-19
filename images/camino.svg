@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 24.2.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#51606A;}
+	.st1{fill:#3F4852;}
+	.st2{fill:#FFC363;}
+	.st3{fill:#FFDC75;}
+	.st4{fill:#8ACC5E;}
+	.st5{fill:#4EC251;}
+	.st6{fill:#48A763;}
+</style>
+<g>
+	<path class="st0" d="M0,320.8V193.3h63.7l31.9,63.7h47.8l46.9,93.7L0,320.8z"/>
+	<path class="st1" d="M512,320.8V193.3h-63.7l-31.9,63.7h-47.8l-46.9,93.7L512,320.8z"/>
+	<path class="st2" d="M304.9,320.8l95.6,95.6V512H256l-45-95.6l45-95.6H304.9z"/>
+	<path class="st3" d="M207.1,320.8l-95.6,95.6V512H256V320.8H207.1z"/>
+	<path class="st4" d="M0,320.8V512h111.5l95.6-191.2H0z"/>
+	<path class="st5" d="M304.9,320.8L400.5,512H512V320.8H304.9z"/>
+	<path class="st6" d="M433.3,433.3h30v30h-30V433.3z"/>
+	<g>
+		<path class="st5" d="M48.7,433.3h30v30h-30V433.3z"/>
+		<path class="st5" d="M80.6,369.5h30v30h-30V369.5z"/>
+	</g>
+</g>
+</svg>
