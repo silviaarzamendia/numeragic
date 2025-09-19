@@ -25,7 +25,7 @@ include 'includes/header.php';
         <section class="calculators-grid">
             <!-- Empresas (tu calculadora principal) -->
             <a href="/empresas" class="calculator-card calculator-nav-link" data-calculator="empresas">
-                <span class="calculator-icon">🏢</span>
+                <span class="calculator-icon"><img src="/images/empresas.svg" style="max-width: 80px;"></span>
                 <h3>Numerología Empresarial</h3>
                 <p>Descubre la energía numerológica de tu empresa y encuentra el nombre perfecto para tu negocio</p>
                 <span class="calculator-badge">Ver calculadora</span>
@@ -33,7 +33,7 @@ include 'includes/header.php';
 
             <!-- Nombres Personales -->
             <a href="/nombres-personales" class="calculator-card calculator-nav-link" data-calculator="nombres-personales">
-                <span class="calculator-icon">✨</span>
+                <span class="calculator-icon"><img src="/images/nombres.svg" style="max-width: 80px;"></span>
                 <h3>Nombres Personales</h3>
                 <p>Calcula tu número de destino y descubre las características de tu personalidad según la numerología</p>
                 <span class="calculator-badge">Ver calculadora</span>
@@ -41,7 +41,7 @@ include 'includes/header.php';
 
             <!-- Número de Vida -->
             <a href="/numero-vida" class="calculator-card calculator-nav-link" data-calculator="numero-vida">
-                <span class="calculator-icon">🛤️</span>
+                <span class="calculator-icon"><img src="/images/camino.svg" style="max-width: 80px;"></span>
                 <h3>Número de Vida</h3>
                 <p>Encuentra tu camino de vida y el propósito que viniste a cumplir en esta existencia</p>
                 <span class="calculator-badge">Ver calculadora</span>
@@ -49,7 +49,7 @@ include 'includes/header.php';
 
             <!-- Compatibilidad -->
             <a href="/compatibilidad" class="calculator-card calculator-nav-link" data-calculator="compatibilidad">
-                <span class="calculator-icon">💕</span>
+                <span class="calculator-icon"><img src="/images/compatibilidad.svg" style="max-width: 80px;"></span>
                 <h3>Compatibilidad de Pareja</h3>
                 <p>Analiza la compatibilidad numerológica entre dos personas y descubre su potencial amoroso</p>
                 <span class="calculator-badge">Ver calculadora</span>
@@ -57,7 +57,7 @@ include 'includes/header.php';
 
             <!-- Personalidad -->
             <a href="/numero-personalidad" class="calculator-card calculator-nav-link" data-calculator="numero-personalidad">
-                <span class="calculator-icon">🎭</span>
+                <span class="calculator-icon"><img src="/images/personalidad.svg" style="max-width: 80px;"></span>
                 <h3>Número de Personalidad</h3>
                 <p>Descubre cómo te perciben los demás y cuál es tu imagen exterior según la numerología</p>
                 <span class="calculator-badge">Ver calculadora</span>
@@ -65,7 +65,7 @@ include 'includes/header.php';
 
             <!-- Números de la Suerte -->
             <a href="/numeros-suerte" class="calculator-card calculator-nav-link" data-calculator="numeros-suerte">
-                <span class="calculator-icon">🍀</span>
+                <span class="calculator-icon"><img src="/images/suerte.svg" style="max-width: 80px;"></span>
                 <h3>Números de la Suerte</h3>
                 <p>Encuentra tus números personales de la suerte basados en tu fecha de nacimiento y nombre</p>
                 <span class="calculator-badge">Ver calculadora</span>
@@ -74,14 +74,15 @@ include 'includes/header.php';
 
         <!-- Sección del Tarot -->
         <section class="oracle-section" data-calculator="tarot">
-            <h2>🔮 Guía de Tarot Rider-Waite</h2>
+            <img src="/images/tarot.svg" style="max-width: 80px;">    
+            <h2>Guía de Tarot Rider-Waite</h2>
             <p>¿Quieres aprender tarot o consultar una carta específica? Descubre el significado de las 78 cartas del tarot más popular del mundo</p>
             <a href="/tarot" class="oracle-btn">Ver Tarot</a>
         </section>
 
         <!-- Sección del Blog -->
         <section class="blog-section">
-            <h2>📚 Últimas notas sobre numerología</h2>
+            <h2><img src="/images/blog.svg" style="max-width: 40px;"> Últimas notas sobre numerología</h2>
             
             <div class="blog-articles">
                 <?php if (!empty($recent_posts)): ?>

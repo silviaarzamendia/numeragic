@@ -74,7 +74,7 @@ include 'includes/header.php';
 
         <!-- Seção do Oráculo (menos proeminente) -->
         <section class="oracle-section" data-calculator="tarot">
-            <img src="/images/tarot.svg" style="max-width: 40px;">
+            <img src="/images/tarot.svg" style="max-width: 80px;">
             <h2>Guia de Tarot Rider-Waite</h2>
             <p>Quer aprender tarot ou consultar uma carta específica? Descubra o significado das 78 cartas do tarot mais popular do mundo</p>
             <a href="tarot" class="oracle-btn">Ver Tarot</a>

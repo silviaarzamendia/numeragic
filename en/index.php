@@ -25,7 +25,7 @@ include 'includes/header.php';
         <section class="calculators-grid">
             <!-- Business (your main calculator) -->
             <a href="/en/business" class="calculator-card calculator-nav-link" data-calculator="empresas">
-                <span class="calculator-icon">🏢</span>
+                <span class="calculator-icon"><img src="/images/empresas.svg" style="max-width: 80px;"></span>
                 <h3>Business Numerology</h3>
                 <p>Discover your company's numerological energy and find the perfect name for your business</p>
                 <span class="calculator-badge">View calculator</span>
@@ -33,7 +33,7 @@ include 'includes/header.php';
 
             <!-- Personal Names -->
             <a href="/en/personal-names" class="calculator-card calculator-nav-link" data-calculator="nombres-personales">
-                <span class="calculator-icon">✨</span>
+                <span class="calculator-icon"><img src="/images/nombres.svg" style="max-width: 80px;"></span>
                 <h3>Personal Names</h3>
                 <p>Calculate your destiny number and discover your personality traits according to numerology</p>
                 <span class="calculator-badge">View calculator</span>
@@ -41,7 +41,7 @@ include 'includes/header.php';
 
             <!-- Life Path Number -->
             <a href="/en/life-path" class="calculator-card calculator-nav-link" data-calculator="numero-vida">
-                <span class="calculator-icon">🛤️</span>
+                <span class="calculator-icon"><img src="/images/camino.svg" style="max-width: 80px;"></span>
                 <h3>Life Path Number</h3>
                 <p>Find your life path and the purpose you came to fulfill in this existence</p>
                 <span class="calculator-badge">View calculator</span>
@@ -49,7 +49,7 @@ include 'includes/header.php';
 
             <!-- Compatibility -->
             <a href="/en/compatibility" class="calculator-card calculator-nav-link" data-calculator="compatibilidad">
-                <span class="calculator-icon">💕</span>
+                <span class="calculator-icon"><img src="/images/compatibilidad.svg" style="max-width: 80px;"></span>
                 <h3>Couple Compatibility</h3>
                 <p>Analyze the numerological compatibility between two people and discover their love potential</p>
                 <span class="calculator-badge">View calculator</span>
@@ -57,7 +57,7 @@ include 'includes/header.php';
 
             <!-- Personality -->
             <a href="/en/personality-number" class="calculator-card calculator-nav-link" data-calculator="numero-personalidad">
-                <span class="calculator-icon">🎭</span>
+                <span class="calculator-icon"><img src="/images/personalidad.svg" style="max-width: 80px;"></span>
                 <h3>Personality Number</h3>
                 <p>Discover how others perceive you and what your outer image is according to numerology</p>
                 <span class="calculator-badge">View calculator</span>
@@ -65,7 +65,7 @@ include 'includes/header.php';
 
             <!-- Lucky Numbers -->
             <a href="/en/lucky-numbers" class="calculator-card calculator-nav-link" data-calculator="numeros-suerte">
-                <span class="calculator-icon">🍀</span>
+                <span class="calculator-icon"><img src="/images/suerte.svg" style="max-width: 80px;"></span>
                 <h3>Lucky Numbers</h3>
                 <p>Find your personal lucky numbers based on your birth date and name</p>
                 <span class="calculator-badge">View calculator</span>
@@ -74,14 +74,15 @@ include 'includes/header.php';
 
         <!-- Oracle Section (less prominent) -->
         <section class="oracle-section" data-calculator="tarot">
-            <h2>🔮 Rider-Waite Tarot Guide</h2>
+            <img src="/images/tarot.svg" style="max-width: 80px;">
+            <h2>Rider-Waite Tarot Guide</h2>
             <p>Want to learn tarot or consult a specific card? Discover the meaning of the 78 cards from the world's most popular tarot deck</p>
             <a href="tarot" class="oracle-btn">View Tarot</a>
         </section>
 
         <!-- Blog Section -->
         <section class="blog-section">
-            <h2>📚 Latest numerology posts</h2>
+            <h2><img src="/images/blog.svg" style="max-width: 40px;"> Latest numerology posts</h2>
             
             <div class="blog-articles">
                 <?php if (!empty($recent_posts)): ?>
