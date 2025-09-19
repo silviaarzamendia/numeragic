@@ -60,6 +60,8 @@ button {
     gap: 3px;
     align-items: center;
 }
+
+
 .nav-logo .logo{
     width: 90%;
 }
@@ -99,7 +101,10 @@ button {
     font-size: 1.2em;
     margin-bottom: 2px;
 }
-
+.nav-icon img{
+    width: 100%;
+    max-width: 20px;
+}
 .nav-text {
     font-size: 0.85em;
     font-weight: 500;
