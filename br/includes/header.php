@@ -112,7 +112,7 @@ if (!isset($current_page)) $current_page = "";
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=2.8">
+    <link rel="stylesheet" href="/css/styles.css?v=2.9">
     <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.6">
 </head>
 <body class="<?php echo $current_page; ?>">
