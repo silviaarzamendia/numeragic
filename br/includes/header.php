@@ -112,7 +112,7 @@ if (!isset($current_page)) $current_page = "";
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=2.10">
+    <link rel="stylesheet" href="/css/styles.css?v=2.11">
     <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.6">
 </head>
 <body class="<?php echo $current_page; ?>">
@@ -138,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <nav class="main-nav">
         <div class="nav-container">
             <div class="nav-logo">
-                <a href="/br/numeros-sorte" title="Ir para a página principal do Numeragic - Calculadora de numerologia">
+                <a href="/br/" title="Ir para a página principal do Numeragic - Calculadora de numerologia">
                     <img src="/images/logo-numeragic.svg" 
                          alt="Numeragic - Números da Sorte e Calculadoras de Numerologia" 
                          class="logo">
