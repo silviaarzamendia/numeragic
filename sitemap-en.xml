@@ -4,9 +4,9 @@
     <!-- Página principal inglés - NUEVA HOME (Numerological Oracle) -->
     <url>
         <loc>https://numeragic.com/en/</loc>
-        <lastmod>2025-06-22T10:00:00Z</lastmod>
+        <lastmod>2025-10-21T10:00:00Z</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>1.0</priority>
+        <priority>0.9</priority>
     </url>
     
     <!-- RESTAURADA: Lucky Numbers (antigua home) -->
@@ -71,12 +71,18 @@
     <!-- Blog inglés -->
     <url>
         <loc>https://numeragic.com/en/blog/</loc>
-        <lastmod>2025-06-22T10:00:00Z</lastmod>
+        <lastmod>2025-10-21T10:00:00Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <!-- Artículos del blog en inglés -->
+    <url>
+        <loc>https://numeragic.com/en/blog/does-numerology-work-business-names</loc>
+        <lastmod>2025-10-21T10:00:00Z</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
     <url>
         <loc>https://numeragic.com/en/blog/why-take-couple-compatibility-test-complete-guide</loc>
         <lastmod>2025-07-08T10:00:00Z</lastmod>

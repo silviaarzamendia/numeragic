@@ -4,7 +4,7 @@
     <!-- Página principal español - NUEVA HOME (Oracle Numerológico) -->
     <url>
         <loc>https://numeragic.com/</loc>
-        <lastmod>2025-06-22T10:00:00Z</lastmod>
+        <lastmod>2025-10-21T10:00:00Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -71,12 +71,18 @@
     <!-- Blog español -->
     <url>
         <loc>https://numeragic.com/blog/</loc>
-        <lastmod>2025-06-22T10:00:00Z</lastmod>
+        <lastmod>2025-10-21T10:00:00Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <!-- Artículos del blog en español -->
+    <url>
+        <loc>https://numeragic.com/blog/sirve-numerologia-elegir-nombre-empresa</loc>
+        <lastmod>2025-10-21T10:00:00Z</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
     <url>
         <loc>https://numeragic.com/blog/test-compatibilidad-pareja-guia-completa</loc>
         <lastmod>2025-07-08T10:00:00Z</lastmod>
