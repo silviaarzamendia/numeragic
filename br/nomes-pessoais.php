@@ -40,12 +40,41 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
-    <h3>O que é o Número do Destino?</h3>
-    <p>O número do destino, também conhecido como número de expressão, é calculado usando seu nome completo de nascimento. Revela seu propósito de vida, talentos naturais e o caminho que deve seguir para alcançar seu máximo potencial.</p>
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>Por que é importante conhecer seu número do destino?</h3>
+    <p>Seu número do destino é como um mapa pessoal que revela seus talentos inatos e o caminho onde sua energia flui naturalmente. Não te diz o que fazer com sua vida, mas sim te ajuda a entender por que certas atividades são mais fáceis ou satisfatórias para você do que outras.</p>
     
-    <h4>Como é calculado?</h4>
-    <p>São somados os valores numerológicos de todas as letras do seu nome completo (nomes e sobrenomes) e reduzidos a um único dígito, exceto os números mestres 11, 22 e 33.</p>
+    <p>Conhecer seu número do destino permite tomar decisões mais alinhadas com quem você realmente é. Por exemplo, se seu número indica energia criativa e comunicativa, forçar-se a trabalhar em um ambiente puramente técnico e isolado pode gerar frustração. Não significa que você não possa fazê-lo, mas reconhecer sua natureza te ajuda a buscar o equilíbrio correto.</p>
+    
+    <p>É uma ferramenta de autoconhecimento que valida o que você provavelmente já intuía sobre si mesmo, dando-lhe a linguagem para entendê-lo e comunicá-lo melhor.</p>
+</aside>
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>Como se calcula o número do destino?</h3>
+<p>O número do destino é calculado somando os valores numerológicos de todas as letras do seu nome completo de nascimento (tal como aparece na sua certidão de nascimento) e reduzindo o resultado a um único dígito, exceto os números mestres 11, 22 e 33.</p>
+
+<h4>Exemplo passo a passo:</h4>
+<p>Suponhamos que seu nome completo seja <strong>"MARIA SANTOS"</strong></p>
+
+<p><strong>MARIA:</strong></p>
+<ul style="list-style: none; padding-left: 25px; margin: 10px 0; font-family: monospace;">
+    <li>M = 4, A = 1, R = 9, I = 9, A = 1</li>
+    <li>4 + 1 + 9 + 9 + 1 = 24 → 2 + 4 = 6</li>
+</ul>
+
+<p><strong>SANTOS:</strong></p>
+<ul style="list-style: none; padding-left: 25px; margin: 10px 0; font-family: monospace;">
+    <li>S = 1, A = 1, N = 5, T = 2, O = 6, S = 1</li>
+    <li>1 + 1 + 5 + 2 + 6 + 1 = 16 → 1 + 6 = 7</li>
+</ul>
+
+<p><strong>Resultado final:</strong></p>
+<ul style="list-style: none; padding-left: 25px; margin: 10px 0;">
+    <li>MARIA (6) + SANTOS (7) = 13 → 1 + 3 = <strong style="color: #2E86AB; font-size: 1.2em;">4</strong></li>
+</ul>
+
+<p>Neste exemplo, o número do destino seria <strong>4</strong>, que representa estabilidade, construção e organização.</p>
+
+<p style="font-style: italic; color: #666; margin-top: 15px;"><strong>Nota importante:</strong> Sempre use seu nome completo legal, tal como aparece em documentos oficiais. Apelidos ou nomes artísticos têm sua própria energia, mas seu número do destino é calculado com seu nome de nascimento.</p>
     
     <h4>O que revela seu número do destino:</h4>
     <ul>
@@ -62,71 +91,34 @@ include 'includes/header.php';
     <p><strong>Número da Vida:</strong> Baseado na sua data de nascimento e revela seu caminho de vida. <a href="/br/caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
     <p><strong>Número da Personalidade:</strong> Baseado apenas nas consoantes do seu nome. <a href="/br/numero-personalidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
     
-    <div class="brasil-examples">
-        <h4>🇧🇷 Exemplos de nomes brasileiros:</h4>
-        <div class="name-examples">
-            <div class="example-item">
-                <strong>João Carlos Silva</strong>
-                <p>Nome típico brasileiro com forte energia de liderança e determinação.</p>
-            </div>
-            <div class="example-item">
-                <strong>Maria Fernanda Santos</strong>
-                <p>Combinação harmoniosa que transmite criatividade e sensibilidade.</p>
-            </div>
-            <div class="example-item">
-                <strong>Pedro Henrique Oliveira</strong>
-                <p>Nome com energia estável e organizadora, ideal para negócios.</p>
-            </div>
-            <div class="example-item">
-                <strong>Ana Beatriz Costa</strong>
-                <p>Combinação que favorece comunicação e relacionamentos interpessoais.</p>
-            </div>
-        </div>
-    </div>
     
-    <h4>💡 Dicas para brasileiros:</h4>
-    <ul>
-        <li><strong>Use o nome completo:</strong> Inclua todos os nomes como aparecem nos documentos</li>
-        <li><strong>Considere apelidos:</strong> Se sempre usou um apelido, pode calcular também para comparar</li>
-        <li><strong>Nomes compostos:</strong> João Carlos, Maria Fernanda, etc. contam como um único nome</li>
-        <li><strong>Acentos não importam:</strong> José = Jose para fins numerológicos</li>
-        <li><strong>Conectores familiares:</strong> "de", "da", "dos" também entram no cálculo</li>
-    </ul>
 </aside>
 
-<section class="card related-tools">
-    <h3>🔮 Complete sua análise numerológica</h3>
-    <div class="tools-grid">
-        <div class="tool-card">
-            <span class="tool-icon">🛤️</span>
-            <h4>Caminho de Vida</h4>
-            <p>Descubra seu caminho de vida baseado na sua data de nascimento e entenda seu propósito maior.</p>
-            <a href="/br/caminho-vida" class="tool-link">Calcular caminho</a>
-        </div>
-        <div class="tool-card">
-            <span class="tool-icon">👁️</span>
-            <h4>Número da Personalidade</h4>
-            <p>Entenda como você é percebido pelos outros através do seu número da personalidade.</p>
-            <a href="/br/numero-personalidade" class="tool-link">Ver personalidade</a>
-        </div>
-        <div class="tool-card">
-            <span class="tool-icon">💕</span>
-            <h4>Compatibilidade</h4>
-            <p>Analise a compatibilidade numerológica entre você e seu parceiro, amigo ou familiar.</p>
-            <a href="/br/compatibilidade" class="tool-link">Verificar compatibilidade</a>
-        </div>
-        <div class="tool-card">
-            <span class="tool-icon">🍀</span>
-            <h4>Números da Sorte</h4>
-            <p>Encontre seus números pessoais da sorte para usar em decisões importantes da vida.</p>
-            <a href="/br/" class="tool-link">Gerar números</a>
-        </div>
-    </div>
-</section>
 
-<footer class="disclaimer">
-    <p><strong>📌 Importante:</strong> A numerologia é uma ferramenta de autoconhecimento e reflexão pessoal. Use-a como guia complementar junto com sua intuição e experiência de vida. O número do destino oferece insights valiosos, mas lembre-se de que você sempre tem livre arbítrio para escolher seu caminho.</p>
-</footer>
+<aside class="card info-section">
+    <h3>Como usar seu número do destino na vida prática?</h3>
+    
+    <h4>🎓 Para orientação vocacional:</h4>
+    <p>Se você está escolhendo carreira ou considerando uma mudança profissional, seu número do destino te dá pistas sobre ambientes e atividades onde sua energia natural flui melhor. Um número 3 provavelmente se sentirá mais realizado em áreas criativas ou comunicativas, enquanto um número 8 pode se destacar em finanças ou gestão empresarial.</p>
+    
+    <h4>💭 Para autoconhecimento e desenvolvimento pessoal:</h4>
+    <p>Entender seu número te ajuda a ser mais compassivo consigo mesmo. Se seu número indica sensibilidade e criatividade (como o 2 ou o 6), reconhecer isso permite que você pare de se julgar por não ser "mais duro" ou "mais competitivo", e em vez disso honre suas forças naturais de empatia e colaboração.</p>
+    
+    <h4>❤️ Para melhorar relacionamentos:</h4>
+    <p>Conhecer seu número e o das pessoas próximas te ajuda a entender diferenças de personalidade. Não para justificar comportamentos, mas para se comunicar melhor. Se seu número é 1 (independente) e seu parceiro é 6 (orientado à família), entender essas energias ajuda a navegar conflitos com mais compreensão.</p>
+    
+    <h4>💡 A forma correta de usá-lo:</h4>
+    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+        <li>✅ Use-o como ferramenta de autoconhecimento e validação</li>
+        <li>✅ Permita que confirme o que você já intuía sobre si</li>
+        <li>✅ Aplique-o para entender melhor suas reações e preferências</li>
+        <li>❌ Não o use como desculpa ("sou assim por causa do meu número")</li>
+        <li>❌ Não limite seu crescimento baseando-se só em numerologia</li>
+        <li>❌ Não tome decisões importantes exclusivamente por isso</li>
+    </ul>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: seu número do destino descreve tendências naturais, não limitações. Você pode desenvolver qualquer habilidade com esforço e prática, mas conhecer sua energia natural te ajuda a trabalhar a favor dela, não contra ela.</p>
+</aside>
 
 <?php include 'includes/footer.php'; ?>
 
