@@ -21,6 +21,39 @@ include 'includes/header.php';
             <p>Calculadoras de numerología gratuitas para descubrir tu energía numerológica</p>
         </header>
 
+
+        <!-- Bloque Educativo sobre Numerología -->
+        <section class="intro-section" style="background: white; border-radius: 20px; padding: 40px; margin-bottom: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); text-align: center;">
+            <div style="font-size: 3em; margin-bottom: 20px;">✨</div>
+            
+            <h2 style="color: #2E86AB; font-size: 1.8em; margin-bottom: 20px; font-weight: 600;">¿Qué es la Numerología y Cómo Puede Ayudarte?</h2>
+            
+            <div style="text-align: left; max-width: 700px; margin: 0 auto; color: #4a5568; line-height: 1.7;">
+                <p style="margin-bottom: 15px;">
+                    La numerología es una herramienta ancestral que te ayuda a descubrir la energía que los números tienen en tu vida. Cada número del 1 al 9 tiene una vibración única, y cuando aplicamos esta sabiduría a tu nombre, fecha de nacimiento o incluso al nombre de tu empresa, podemos revelar información valiosa sobre tu camino y propósito.
+                </p>
+                
+                <p style="margin-bottom: 15px;">
+                    ¿Alguna vez sentiste que ciertos nombres o fechas "resuenan" contigo de manera especial? Eso no es casualidad. <strong style="color: #2E86AB;">La numerología te ayuda a validar lo que tu intuición ya sabe.</strong> No se trata de predecir el futuro, sino de entender mejor la energía que te rodea para tomar decisiones más alineadas con quien realmente eres.
+                </p>
+                
+                <h3 style="color: #2d3748; font-size: 1.3em; margin: 25px 0 15px 0; font-weight: 600;">¿Para qué sirve la numerología?</h3>
+                
+                <p style="margin-bottom: 10px;">Nuestras calculadoras gratuitas te permiten explorar diferentes aspectos de tu vida:</p>
+                
+                <ul style="list-style: none; padding-left: 0; margin-bottom: 20px;">
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">✨ Descubrir tu número de personalidad y entender tus talentos naturales</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">🏢 Encontrar el nombre perfecto para tu empresa que vibre con su verdadera misión</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">💕 Analizar la compatibilidad energética entre personas</li>
+                    <li style="padding: 8px 0;">🔮 Identificar tu camino de vida y propósito personal</li>
+                </ul>
+                
+                <p style="text-align: center; font-weight: 500; color: #2E86AB; font-size: 1.05em;">
+                    Todo lo que necesitas es tu nombre completo o fecha de nacimiento. Los cálculos son instantáneos, gratuitos y completamente privados. Comienza explorando cualquiera de nuestras calculadoras y descubre qué tienen los números para revelarte.
+                </p>
+            </div>
+        </section>
+
         <!-- Grid Principal de Calculadoras -->
         <section class="calculators-grid">
             <!-- Empresas (tu calculadora principal) -->
