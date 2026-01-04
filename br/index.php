@@ -9,7 +9,7 @@ require_once '../blog-system/config/database.php';
 require_once '../blog-system/classes/BlogManager.php';
 
 $blog_manager = new BlogManager();
-$recent_posts = $blog_manager->getRecentPostsForHome('br', 2);
+$recent_posts = $blog_manager->getRecentPostsForHome('br', 6);
 
 include 'includes/header.php';
 ?>
@@ -25,54 +25,79 @@ include 'includes/header.php';
         <section class="calculators-grid">
             <!-- Empresas (sua calculadora principal) -->
             <a href="/br/empresas" class="calculator-card calculator-nav-link" data-calculator="empresas">
-                <span class="calculator-icon"><img src="/images/empresas.svg" style="max-width: 80px;"></span>
-                <h3>Numerologia Empresarial</h3>
-                <p>Descubra a energia numerológica da sua empresa e encontre o nome perfeito para seu negócio</p>
-                <span class="calculator-badge">Ver calculadora</span>
+                <h3><img src="/images/empresas.svg" style="max-width: 30px;">Numerologia Empresarial</h3>
+                <p>Descubra a energia numerológica da sua empresa e encontre o nome perfeito para seu negócio. Por exemplo, se sua empresa se chama 'Luna Digital', calcularemos sua vibração numerológica e te diremos se está alinhada com sua missão.</p>
+<p>Ideal para empreendedores que buscam um nome que ressoe com seu propósito.</p>
+                <span class="calculator-badge">Ver Calculadora Empresarial</span>
             </a>
 
             <!-- Nomes Pessoais -->
             <a href="/br/nomes-pessoais" class="calculator-card calculator-nav-link" data-calculator="nombres-personales">
-                <span class="calculator-icon"><img src="/images/nombres.svg" style="max-width: 80px;"></span>
-                <h3>Nomes Pessoais</h3>
-                <p>Calcule seu número do destino e descubra as características da sua personalidade segundo a numerologia</p>
-                <span class="calculator-badge">Ver calculadora</span>
+                <h3><img src="/images/nombres.svg" style="max-width: 30px;"> Nomes Pessoais</h3>
+                <p>Calcule seu número do destino e descubra as características da sua personalidade segundo a numerologia. Por exemplo, se você se chama 'Maria Gonzalez', revelaremos que talentos naturais você tem e como os outros te percebem.</p>
+<p>Conheça a energia do seu nome e entenda melhor quem você realmente é.</p>
+                <span class="calculator-badge">Ver Calculadora de Nomes</span>
             </a>
 
             <!-- Número da Vida -->
             <a href="/br/caminho-vida" class="calculator-card calculator-nav-link" data-calculator="numero-vida">
-                <span class="calculator-icon"><img src="/images/camino.svg" style="max-width: 80px;"></span>
-                <h3>Caminho de Vida</h3>
-                <p>Encontre seu caminho de vida e o propósito que você veio cumprir nesta existência</p>
-                <span class="calculator-badge">Ver calculadora</span>
+                <h3><img src="/images/camino.svg" style="max-width: 30px;"> Caminho de Vida</h3>
+                <p>Encontre seu caminho de vida e o propósito que você veio cumprir nesta existência. Se você nasceu em 15/08/1990, descobrirá qual é sua missão principal e que desafios enfrentará no seu desenvolvimento pessoal.</p>
+<p>Sua data de nascimento revela o mapa da sua vida e destino.</p>
+                <span class="calculator-badge">Ver Calculadora de Vida</span>
             </a>
 
             <!-- Compatibilidade -->
             <a href="/br/compatibilidade" class="calculator-card calculator-nav-link" data-calculator="compatibilidad">
-                <span class="calculator-icon"><img src="/images/compatibilidad.svg" style="max-width: 80px;"></span>
-                <h3>Compatibilidade de Casal</h3>
-                <p>Analise a compatibilidade numerológica entre duas pessoas e descubra seu potencial amoroso</p>
-                <span class="calculator-badge">Ver calculadora</span>
+                <h3><img src="/images/compatibilidad.svg" style="max-width: 30px;"> Compatibilidade de Casal</h3>
+                <p>Analise a compatibilidade numerológica entre duas pessoas e descubra seu potencial amoroso. Por exemplo, compare 'João Pereira' e 'Ana Lopez' para ver se suas energias se complementam ou se precisam trabalhar certos aspectos.</p>
+<p>Ideal para entender melhor seu relacionamento e fortalecer vínculos afetivos.</p>
+                <span class="calculator-badge">Ver Calculadora de Compatibilidade</span>
             </a>
 
             <!-- Personalidade -->
             <a href="/br/numero-personalidade" class="calculator-card calculator-nav-link" data-calculator="numero-personalidad">
-                <span class="calculator-icon"><img src="/images/personalidad.svg" style="max-width: 80px;"></span>
-                <h3>Número da Personalidade</h3>
-                <p>Descubra como os outros te percebem e qual é sua imagem exterior segundo a numerologia</p>
-                <span class="calculator-badge">Ver calculadora</span>
+                <h3><img src="/images/personalidad.svg" style="max-width: 30px;"> Número da Personalidade</h3>
+                <p>Descubra como os outros te percebem e qual é sua imagem exterior segundo a numerologia. Seu número da personalidade revela a primeira impressão que você causa e como é visto no âmbito social e profissional.</p>
+<p>Conheça a máscara que você mostra ao mundo e aprenda a usá-la conscientemente.</p>
+                <span class="calculator-badge">Ver Calculadora de Personalidade</span>
             </a>
 
             <!-- Números da Sorte -->
             <a href="/br/numeros-sorte" class="calculator-card calculator-nav-link" data-calculator="numeros-suerte">
-                <span class="calculator-icon"><img src="/images/suerte.svg" style="max-width: 80px;"></span>
-                <h3>Números da Sorte</h3>
-                <p>Encontre seus números pessoais da sorte baseados na sua data de nascimento e nome</p>
-                <span class="calculator-badge">Ver calculadora</span>
+                <h3><img src="/images/suerte.svg" style="max-width: 30px;"> Números da Sorte</h3>
+                <p>Encontre seus números pessoais da sorte baseados na sua data de nascimento e nome. Estes números têm uma vibração especial com você e podem te ajudar em decisões importantes, sorteios ou simplesmente como guia energética.</p>
+<p>Descubra quais números levam sua assinatura vibratória e use-os a seu favor.</p>
+                <span class="calculator-badge">Ver Calculadora da Sorte</span>
             </a>
         </section>
 
-        <!-- Seção do Oráculo (menos proeminente) -->
+        <!-- Bloco Educativo sobre Numerologia -->
+<section class="intro-section" style="border-radius: 20px;padding: 40px;margin-bottom: 40px;text-align: center;border: 1px solid rgba(255,255,255,0.3); background: none; box-shadow: none;">
+    
+    <h2 style="color: #f7c50e;font-size: 2em;margin-bottom: 25px;font-weight: 600;">Alguma vez você sentiu que certos nomes ou datas "ressoam" com você de maneira especial?</h2>
+    
+    <div style="text-align: center;max-width: 700px;margin: 0 auto;color: white;line-height: 1.8;font-size: 1.1em;letter-spacing: .5px;">
+        
+        <p style="margin-bottom: 20px;font-size: 1.15em;font-weight: 500; color: #ffffff">
+            Isso não é casualidade. <strong style="color: #ffffff;">A numerologia te ajuda a validar o que sua intuição já sabe.</strong>
+        </p>
+        
+        <p style="margin-bottom: 20px;">
+            Não se trata de prever o futuro, mas de entender a energia que te rodeia para tomar decisões mais alinhadas com quem você realmente é.
+        </p>
+        
+        <p style="margin-bottom: 25px;">
+            Cada número de 1 a 9 tem uma vibração única. Quando aplicamos esta sabedoria ao seu <b>nome</b>, <b>data de nascimento</b> ou ao <b>nome da sua empresa</b>, revelamos <b>informação valiosa</b> sobre seu caminho e propósito.
+        </p>
+        
+        <p style="font-weight: 400; font-size: 1.05em; padding: 20px; background: rgba(247, 197, 14, 0.1); border-radius: 15px; border: 1px solid rgba(247, 197, 14, 0.3);">
+            Tudo o que você precisa é <strong style="color: #f7c50e;">seu nome completo ou data de nascimento</strong>. Os cálculos são <strong style="color: #f7c50e;">instantâneos, gratuitos e completamente privados</strong>. 
+        </p>
+    </div>
+</section>
+
+        <!-- Seção do Oráculo  -->
         <section class="oracle-section" data-calculator="tarot">
             <img src="/images/tarot.svg" style="max-width: 80px;">
             <h2>Guia de Tarot Rider-Waite</h2>
