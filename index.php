@@ -75,7 +75,7 @@ include 'includes/header.php';
 
             <!-- Número de Vida -->
             <a href="/numero-vida" class="calculator-card calculator-nav-link" data-calculator="numero-vida">
-                <h3><img src="/images/camino.svg" style="max-width: 30px;"> Número de Vida</h3>
+                <h3><img src="/images/camino.svg" style="max-width: 30px;"> Número<br> de Vida</h3>
                 <p>Encuentra tu camino de vida y el propósito que viniste a cumplir en esta existencia. Si naciste el 15/08/1990, descubrirás cuál es tu misión principal y qué desafíos enfrentarás en tu desarrollo personal.</p>
                 <p>Tu fecha de nacimiento revela el mapa de tu vida y tu destino.</p>
                 <span class="calculator-badge">Ver calculadora de Vida</span>
