@@ -36,7 +36,21 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>How do we calculate your business numerology?</h3>
+    <p>We use the traditional Pythagorean method, where each letter of your business name has a numerical value from 1 to 9. We sum all the values and reduce the result to a single digit (except for master numbers 11, 22, and 33, which retain their special power).</p>
+    
+    <p>For example, if your company is called "LUNA DIGITAL":</p>
+    <ul style="list-style: disc; padding-left: 25px;">
+        <li>L=3, U=3, N=5, A=1 → LUNA = 12 → 1+2 = 3</li>
+        <li>D=4, I=9, G=7, I=9, T=2, A=1, L=3 → DIGITAL = 35 → 3+5 = 8</li>
+        <li>Final result: 3 + 8 = 11 (master number of inspiration)</li>
+    </ul>
+    
+    <p>This number reveals your brand's fundamental energy and helps you understand if it's aligned with your business mission.</p>
+</aside>
+
+<aside class="card info-section"  style="margin-bottom: 30px;">
     <h3>Why is numerology important in business?</h3>
     <p>Business numerology has been used by successful entrepreneurs for decades to make strategic decisions about commercial names, launch dates, and brand strategies.</p>
     
@@ -51,7 +65,35 @@ include 'includes/header.php';
     </ul>
     
     <h4>Examples of famous companies and their numerology:</h4>
-    <p>Many successful companies have numbers that match their industry and business focus. Numerology can explain why certain names resonate so strongly with the public.</p>
+<p>Many successful companies have numbers that perfectly match their industry and purpose. Numerology can explain why certain names resonate so strongly with the public.</p>
+
+<p><strong>Google (7):</strong> The number of knowledge, research and wisdom. Perfect for the world's largest search engine that organizes all available information and promotes learning.</p>
+
+<p><strong>Amazon (7):</strong> Also vibrates with 7, the number of analysis and specialization. Reflects Amazon's obsession with data, optimization and customer experience based on deep research.</p>
+
+<p><strong>Coca-Cola (8):</strong> Number of power, material success and global expansion. Explains its worldwide dominance in the beverage industry and its ability to generate sustained wealth for over a century.</p>
+
+<p><strong>Apple (5):</strong> Energy of freedom, innovation and constant change. Perfectly represents Apple's philosophy of "thinking different" and continually reinventing itself with revolutionary products.</p>
+
+<p><strong>Nike (3):</strong> Number of creativity, inspiring communication and artistic expression. Ideal for a brand that conveys motivation and energy through its iconic advertising campaigns like "Just Do It".</p>
+</aside>
+
+<aside class="card info-section">
+    <h3>Who benefits from business numerology?</h3>
+    
+    <h4>Tech Startups:</h4>
+    <p>If you're launching a startup, the name is critical for your identity. A name with energy 1, 5, or 8 can attract investment and rapid growth. Number 7 works well for tech companies focused on research.</p>
+    
+    <h4>Local Businesses and Ventures:</h4>
+    <p>For neighborhood stores, restaurants or local services, numbers 2, 3, and 6 generate energies of community, creativity and service. They help build lasting connections with your customers.</p>
+    
+    <h4>Creative and Artistic Brands:</h4>
+    <p>Design studios, creative agencies or fashion brands benefit from numbers 3, 6, and 9. These vibrations enhance artistic expression and emotional connection with the public.</p>
+    
+    <h4>Consultancies and Professional Services:</h4>
+    <p>Numbers 4, 7, and 8 convey trust, expertise and solidity. Perfect for consultancies, law firms or financial services that need to project authority and professionalism.</p>
+    
+    <p style="margin-top: 20px; font-style: italic; color: #666;">Remember: numerology is a self-knowledge tool. The most important thing is that your business name genuinely reflects your mission and values. Numbers help you validate if there's energetic coherence.</p>
 </aside>
 
 <?php include 'includes/footer.php'; ?>
