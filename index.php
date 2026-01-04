@@ -93,7 +93,7 @@ include 'includes/header.php';
         </p>
         
         <p style="margin-bottom: 25px;">
-            Cada número del 1 al 9 tiene una vibración única. Cuando aplicamos esta sabiduría a tu <u>nombre</u>, <u>fecha de nacimiento</u> o al <u>nombre de tu empresa</u>, <span style="background: rgba(255,255,255,.2);border-radius: 3px;display: inline-block;padding: 0 14px;">revelamos información valiosa sobre tu camino y propósito.</span>
+            Cada número del 1 al 9 tiene una vibración única. Cuando aplicamos esta sabiduría a tu <b>nombre</b>, <b>fecha de nacimiento</b> o al <b>nombre de tu empresa</b>, revelamos <b>información valiosa</b> sobre tu camino y propósito.
         </p>
         
         <p style="font-weight: 400; font-size: 1.05em; padding: 20px; background: rgba(247, 197, 14, 0.1); border-radius: 15px; border: 1px solid rgba(247, 197, 14, 0.3);">
