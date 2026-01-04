@@ -93,7 +93,7 @@ include 'includes/header.php';
 
             <!-- Números de la Suerte -->
             <a href="/numeros-suerte" class="calculator-card calculator-nav-link" data-calculator="numeros-suerte">
-ee                <h3><img src="/images/suerte.svg" style="max-width: 20px;"> Números de la Suerte</h3>
+               <h3><img src="/images/suerte.svg" style="max-width: 20px;"> Números de la Suerte</h3>
                 <p>Encuentra tus números personales de la suerte basados en tu fecha de nacimiento y nombre</p>
                 <span class="calculator-badge">Ver calculadora</span>
             </a>
