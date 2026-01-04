@@ -40,12 +40,42 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
-    <h3>What is the Destiny Number?</h3>
-    <p>The destiny number, also known as the expression number, is calculated using your full birth name. It reveals your life purpose, natural talents, and the path you should follow to reach your maximum potential.</p>
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>Why is it important to know your destiny number?</h3>
+    <p>Your destiny number is like a personal map that reveals your innate talents and the path where your energy flows naturally. It doesn't tell you what to do with your life, but it helps you understand why certain activities feel easier or more satisfying than others.</p>
     
-    <h4>How is it calculated?</h4>
-    <p>The numerological values of all letters in your full name (first and last names) are added together and reduced to a single digit, except for master numbers 11, 22, and 33.</p>
+    <p>Knowing your destiny number allows you to make decisions more aligned with who you really are. For example, if your number indicates creative and communicative energy, forcing yourself to work in a purely technical and isolated environment might generate frustration. It doesn't mean you can't do it, but recognizing your nature helps you find the right balance.</p>
+    
+    <p>It's a self-knowledge tool that validates what you probably already intuited about yourself, giving you the language to understand and communicate it better.</p>
+</aside>
+
+<aside class="card info-section"  style="margin-bottom: 30px;">
+    <h3>How is the destiny number calculated?</h3>
+<p>The destiny number is calculated by adding the numerological values of all the letters in your full birth name (as it appears on your birth certificate) and reducing the result to a single digit, except for master numbers 11, 22, and 33.</p>
+
+<h4>Step-by-step example:</h4>
+<p>Let's say your full name is <strong>"MARY JOHNSON"</strong></p>
+
+<p><strong>MARY:</strong></p>
+<ul style="list-style: none; padding-left: 25px; margin: 10px 0; font-family: monospace;">
+    <li>M = 4, A = 1, R = 9, Y = 7</li>
+    <li>4 + 1 + 9 + 7 = 21 → 2 + 1 = 3</li>
+</ul>
+
+<p><strong>JOHNSON:</strong></p>
+<ul style="list-style: none; padding-left: 25px; margin: 10px 0; font-family: monospace;">
+    <li>J = 1, O = 6, H = 8, N = 5, S = 1, O = 6, N = 5</li>
+    <li>1 + 6 + 8 + 5 + 1 + 6 + 5 = 32 → 3 + 2 = 5</li>
+</ul>
+
+<p><strong>Final result:</strong></p>
+<ul style="list-style: none; padding-left: 25px; margin: 10px 0;">
+    <li>MARY (3) + JOHNSON (5) = 8 = <strong style="color: #2E86AB; font-size: 1.2em;">8</strong></li>
+</ul>
+
+<p>In this example, the destiny number would be <strong>8</strong>, which represents power, success, and material achievement.</p>
+
+<p style="font-style: italic; color: #666; margin-top: 15px;"><strong>Important note:</strong> Always use your full legal name, as it appears on official documents. Nicknames or stage names have their own energy, but your destiny number is calculated with your birth name.</p>
     
     <h4>What your destiny number reveals:</h4>
     <ul>
@@ -61,6 +91,31 @@ include 'includes/header.php';
     <p><strong>Destiny Number:</strong> Based on your full name and shows your life purpose.</p>
     <p><strong>Life Path Number:</strong> Based on your birth date and reveals your life path. <a href="life-path" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
     <p><strong>Personality Number:</strong> Based only on the consonants of your name. <a href="personality-number" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
+</aside>
+
+<aside class="card info-section">
+    <h3>How to use your destiny number in practical life?</h3>
+    
+    <h4>🎓 For career guidance:</h4>
+    <p>If you're choosing a career or considering a professional change, your destiny number gives you clues about environments and activities where your natural energy flows better. A number 3 will probably feel more fulfilled in creative or communicative areas, while a number 8 may excel in finance or business management.</p>
+    
+    <h4>💭 For self-knowledge and personal development:</h4>
+    <p>Understanding your number helps you be more compassionate with yourself. If your number indicates sensitivity and creativity (like 2 or 6), recognizing this allows you to stop judging yourself for not being "tougher" or "more competitive," and instead honor your natural strengths of empathy and collaboration.</p>
+    
+    <h4>❤️ To improve relationships:</h4>
+    <p>Knowing your number and that of close people helps you understand personality differences. Not to justify behaviors, but to communicate better. If your number is 1 (independent) and your partner is 6 (family-oriented), understanding these energies helps navigate conflicts with more understanding.</p>
+    
+    <h4>💡 The right way to use it:</h4>
+    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+        <li>✅ Use it as a self-knowledge and validation tool</li>
+        <li>✅ Let it confirm what you already intuited about yourself</li>
+        <li>✅ Apply it to better understand your reactions and preferences</li>
+        <li>❌ Don't use it as an excuse ("I'm like this because of my number")</li>
+        <li>❌ Don't limit your growth based only on numerology</li>
+        <li>❌ Don't make important decisions exclusively because of this</li>
+    </ul>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: your destiny number describes natural tendencies, not limitations. You can develop any skill with effort and practice, but knowing your natural energy helps you work with it, not against it.</p>
 </aside>
 
 <?php include 'includes/footer.php'; ?>
