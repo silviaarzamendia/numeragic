@@ -58,19 +58,33 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
-    <h3>¿Qué es el Número de Vida?</h3>
-    <p>El número de vida, también conocido como camino de vida, es el número más importante en tu carta numerológica. Se calcula sumando todos los dígitos de tu fecha de nacimiento completa y representa el camino principal que recorrerás en esta vida.</p>
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>¿Por qué el número de vida es el más importante en numerología?</h3>
+    <p>Tu número de vida es considerado el número más significativo de tu carta numerológica porque se basa en algo que no puede cambiar: tu fecha de nacimiento. Mientras que tu nombre (y por lo tanto tu número de destino) puede variar si cambias tu nombre legalmente, la fecha en que llegaste a este mundo es fija y permanente.</p>
     
-    <h4>¿Cómo se calcula?</h4>
-    <p>Se suman el día, mes y año de tu nacimiento por separado, luego se suman estos resultados hasta obtener un solo dígito (excepto 11, 22 y 33).</p>
-    <p><strong>Ejemplo:</strong> Si naciste el 15/07/1985:</p>
-    <ul style="list-style: decimal; margin-left: 20px;">
-        <li>Día: 1 + 5 = 6</li>
-        <li>Mes: 7</li>
-        <li>Año: 1 + 9 + 8 + 5 = 23 → 2 + 3 = 5</li>
-        <li>Total: 6 + 7 + 5 = 18 → 1 + 8 = 9</li>
-    </ul>
+    <p>Piensa en el número de vida como el "marco" de tu existencia, mientras que el número de destino es la "pintura" que creas dentro de ese marco. Tu número de vida define el escenario general, las lecciones fundamentales y el tipo de experiencias que encontrarás repetidamente a lo largo de tu vida.</p>
+    
+    <p>No determina tu destino, pero sí señala el camino donde tu alma encontrará las mayores oportunidades de crecimiento y evolución. Es como el currículum que tu alma eligió antes de nacer.</p>
+</aside>
+
+<aside class="card info-section"  style="margin-bottom: 30px;">
+    <h3>¿Qué revela tu número de vida en profundidad?</h3>
+
+<h4>🛤️ Tu camino principal:</h4>
+<p>No se trata de una profesión específica o un destino literal, sino del tipo de energía que caracterizará tu viaje. Por ejemplo, un número de vida 1 experimentará constantemente situaciones que requieren independencia y liderazgo, mientras que un 6 encontrará repetidamente oportunidades (y desafíos) relacionados con el cuidado y la responsabilidad hacia otros.</p>
+
+<h4>📚 Lecciones recurrentes:</h4>
+<p>Verás ciertos temas aparecer una y otra vez en tu vida. Si tu número es 4, por ejemplo, la vida te presentará constantemente situaciones donde necesitarás desarrollar disciplina, estructura y paciencia. No es castigo, es tu currículum de aprendizaje.</p>
+
+<h4>🌱 Evolución por etapas de vida:</h4>
+<p>Tu número de vida se manifiesta de manera diferente según tu edad:</p>
+<ul style="list-style: disc; padding-left: 25px; margin: 10px 0;">
+    <li><strong>Infancia y juventud (0-30 años):</strong> A menudo luchas contra tu número, resistiendo sus lecciones</li>
+    <li><strong>Madurez temprana (30-50 años):</strong> Comienzas a reconocer patrones y a trabajar con tu energía natural</li>
+    <li><strong>Madurez plena (50+ años):</strong> Dominas las lecciones y tu número se convierte en tu mayor fortaleza</li>
+</ul>
+
+<p style="font-style: italic; color: #666; margin-top: 15px;">Es común sentir que tu número "no te describe" cuando eres joven. Esto es normal, porque estás en proceso de aprender esas lecciones.</p>
     
     <h4>Lo que revela tu número de vida:</h4>
     <ul>
@@ -84,6 +98,37 @@ include 'includes/header.php';
     <h4>Otros números importantes:</h4>
     <p><strong>Número de Destino:</strong> Se basa en tu nombre completo y muestra tu propósito. <a href="nombres-personales" style="color: #667eea; text-decoration: underline;">→ Calcular aquí</a></p>
     <p><strong>Número de Personalidad:</strong> Se basa en las consonantes de tu nombre. <a href="numero-personalidad" style="color: #667eea; text-decoration: underline;">→ Calcular aquí</a></p>
+</aside>
+
+<aside class="card info-section">
+    <h3>¿Cómo vivir alineado con tu número de vida?</h3>
+    
+    <h4>🎯 Reconoce los patrones:</h4>
+    <p>Si notas que ciertos temas o desafíos aparecen repetidamente en tu vida (por ejemplo, siempre terminas en posiciones de liderazgo aunque no las busques, o siempre te encuentras cuidando a otros), probablemente estás viendo tu número de vida en acción. En lugar de resistirte, pregúntate: "¿Qué se supone que debo aprender de esto?"</p>
+    
+    <h4>💡 Cuando sientes que estás "fuera de camino":</h4>
+    <p>Muchas personas sienten insatisfacción profunda cuando viven en contra de su número de vida. Un número 5 atrapado en un trabajo rutinario sin variedad, o un número 8 en una posición sin poder de decisión, experimentarán frustración constante. Si sientes que algo está "mal" en tu vida, revisa si estás honrando la energía de tu número.</p>
+    
+    <h4>🌟 Ejemplos prácticos de alineación:</h4>
+    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+        <li><strong>Número 1:</strong> Busca proyectos donde puedas tomar iniciativa, no solo seguir órdenes</li>
+        <li><strong>Número 2:</strong> Cultiva ambientes colaborativos, evita el aislamiento excesivo</li>
+        <li><strong>Número 3:</strong> Encuentra espacios para tu creatividad, aunque tu trabajo principal sea técnico</li>
+        <li><strong>Número 4:</strong> Estructura tu vida con rutinas, pero permite algo de flexibilidad</li>
+        <li><strong>Número 5:</strong> Incorpora variedad y novedad regularmente, evita el estancamiento</li>
+    </ul>
+    
+    <h4>⚠️ La forma correcta de usarlo:</h4>
+    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+        <li>✅ Úsalo para entender por qué ciertas experiencias se repiten</li>
+        <li>✅ Permite que te guíe hacia ambientes donde puedas florecer</li>
+        <li>✅ Reconoce tus desafíos como oportunidades de crecimiento</li>
+        <li>❌ No lo uses como excusa para no intentar cosas nuevas</li>
+        <li>❌ No asumas que estás limitado solo a las características de tu número</li>
+        <li>❌ No ignores tu libre albedrío en nombre de "tu camino de vida"</li>
+    </ul>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: tu número de vida muestra el camino, pero tú decides cómo caminarlo. Dos personas con el mismo número de vida pueden tener vidas completamente diferentes, porque cada una elige cómo responder a sus lecciones.</p>
 </aside>
 
 <?php include 'includes/footer.php'; ?>
