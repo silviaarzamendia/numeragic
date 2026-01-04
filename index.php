@@ -42,9 +42,9 @@ include 'includes/header.php';
                 <p style="margin-bottom: 10px; font-weight: 500;">Nuestras calculadoras gratuitas te permiten explorar diferentes aspectos de tu vida:</p>
                 
                 <ul style="list-style: none; padding-left: 0; margin-bottom: 20px;">
-                    <li style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">✨ Descubrir tu número de personalidad y entender tus talentos naturales</li>
-                    <li style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">🏢 Encontrar el nombre perfecto para tu empresa que vibre con su verdadera misión</li>
-                    <li style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">💕 Analizar la compatibilidad energética entre personas</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.3);">✨ Descubrir tu número de personalidad y entender tus talentos naturales</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.3);">🏢 Encontrar el nombre perfecto para tu empresa que vibre con su verdadera misión</li>
+                    <li style="padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.3);">💕 Analizar la compatibilidad energética entre personas</li>
                     <li style="padding: 8px 0;">🔮 Identificar tu camino de vida y propósito personal</li>
                 </ul>
                 
