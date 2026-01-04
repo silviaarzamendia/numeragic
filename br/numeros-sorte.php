@@ -74,18 +74,34 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>O que são números da sorte na numerologia?</h3>
+    <p>Os números da sorte são vibrações numéricas que estão em harmonia natural com sua energia pessoal. São calculados a partir da sua data de nascimento e nome completo, revelando quais números ressoam melhor com seu caminho de vida.</p>
+    
+    <p>Diferente de superstições, estes números não "garantem" nada, mas funcionam como uma bússola energética. Te ajudam a escolher datas ou momentos que fluem melhor com sua energia natural, similar a como algumas pessoas se sentem mais produtivas pela manhã e outras à noite.</p>
+    
+    <p>Pense neles como aliados que te acompanham nas suas decisões importantes, não como uma fórmula mágica. A verdadeira sorte sempre vem das suas ações, preparação e esforço.</p>
+</aside>
+
+<aside class="card info-section" style="margin-bottom: 30px;">
     <h3>Como funcionam os Números da Sorte?</h3>
-    <p>Os números da sorte são calculados combinando múltiplos aspectos da sua numerologia pessoal: seu número do destino, número da vida e padrões energéticos únicos da sua data de nascimento e nome completo.</p>
-    
-    <h4>Para que usar seus números da sorte?</h4>
-    <ul>
-        <li><strong>Novos começos</strong></li>
-        <li><strong>Escolha de endereços</strong></li>
-        <li><strong>Códigos e senhas</strong></li>
-        <li><strong>Datas especiais</strong></li>
-    </ul>
-    
+<p>Os números da sorte são calculados combinando múltiplos aspectos da sua numerologia pessoal: seu número do destino (do seu nome), número do caminho de vida (da sua data de nascimento), e padrões energéticos únicos que surgem da combinação de ambos.</p>
+
+<p><strong>Por exemplo:</strong> Se seu número do caminho de vida é 5 e seu número do destino é 3, seu número de poder pessoal será 8 (5+3). Este número levará sua assinatura energética e te acompanhará como um aliado nas suas decisões.</p>
+
+<p>Depois calculamos números complementares baseados em diferentes aspectos da sua carta numerológica, criando um conjunto de 5-7 números que vibram em harmonia com você.</p>
+
+<h4>Para que usar seus números da sorte?</h4>
+<p>Use-os como guia (não como obsessão) para escolher momentos especiais:</p>
+<ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <li><strong>Lançamentos importantes:</strong> Escolher o dia para inaugurar seu negócio, lançar um produto ou abrir uma nova filial</li>
+    <li><strong>Eventos significativos:</strong> Datas para casamentos, viagens importantes ou mudanças quando você tem flexibilidade</li>
+    <li><strong>Reuniões chave:</strong> Se você pode escolher, programe aquela reunião importante em um dos seus dias favoráveis</li>
+    <li><strong>Novos começos:</strong> Iniciar um curso, projeto pessoal ou mudança de vida</li>
+</ul>
+
+<p style="font-style: italic; color: #666; margin-top: 15px;"><strong>Importante:</strong> Estes números são uma ferramenta complementar. Nunca substitua o planejamento sério, a análise de mercado ou o conselho profissional por numerologia. Use-os como um fator a mais quando você tem flexibilidade nas datas.</p>
+
     <h4>Tipos de números que você receberá:</h4>
     <ul>
         <li><strong>🎯 Números Principais:</strong> Seus 5 números mais poderosos para uso geral</li>
@@ -106,6 +122,27 @@ include 'includes/header.php';
     <p>Os números da sorte são mais efetivos quando você os usa com intenção positiva e confiança. A numerologia potencializa sua energia natural, mas sempre combinada com ação consciente e boas decisões.</p>
 </aside>
 
+<aside class="card info-section">
+    <h3>Como usar seus números de forma inteligente?</h3>
+    
+    <h4>📅 Para empreendedores e negócios:</h4>
+    <p>Sofia tinha que escolher entre 3 datas possíveis para o lançamento da sua loja online. Todas eram viáveis do ponto de vista logístico. Consultou seus números da sorte e escolheu o dia 7 (um dos seus números principais). Fez diferença? Talvez não, mas lhe deu confiança extra nesse dia, e isso sim importa.</p>
+    
+    <h4>🎯 Para decisões pessoais:</h4>
+    <p>Quando você tem que escolher entre opções igualmente boas, seus números podem ser o "desempate" que você precisa. Por exemplo, se você está entre duas datas para uma cirurgia programada, ou entre dois apartamentos com características similares (um no andar 3, outro no 8), seus números podem te dar aquela pequena inclinação.</p>
+    
+    <h4>💡 A forma correta de usá-los:</h4>
+    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+        <li>✅ Use-os quando você tem várias opções igualmente viáveis</li>
+        <li>✅ Combine-os com planejamento real e análise profissional</li>
+        <li>✅ Considere-os um fator a mais, não o fator decisivo</li>
+        <li>❌ Não tome decisões importantes SOMENTE por numerologia</li>
+        <li>❌ Não use números para apostar dinheiro ou jogos de azar</li>
+        <li>❌ Não adie algo urgente só porque "não é seu dia"</li>
+    </ul>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: os números da sorte são como uma bússola que te ajuda a navegar, mas é você quem deve caminhar. A verdadeira sorte se constrói com preparação, esforço e boas decisões.</p>
+</aside>
 
 <!-- JavaScript para a calculadora -->
 <script src="/br/js/lucky-numbers.js"></script>
