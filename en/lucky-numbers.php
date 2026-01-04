@@ -74,17 +74,33 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
-    <h3>How do Lucky Numbers work?</h3>
-    <p>Lucky numbers are calculated by combining multiple aspects of your personal numerology: your destiny number, life path number, and unique energetic patterns from your birth date and full name.</p>
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>What are lucky numbers in numerology?</h3>
+    <p>Lucky numbers are numerical vibrations that are in natural harmony with your personal energy. They're calculated from your birth date and full name, revealing which numbers resonate best with your life path.</p>
     
-    <h4>What to use your lucky numbers for?</h4>
-    <ul>
-        <li><strong>New beginnings</strong></li>
-        <li><strong>Address selection</strong></li>
-        <li><strong>Codes and passwords</strong></li>
-        <li><strong>Special dates</strong></li>
-    </ul>
+    <p>Unlike superstitions, these numbers don't "guarantee" anything, but work as an energetic compass. They help you choose dates or moments that flow better with your natural energy, similar to how some people feel more productive in the morning and others at night.</p>
+    
+    <p>Think of them as allies that accompany you in your important decisions, not as a magic formula. True luck always comes from your actions, preparation and effort.</p>
+</aside>
+
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>How do Lucky Numbers work?</h3>
+<p>Lucky numbers are calculated by combining multiple aspects of your personal numerology: your destiny number (from your name), life path number (from your birth date), and unique energetic patterns that emerge from the combination of both.</p>
+
+<p><strong>For example:</strong> If your life path number is 5 and your destiny number is 3, your personal power number will be 8 (5+3). This number will carry your energetic signature and accompany you as an ally in your decisions.</p>
+
+<p>Then we calculate complementary numbers based on different aspects of your numerological chart, creating a set of 5-7 numbers that vibrate in harmony with you.</p>
+
+<h4>What to use your lucky numbers for?</h4>
+<p>Use them as guidance (not obsession) to choose special moments:</p>
+<ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <li><strong>Important launches:</strong> Choose the day to open your business, launch a product, or open a new branch</li>
+    <li><strong>Significant events:</strong> Dates for weddings, important trips, or moves when you have flexibility</li>
+    <li><strong>Key meetings:</strong> If you can choose, schedule that important meeting on one of your favorable days</li>
+    <li><strong>New beginnings:</strong> Start a course, personal project, or life change</li>
+</ul>
+
+<p style="font-style: italic; color: #666; margin-top: 15px;"><strong>Important:</strong> These numbers are a complementary tool. Never replace serious planning, market analysis, or professional advice with numerology. Use them as one more factor when you have flexibility in dates.</p>
     
     <h4>Types of numbers you'll receive:</h4>
     <ul>
@@ -104,6 +120,28 @@ include 'includes/header.php';
     
     <h4>💡 Important tip:</h4>
     <p>Lucky numbers are most effective when you use them with positive intention and confidence. Numerology enhances your natural energy, but always combined with conscious action and good decisions.</p>
+</aside>
+
+<aside class="card info-section">
+    <h3>How to use your numbers intelligently?</h3>
+    
+    <h4>📅 For entrepreneurs and businesses:</h4>
+    <p>Sophia had to choose between 3 possible dates for launching her online store. All were viable from a logistical standpoint. She consulted her lucky numbers and chose day 7 (one of her main numbers). Did it make a difference? Maybe not, but it gave her extra confidence that day, and that does matter.</p>
+    
+    <h4>🎯 For personal decisions:</h4>
+    <p>When you have to choose between equally good options, your numbers can be the "tiebreaker" you need. For example, if you're between two dates for scheduled surgery, or between two apartments with similar characteristics (one on floor 3, another on floor 8), your numbers can give you that small inclination.</p>
+    
+    <h4>💡 The right way to use them:</h4>
+    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+        <li>✅ Use them when you have several equally viable options</li>
+        <li>✅ Combine them with real planning and professional analysis</li>
+        <li>✅ Consider them one more factor, not the decisive factor</li>
+        <li>❌ Don't make important decisions ONLY based on numerology</li>
+        <li>❌ Don't use numbers to bet money or gamble</li>
+        <li>❌ Don't postpone something urgent just because "it's not your day"</li>
+    </ul>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: lucky numbers are like a compass that helps you navigate, but you're the one who must walk. True luck is built with preparation, effort, and good decisions.</p>
 </aside>
 
 <?php include 'includes/footer.php'; ?>
