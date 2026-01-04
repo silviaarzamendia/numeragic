@@ -36,7 +36,23 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
+
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>¿Cómo calculamos la numerología de tu empresa?</h3>
+    <p>Usamos el método pitagórico tradicional, donde cada letra de tu nombre comercial tiene un valor numérico del 1 al 9. Sumamos todos los valores y reducimos el resultado a un solo dígito (excepto los números maestros 11, 22 y 33, que mantienen su poder especial).</p>
+    
+    <p>Por ejemplo, si tu empresa se llama "LUNA DIGITAL":</p>
+    <ul style="list-style: disc; padding-left: 25px;">
+        <li>L=3, U=3, N=5, A=1 → LUNA = 12 → 1+2 = 3</li>
+        <li>D=4, I=9, G=7, I=9, T=2, A=1, L=3 → DIGITAL = 35 → 3+5 = 8</li>
+        <li>Resultado final: 3 + 8 = 11 (número maestro de inspiración)</li>
+    </ul>
+    
+    <p>Este número revela la energía fundamental de tu marca y te ayuda a entender si está alineada con tu misión empresarial.</p>
+</aside>
+
+
+<aside class="card info-section" style="margin-bottom: 30px;">
     <h3>¿Por qué es importante la numerología en los negocios y emprendimientos?</h3>
     <p>La numerología empresarial ha sido utilizada por empresarios y emprendedores exitosos durante décadas para tomar decisiones estratégicas sobre nombres comerciales, fechas de lanzamiento y estrategias de marca.</p>
     
@@ -51,10 +67,36 @@ include 'includes/header.php';
     </ul>
     
     <h4>Ejemplos de empresas famosas y su numerología:</h4>
-    <p>Muchas empresas exitosas tienen números que coinciden con su industria y enfoque empresarial. La numerología puede explicar por qué ciertos nombres resuenan tan fuertemente con el público.</p>
-    <p><strong>Apple:</strong> Su nombre suma 22, un número maestro de innovación y liderazgo global.</p>
-    <p><strong>Google:</strong> Vibra con el número 7, perfecto para la búsqueda del conocimiento y la investigación.</p>
+    <p>Muchas empresas exitosas tienen números que coinciden perfectamente con su industria y propósito. La numerología puede explicar por qué ciertos nombres resuenan tan fuertemente con el público.</p>
+
+    <p><strong>Apple (22):</strong> Número maestro de innovación y visión global. Representa la capacidad de convertir ideas revolucionarias en realidad tangible, perfecto para una empresa que cambió la tecnología mundial.</p>
+
+    <p><strong>Google (7):</strong> El número del conocimiento, la investigación y la búsqueda de respuestas. Ideal para el buscador más grande del mundo que organiza toda la información disponible.</p>
+
+    <p><strong>Amazon (5):</strong> Energía de expansión, versatilidad y cambio constante. Refleja perfectamente la evolución de Amazon desde librería online hasta gigante del comercio electrónico.</p>
+
+    <p><strong>Nike (9):</strong> Número de alcance universal, inspiración y superación. Conecta con la misión de Nike de inspirar a atletas de todo el mundo a superar sus límites.</p>
+
+    <p><strong>Coca-Cola (3):</strong> Vibración de alegría, creatividad y comunicación social. Explica por qué sus campañas siempre generan conexión emocional y felicidad.</p>
     
+</aside>
+
+<aside class="card info-section">
+    <h3>¿Para quién es útil la numerología empresarial?</h3>
+    
+    <h4>Startups tecnológicas:</h4>
+    <p>Si estás lanzando una startup, el nombre es crítico para tu identidad. Un nombre con energía 1, 5 u 8 puede atraer inversión y crecimiento rápido. El número 7 funciona bien para tech empresas enfocadas en investigación.</p>
+    
+    <h4>Negocios locales y emprendimientos:</h4>
+    <p>Para comercios barriales, restaurantes o servicios locales, los números 2, 3 y 6 generan energías de comunidad, creatividad y servicio. Ayudan a construir conexiones duraderas con tus clientes.</p>
+    
+    <h4>Marcas creativas y artísticas:</h4>
+    <p>Estudios de diseño, agencias creativas o marcas de moda se benefician de números 3, 6 y 9. Estas vibraciones potencian la expresión artística y la conexión emocional con el público.</p>
+    
+    <h4>Consultorías y servicios profesionales:</h4>
+    <p>Los números 4, 7 y 8 transmiten confianza, expertise y solidez. Perfectos para consultoras, estudios legales o servicios financieros que necesitan proyectar autoridad y profesionalismo.</p>
+    
+    <p style="margin-top: 20px; font-style: italic; color: #666;">Recuerda: la numerología es una herramienta de autoconocimiento. Lo más importante es que tu nombre empresarial refleje genuinamente tu misión y valores. Los números te ayudan a validar si hay coherencia energética.</p>
 </aside>
 
 <?php include 'includes/footer.php'; ?>
