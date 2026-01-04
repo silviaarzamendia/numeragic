@@ -36,7 +36,21 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>Como calculamos a numerologia da sua empresa?</h3>
+    <p>Usamos o método pitagórico tradicional, onde cada letra do seu nome comercial tem um valor numérico de 1 a 9. Somamos todos os valores e reduzimos o resultado a um único dígito (exceto os números mestres 11, 22 e 33, que mantêm seu poder especial).</p>
+    
+    <p>Por exemplo, se sua empresa se chama "LUNA DIGITAL":</p>
+    <ul style="list-style: disc; padding-left: 25px;">
+        <li>L=3, U=3, N=5, A=1 → LUNA = 12 → 1+2 = 3</li>
+        <li>D=4, I=9, G=7, I=9, T=2, A=1, L=3 → DIGITAL = 35 → 3+5 = 8</li>
+        <li>Resultado final: 3 + 8 = 11 (número mestre de inspiração)</li>
+    </ul>
+    
+    <p>Este número revela a energia fundamental da sua marca e te ajuda a entender se está alinhada com sua missão empresarial.</p>
+</aside>
+
+<aside class="card info-section" style="margin-bottom: 30px;">
     <h3>Por que a numerologia é importante nos negócios?</h3>
     <p>A numerologia empresarial tem sido utilizada por empreendedores bem-sucedidos há décadas para tomar decisões estratégicas sobre nomes comerciais, datas de lançamento e estratégias de marca.</p>
     
@@ -51,86 +65,36 @@ include 'includes/header.php';
     </ul>
     
     <h4>Exemplos de empresas famosas e sua numerologia:</h4>
-    <p>Muitas empresas brasileiras e internacionais de sucesso têm números que coincidem com sua indústria e foco empresarial.</p>
-    
-    <div class="famous-examples">
-        <div class="example-item">
-            <strong>🏦 Itaú (Brasil)</strong>
-            <p>Uma das maiores instituições financeiras do país, com energia numerológica focada em estabilidade e crescimento.</p>
-        </div>
-        <div class="example-item">
-            <strong>⛽ Petrobras (Brasil)</strong>
-            <p>Gigante nacional do petróleo, cujo nome carrega a força e a energia necessárias para liderar um setor estratégico.</p>
-        </div>
-        <div class="example-item">
-            <strong>🛒 Magazine Luiza (Brasil)</strong>
-            <p>Varejista brasileira que se reinventou digitalmente, com energia numerológica favorável à inovação e proximidade com o cliente.</p>
-        </div>
-        <div class="example-item">
-            <strong>🍔 Giraffas (Brasil)</strong>
-            <p>Rede de fast food brasileiro com nome que transmite energia jovem e dinâmica, adequada ao setor alimentício.</p>
-        </div>
-        <div class="example-item">
-            <strong>🏪 Americanas (Brasil)</strong>
-            <p>Tradicional varejista brasileira com nome que evoca amplitude e alcance nacional, refletindo sua presença em todo o país.</p>
-        </div>
-    </div>
-    
-    <div class="brasil-focus">
-        <h4>🇧🇷 Numerologia no Contexto Brasileiro</h4>
-        <p>No Brasil, a numerologia empresarial ganha um significado especial considerando nossa cultura diversa e vibrante. Empresas brasileiras de sucesso frequentemente carregam nomes que refletem:</p>
-        <ul>
-            <li><strong>Energia tropical:</strong> Nomes que transmitem alegria e vitalidade brasileira</li>
-            <li><strong>Força nacional:</strong> Marcas que representam o orgulho e identidade brasileira</li>
-            <li><strong>Inovação tupiniquim:</strong> Criatividade genuinamente brasileira adaptada ao mercado global</li>
-            <li><strong>Proximidade cultural:</strong> Conexão profunda com valores e tradições regionais</li>
-            <li><strong>Empreendedorismo local:</strong> Energia que ressoa com o espírito empreendedor brasileiro</li>
-        </ul>
-    </div>
-    
-    <h4>💡 Como aplicar na sua empresa:</h4>
-    <ol>
-        <li><strong>Teste diferentes versões:</strong> Calcule a numerologia de várias opções de nome</li>
-        <li><strong>Consider o seu mercado:</strong> Pense em como o número ressoa com seu público-alvo brasileiro</li>
-        <li><strong>Analise a concorrência:</strong> Veja que energia numerológica predomina em seu setor</li>
-        <li><strong>Combine com estratégia:</strong> Use a numerologia como ferramenta complementar, não única</li>
-        <li><strong>Teste a sonoridade:</strong> Um bom nome deve soar bem tanto numerológica quanto foneticamente</li>
-    </ol>
+<p>Muitas empresas de sucesso têm números que combinam perfeitamente com sua indústria e propósito. A numerologia pode explicar por que certos nomes ressoam tão fortemente com o público.</p>
+
+<p><strong>Google (7):</strong> O número do conhecimento, pesquisa e sabedoria. Perfeito para o maior buscador do mundo que organiza toda a informação disponível e promove o aprendizado.</p>
+
+<p><strong>Amazon (7):</strong> Também vibra com o 7, número de análise e especialização. Reflete a obsessão da Amazon por dados, otimização e experiência do cliente baseada em pesquisa profunda.</p>
+
+<p><strong>Coca-Cola (8):</strong> Número de poder, sucesso material e expansão global. Explica sua dominância mundial na indústria de bebidas e sua capacidade de gerar riqueza sustentada por mais de um século.</p>
+
+<p><strong>Apple (5):</strong> Energia de liberdade, inovação e mudança constante. Representa perfeitamente a filosofia da Apple de "pensar diferente" e se reinventar continuamente com produtos revolucionários.</p>
+
+<p><strong>Nike (3):</strong> Número de criatividade, comunicação inspiradora e expressão artística. Ideal para uma marca que transmite motivação e energia através de suas icônicas campanhas publicitárias como "Just Do It".</p>
 </aside>
 
-<section class="card cta-section">
-    <h3>🚀 Explore mais ferramentas para seu negócio</h3>
-    <div class="features-grid">
-        <div class="feature-card">
-            <span class="feature-icon">💕</span>
-            <h4>Compatibilidade de Sócios</h4>
-            <p>Analise a compatibilidade numerológica entre você e seus sócios ou parceiros de negócio.</p>
-            <a href="/br/compatibilidade" class="feature-link">Verificar compatibilidade</a>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon">✨</span>
-            <h4>Numerologia Pessoal</h4>
-            <p>Descubra seu número do destino e como ele pode influenciar seu sucesso empresarial.</p>
-            <a href="/br/nomes-pessoais" class="feature-link">Calcular destino</a>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon">🍀</span>
-            <h4>Números da Sorte</h4>
-            <p>Encontre seus números pessoais da sorte para usar em decisões importantes do negócio.</p>
-            <a href="/br/" class="feature-link">Gerar números</a>
-        </div>
-        <div class="feature-card">
-            <span class="feature-icon">📚</span>
-            <h4>Guias Empresariais</h4>
-            <p>Aprenda mais sobre como aplicar a numerologia nos seus negócios com nossos artigos especializados.</p>
-            <a href="/br/blog" class="feature-link">Ler artigos</a>
-        </div>
-    </div>
-</section>
-
-<footer class="disclaimer" style="color: white">
-    <p><strong>📌 Importante:</strong> A numerologia é uma ferramenta de autoconhecimento e reflexão empresarial. Use-a como guia complementar junto com sua experiência de negócios, pesquisa de mercado e análise financeira. O sucesso empresarial depende principalmente da qualidade do produto/serviço, estratégia de mercado e dedicação.</p>
-</footer>
+<aside class="card info-section">
+    <h3>Para quem é útil a numerologia empresarial?</h3>
+    
+    <h4>Startups Tecnológicas:</h4>
+    <p>Se você está lançando uma startup, o nome é crítico para sua identidade. Um nome com energia 1, 5 ou 8 pode atrair investimento e crescimento rápido. O número 7 funciona bem para empresas tech focadas em pesquisa.</p>
+    
+    <h4>Negócios Locais e Empreendimentos:</h4>
+    <p>Para comércios de bairro, restaurantes ou serviços locais, os números 2, 3 e 6 geram energias de comunidade, criatividade e serviço. Ajudam a construir conexões duradouras com seus clientes.</p>
+    
+    <h4>Marcas Criativas e Artísticas:</h4>
+    <p>Estúdios de design, agências criativas ou marcas de moda se beneficiam dos números 3, 6 e 9. Essas vibrações potencializam a expressão artística e a conexão emocional com o público.</p>
+    
+    <h4>Consultorias e Serviços Profissionais:</h4>
+    <p>Os números 4, 7 e 8 transmitem confiança, expertise e solidez. Perfeitos para consultorias, escritórios de advocacia ou serviços financeiros que precisam projetar autoridade e profissionalismo.</p>
+    
+    <p style="margin-top: 20px; font-style: italic; color: #666;">Lembre-se: a numerologia é uma ferramenta de autoconhecimento. O mais importante é que seu nome empresarial reflita genuinamente sua missão e valores. Os números te ajudam a validar se há coerência energética.</p>
+</aside>
 
 <!-- JavaScript para a calculadora -->
 <script src="/br/js/numerology.js"></script>
