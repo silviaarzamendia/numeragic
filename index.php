@@ -39,7 +39,7 @@ include 'includes/header.php';
                 
                 <h3 style="color: #2E86AB; font-size: 1.3em; margin: 25px 0 15px 0; font-weight: 600;">¿Para qué sirve la numerología?</h3>
                 
-                <p style="margin-bottom: 10px;">Nuestras calculadoras gratuitas te permiten explorar diferentes aspectos de tu vida:</p>
+                <p style="margin-bottom: 10px; font-weight: 500;">Nuestras calculadoras gratuitas te permiten explorar diferentes aspectos de tu vida:</p>
                 
                 <ul style="list-style: none; padding-left: 0; margin-bottom: 20px;">
                     <li style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">✨ Descubrir tu número de personalidad y entender tus talentos naturales</li>
@@ -58,48 +58,42 @@ include 'includes/header.php';
         <section class="calculators-grid">
             <!-- Empresas (tu calculadora principal) -->
             <a href="/empresas" class="calculator-card calculator-nav-link" data-calculator="empresas">
-                <span class="calculator-icon"><img src="/images/empresas.svg" style="max-width: 80px;"></span>
-                <h3>Numerología Empresarial</h3>
+                <h3><img src="/images/empresas.svg" style="max-width: 20px;"> Numerología Empresarial</h3>
                 <p>Descubre la energía numerológica de tu empresa y encuentra el nombre perfecto para tu negocio</p>
                 <span class="calculator-badge">Ver calculadora</span>
             </a>
 
             <!-- Nombres Personales -->
             <a href="/nombres-personales" class="calculator-card calculator-nav-link" data-calculator="nombres-personales">
-                <span class="calculator-icon"><img src="/images/nombres.svg" style="max-width: 80px;"></span>
-                <h3>Nombres Personales</h3>
+                <h3><img src="/images/nombres.svg" style="max-width: 20px;"> Nombres Personales</h3>
                 <p>Calcula tu número de destino y descubre las características de tu personalidad según la numerología</p>
                 <span class="calculator-badge">Ver calculadora</span>
             </a>
 
             <!-- Número de Vida -->
             <a href="/numero-vida" class="calculator-card calculator-nav-link" data-calculator="numero-vida">
-                <span class="calculator-icon"><img src="/images/camino.svg" style="max-width: 80px;"></span>
-                <h3>Número de Vida</h3>
+                <h3><img src="/images/camino.svg" style="max-width: 20px;"> Número de Vida</h3>
                 <p>Encuentra tu camino de vida y el propósito que viniste a cumplir en esta existencia</p>
                 <span class="calculator-badge">Ver calculadora</span>
             </a>
 
             <!-- Compatibilidad -->
             <a href="/compatibilidad" class="calculator-card calculator-nav-link" data-calculator="compatibilidad">
-                <span class="calculator-icon"><img src="/images/compatibilidad.svg" style="max-width: 80px;"></span>
-                <h3>Compatibilidad de Pareja</h3>
+                <h3><img src="/images/compatibilidad.svg" style="max-width: 20px;"> Compatibilidad de Pareja</h3>
                 <p>Analiza la compatibilidad numerológica entre dos personas y descubre su potencial amoroso</p>
                 <span class="calculator-badge">Ver calculadora</span>
             </a>
 
             <!-- Personalidad -->
             <a href="/numero-personalidad" class="calculator-card calculator-nav-link" data-calculator="numero-personalidad">
-                <span class="calculator-icon"><img src="/images/personalidad.svg" style="max-width: 80px;"></span>
-                <h3>Número de Personalidad</h3>
+                <h3><img src="/images/personalidad.svg" style="max-width: 20px;"> Número de Personalidad</h3>
                 <p>Descubre cómo te perciben los demás y cuál es tu imagen exterior según la numerología</p>
                 <span class="calculator-badge">Ver calculadora</span>
             </a>
 
             <!-- Números de la Suerte -->
             <a href="/numeros-suerte" class="calculator-card calculator-nav-link" data-calculator="numeros-suerte">
-                <span class="calculator-icon"><img src="/images/suerte.svg" style="max-width: 80px;"></span>
-                <h3>Números de la Suerte</h3>
+ee                <h3><img src="/images/suerte.svg" style="max-width: 20px;"> Números de la Suerte</h3>
                 <p>Encuentra tus números personales de la suerte basados en tu fecha de nacimiento y nombre</p>
                 <span class="calculator-badge">Ver calculadora</span>
             </a>
