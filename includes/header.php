@@ -154,7 +154,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </a>
                 <a href="/numero-vida" class="nav-link <?php echo ($current_page == 'numero-vida') ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="/images/camino.svg" /></span>
-                    <span class="nav-text">Camino</span>
+                    <span class="nav-text">Vida</span>
                 </a>
                 <a href="/numero-personalidad" class="nav-link <?php echo ($current_page == 'numero-personalidad') ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="/images/personalidad.svg" /></span>
