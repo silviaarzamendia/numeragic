@@ -66,18 +66,18 @@ include 'includes/header.php';
         <li><strong>Coherencia energética:</strong> Alinear nombre, misión y valores con la numerología para mayor impacto</li>
     </ul>
     
-    <h4>Ejemplos de empresas famosas y su numerología:</h4>
-    <p>Muchas empresas exitosas tienen números que coinciden perfectamente con su industria y propósito. La numerología puede explicar por qué ciertos nombres resuenan tan fuertemente con el público.</p>
+<h4>Ejemplos de empresas famosas y su numerología:</h4>
+<p>Muchas empresas exitosas tienen números que coinciden perfectamente con su industria y propósito. La numerología puede explicar por qué ciertos nombres resuenan tan fuertemente con el público.</p>
 
-    <p><strong>Apple (22):</strong> Número maestro de innovación y visión global. Representa la capacidad de convertir ideas revolucionarias en realidad tangible, perfecto para una empresa que cambió la tecnología mundial.</p>
+<p><strong>Google (7):</strong> El número del conocimiento, la investigación y la sabiduría. Perfecto para el buscador más grande del mundo que organiza toda la información disponible y promueve el aprendizaje.</p>
 
-    <p><strong>Google (7):</strong> El número del conocimiento, la investigación y la búsqueda de respuestas. Ideal para el buscador más grande del mundo que organiza toda la información disponible.</p>
+<p><strong>Amazon (7):</strong> También vibra con el 7, número de análisis y especialización. Refleja la obsesión de Amazon por los datos, la optimización y la experiencia del cliente basada en investigación profunda.</p>
 
-    <p><strong>Amazon (5):</strong> Energía de expansión, versatilidad y cambio constante. Refleja perfectamente la evolución de Amazon desde librería online hasta gigante del comercio electrónico.</p>
+<p><strong>Coca-Cola (8):</strong> Número de poder, éxito material y expansión global. Explica su dominio mundial en la industria de bebidas y su capacidad para generar riqueza sostenida por más de un siglo.</p>
 
-    <p><strong>Nike (9):</strong> Número de alcance universal, inspiración y superación. Conecta con la misión de Nike de inspirar a atletas de todo el mundo a superar sus límites.</p>
+<p><strong>Apple (5):</strong> Energía de libertad, innovación y cambio constante. Representa perfectamente la filosofía de Apple de "pensar diferente" y reinventarse continuamente con productos revolucionarios.</p>
 
-    <p><strong>Coca-Cola (3):</strong> Vibración de alegría, creatividad y comunicación social. Explica por qué sus campañas siempre generan conexión emocional y felicidad.</p>
+<p><strong>Nike (3):</strong> Número de creatividad, comunicación inspiradora y expresión artística. Ideal para una marca que transmite motivación y energía a través de sus icónicas campañas publicitarias como "Just Do It".</p>
     
 </aside>
 
