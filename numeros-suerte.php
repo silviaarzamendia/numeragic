@@ -12,6 +12,8 @@ include 'includes/header.php';
     <p>Descubre tus números personales de la suerte y energía positiva con la calculadora de la suerte Numeragic</p>
 </header>
 
+
+
 <main class="card">
     <section class="input-section">
         <h2>Calcula tus Números de la Suerte</h2>
@@ -74,17 +76,33 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
-    <h3>¿Cómo funcionan los Números de la Suerte?</h3>
-    <p>Los números de la suerte se calculan combinando múltiples aspectos de tu numerología personal: tu número de destino, número de vida, y patrones energéticos únicos de tu fecha de nacimiento y nombre completo.</p>
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>¿Qué son los números de la suerte en numerología?</h3>
+    <p>Los números de la suerte son vibraciones numéricas que están en armonía natural con tu energía personal. Se calculan a partir de tu fecha de nacimiento y nombre completo, revelando qué números resuenan mejor con tu camino de vida.</p>
     
+    <p>A diferencia de las supersticiones, estos números no "garantizan" nada, sino que funcionan como una brújula energética. Te ayudan a elegir fechas o momentos que fluyen mejor con tu energía natural, similar a cómo algunas personas se sienten más productivas por la mañana y otras por la noche.</p>
+    
+    <p>Piensa en ellos como aliados que te acompañan en tus decisiones importantes, no como una fórmula mágica. La verdadera suerte siempre viene de tus acciones, preparación y esfuerzo.</p>
+</aside>
+
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>¿Cómo funcionan los Números de la Suerte?</h3>
+    <p>Los números de la suerte se calculan combinando múltiples aspectos de tu numerología personal: tu número de destino (de tu nombre), número de vida (de tu fecha de nacimiento), y patrones energéticos únicos que surgen de la combinación de ambos.</p>
+
+    <p><strong>Por ejemplo:</strong> Si tu número de vida es 5 y tu número de destino es 3, tu número de poder personal será 8 (5+3). Este número llevará tu firma energética y te acompañará como un aliado en tus decisiones.</p>
+
+    <p>Luego calculamos números complementarios basados en diferentes aspectos de tu carta numerológica, creando un conjunto de 5-7 números que vibran en armonía contigo.</p>
+
     <h4>¿Para qué usar tus números de la suerte?</h4>
-    <ul>
-        <li><strong>Nuevos comienzos</strong></li>
-        <li><strong>Elección de direcciones</strong></li>
-        <li><strong>Códigos y contraseñas</strong></li>
-        <li><strong>Fechas especiales</strong></li>
+    <p>Úsalos como guía (no como obsesión) para elegir momentos especiales:</p>
+    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+        <li><strong>Lanzamientos importantes:</strong> Elegir el día para inaugurar tu negocio, lanzar un producto o abrir una nueva sucursal</li>
+        <li><strong>Eventos significativos:</strong> Fechas para bodas, viajes importantes o mudanzas cuando tenés flexibilidad</li>
+        <li><strong>Reuniones clave:</strong> Si podés elegir, programa esa reunión importante en uno de tus días favorables</li>
+        <li><strong>Nuevos comienzos:</strong> Iniciar un curso, proyecto personal o cambio de vida</li>
     </ul>
+
+    <p style="font-style: italic; color: #666; margin-top: 15px;"><strong>Importante:</strong> Estos números son una herramienta complementaria. Nunca reemplaces la planificación seria, el análisis de mercado o el consejo profesional por numerología. Úsalos como un factor más cuando tenés flexibilidad en las fechas.</p>
     
     <h4>Tipos de números que recibirás:</h4>
     <ul>
@@ -104,6 +122,28 @@ include 'includes/header.php';
     
     <h4>💡 Tip importante:</h4>
     <p>Los números de la suerte son más efectivos cuando los usas con intención positiva y confianza. La numerología potencia tu energía natural, pero siempre combinada con acción consciente y buenas decisiones.</p>
+</aside>
+
+<aside class="card info-section">
+    <h3>¿Cómo usar tus números de manera inteligente?</h3>
+    
+    <h4>📅 Para emprendedores y negocios:</h4>
+    <p>Sofía tenía que elegir entre 3 fechas posibles para el lanzamiento de su tienda online. Todas eran viables desde el punto de vista logístico. Consultó sus números de la suerte y eligió el día 7 (uno de sus números principales). ¿Hizo la diferencia? Quizás no, pero le dio confianza extra ese día, y eso sí importa.</p>
+    
+    <h4>🎯 Para decisiones personales:</h4>
+    <p>Cuando tenés que elegir entre opciones igualmente buenas, tus números pueden ser el "desempate" que necesitás. Por ejemplo, si estás entre dos fechas para una cirugía programada, o entre dos departamentos con características similares (uno en el piso 3, otro en el 8), tus números pueden darte esa pequeña inclinación.</p>
+    
+    <h4>💡 La forma correcta de usarlos:</h4>
+    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+        <li>✅ Úsalos cuando tengas varias opciones igualmente viables</li>
+        <li>✅ Combínalos con planificación real y análisis profesional</li>
+        <li>✅ Considéralos un factor más, no el factor decisivo</li>
+        <li>❌ No tomes decisiones importantes SOLO por numerología</li>
+        <li>❌ No uses números para apostar dinero o juegos de azar</li>
+        <li>❌ No pospongas algo urgente solo porque "no es tu día"</li>
+    </ul>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: los números de la suerte son como una brújula que te ayuda a navegar, pero eres tú quien debe caminar. La verdadera suerte se construye con preparación, esfuerzo y buenas decisiones.</p>
 </aside>
 
 <?php include 'includes/footer.php'; ?>
