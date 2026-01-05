@@ -28,6 +28,11 @@ include '../includes/header.php';
         <p>Discover the secrets of numbers and their influence on your life</p>
     </header>
 
+    <div class="blog-intro">
+        <p>Welcome to our numerology blog, where we explore how numbers influence your life, relationships and decisions. Here you'll find practical guides to calculate your life path number, couple compatibility analysis, tips for choosing business names with good energy and much more.</p>
+        <p>We publish educational content regularly, from basic numerology concepts to deep analysis of how to apply this ancient wisdom in your daily life. Browse by categories or discover our most recent articles.</p>
+    </div>
+
     <!-- Articles Grid -->
     <?php if (empty($posts)): ?>
         <div class="no-posts">

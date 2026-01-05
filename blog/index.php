@@ -28,6 +28,11 @@ include '../includes/header.php';
         <p>Descubre los secretos de los números y su influencia en tu vida</p>
     </header>
 
+    <div class="blog-intro">
+        <p>Bienvenido a nuestro blog de numerología, donde exploramos cómo los números influyen en tu vida, relaciones y decisiones. Aquí encontrarás guías prácticas para calcular tu número de vida, análisis de compatibilidad de parejas, consejos para elegir nombres empresariales con buena energía y mucho más.</p>
+        <p>Publicamos contenido educativo regularmente, desde conceptos básicos de numerología hasta análisis profundos de cómo aplicar esta sabiduría ancestral en tu día a día. Navega por categorías o descubre nuestros artículos más recientes.</p>
+    </div>
+
     <!-- Grid de Artículos -->
     <?php if (empty($posts)): ?>
         <div class="no-posts">

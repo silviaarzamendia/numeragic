@@ -27,6 +27,10 @@ include '../includes/header.php';
         <h1>✨ Blog de Numerologia ✨</h1>
         <p>Descubra os segredos dos números e sua influência na sua vida</p>
     </header>
+    <div class="blog-intro">
+        <p>Bem-vindo ao nosso blog de numerologia, onde exploramos como os números influenciam sua vida, relacionamentos e decisões. Aqui você encontrará guias práticos para calcular seu número do caminho de vida, análise de compatibilidade de casais, dicas para escolher nomes empresariais com boa energia e muito mais.</p>
+        <p>Publicamos conteúdo educativo regularmente, desde conceitos básicos de numerologia até análises profundas de como aplicar esta sabedoria ancestral no seu dia a dia. Navegue por categorias ou descubra nossos artigos mais recentes.</p>
+    </div>
 
     <!-- Grid de Artigos -->
     <?php if (empty($posts)): ?>
