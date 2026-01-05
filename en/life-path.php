@@ -79,7 +79,7 @@ include 'includes/header.php';
 
 <h4>🌱 Evolution through life stages:</h4>
 <p>Your life path number manifests differently depending on your age:</p>
-<ul style="list-style: disc; padding-left: 25px; margin: 10px 0;">
+<ul>
     <li><strong>Childhood and youth (0-30 years):</strong> Often you struggle against your number, resisting its lessons</li>
     <li><strong>Early maturity (30-50 years):</strong> You begin to recognize patterns and work with your natural energy</li>
     <li><strong>Full maturity (50+ years):</strong> You master the lessons and your number becomes your greatest strength</li>
@@ -111,7 +111,7 @@ include 'includes/header.php';
     <p>Many people feel deep dissatisfaction when living against their life path number. A number 5 trapped in a routine job without variety, or a number 8 in a position without decision-making power, will experience constant frustration. If you feel something is "wrong" in your life, check if you're honoring your number's energy.</p>
     
     <h4>🌟 Practical examples of alignment:</h4>
-    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <ul>
         <li><strong>Number 1:</strong> Seek projects where you can take initiative, not just follow orders</li>
         <li><strong>Number 2:</strong> Cultivate collaborative environments, avoid excessive isolation</li>
         <li><strong>Number 3:</strong> Find spaces for your creativity, even if your main work is technical</li>
@@ -120,7 +120,7 @@ include 'includes/header.php';
     </ul>
     
     <h4>⚠️ The right way to use it:</h4>
-    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <ul>
         <li>✅ Use it to understand why certain experiences repeat</li>
         <li>✅ Let it guide you toward environments where you can flourish</li>
         <li>✅ Recognize your challenges as growth opportunities</li>

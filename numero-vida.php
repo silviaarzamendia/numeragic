@@ -78,7 +78,7 @@ include 'includes/header.php';
 
 <h4>🌱 Evolución por etapas de vida:</h4>
 <p>Tu número de vida se manifiesta de manera diferente según tu edad:</p>
-<ul style="list-style: disc; padding-left: 25px; margin: 10px 0;">
+<ul>
     <li><strong>Infancia y juventud (0-30 años):</strong> A menudo luchas contra tu número, resistiendo sus lecciones</li>
     <li><strong>Madurez temprana (30-50 años):</strong> Comienzas a reconocer patrones y a trabajar con tu energía natural</li>
     <li><strong>Madurez plena (50+ años):</strong> Dominas las lecciones y tu número se convierte en tu mayor fortaleza</li>
@@ -110,7 +110,7 @@ include 'includes/header.php';
     <p>Muchas personas sienten insatisfacción profunda cuando viven en contra de su número de vida. Un número 5 atrapado en un trabajo rutinario sin variedad, o un número 8 en una posición sin poder de decisión, experimentarán frustración constante. Si sientes que algo está "mal" en tu vida, revisa si estás honrando la energía de tu número.</p>
     
     <h4>🌟 Ejemplos prácticos de alineación:</h4>
-    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <ul>
         <li><strong>Número 1:</strong> Busca proyectos donde puedas tomar iniciativa, no solo seguir órdenes</li>
         <li><strong>Número 2:</strong> Cultiva ambientes colaborativos, evita el aislamiento excesivo</li>
         <li><strong>Número 3:</strong> Encuentra espacios para tu creatividad, aunque tu trabajo principal sea técnico</li>
@@ -119,7 +119,7 @@ include 'includes/header.php';
     </ul>
     
     <h4>⚠️ La forma correcta de usarlo:</h4>
-    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <ul>
         <li>✅ Úsalo para entender por qué ciertas experiencias se repiten</li>
         <li>✅ Permite que te guíe hacia ambientes donde puedas florecer</li>
         <li>✅ Reconoce tus desafíos como oportunidades de crecimiento</li>
