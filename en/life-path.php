@@ -58,19 +58,34 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
-    <h3>What is the Life Path Number?</h3>
-    <p>The life path number, also known as the life path, is the most important number in your numerological chart. It's calculated by adding all the digits of your complete birth date and represents the main path you will travel in this life.</p>
+
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>Why is the life path number the most important in numerology?</h3>
+    <p>Your life path number is considered the most significant number in your numerological chart because it's based on something that cannot change: your birth date. While your name (and therefore your destiny number) can vary if you legally change your name, the date you arrived in this world is fixed and permanent.</p>
     
-    <h4>How is it calculated?</h4>
-    <p>The day, month, and year of your birth are added separately, then these results are added together until obtaining a single digit (except 11, 22, and 33).</p>
-    <p><strong>Example:</strong> If you were born on 07/15/1985:</p>
-    <ul style="list-style: decimal; margin-left: 20px;">
-        <li>Day: 1 + 5 = 6</li>
-        <li>Month: 7</li>
-        <li>Year: 1 + 9 + 8 + 5 = 23 → 2 + 3 = 5</li>
-        <li>Total: 6 + 7 + 5 = 18 → 1 + 8 = 9</li>
-    </ul>
+    <p>Think of the life path number as the "frame" of your existence, while the destiny number is the "painting" you create within that frame. Your life path number defines the general scenario, the fundamental lessons, and the type of experiences you'll encounter repeatedly throughout your life.</p>
+    
+    <p>It doesn't determine your destiny, but it does point to the path where your soul will find the greatest opportunities for growth and evolution. It's like the curriculum your soul chose before being born.</p>
+</aside>
+
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>What does your life path number reveal in depth?</h3>
+
+<h4>🛤️ Your main path:</h4>
+<p>It's not about a specific profession or literal destination, but the type of energy that will characterize your journey. For example, a life path number 1 will constantly experience situations requiring independence and leadership, while a 6 will repeatedly find opportunities (and challenges) related to caring and responsibility toward others.</p>
+
+<h4>📚 Recurring lessons:</h4>
+<p>You'll see certain themes appear again and again in your life. If your number is 4, for instance, life will constantly present you with situations where you'll need to develop discipline, structure, and patience. It's not punishment, it's your learning curriculum.</p>
+
+<h4>🌱 Evolution through life stages:</h4>
+<p>Your life path number manifests differently depending on your age:</p>
+<ul style="list-style: disc; padding-left: 25px; margin: 10px 0;">
+    <li><strong>Childhood and youth (0-30 years):</strong> Often you struggle against your number, resisting its lessons</li>
+    <li><strong>Early maturity (30-50 years):</strong> You begin to recognize patterns and work with your natural energy</li>
+    <li><strong>Full maturity (50+ years):</strong> You master the lessons and your number becomes your greatest strength</li>
+</ul>
+
+<p style="font-style: italic; color: #666; margin-top: 15px;">It's common to feel that your number "doesn't describe you" when you're young. This is normal, because you're in the process of learning those lessons.</p>
     
     <h4>What your life path number reveals:</h4>
     <ul>
@@ -84,6 +99,37 @@ include 'includes/header.php';
     <h4>Other important numbers:</h4>
     <p><strong>Destiny Number:</strong> Based on your full name and shows your purpose. <a href="personal-names" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
     <p><strong>Personality Number:</strong> Based on the consonants of your name. <a href="personality-number" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
+</aside>
+
+<aside class="card info-section">
+    <h3>How to live aligned with your life path number?</h3>
+    
+    <h4>🎯 Recognize the patterns:</h4>
+    <p>If you notice that certain themes or challenges appear repeatedly in your life (for example, you always end up in leadership positions even though you don't seek them, or you always find yourself caring for others), you're probably seeing your life path number in action. Instead of resisting, ask yourself: "What am I supposed to learn from this?"</p>
+    
+    <h4>💡 When you feel you're "off path":</h4>
+    <p>Many people feel deep dissatisfaction when living against their life path number. A number 5 trapped in a routine job without variety, or a number 8 in a position without decision-making power, will experience constant frustration. If you feel something is "wrong" in your life, check if you're honoring your number's energy.</p>
+    
+    <h4>🌟 Practical examples of alignment:</h4>
+    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+        <li><strong>Number 1:</strong> Seek projects where you can take initiative, not just follow orders</li>
+        <li><strong>Number 2:</strong> Cultivate collaborative environments, avoid excessive isolation</li>
+        <li><strong>Number 3:</strong> Find spaces for your creativity, even if your main work is technical</li>
+        <li><strong>Number 4:</strong> Structure your life with routines, but allow some flexibility</li>
+        <li><strong>Number 5:</strong> Incorporate variety and novelty regularly, avoid stagnation</li>
+    </ul>
+    
+    <h4>⚠️ The right way to use it:</h4>
+    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+        <li>✅ Use it to understand why certain experiences repeat</li>
+        <li>✅ Let it guide you toward environments where you can flourish</li>
+        <li>✅ Recognize your challenges as growth opportunities</li>
+        <li>❌ Don't use it as an excuse not to try new things</li>
+        <li>❌ Don't assume you're limited only to your number's characteristics</li>
+        <li>❌ Don't ignore your free will in the name of "your life path"</li>
+    </ul>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: your life path number shows the path, but you decide how to walk it. Two people with the same life path number can have completely different lives, because each chooses how to respond to their lessons.</p>
 </aside>
 
 <?php include 'includes/footer.php'; ?>
