@@ -72,10 +72,25 @@ include 'includes/header.php';
         </section>
     </main>
 
+
+    <aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>What is Tarot and how does it work?</h3>
+    <p>Tarot is a system of 78 illustrated cards that has been used as a tool for reflection and self-knowledge for centuries. While many associate it with "fortune-telling," its true value lies in helping you explore your current situation from different perspectives.</p>
+    
+    <p>Each Tarot card represents universal archetypes - patterns of human experience we all recognize: the beginning of a journey (The Fool), love (The Lovers), challenges (The Tower). When you consult Tarot, the cards act as a mirror reflecting aspects of your situation you may not have consciously considered.</p>
+    
+    <p>It's not about magic or supernatural powers, but about using symbols to activate your intuition and reflective thinking. It's similar to how a good book or movie can make you see your life differently - Tarot simply uses images instead of words.</p>
+    
+    <p style="font-weight: 500; color: #2E86AB; margin-top: 15px;">Tarot doesn't predict a fixed, inevitable future. Instead, it shows you possible paths based on your current situation, reminding you that you always have the power to choose and change your direction.</p>
+</aside>
     <!-- Información Adicional -->
     <aside class="card info-section">
-        <h3>🃏 About Rider-Waite Tarot</h3>
-        <p>The Rider-Waite Smith tarot is the most popular and recognized deck worldwide. Created in 1909 by Arthur Edward Waite with illustrations by Pamela Colman Smith, it's perfect for beginners due to its clear and detailed symbolism.</p>
+        <h3>🃏 About the Rider-Waite Tarot</h3>
+<p>The Rider-Waite Smith Tarot is the most popular and recognized deck worldwide. Created in 1909 by Arthur Edward Waite with illustrations by Pamela Colman Smith, it revolutionized the Tarot world by being the first deck to illustrate complete scenes on all Minor Arcana cards, not just the Major Arcana.</p>
+
+<p>This innovation made Tarot much more accessible for beginners, as each card tells a clear visual story. For example, in the Three of Swords, you literally see a heart pierced by three swords - the image immediately communicates emotional pain without needing to memorize abstract meanings.</p>
+
+<p><strong>Why is it so popular?</strong> Its symbolism is rich but not overwhelming, its images are memorable, and most modern Tarot books and resources are based on this system. If you learn Rider-Waite, you can work with 80% of decks available on the market.</p>
         
         <h4>🔮 How to use this guide?</h4>
         <ul>
@@ -108,7 +123,35 @@ include 'includes/header.php';
         <p><strong>Life Path Number:</strong> Your path according to your birth date. <a href="life-path" class="link">→ Calculate here</a></p>
         <p><strong>Compatibility:</strong> Analyze harmony between two people. <a href="compatibility" class="link">→ Calculate here</a></p>
     </aside>
-</div>
+
+
+    <aside class="card info-section">
+    <h3>How to use Tarot responsibly and ethically?</h3>
+    
+    <h4>✅ Use it TO:</h4>
+    <ul>
+        <li><strong>Self-knowledge:</strong> Explore your emotions, fears, and hopes from different angles</li>
+        <li><strong>Deep reflection:</strong> When you need to think about a complex situation and want new perspectives</li>
+        <li><strong>Explore options:</strong> See different possible paths and their potential consequences</li>
+        <li><strong>Validate intuition:</strong> When you feel something but don't know how to express it, Tarot can give you the language</li>
+        <li><strong>Creative journaling:</strong> Use the cards as prompts to write and process experiences</li>
+    </ul>
+    
+    <h4>❌ Do NOT use it TO:</h4>
+    <ul>
+        <li><strong>Make medical decisions:</strong> "Should I have the surgery?" - consult doctors, not Tarot</li>
+        <li><strong>Important legal or financial decisions:</strong> Use qualified professionals for these matters</li>
+        <li><strong>Avoid responsibility:</strong> "The Tarot said..." is not an excuse for your decisions</li>
+        <li><strong>Obsess:</strong> If you consult the cards 10 times a day about the same thing, it's anxiety, not spirituality</li>
+        <li><strong>Manipulate others:</strong> "The cards say you must..." is manipulation, not guidance</li>
+        <li><strong>Replace therapy:</strong> Tarot can complement self-knowledge, but doesn't substitute professional help</li>
+    </ul>
+    
+    <h4>🔮 The healthy approach:</h4>
+    <p>Treat Tarot as a wise counselor who asks you important questions, not as a dictator giving orders. Cards show possibilities, not certainties. Your free will, actions, and decisions are always more powerful than any card.</p>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: the best use of Tarot is when it helps you think more deeply about your life, not when it tells you what to think. Use it as a flashlight that illuminates paths, not as a GPS that eliminates your ability to choose.</p>
+</aside>
 
 <?php include 'includes/footer.php'; ?>
 
