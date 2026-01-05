@@ -58,19 +58,33 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
-    <h3>O que é o Número do Caminho de Vida?</h3>
-    <p>O número do caminho de vida, também conhecido como número da vida, é o número mais importante na sua carta numerológica. É calculado somando todos os dígitos da sua data de nascimento completa e representa o caminho principal que percorrerá nesta vida.</p>
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>Por que o número do caminho de vida é o mais importante na numerologia?</h3>
+    <p>Seu número do caminho de vida é considerado o número mais significativo da sua carta numerológica porque se baseia em algo que não pode mudar: sua data de nascimento. Enquanto seu nome (e portanto seu número do destino) pode variar se você mudar seu nome legalmente, a data em que você chegou a este mundo é fixa e permanente.</p>
     
-    <h4>Como é calculado?</h4>
-    <p>São somados o dia, mês e ano do seu nascimento separadamente, depois são somados estes resultados até obter um único dígito (exceto 11, 22 e 33).</p>
-    <p><strong>Exemplo:</strong> Se nasceu em 15/07/1985:</p>
-    <ul style="list-style: decimal; margin-left: 20px;">
-        <li>Dia: 1 + 5 = 6</li>
-        <li>Mês: 7</li>
-        <li>Ano: 1 + 9 + 8 + 5 = 23 → 2 + 3 = 5</li>
-        <li>Total: 6 + 7 + 5 = 18 → 1 + 8 = 9</li>
-    </ul>
+    <p>Pense no número do caminho de vida como a "moldura" da sua existência, enquanto o número do destino é a "pintura" que você cria dentro dessa moldura. Seu número do caminho de vida define o cenário geral, as lições fundamentais e o tipo de experiências que você encontrará repetidamente ao longo da sua vida.</p>
+    
+    <p>Não determina seu destino, mas sim aponta o caminho onde sua alma encontrará as maiores oportunidades de crescimento e evolução. É como o currículo que sua alma escolheu antes de nascer.</p>
+</aside>
+
+<aside class="card info-section"  style="margin-bottom: 30px;">
+    <h3>O que seu número do caminho de vida revela em profundidade?</h3>
+
+<h4>🛤️ Seu caminho principal:</h4>
+<p>Não se trata de uma profissão específica ou um destino literal, mas do tipo de energia que caracterizará sua jornada. Por exemplo, um número do caminho de vida 1 experimentará constantemente situações que requerem independência e liderança, enquanto um 6 encontrará repetidamente oportunidades (e desafios) relacionados ao cuidado e à responsabilidade para com os outros.</p>
+
+<h4>📚 Lições recorrentes:</h4>
+<p>Você verá certos temas aparecer repetidamente na sua vida. Se seu número é 4, por exemplo, a vida te apresentará constantemente situações onde você precisará desenvolver disciplina, estrutura e paciência. Não é castigo, é seu currículo de aprendizado.</p>
+
+<h4>🌱 Evolução por etapas da vida:</h4>
+<p>Seu número do caminho de vida se manifesta de maneira diferente dependendo da sua idade:</p>
+<ul>
+    <li><strong>Infância e juventude (0-30 anos):</strong> Frequentemente você luta contra seu número, resistindo às suas lições</li>
+    <li><strong>Maturidade inicial (30-50 anos):</strong> Você começa a reconhecer padrões e a trabalhar com sua energia natural</li>
+    <li><strong>Maturidade plena (50+ anos):</strong> Você domina as lições e seu número se torna sua maior força</li>
+</ul>
+
+<p style="font-style: italic; color: #666; margin-top: 15px;">É comum sentir que seu número "não te descreve" quando você é jovem. Isso é normal, porque você está no processo de aprender essas lições.</p>
     
     <h4>O que revela seu número do caminho de vida:</h4>
     <ul>
@@ -82,54 +96,38 @@ include 'includes/header.php';
         <li><strong>Talentos naturais:</strong> Habilidades que trouxe para este caminho</li>
     </ul>
     
-    <h4>🇧🇷 Contexto brasileiro:</h4>
-    <p>No Brasil, o caminho de vida ganha significados especiais considerando nossa rica diversidade cultural e espiritual. Muitos brasileiros encontram conexões profundas entre sua numerologia e tradições como:</p>
+    
+</aside>
+<aside class="card info-section">
+    <h3>Como viver alinhado com seu número do caminho de vida?</h3>
+    
+    <h4>🎯 Reconheça os padrões:</h4>
+    <p>Se você nota que certos temas ou desafios aparecem repetidamente na sua vida (por exemplo, você sempre termina em posições de liderança mesmo sem buscá-las, ou sempre se encontra cuidando de outros), provavelmente está vendo seu número do caminho de vida em ação. Em vez de resistir, pergunte-se: "O que eu deveria aprender com isso?"</p>
+    
+    <h4>💡 Quando você sente que está "fora do caminho":</h4>
+    <p>Muitas pessoas sentem insatisfação profunda quando vivem contra seu número do caminho de vida. Um número 5 preso em um trabalho rotineiro sem variedade, ou um número 8 em uma posição sem poder de decisão, experimentarão frustração constante. Se você sente que algo está "errado" na sua vida, verifique se está honrando a energia do seu número.</p>
+    
+    <h4>🌟 Exemplos práticos de alinhamento:</h4>
     <ul>
-        <li><strong>Sincretismo religioso:</strong> Integração de diferentes crenças espirituais</li>
-        <li><strong>Cultura familiar forte:</strong> Importância dos laços familiares e comunitários</li>
-        <li><strong>Espírito resiliente:</strong> Capacidade de superar desafios com otimismo</li>
-        <li><strong>Criatividade natural:</strong> Expressão através de arte, música e festividades</li>
+        <li><strong>Número 1:</strong> Busque projetos onde você possa tomar iniciativa, não só seguir ordens</li>
+        <li><strong>Número 2:</strong> Cultive ambientes colaborativos, evite o isolamento excessivo</li>
+        <li><strong>Número 3:</strong> Encontre espaços para sua criatividade, mesmo que seu trabalho principal seja técnico</li>
+        <li><strong>Número 4:</strong> Estruture sua vida com rotinas, mas permita alguma flexibilidade</li>
+        <li><strong>Número 5:</strong> Incorpore variedade e novidade regularmente, evite a estagnação</li>
     </ul>
     
-    <h4>Outros números importantes:</h4>
-    <p><strong>Número do Destino:</strong> Baseado no seu nome completo e mostra seu propósito. <a href="/br/nomes-pessoais" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Número da Personalidade:</strong> Baseado nas consoantes do seu nome. <a href="/br/numero-personalidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Compatibilidade:</strong> Como se relaciona com outros números. <a href="/br/compatibilidade" style="color: #667eea; text-decoration: underline;">→ Verificar aqui</a></p>
+    <h4>⚠️ A forma correta de usá-lo:</h4>
+    <ul>
+        <li>✅ Use-o para entender por que certas experiências se repetem</li>
+        <li>✅ Permita que te guie para ambientes onde você possa florescer</li>
+        <li>✅ Reconheça seus desafios como oportunidades de crescimento</li>
+        <li>❌ Não o use como desculpa para não tentar coisas novas</li>
+        <li>❌ Não assuma que está limitado apenas às características do seu número</li>
+        <li>❌ Não ignore seu livre arbítrio em nome do "seu caminho de vida"</li>
+    </ul>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: seu número do caminho de vida mostra o caminho, mas você decide como caminhar. Duas pessoas com o mesmo número do caminho de vida podem ter vidas completamente diferentes, porque cada uma escolhe como responder às suas lições.</p>
 </aside>
-
-<section class="card cta-section">
-    <h3>🔮 Explore sua numerologia completa</h3>
-    <div class="tools-grid">
-        <div class="tool-card">
-            <span class="tool-icon">✨</span>
-            <h4>Número do Destino</h4>
-            <p>Descubra seu propósito de vida através da numerologia do seu nome completo.</p>
-            <a href="/br/nomes-pessoais" class="tool-link">Calcular destino</a>
-        </div>
-        <div class="tool-card">
-            <span class="tool-icon">🏢</span>
-            <h4>Numerologia Empresarial</h4>
-            <p>Analise a energia numerológica da sua empresa ou negócio.</p>
-            <a href="/br/empresas" class="tool-link">Calcular empresa</a>
-        </div>
-        <div class="tool-card">
-            <span class="tool-icon">💕</span>
-            <h4>Compatibilidade</h4>
-            <p>Verifique a compatibilidade numerológica com seu parceiro ou sócio.</p>
-            <a href="/br/compatibilidade" class="tool-link">Ver compatibilidade</a>
-        </div>
-        <div class="tool-card">
-            <span class="tool-icon">🍀</span>
-            <h4>Números da Sorte</h4>
-            <p>Encontre seus números pessoais da sorte baseados na sua numerologia completa.</p>
-            <a href="/br/" class="tool-link">Gerar números</a>
-        </div>
-    </div>
-</section>
-
-<footer class="disclaimer">
-    <p><strong>📌 Importante:</strong> A numerologia é uma ferramenta de autoconhecimento e reflexão. O número do caminho de vida oferece insights valiosos sobre sua jornada, mas lembre-se de que você sempre tem livre arbítrio para escolher como percorrer seu caminho.</p>
-</footer>
 
 <?php include 'includes/footer.php'; ?>
 
