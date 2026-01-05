@@ -15,7 +15,7 @@ include 'includes/header.php';
     </header>
 
     <!-- Calculadora Principal -->
-    <main class="calculator-container">
+     <main class="calculator-container" style="text-align: center;">
         <section class="card calculator-card">
             <h2>Find Your Tarot Card</h2>
             
