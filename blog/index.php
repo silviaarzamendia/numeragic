@@ -43,15 +43,17 @@ include '../includes/header.php';
         <div class="articles-grid">
             <?php foreach ($posts as $post): ?>
                 <article class="article-card">
-                    <div class="article-image" style="background-image: url('<?php 
-                        // Usar image_list para thumbnails, con fallback a imagen por defecto
-                        if ($post['image_list']) {
-                            echo '/images/blog/' . $post['image_list'];
-                        } else {
-                            echo '/images/blog/default-thumbnail.jpg';
-                        }
-                    ?>');">
-                    </div>
+                    <a href="<?php echo $post['slug']; ?>" style="display: block; text-decoration: none;">
+                        <div class="article-image" style="background-image: url('<?php 
+                            // Usar image_list para thumbnails, con fallback a imagen por defecto
+                            if ($post['image_list']) {
+                                echo '/images/blog/' . $post['image_list'];
+                            } else {
+                                echo '/images/blog/default-thumbnail.jpg';
+                            }
+                        ?>');">
+                        </div>
+                    </a>
                     <div class="article-content">
                         <?php if ($post['category_name']): ?>
                             <span class="article-category"><?php echo htmlspecialchars($post['category_name']); ?></span>
