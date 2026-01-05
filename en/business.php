@@ -41,7 +41,7 @@ include 'includes/header.php';
     <p>We use the traditional Pythagorean method, where each letter of your business name has a numerical value from 1 to 9. We sum all the values and reduce the result to a single digit (except for master numbers 11, 22, and 33, which retain their special power).</p>
     
     <p>For example, if your company is called "LUNA DIGITAL":</p>
-    <ul style="list-style: disc; padding-left: 25px;">
+    <ul>
         <li>L=3, U=3, N=5, A=1 → LUNA = 12 → 1+2 = 3</li>
         <li>D=4, I=9, G=7, I=9, T=2, A=1, L=3 → DIGITAL = 35 → 3+5 = 8</li>
         <li>Final result: 3 + 8 = 11 (master number of inspiration)</li>

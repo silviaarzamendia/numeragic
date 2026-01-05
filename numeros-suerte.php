@@ -95,7 +95,7 @@ include 'includes/header.php';
 
     <h4>¿Para qué usar tus números de la suerte?</h4>
     <p>Úsalos como guía (no como obsesión) para elegir momentos especiales:</p>
-    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <ul>
         <li><strong>Lanzamientos importantes:</strong> Elegir el día para inaugurar tu negocio, lanzar un producto o abrir una nueva sucursal</li>
         <li><strong>Eventos significativos:</strong> Fechas para bodas, viajes importantes o mudanzas cuando tenés flexibilidad</li>
         <li><strong>Reuniones clave:</strong> Si podés elegir, programa esa reunión importante en uno de tus días favorables</li>
@@ -134,7 +134,7 @@ include 'includes/header.php';
     <p>Cuando tenés que elegir entre opciones igualmente buenas, tus números pueden ser el "desempate" que necesitás. Por ejemplo, si estás entre dos fechas para una cirugía programada, o entre dos departamentos con características similares (uno en el piso 3, otro en el 8), tus números pueden darte esa pequeña inclinación.</p>
     
     <h4>💡 La forma correcta de usarlos:</h4>
-    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <ul>
         <li>✅ Úsalos cuando tengas varias opciones igualmente viables</li>
         <li>✅ Combínalos con planificación real y análisis profesional</li>
         <li>✅ Considéralos un factor más, no el factor decisivo</li>

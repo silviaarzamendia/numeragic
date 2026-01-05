@@ -93,7 +93,7 @@ include 'includes/header.php';
 
 <h4>What to use your lucky numbers for?</h4>
 <p>Use them as guidance (not obsession) to choose special moments:</p>
-<ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+<ul >
     <li><strong>Important launches:</strong> Choose the day to open your business, launch a product, or open a new branch</li>
     <li><strong>Significant events:</strong> Dates for weddings, important trips, or moves when you have flexibility</li>
     <li><strong>Key meetings:</strong> If you can choose, schedule that important meeting on one of your favorable days</li>
@@ -132,7 +132,7 @@ include 'includes/header.php';
     <p>When you have to choose between equally good options, your numbers can be the "tiebreaker" you need. For example, if you're between two dates for scheduled surgery, or between two apartments with similar characteristics (one on floor 3, another on floor 8), your numbers can give you that small inclination.</p>
     
     <h4>💡 The right way to use them:</h4>
-    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <ul>
         <li>✅ Use them when you have several equally viable options</li>
         <li>✅ Combine them with real planning and professional analysis</li>
         <li>✅ Consider them one more factor, not the decisive factor</li>

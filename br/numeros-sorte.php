@@ -93,7 +93,7 @@ include 'includes/header.php';
 
 <h4>Para que usar seus números da sorte?</h4>
 <p>Use-os como guia (não como obsessão) para escolher momentos especiais:</p>
-<ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+<ul>
     <li><strong>Lançamentos importantes:</strong> Escolher o dia para inaugurar seu negócio, lançar um produto ou abrir uma nova filial</li>
     <li><strong>Eventos significativos:</strong> Datas para casamentos, viagens importantes ou mudanças quando você tem flexibilidade</li>
     <li><strong>Reuniões chave:</strong> Se você pode escolher, programe aquela reunião importante em um dos seus dias favoráveis</li>
@@ -132,7 +132,7 @@ include 'includes/header.php';
     <p>Quando você tem que escolher entre opções igualmente boas, seus números podem ser o "desempate" que você precisa. Por exemplo, se você está entre duas datas para uma cirurgia programada, ou entre dois apartamentos com características similares (um no andar 3, outro no 8), seus números podem te dar aquela pequena inclinação.</p>
     
     <h4>💡 A forma correta de usá-los:</h4>
-    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <ul>
         <li>✅ Use-os quando você tem várias opções igualmente viáveis</li>
         <li>✅ Combine-os com planejamento real e análise profissional</li>
         <li>✅ Considere-os um fator a mais, não o fator decisivo</li>

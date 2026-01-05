@@ -107,7 +107,7 @@ include 'includes/header.php';
     <p>Conocer tu número y el de las personas cercanas te ayuda a entender diferencias de personalidad. No para justificar comportamientos, sino para comunicarte mejor. Si tu número es 1 (independiente) y tu pareja es 6 (orientado a familia), entender estas energías ayuda a navegar conflictos con más comprensión.</p>
     
     <h4>💡 La forma correcta de usarlo:</h4>
-    <ul style="list-style: disc; padding-left: 25px; margin: 15px 0;">
+    <ul>
         <li>✅ Úsalo como herramienta de autoconocimiento y validación</li>
         <li>✅ Permite que confirme lo que ya intuías sobre ti</li>
         <li>✅ Aplícalo para entender mejor tus reacciones y preferencias</li>

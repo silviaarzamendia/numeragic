@@ -41,7 +41,7 @@ include 'includes/header.php';
     <p>Usamos o método pitagórico tradicional, onde cada letra do seu nome comercial tem um valor numérico de 1 a 9. Somamos todos os valores e reduzimos o resultado a um único dígito (exceto os números mestres 11, 22 e 33, que mantêm seu poder especial).</p>
     
     <p>Por exemplo, se sua empresa se chama "LUNA DIGITAL":</p>
-    <ul style="list-style: disc; padding-left: 25px;">
+    <ul>
         <li>L=3, U=3, N=5, A=1 → LUNA = 12 → 1+2 = 3</li>
         <li>D=4, I=9, G=7, I=9, T=2, A=1, L=3 → DIGITAL = 35 → 3+5 = 8</li>
         <li>Resultado final: 3 + 8 = 11 (número mestre de inspiração)</li>
