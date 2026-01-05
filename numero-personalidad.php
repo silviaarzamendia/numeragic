@@ -80,7 +80,7 @@ include 'includes/header.php';
     <p>Mientras que el Número de Destino muestra quién eres en tu interior y tu propósito, el Número de Personalidad revela la máscara que usas y cómo otros te perciben superficialmente.</p>
 </aside>
 
-<aside class="card info-section" style="margin-top: 30px; margin-bottom: 30px; background: #f8f9ff; border-left: 4px solid #2E86AB;">
+<aside class="card info-section" style="margin-top: 30px; margin-bottom: 30px; background: #f8f9ff; ">
     <h3>¿Qué pasa cuando tu número de personalidad es diferente de tu número de destino?</h3>
     
     <p>Es completamente normal (y común) que tu número de personalidad sea diferente de tu número de destino. De hecho, esta diferencia puede ser muy reveladora:</p>

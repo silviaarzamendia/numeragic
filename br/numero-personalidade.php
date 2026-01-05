@@ -40,6 +40,8 @@ include 'includes/header.php';
     </section>
 </main>
 
+
+
 <aside class="card info-section">
     <h3>O que é o Número da Personalidade?</h3>
     <p>O número da personalidade revela a imagem que você projeta para o mundo exterior. É calculado usando unicamente as consoantes do seu nome completo e representa como os outros te percebem antes de te conhecerem profundamente.</p>
@@ -63,16 +65,6 @@ include 'includes/header.php';
         <li><strong>Magnetismo:</strong> O que atrai outros em direção a você</li>
     </ul>
     
-    <h4>🇧🇷 Contexto brasileiro:</h4>
-    <p>No Brasil, o número da personalidade ganha nuances especiais considerando nossa cultura calorosa e comunicativa:</p>
-    <ul>
-        <li><strong>Jeitinho brasileiro:</strong> Capacidade de ser carismático e flexível</li>
-        <li><strong>Hospitalidade:</strong> Como você recebe e acolhe outras pessoas</li>
-        <li><strong>Expressividade:</strong> Forma brasileira de se comunicar com gestos e emoção</li>
-        <li><strong>Sociabilidade:</strong> Facilidade natural para fazer amizades</li>
-        <li><strong>Autenticidade:</strong> Equilíbrio entre ser genuíno e diplomático</li>
-    </ul>
-    
     <h4>A trindade numerológica completa:</h4>
     <p><strong>Número do Destino:</strong> Seu propósito de vida (nome completo). <a href="/br/nomes-pessoais" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
     <p><strong>Número do Caminho de Vida:</strong> Seu caminho de vida (data de nascimento). <a href="/br/caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
@@ -81,7 +73,7 @@ include 'includes/header.php';
     <h4>Diferença chave:</h4>
     <p>Enquanto o Número do Destino mostra quem você é em seu interior e seu propósito, o Número da Personalidade revela a máscara que você usa e como outros te percebem superficialmente.</p>
     
-    <h4>💡 Dicas para brasileiros:</h4>
+    <h4>💡 Dicas para falantes de língua portuguesa:</h4>
     <ul>
         <li><strong>Consoantes do português:</strong> Ç conta como C para fins numerológicos</li>
         <li><strong>Nomes compostos:</strong> João Carlos = todas as consoantes dos dois nomes</li>
@@ -90,39 +82,30 @@ include 'includes/header.php';
     </ul>
 </aside>
 
-<section class="card related-tools">
-    <h3>🔮 Complete sua análise numerológica</h3>
-    <div class="tools-grid">
-        <div class="tool-card">
-            <span class="tool-icon">✨</span>
-            <h4>Número do Destino</h4>
-            <p>Descubra seu propósito de vida através da numerologia do seu nome completo.</p>
-            <a href="/br/nomes-pessoais" class="tool-link">Calcular destino</a>
-        </div>
-        <div class="tool-card">
-            <span class="tool-icon">🛤️</span>
-            <h4>Caminho de Vida</h4>
-            <p>Conheça seu caminho de vida baseado na sua data de nascimento.</p>
-            <a href="/br/caminho-vida" class="tool-link">Calcular caminho</a>
-        </div>
-        <div class="tool-card">
-            <span class="tool-icon">💕</span>
-            <h4>Compatibilidade</h4>
-            <p>Analise a compatibilidade numerológica com seu parceiro ou amigo.</p>
-            <a href="/br/compatibilidade" class="tool-link">Verificar compatibilidade</a>
-        </div>
-        <div class="tool-card">
-            <span class="tool-icon">🏢</span>
-            <h4>Numerologia Empresarial</h4>
-            <p>Descubra a energia numerológica da sua empresa ou marca.</p>
-            <a href="/br/empresas" class="tool-link">Calcular empresa</a>
-        </div>
-    </div>
-</section>
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>Por que é importante conhecer seu número da personalidade?</h3>
+    <p>Seu número da personalidade é a "primeira impressão" que você causa nos outros, a máscara social que você usa (consciente ou inconscientemente) quando interage com o mundo. É a diferença entre quem você é por dentro e como os outros te veem antes de te conhecer profundamente.</p>
+    
+    <p>Conhecer esse número é especialmente útil em contextos profissionais e sociais. Se seu número da personalidade projeta confiança e liderança (como 1 ou 8), mas seu número do destino é mais introspectivo (como 7), entender essa diferença te ajuda a navegar situações sociais sem sentir que está "fingindo" - você está simplesmente usando sua máscara natural.</p>
+    
+    <p>Também te ajuda a entender por que as primeiras impressões que você causa podem ser diferentes de como você se sente internamente. Não é hipocrisia, é a forma natural em que sua energia se apresenta ao mundo exterior.</p>
+</aside>
 
-<footer class="disclaimer">
-    <p><strong>📌 Importante:</strong> O número da personalidade mostra como você é percebido externamente, mas lembre-se de que sua verdadeira essência é muito mais profunda. Use esta informação para entender melhor suas interações sociais e primeiras impressões.</p>
-</footer>
+<aside class="card info-section" style="margin-top: 30px; margin-bottom: 30px; background: #f8f9ff;">
+    <h3>O que acontece quando seu número da personalidade é diferente do seu número do destino?</h3>
+    
+    <p>É completamente normal (e comum) que seu número da personalidade seja diferente do seu número do destino. Na verdade, essa diferença pode ser muito reveladora:</p>
+    
+    <h4>Quando são similares ou iguais:</h4>
+    <p>Seu interior e exterior estão alinhados. O que você vê é o que você tem. Essas pessoas geralmente se sentem autênticas e confortáveis em situações sociais porque não sentem que estão "atuando".</p>
+    
+    <h4>Quando são muito diferentes:</h4>
+    <p>Pode haver uma lacuna entre como você se sente internamente e como é percebido. Por exemplo, se seu número do destino é 2 (sensível, colaborativo) mas sua personalidade é 8 (poderoso, autoritário), as pessoas podem te ver como mais duro ou forte do que você realmente é. Isso pode gerar mal-entendidos até que as pessoas te conheçam melhor.</p>
+    
+    <h4>Isso é um problema?</h4>
+    <p style="margin-bottom: 0;">Não necessariamente. Seu número da personalidade pode ser uma "armadura" útil que te protege enquanto você desenvolve confiança com os outros. O desafio é quando você sente que está "atuando" constantemente e nunca mostra seu verdadeiro eu. A chave é a consciência: saber que você tem uma máscara permite escolher quando usá-la e quando tirá-la.</p>
+</aside>
+
 
 <?php include 'includes/footer.php'; ?>
 
