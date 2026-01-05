@@ -113,6 +113,8 @@ include 'includes/header.php';
         </div>
     </section>
 
+
+
     <section id="compatibilityResult" class="result" aria-live="polite">
         <h2>Compatibility between: <span id="compatibilityNames"></span></h2>
         <div style="display: flex; justify-content: center; align-items: center; gap: 30px; margin: 20px 0;">
@@ -132,7 +134,18 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
+
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>How does numerological compatibility work?</h3>
+    <p>Numerological compatibility is based on how the energies of different numbers interact with each other. Some numbers naturally complement each other because their energies flow in the same direction, while others create friction because they represent very different life approaches.</p>
+    
+    <p>For example, number 1 (independent, leader) and number 2 (collaborative, sensitive) have opposite energies that can either complement each other beautifully (1 makes decisions, 2 brings harmony) or clash constantly (1 wants control, 2 needs consultation). The outcome depends on both people's awareness and willingness.</p>
+    
+    <p>Numerology doesn't predict whether a relationship will "work" or not, but reveals the natural dynamics that will emerge between two people. It's like a map showing the terrain: some paths are easier to travel, but any path can be walked with the right effort.</p>
+    
+    <p style="font-weight: 500; color: #2E86AB; margin-top: 15px;">Important: You can calculate compatibility using different numbers (Destiny, Life Path, Personality) and each will reveal a different aspect of the relationship. Destiny number shows purpose compatibility, Life Path shows journey compatibility, and Personality shows social compatibility.</p>
+</aside>
+<aside class="card info-section" style="margin-bottom: 30px;">
     <h3>What is Numerological Compatibility?</h3>
     <p>Numerological compatibility analyzes how different numbers interact with each other, revealing the potential for harmony, challenges, and complementarity in any type of relationship.</p>
     
@@ -161,6 +174,48 @@ include 'includes/header.php';
     <p><strong>Life Path Number:</strong> Your life path (birth date). <a href="life-path" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
     <p><strong>Personality Number:</strong> Your outer image (name consonants). <a href="personality-number" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
     <p><strong>Business Numerology:</strong> Energy of brands and companies. <a href="business" style="color: #667eea; text-decoration: underline;">→ Calculate here</a></p>
+</aside>
+
+<aside class="card info-section" style="margin-top: 30px; margin-bottom: 30px; background: #fff5f5; ">
+    <h3>Beyond the percentage: understanding real compatibility</h3>
+    
+    <h4>⚠️ Low compatibility does NOT mean you should break up:</h4>
+    <p>A low percentage simply indicates you have different natural ways of seeing the world. This can generate friction, but also mutual growth. Many successful couples have low numerological compatibility because they learn to value and respect their differences.</p>
+    
+    <h4>✨ High compatibility does NOT guarantee a perfect relationship:</h4>
+    <p>Two people with 95% compatibility still need communication, effort, and commitment. High compatibility means they naturally "speak the same language," but they still must choose to listen, resolve conflicts, and grow together.</p>
+    
+    <h4>💪 The most important factor: conscious will</h4>
+    <p>Numerological compatibility is like having the wind in your favor or against you. With favorable wind (high compatibility) the journey is easier, but you still need to navigate. Against the wind (low compatibility) the journey is more challenging, but many expert sailors prefer these challenges because they foster growth.</p>
+    
+    <p style="font-weight: 500; color: #A23B72; margin-top: 15px;">The question isn't "are we compatible?" but "are we willing to work with our differences (or similarities) to build something beautiful together?"</p>
+</aside>
+
+<aside class="card info-section">
+    <h3>How to use numerological compatibility in a healthy way?</h3>
+    
+    <h4>✅ Use it TO:</h4>
+    <ul>
+        <li><strong>Understand differences:</strong> "Ah, that's why we react so differently to the same problem - we have different energies"</li>
+        <li><strong>Improve communication:</strong> Knowing your partner is a number 7 (introspective) helps you not pressure them when they need space</li>
+        <li><strong>Value strengths:</strong> Recognize what each person brings to the relationship according to their number</li>
+        <li><strong>Work on challenges consciously:</strong> If you know your numbers clash in certain aspects, you can anticipate and handle conflicts better</li>
+        <li><strong>Self-knowledge:</strong> See how you interact with different energies teaches you about yourself</li>
+    </ul>
+    
+    <h4>❌ Do NOT use it TO:</h4>
+    <ul>
+        <li><strong>Decide whether to leave someone:</strong> "We have 30% compatibility, better break up" - this is irresponsible</li>
+        <li><strong>Reject people without knowing them:</strong> "You're number 8 and I'm 2, we can't work" - this is numerological prejudice</li>
+        <li><strong>Justify toxic behaviors:</strong> "I'm like this because of my number, accept me" - not an excuse</li>
+        <li><strong>Choose a partner only by numerology:</strong> Love, shared values, and real emotional compatibility matter much more</li>
+        <li><strong>Create insecurity in your relationship:</strong> If you're happy, a low percentage shouldn't scare you</li>
+    </ul>
+    
+    <h4>🌟 The healthy approach:</h4>
+    <p>Use numerological compatibility as a language to better understand your partner, not as a verdict on your relationship. It's a tool for understanding, not for decision-making.</p>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: the best relationships aren't those with high numerological compatibility, but those with high compatibility in values, mutual respect, and willingness to grow together. Numbers only show the style, not the love.</p>
 </aside>
 
 <?php include 'includes/footer.php'; ?>

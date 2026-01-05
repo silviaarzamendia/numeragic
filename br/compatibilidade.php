@@ -133,7 +133,17 @@ include 'includes/header.php';
     </section>
 </main>
 
-<aside class="card info-section">
+<aside class="card info-section" style="margin-bottom: 30px;">
+    <h3>Como funciona a compatibilidade numerológica?</h3>
+    <p>A compatibilidade numerológica se baseia em como as energias de diferentes números interagem entre si. Alguns números se complementam naturalmente porque suas energias fluem na mesma direção, enquanto outros criam fricção porque representam abordagens de vida muito diferentes.</p>
+    
+    <p>Por exemplo, o número 1 (independente, líder) e o número 2 (colaborativo, sensível) têm energias opostas que podem se complementar maravilhosamente (o 1 toma decisões, o 2 traz harmonia) ou entrar em conflito constantemente (o 1 quer controle, o 2 precisa de consulta). O resultado depende da consciência e vontade de ambas as pessoas.</p>
+    
+    <p>A numerologia não prevê se um relacionamento "funcionará" ou não, mas revela as dinâmicas naturais que emergirão entre duas pessoas. É como um mapa que mostra o terreno: alguns caminhos são mais fáceis de percorrer, mas qualquer caminho pode ser transitado com o esforço adequado.</p>
+    
+    <p style="font-weight: 500; color: #2E86AB; margin-top: 15px;">Importante: Você pode calcular compatibilidade usando diferentes números (Destino, Caminho de Vida, Personalidade) e cada um revelará um aspecto diferente do relacionamento. O número do Destino mostra compatibilidade de propósito, o do Caminho de Vida mostra compatibilidade de jornada, e o da Personalidade mostra compatibilidade social.</p>
+</aside>
+<aside class="card info-section"style="margin-bottom: 30px;">
     <h3>O que é a Compatibilidade Numerológica?</h3>
     <p>A compatibilidade numerológica analisa como diferentes números interagem entre si, revelando o potencial de harmonia, desafios e complementaridade em qualquer tipo de relacionamento.</p>
     
@@ -164,6 +174,46 @@ include 'includes/header.php';
     <p><strong>Numerologia Empresarial:</strong> Energia de marcas e empresas. <a href="empresas" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
 </aside>
 
+<aside class="card info-section" style="margin-top: 30px; margin-bottom: 30px; background: #fff5f5;">
+    <h3>Além da porcentagem: entendendo a compatibilidade real</h3>
+    
+    <h4>⚠️ Baixa compatibilidade NÃO significa que devem se separar:</h4>
+    <p>Uma porcentagem baixa simplesmente indica que vocês têm diferentes formas naturais de ver o mundo. Isso pode gerar fricção, mas também crescimento mútuo. Muitos casais bem-sucedidos têm baixa compatibilidade numerológica porque aprendem a valorizar e respeitar suas diferenças.</p>
+    
+    <h4>✨ Alta compatibilidade NÃO garante um relacionamento perfeito:</h4>
+    <p>Duas pessoas com 95% de compatibilidade ainda precisam de comunicação, esforço e compromisso. Alta compatibilidade significa que "falam a mesma língua" naturalmente, mas ainda assim devem escolher se ouvir, resolver conflitos e crescer juntos.</p>
+    
+    <h4>💪 O fator mais importante: vontade consciente</h4>
+    <p>A compatibilidade numerológica é como ter o vento a favor ou contra você. Com vento a favor (alta compatibilidade) a viagem é mais fácil, mas você ainda precisa navegar. Contra o vento (baixa compatibilidade) a viagem é mais desafiadora, mas muitos navegadores experientes preferem esses desafios porque os fazem crescer.</p>
+    
+    <p style="font-weight: 500; color: #A23B72; margin-top: 15px;">A pergunta não é "somos compatíveis?" mas "estamos dispostos a trabalhar com nossas diferenças (ou semelhanças) para construir algo lindo juntos?"</p>
+</aside>
+<aside class="card info-section">
+    <h3>Como usar a compatibilidade numerológica de forma saudável?</h3>
+    
+    <h4>✅ Use-a PARA:</h4>
+    <ul>
+        <li><strong>Entender diferenças:</strong> "Ah, por isso reagimos tão diferente ao mesmo problema - temos energias distintas"</li>
+        <li><strong>Melhorar comunicação:</strong> Saber que seu parceiro é número 7 (introspectivo) te ajuda a não pressioná-lo quando ele precisa de espaço</li>
+        <li><strong>Valorizar fortalezas:</strong> Reconhecer o que cada um traz ao relacionamento segundo seu número</li>
+        <li><strong>Trabalhar desafios conscientemente:</strong> Se sabem que seus números entram em conflito em certo aspecto, podem antecipar e manejar conflitos melhor</li>
+        <li><strong>Autoconhecimento:</strong> Ver como você interage com diferentes energias te ensina sobre si mesmo</li>
+    </ul>
+    
+    <h4>❌ NÃO a use PARA:</h4>
+    <ul>
+        <li><strong>Decidir se deixar alguém:</strong> "Temos 30% de compatibilidade, melhor terminar" - isso é irresponsável</li>
+        <li><strong>Rejeitar pessoas sem conhecê-las:</strong> "Você é número 8 e eu 2, não podemos funcionar" - isso é preconceito numerológico</li>
+        <li><strong>Justificar comportamentos tóxicos:</strong> "Sou assim por causa do meu número, me aceite" - não é desculpa</li>
+        <li><strong>Escolher parceiro só por numerologia:</strong> Amor, valores compartilhados e compatibilidade emocional real importam muito mais</li>
+        <li><strong>Criar insegurança no relacionamento:</strong> Se você está feliz, uma porcentagem baixa não deveria te assustar</li>
+    </ul>
+    
+    <h4>🌟 A abordagem saudável:</h4>
+    <p>Use a compatibilidade numerológica como uma linguagem para entender melhor seu parceiro, não como um veredicto sobre seu relacionamento. É uma ferramenta para compreensão, não para decisão.</p>
+    
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: os melhores relacionamentos não são os que têm alta compatibilidade numerológica, mas os que têm alta compatibilidade de valores, respeito mútuo e disposição para crescer juntos. Os números apenas mostram o estilo, não o amor.</p>
+</aside>
 <?php include 'includes/footer.php'; ?>
 
 <script src="/br/js/compatibility.js"></script>
