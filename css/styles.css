@@ -2440,7 +2440,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 
 /* Introducción del blog */
 .blog-intro {
-    background: white;
+    background: #ffffff0d;
     border-radius: 15px;
     padding: 30px;
     margin-bottom: 40px;
@@ -2453,7 +2453,7 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
 .blog-intro p {
     font-size: 1.1em;
     line-height: 1.7;
-    color: #4a5568;
+    color: white;
     margin-bottom: 15px;
 }
 
