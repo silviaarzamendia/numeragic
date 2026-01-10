@@ -71,12 +71,19 @@
     <!-- Blog inglés -->
     <url>
         <loc>https://numeragic.com/en/blog/</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-01-10T10:00:00Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <!-- Artículos del blog en inglés -->
+    <url>
+        <loc>https://numeragic.com/en/blog/tarot-numerology-love-valentines-day</loc>
+        <lastmod>2026-01-10T10:00:00Z</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
     <url>
         <loc>https://numeragic.com/en/blog/does-numerology-work-business-names</loc>
         <lastmod>2025-10-21T10:00:00Z</lastmod>
