@@ -11,6 +11,11 @@ include 'includes/header.php';
     <h1>✨ Business and Startups Numerology ✨</h1>
     <p>Discover the numerological energy of your brand and its success potential</p>
 </header>
+<div class="intro-section">
+    <p>Business numerology is an ancient tool that helps choose business names that vibrate with energies of success and prosperity. Major companies like Apple, whose name adds up to 22 (a master number of innovation), or Google which vibrates with 7 (search for knowledge), have names that perfectly reflect their mission and purpose in the market.</p>
+    
+    <p>Each number from 1 to 9 carries a unique energy that can influence how your brand is perceived by clients, investors, and the market in general. A well-chosen name doesn't guarantee success, but it does create energetic coherence between what your company does and how it presents itself to the world. Use our free calculator to discover your current company's number or explore options for your new venture.</p>
+</div>
 
 <main class="card">
     <section class="input-section">

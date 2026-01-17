@@ -10,7 +10,13 @@ include 'includes/header.php';
 <header class="header">
     <h1>✨ Numerología para tu Empresa, Startup o Emprendimiento ✨</h1>
     <p>Descubre la energía numerológica de tu marca y su potencial de éxito</p>
+    
 </header>
+<div class="intro-section">
+    <p>La numerología empresarial es una herramienta ancestral que ayuda a elegir nombres comerciales que vibren con energías de éxito y prosperidad. Grandes empresas como Apple, cuyo nombre suma 22 (un número maestro de innovación), o Google que vibra con el 7 (búsqueda del conocimiento), tienen nombres que reflejan perfectamente su misión y propósito en el mercado.</p>
+    
+    <p>Cada número del 1 al 9 porta una energía única que puede influir en cómo tu marca es percibida por clientes, inversores y el mercado en general. Un nombre bien elegido no garantiza el éxito, pero sí crea una coherencia energética entre lo que tu empresa hace y cómo se presenta al mundo. Usa nuestra calculadora gratuita para descubrir el número de tu empresa actual o explorar opciones para tu nuevo emprendimiento.</p>
+</div>
 
 <main class="card">
     <section class="input-section">

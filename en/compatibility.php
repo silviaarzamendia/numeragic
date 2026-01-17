@@ -11,6 +11,11 @@ include 'includes/header.php';
     <h1>✨ Numerology Compatibility ✨</h1>
     <p>Discover the compatibility between two people and their relationship potential</p>
 </header>
+<div class="intro-section">
+    <p>Numerological compatibility between two people goes beyond simple attraction: it reveals how two energies can complement, challenge, or enhance each other. Famous couples like Barack and Michelle Obama (numbers that complement in leadership and service) or Beyoncé and Jay-Z (combination of creativity and power) have numbers that explain their relationship dynamics.</p>
+    
+    <p>Each number combination creates a different chemistry with its own strengths and growth areas. High numerological compatibility doesn't guarantee a relationship's success, but understanding both energies helps navigate conflicts more consciously and leverage the couple's natural strengths. Use our free calculator to discover the energetic dynamics between two people.</p>
+</div>
 
 <main class="card">
     <section class="input-section">

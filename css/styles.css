@@ -589,6 +589,15 @@ button {
     }
 }
 
+.intro-section {
+    color: white;
+    padding: 0 0 10px 0;
+}
+.intro-section p {
+    padding: 10px;
+    font-size: 14px;
+    text-align: center;
+}
 /* ========== ESTILOS BLOG ========== */
 .blog-container {
     max-width: 1000px;
@@ -878,7 +887,7 @@ button {
 .header {
     text-align: center;
     color: white;
-    margin-bottom: 30px;
+    margin-bottom: 10px;
 }
 
 .header h1 {

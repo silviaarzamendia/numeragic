@@ -11,6 +11,11 @@ include 'includes/header.php';
     <h1>✨ Número da Personalidade ✨</h1>
     <p>Descubra como os outros te percebem e sua imagem exterior</p>
 </header>
+<div class="intro-section">
+    <p>Seu número de personalidade revela a máscara social que você mostra ao mundo: como os outros te percebem nas primeiras impressões, que energia você projeta em ambientes profissionais e sociais, e qual é sua "marca pessoal" natural. Figuras públicas como Elon Musk (número 1, líder audaz) ou Michelle Obama (número 6, serviço e responsabilidade) projetam uma imagem que coincide perfeitamente com seu número de personalidade.</p>
+    
+    <p>Cada número de 1 a 9 representa uma imagem exterior diferente que pode ou não coincidir com seu ser interior. Conhecer seu número de personalidade ajuda a entender a diferença entre como você se vê e como o mundo te vê, permitindo usar conscientemente esta "primeira impressão" a seu favor em situações sociais e profissionais. Use nossa calculadora gratuita para descobrir sua imagem exterior.</p>
+</div>
 
 <main class="card">
     <section class="input-section">

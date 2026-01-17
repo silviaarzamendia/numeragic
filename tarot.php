@@ -14,6 +14,11 @@ include 'includes/header.php';
         <h1>🔮 Guía de Tarot Rider-Waite</h1>
         <p>Descubre el significado de cada carta del tarot más popular del mundo</p>
     </header>
+    <div class="intro-section">
+        <p>El Tarot Rider-Waite es el mazo más popular y estudiado del mundo, creado en 1909 por Arthur Edward Waite y la artista Pamela Colman Smith. Sus 78 cartas combinan simbolismo universal, psicología profunda y sabiduría ancestral para ofrecer perspectivas sobre situaciones presentes, patrones inconscientes y caminos posibles. Cada carta funciona como un espejo que refleja aspectos de tu vida que quizás no habías visto conscientemente.</p>
+        
+        <p>El tarot no predice un futuro fijo, sino que ilumina las energías presentes en tu vida y te ayuda a tomar decisiones más conscientes. Grandes pensadores como Carl Jung reconocieron el valor del tarot como herramienta de introspección y autoconocimiento. Usa nuestra guía completa para explorar el significado de cada carta y descubrir cómo el tarot puede servir como brújula en tu camino de crecimiento personal.</p>
+    </div>
 
     <!-- Calculadora Principal -->
     <main class="calculator-container" style="text-align: center;">

@@ -11,6 +11,11 @@ include 'includes/header.php';
     <h1>✨ Numerología de<br>Nombres Personales ✨</h1>
     <p>Descubre tu número de destino y las características de tu personalidad</p>
 </header>
+<div class="intro-section">
+    <p>Tu nombre completo no es casualidad. Según la numerología, cada letra porta una vibración específica que, al sumarse, revela tu número de destino: la energía con la que viniste a este mundo y el potencial que llevas dentro. Grandes personalidades como Oprah Winfrey (número 11, maestra inspiradora) o Steve Jobs (número 1, líder pionero) tuvieron nombres que reflejaban perfectamente su propósito de vida.</p>
+    
+    <p>Cada número del 1 al 9 representa un arquetipo diferente de personalidad, talentos naturales y desafíos de vida. Conocer tu número de destino no cambia quién eres, pero te ayuda a entender por qué ciertas cosas te salen naturalmente mientras otras requieren más esfuerzo. Usa nuestra calculadora gratuita para descubrir qué dice tu nombre sobre tu verdadero ser.</p>
+</div>
 
 <main class="card">
     <section class="input-section">

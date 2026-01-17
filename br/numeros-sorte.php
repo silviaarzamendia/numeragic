@@ -11,7 +11,11 @@ include 'includes/header.php';
     <h1>✨ Calculadora de números da Sorte ✨</h1>
     <p>Descubra seus números pessoais de sorte, fortuna e energia positiva com a calculadora Numeragic</p>
 </header>
-
+<div class="intro-section">
+    <p>Seus números da sorte são frequências pessoais que ressoam especificamente com sua energia vital. Baseados em sua data de nascimento e nome, estes números têm uma conexão especial com você e podem servir como guia em decisões importantes, desde escolher datas para eventos-chave até usar números em sorteios ou simplesmente como lembrança de sua vibração pessoal única.</p>
+    
+    <p>Cada pessoa tem um conjunto único de números que carregam sua assinatura energética. Estes números não garantem resultados mágicos, mas muitas pessoas relatam sentir-se mais alinhadas e confiantes quando os usam conscientemente. Use nossa calculadora gratuita para descobrir seus números pessoais: aqueles que carregam sua vibração e podem acompanhá-lo como talismãs numéricos em seu caminho.</p>
+</div>
 <main class="card">
     <section class="input-section">
         <h2>Calcule seus Números da Sorte</h2>

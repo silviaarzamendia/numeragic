@@ -11,6 +11,11 @@ include 'includes/header.php';
     <h1>✨ Personal Name Numerology ✨</h1>
     <p>Discover your destiny number and your personality characteristics</p>
 </header>
+<div class="intro-section">
+    <p>Your full name is no coincidence. According to numerology, each letter carries a specific vibration that, when added together, reveals your destiny number: the energy you came into this world with and the potential you carry within. Great personalities like Oprah Winfrey (number 11, inspiring teacher) or Steve Jobs (number 1, pioneering leader) had names that perfectly reflected their life purpose.</p>
+    
+    <p>Each number from 1 to 9 represents a different archetype of personality, natural talents, and life challenges. Knowing your destiny number doesn't change who you are, but it helps you understand why certain things come naturally to you while others require more effort. Use our free calculator to discover what your name says about your true self.</p>
+</div>
 
 <main class="card">
     <section class="input-section">

@@ -11,6 +11,11 @@ include 'includes/header.php';
     <h1>✨ Número do Caminho de Vida ✨</h1>
     <p>Descubra seu caminho de vida e as lições que veio aprender</p>
 </header>
+<div class="intro-section">
+    <p>Sua data de nascimento não é aleatória. Segundo a numerologia, o dia em que você chegou a este mundo marca seu caminho de vida: o propósito central que você veio cumprir, as lições que aprenderá e os talentos que desenvolverá. Figuras como Albert Einstein (número 8, domínio material e conquistas) ou Madre Teresa (número 9, serviço humanitário) nasceram em datas que refletiam sua missão de vida.</p>
+    
+    <p>Cada número de 1 a 9 representa um caminho diferente com suas próprias oportunidades e desafios. Conhecer seu número de vida não dita seu destino, mas mostra o terreno natural onde você florescerá e ajuda a entender por que certas experiências se repetem em sua vida. Use nossa calculadora gratuita para descobrir o mapa da sua existência.</p>
+</div>
 
 <main class="card">
     <section class="input-section">

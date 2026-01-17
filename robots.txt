@@ -16,7 +16,7 @@ Disallow: /*.log$
 Disallow: /backup/
 Disallow: /tmp/
 
-Disallow: https://numeragic.com/test-create-share.html
+Disallow: /test-create-share.html
 
 # Permitir explícitamente archivos importantes para SEO
 Allow: /css/
@@ -42,8 +42,14 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# Crawl-delay para evitar sobrecarga del servidor
-Crawl-delay: 1
+# Solo aplicar crawl-delay a bots específicos si es necesario
+User-agent: *
+Allow: /
+# Sin crawl-delay global
+
+# Si algún bot específico causa problemas:
+# User-agent: AhrefsBot
+# Crawl-delay: 5
 
 # Ubicación del sitemap
 Sitemap: https://numeragic.com/sitemap.xml

@@ -13,7 +13,11 @@ include 'includes/header.php';
         <h1>🔮 Rider-Waite Tarot Guide</h1>
         <p>Discover the meaning of every card in the world's most popular tarot deck</p>
     </header>
-
+    <div class="intro-section">
+        <p>The Rider-Waite Tarot is the world's most popular and studied deck, created in 1909 by Arthur Edward Waite and artist Pamela Colman Smith. Its 78 cards combine universal symbolism, deep psychology, and ancestral wisdom to offer perspectives on present situations, unconscious patterns, and possible paths. Each card functions as a mirror reflecting aspects of your life you may not have consciously seen.</p>
+        
+        <p>Tarot doesn't predict a fixed future, but rather illuminates the energies present in your life and helps you make more conscious decisions. Great thinkers like Carl Jung recognized tarot's value as a tool for introspection and self-knowledge. Use our complete guide to explore the meaning of each card and discover how tarot can serve as a compass on your personal growth journey.</p>
+    </div>
     <!-- Calculadora Principal -->
      <main class="calculator-container" style="text-align: center;">
         <section class="card calculator-card">
