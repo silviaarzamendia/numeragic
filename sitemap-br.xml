@@ -4,7 +4,7 @@
     <!-- Página principal português - NOVA HOME (Oráculo Numerológico) -->
     <url>
         <loc>https://numeragic.com/br/</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
@@ -12,7 +12,7 @@
     <!-- RESTAURADA: Números da Sorte (antiga home) -->
     <url>
         <loc>https://numeragic.com/br/numeros-sorte</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
@@ -20,42 +20,42 @@
     <!-- Calculadoras principais -->
     <url>
         <loc>https://numeragic.com/br/empresas</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://numeragic.com/br/nomes-pessoais</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://numeragic.com/br/caminho-vida</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://numeragic.com/br/numero-personalidade</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
         <loc>https://numeragic.com/br/compatibilidade</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
         <loc>https://numeragic.com/br/tarot</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
@@ -63,7 +63,7 @@
     <!-- Oráculo Numerológico -->
     <url>
         <loc>https://numeragic.com/br/oraculo-numerologia</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -71,15 +71,15 @@
     <!-- Blog -->
     <url>
         <loc>https://numeragic.com/br/blog/</loc>
-        <lastmod>2026-01-10T10:00:00Z</lastmod>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <!-- Posts do blog -->
     <url>
-        <loc>https://numeragic.com/br/blog/taro-numerologia-amor-dia-namorados</loc>
-        <lastmod>2026-01-10T10:00:00Z</lastmod>
+        <loc>https://numeragic.com/br/blog/taro-numerologia-amor-dia-namorados-2</loc>
+        <lastmod>2026-01-17T10:00:00Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
