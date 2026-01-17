@@ -99,8 +99,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=2.11">
-    <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.8">
+    <link rel="stylesheet" href="/css/styles.css?v=3.11">
+    <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.9">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
