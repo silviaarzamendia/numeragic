@@ -17,9 +17,13 @@
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-W9W5GXHD');</script>
     <!-- End Google Tag Manager -->
-     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2602333835821604"
-     crossorigin="anonymous"></script>
     
+    
+   <!-- CÓDIGO DE ADSENSE COMENTADO TEMPORALMENTE HASTA APROBACIÓN
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2602333835821604"
+     crossorigin="anonymous"></script>
+-->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo isset($page_title) ? $page_title : 'Calculadora de Numerología Gratis | Nombre, Empresa, Pareja - Numeragic'; ?></title>
