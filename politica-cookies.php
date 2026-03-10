@@ -82,7 +82,7 @@ include 'includes/header.php';
                 </table>
             </div>
 
-            <h3>2.3 Cookies de Google AdSense (Futuro)</h3>
+            <h3>2.3 Cookies de Google AdSense</h3>
             <div class="cookie-table">
                 <table>
                     <thead>

@@ -101,6 +101,76 @@ include 'includes/header.php';
             </ul>
             <p><strong>We do not sell or rent your personal data to third parties.</strong></p>
         </div>
+        <div class="legal-section">
+            <h2>5.1 Advertising with Google AdSense</h2>
+            
+            <p>Numeragic uses <strong>Google AdSense</strong> to display advertisements on the website.</p>
+
+            <h3>How does Google AdSense work?</h3>
+            <p>Google AdSense and its external advertising providers use cookies to:</p>
+            <ul>
+                <li><strong>Serve personalized ads</strong> based on your prior visits to numeragic.com and other websites on the Internet</li>
+                <li><strong>Measure the effectiveness</strong> of displayed ads</li>
+                <li><strong>Personalize advertising content</strong> according to your interests</li>
+            </ul>
+
+            <h3>Google advertising cookies</h3>
+            <p>When you visit numeragic.com, Google may store cookies in your browser that enable Google and its partners to:</p>
+            <ul>
+                <li>Remember your visits to this site and other websites</li>
+                <li>Show you relevant ads based on your browsing history</li>
+                <li>Analyze interaction with displayed ads</li>
+            </ul>
+
+            <h3>Your control and privacy options</h3>
+            <p><strong>You can control personalized advertising in several ways:</strong></p>
+
+            <h4>1. Google Ads Settings:</h4>
+            <p>Visit <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a> to:</p>
+            <ul>
+                <li>Disable personalized advertising</li>
+                <li>See what data Google uses to personalize ads for you</li>
+                <li>Manage your ad preferences</li>
+            </ul>
+
+            <h4>2. Opt-out of personalized advertising:</h4>
+            <p>Visit <a href="http://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info/choices</a> to:</p>
+            <ul>
+                <li>Disable cookies from multiple advertising providers</li>
+                <li>Manage preferences for various advertising partners at once</li>
+            </ul>
+
+            <h4>3. Browser settings:</h4>
+            <p>You can also block or delete cookies directly from your browser (see <a href="/en/cookie-policy">Cookie Policy</a>)</p>
+
+            <div class="important-notice">
+                <p><strong>Important note:</strong> If you disable personalized advertising, you will still see ads, but they will be less relevant to your interests. Ads help keep Numeragic free for all users.</p>
+            </div>
+
+            <h3>Other advertising providers</h3>
+            <p>In addition to Google AdSense, other external advertising providers may also serve ads on numeragic.com. These providers may:</p>
+            <ul>
+                <li>Use their own cookies and tracking technologies</li>
+                <li>Collect information about your visits to this site and other sites</li>
+                <li>Offer opt-out options on their respective websites</li>
+            </ul>
+
+            <p>For more information about advertising providers and your privacy options, visit:</p>
+            <ul>
+                <li><a href="http://www.networkadvertising.org/" target="_blank" rel="noopener">Network Advertising Initiative</a></li>
+                <li><a href="http://www.aboutads.info/" target="_blank" rel="noopener">Digital Advertising Alliance</a></li>
+            </ul>
+
+            <h3>GDPR Compliance (European Union)</h3>
+            <p>If you are a user from the European Union, Google AdSense complies with GDPR (General Data Protection Regulation) requirements. You have the right to:</p>
+            <ul>
+                <li>Access the data Google collects about you</li>
+                <li>Request deletion of your data</li>
+                <li>Object to personal data processing</li>
+                <li>Revoke your consent at any time</li>
+            </ul>
+            <p>To exercise these rights related to Google AdSense, visit Google's <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy & Terms</a>.</p>
+        </div>
 
         <div class="legal-section">
             <h2>6. Data Retention</h2>

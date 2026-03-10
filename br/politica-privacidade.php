@@ -116,6 +116,76 @@ include 'includes/header.php';
                 <li>Não divulgamos informações sem base legal</li>
             </ul>
         </div>
+        <div class="legal-section">
+            <h2>4.1 Publicidade com Google AdSense</h2>
+            
+            <p>A Numeragic utiliza o <strong>Google AdSense</strong> para exibir anúncios publicitários no site.</p>
+
+            <h3>Como funciona o Google AdSense?</h3>
+            <p>O Google AdSense e seus provedores de publicidade externos utilizam cookies para:</p>
+            <ul>
+                <li><strong>Veicular anúncios personalizados</strong> baseados em suas visitas anteriores ao numeragic.com e outros sites na Internet</li>
+                <li><strong>Medir a eficácia</strong> dos anúncios exibidos</li>
+                <li><strong>Personalizar o conteúdo</strong> publicitário de acordo com seus interesses</li>
+            </ul>
+
+            <h3>Cookies de publicidade do Google</h3>
+            <p>Quando você visita o numeragic.com, o Google pode armazenar cookies no seu navegador que permitem ao Google e seus parceiros:</p>
+            <ul>
+                <li>Lembrar suas visitas a este site e outros sites</li>
+                <li>Mostrar anúncios relevantes baseados no seu histórico de navegação</li>
+                <li>Analisar a interação com os anúncios exibidos</li>
+            </ul>
+
+            <h3>Suas opções de controle e privacidade</h3>
+            <p><strong>Você pode controlar a publicidade personalizada de várias formas:</strong></p>
+
+            <h4>1. Configurações de Anúncios do Google:</h4>
+            <p>Visite <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a> para:</p>
+            <ul>
+                <li>Desativar a publicidade personalizada</li>
+                <li>Ver quais dados o Google usa para personalizar anúncios para você</li>
+                <li>Gerenciar suas preferências de anúncios</li>
+            </ul>
+
+            <h4>2. Desativação de publicidade personalizada (opt-out):</h4>
+            <p>Visite <a href="http://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info/choices</a> para:</p>
+            <ul>
+                <li>Desativar cookies de múltiplos provedores de publicidade</li>
+                <li>Gerenciar preferências de vários parceiros publicitários de uma vez</li>
+            </ul>
+
+            <h4>3. Configurações do navegador:</h4>
+            <p>Você também pode bloquear ou excluir cookies diretamente do seu navegador (veja <a href="/br/politica-cookies">Política de Cookies</a>)</p>
+
+            <div class="important-notice">
+                <p><strong>Nota importante:</strong> Se você desativar a publicidade personalizada, continuará vendo anúncios, mas eles serão menos relevantes para seus interesses. Os anúncios ajudam a manter a Numeragic gratuita para todos os usuários.</p>
+            </div>
+
+            <h3>Outros provedores de publicidade</h3>
+            <p>Além do Google AdSense, é possível que outros provedores de publicidade externos também veiculem anúncios no numeragic.com. Esses provedores podem:</p>
+            <ul>
+                <li>Usar seus próprios cookies e tecnologias de rastreamento</li>
+                <li>Coletar informações sobre suas visitas a este site e outros sites</li>
+                <li>Oferecer opções de opt-out em seus respectivos sites</li>
+            </ul>
+
+            <p>Para mais informações sobre provedores de publicidade e suas opções de privacidade, consulte:</p>
+            <ul>
+                <li><a href="http://www.networkadvertising.org/" target="_blank" rel="noopener">Network Advertising Initiative</a></li>
+                <li><a href="http://www.aboutads.info/" target="_blank" rel="noopener">Digital Advertising Alliance</a></li>
+            </ul>
+
+            <h3>Conformidade com GDPR (União Europeia)</h3>
+            <p>Se você é usuário da União Europeia, o Google AdSense cumpre os requisitos do GDPR (Regulamento Geral de Proteção de Dados). Você tem direito a:</p>
+            <ul>
+                <li>Acessar os dados que o Google coleta sobre você</li>
+                <li>Solicitar a exclusão de seus dados</li>
+                <li>Opor-se ao processamento de dados pessoais</li>
+                <li>Revogar seu consentimento a qualquer momento</li>
+            </ul>
+            <p>Para exercer esses direitos relacionados ao Google AdSense, visite <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacidade e Termos</a> do Google.</p>
+        </div>
 
         <div class="legal-section">
             <h2>5. Seus Direitos</h2>
