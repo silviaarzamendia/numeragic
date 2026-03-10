@@ -141,16 +141,16 @@
     </url>
     
     <!-- Páginas legais -->
-    <url>
+<url>
         <loc>https://numeragic.com/br/politica-privacidade</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-03-10T10:00:00Z</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
     
     <url>
         <loc>https://numeragic.com/br/politica-cookies</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-03-10T10:00:00Z</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>

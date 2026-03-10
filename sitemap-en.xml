@@ -143,14 +143,14 @@
     <!-- Páginas legales en inglés -->
     <url>
         <loc>https://numeragic.com/en/privacy-policy</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-03-10T10:00:00Z</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
     
     <url>
         <loc>https://numeragic.com/en/cookie-policy</loc>
-        <lastmod>2026-01-05T10:00:00Z</lastmod>
+        <lastmod>2026-03-10T10:00:00Z</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>

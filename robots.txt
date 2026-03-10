@@ -47,9 +47,6 @@ User-agent: *
 Allow: /
 # Sin crawl-delay global
 
-# Si algún bot específico causa problemas:
-# User-agent: AhrefsBot
-# Crawl-delay: 5
 
 # Ubicación del sitemap
 Sitemap: https://numeragic.com/sitemap.xml
