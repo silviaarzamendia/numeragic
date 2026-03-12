@@ -268,8 +268,14 @@ class NumeragicCookieBanner {
     }
 
     loadGoogleAdSense() {
-        // To implement when AdSense is added
-        //console.log('Google AdSense will be loaded when configured');
+        // Actualizar consentimiento para Google AdSense
+        if (typeof gtag !== 'undefined') {
+            gtag('consent', 'update', {
+                'ad_storage': 'granted',
+                'ad_user_data': 'granted',
+                'ad_personalization': 'granted'
+            });
+        }
     }
 
     removeThirdPartyCookies() {
