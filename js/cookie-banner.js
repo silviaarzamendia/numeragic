@@ -32,7 +32,7 @@ class NumeragicCookieBanner {
             <div class="cookie-banner-content">
                 <div class="cookie-banner-text">
                     <h3>🍪 Uso de Cookies</h3>
-                    <p>Utilizamos cookies propias y de terceros para mejorar nuestros servicios y mostrarte publicidad relacionada con tus preferencias. Si continúas navegando, consideramos que aceptas su uso.</p>
+                    <p>Utilizamos cookies propias y de terceros (Google Analytics y Google AdSense) para analizar el uso del sitio y mostrarte publicidad personalizada. Podés aceptar todas, solo las necesarias, o personalizar tus preferencias.</p>
                 </div>
                 <div class="cookie-banner-buttons">
                     <button id="cookie-accept-all" class="cookie-btn cookie-btn-primary">
