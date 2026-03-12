@@ -11,7 +11,7 @@ include 'includes/header.php';
     <div class="legal-content">
         <h1>Sobre Numeragic</h1>
         
-        <div class="intro-section">
+        <div class="intro-section" style="color=black">
             <h2>Olá, sou Silvia 👋</h2>
             <p>Sou designer web e desenvolvedora freelance do Paraguai. Criei a Numeragic porque precisava de algo que não existia: uma calculadora de numerologia simples e direta para escolher nomes de empresas.</p>
         </div>
