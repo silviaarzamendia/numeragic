@@ -7,6 +7,7 @@
         <a href="/br/politica-cookies">Cookies</a>  
         <a href="/br/termos-uso">Termos de Uso</a>
         <a href="/br/aviso-legal">Aviso Legal</a>
+        <a href="/br/sobre">Sobre</a>
         <a href="https://forms.gle/9ci6nFRgAumb4Kf79" target="_blank">🎯 Enquete</a>
     </footer>
 
