@@ -257,6 +257,7 @@ function getCurrentPageEnglishUrl() {
         '/politica-cookies' => '/en/cookie-policy',
         '/terminos-uso' => '/en/terms-of-use',
         '/aviso-legal' => '/en/legal-notice',
+        '/acerca-de' => '/en/about',
         // Blog posts específicos
         
     ];
@@ -300,6 +301,7 @@ function getCurrentPageSpanishUrl() {
         '/en/cookie-policy' => '/politica-cookies',
         '/en/terms-of-use' => '/terminos-uso',
         '/en/legal-notice' => '/aviso-legal',
+        '/en/about' => '/acerca-de',
         // Blog posts específicos
         '/en/blog/what-is-numerology-complete-guide' => '/blog/que-es-numerologia-guia-completa',
         '/en/blog/how-to-choose-perfect-company-name-numerology' => '/blog/como-elegir-nombre-empresa-numerologia',
@@ -351,6 +353,7 @@ function getCurrentPageBrazilianUrl() {
         '/politica-cookies' => '/br/politica-cookies',
         '/terminos-uso' => '/br/termos-uso',
         '/aviso-legal' => '/br/aviso-legal',
+        '/acerca-de' => '/br/sobre'
         // Blog posts específicos español -> brasileño
         
     ];

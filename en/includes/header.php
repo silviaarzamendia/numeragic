@@ -240,6 +240,7 @@ function getCurrentPageEnglishUrl() {
         '/politica-cookies' => '/en/cookie-policy',
         '/terminos-uso' => '/en/terms-of-use',
         '/aviso-legal' => '/en/legal-notice',
+        '/acerca-de' => '/en/about',
         // Blog posts específicos
         
     ];
@@ -283,6 +284,7 @@ function getCurrentPageSpanishUrl() {
         '/en/cookie-policy' => '/politica-cookies',
         '/en/terms-of-use' => '/terminos-uso',
         '/en/legal-notice' => '/aviso-legal',
+        '/en/about' => '/acerca-de',
         // Blog posts específicos
         
     ];
@@ -331,6 +333,7 @@ function getCurrentPageBrazilianUrl() {
         '/en/cookie-policy' => '/br/politica-cookies',
         '/en/terms-of-use' => '/br/termos-uso',
         '/en/legal-notice' => '/br/aviso-legal',
+        '/en/about' => '/br/sobre',
         // Blog posts específicos español -> brasileño
         
     ];
