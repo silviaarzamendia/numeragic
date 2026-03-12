@@ -213,7 +213,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <?php
 
 if (!function_exists('getDB')) {
-    @include_once __DIR__ . '/../../numad/config/database.php';
+    @include_once $_SERVER['DOCUMENT_ROOT'] . '/blog-system/config/database.php';
 }
 
 // Función para obtener la URL en inglés de la página actual
