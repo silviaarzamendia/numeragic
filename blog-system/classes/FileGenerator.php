@@ -40,7 +40,7 @@ class FileGenerator {
             $this->updateHomesWithRecentPosts();
             
             // Actualizar mapeos en headers
-            $this->updateHeaderMappings();
+            // $this->updateHeaderMappings(); // DESHABILITADO - el header usa BD dinámicamente
             
             // Generar redirects
             $this->generateRedirects($post);
@@ -945,7 +945,7 @@ private function getBlogIndexDescription($lang) {
             $this->updateHomesWithRecentPosts();
             
             // Actualizar mapeos
-            $this->updateHeaderMappings();
+            // $this->updateHeaderMappings(); // DESHABILITADO - el header usa BD dinámicamente
             
             // Limpiar archivos obsoletos
             $this->cleanupObsoleteFiles();
