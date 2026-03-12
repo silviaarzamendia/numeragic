@@ -251,21 +251,13 @@ class NumeragicCookieBanner {
     }
 
     loadGoogleAnalytics() {
-        // Solo cargar si no está ya cargado
-        if (!window.gtag) {
-            const script = document.createElement('script');
-            script.async = true;
-            script.src = 'https://www.googletagmanager.com/gtag/js?id=G-7X77S413P2';
-            document.head.appendChild(script);
-
-            script.onload = () => {
-                window.dataLayer = window.dataLayer || [];
-                function gtag(){dataLayer.push(arguments);}
-                gtag('js', new Date());
-                gtag('config', 'G-7X77S413P2');
-            };
-        }
+    // Actualizar consentimiento para Google Analytics
+    if (typeof gtag !== 'undefined') {
+        gtag('consent', 'update', {
+            'analytics_storage': 'granted'
+        });
     }
+}
 
     loadGoogleAdSense() {
     // Actualizar consentimiento para Google AdSense
