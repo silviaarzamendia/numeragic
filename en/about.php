@@ -98,7 +98,7 @@ include 'includes/header.php';
             
             <p><strong>May the numbers guide your path!</strong> ✨</p>
             
-            <p style="margin-top: 2rem; text-align: right;">— Silvia<br>Creator of Numeragic<br>Paraguay, 2025</p>
+            <p style="margin-top: 2rem; text-align: right;">— Silvia<br>Creator of Numeragic<br><a href="https://silviaarzamendia.com" target="_blank" rel="noopener">silviaarzamendia.com</a><br>Paraguay, 2025</p>
         </div>
     </div>
 </div>
