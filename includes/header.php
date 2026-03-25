@@ -65,7 +65,8 @@
     
     <!-- Alternate language versions - CORREGIDO -->
     <link rel="alternate" hreflang="es" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
-    <link rel="alternate" hreflang="en" href="<?php echo getCurrentPageEnglishUrl(); ?>">
+    <link rel="alternate" hreflang="en" href="<?php echo 'https://numeragic.com' . getCurrentPageEnglishUrl(); ?>">
+    <link rel="alternate" hreflang="pt-BR" href="<?php echo 'https://numeragic.com' . getCurrentPageBrazilianUrl(); ?>">
     <link rel="alternate" hreflang="x-default" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
     
     <!-- Schema.org JSON-LD -->

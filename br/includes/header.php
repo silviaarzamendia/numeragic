@@ -77,10 +77,10 @@ if (!isset($current_page)) $current_page = "";
     <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image2.jpg'; ?>">
     
     <!-- Alternate language versions -->
-    <link rel="alternate" hreflang="es" href="<?php echo getCurrentPageSpanishUrl(); ?>">
-    <link rel="alternate" hreflang="en" href="<?php echo getCurrentPageEnglishUrl(); ?>">
+    <link rel="alternate" hreflang="es" href="<?php echo 'https://numeragic.com' . getCurrentPageSpanishUrl(); ?>">
+    <link rel="alternate" hreflang="en" href="<?php echo 'https://numeragic.com' . getCurrentPageEnglishUrl(); ?>">
     <link rel="alternate" hreflang="pt-BR" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
-    <link rel="alternate" hreflang="x-default" href="<?php echo getCurrentPageSpanishUrl(); ?>">
+    <link rel="alternate" hreflang="x-default" href="<?php echo 'https://numeragic.com' . getCurrentPageSpanishUrl(); ?>">
     
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
