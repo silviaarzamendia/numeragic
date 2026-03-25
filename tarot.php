@@ -158,6 +158,110 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: el mejor uso del Tarot es cuando te ayuda a pensar más profundamente sobre tu vida, no cuando te dice qué pensar. Úsalo como una linterna que ilumina caminos, no como un GPS que elimina tu capacidad de elegir.</p>
 </aside>
 
+<!-- FAQ Tarot -->
+<section style="border-radius: 20px; padding: 40px; margin-bottom: 40px; background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+    <h2 style="color: #2E86AB; font-size: 1.9em; margin-bottom: 30px; font-weight: 600; text-align: center;">Preguntas frecuentes sobre el tarot</h2>
+
+    <div style="max-width: 800px; margin: 0 auto;">
+
+        <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+            <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: #2d3748; font-size: 1.05em; background: rgba(46,134,171,0.08);">
+                ¿Qué carta del tarot me representa?
+            </summary>
+            <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
+                En numerología y tarot existe el concepto de "carta natal" o carta del alma: se calcula sumando los dígitos de tu fecha de nacimiento y reduciéndolos hasta obtener un número del 1 al 22, que corresponde a un Arcano Mayor. Por ejemplo, si naciste el 15/08/1985: 1+5+0+8+1+9+8+5 = 37 → 3+7 = 10 → La Rueda de la Fortuna. Esta carta describe arquetipos y energías que forman parte de tu camino. No es un destino fijo —es una lente para entenderte mejor.
+            </div>
+        </details>
+
+        <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+            <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: #2d3748; font-size: 1.05em; background: rgba(46,134,171,0.08);">
+                ¿Hace falta tener un "don" especial para leer el tarot?
+            </summary>
+            <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
+                No. El tarot no requiere habilidades psíquicas ni un don especial —requiere práctica, atención y disposición para la reflexión. Las 78 cartas tienen significados documentados, estudiados y accesibles para cualquiera. Lo que sí desarrollás con el tiempo es la capacidad de conectar los símbolos con tu situación personal: eso no es magia, es el mismo proceso que ocurre cuando un poema o una película "te habla" de manera inesperada.
+            </div>
+        </details>
+
+        <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+            <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: #2d3748; font-size: 1.05em; background: rgba(46,134,171,0.08);">
+                ¿Qué significa que una carta salga invertida?
+            </summary>
+            <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
+                Una carta invertida aparece girada 180° respecto a su posición normal. Su interpretación varía según la escuela: algunos lectores la ven como la energía de la carta bloqueada o en proceso interno, otros como una versión atenuada del significado original, y otros directamente invierten el mensaje. No hay una regla universal. En esta guía mostramos ambos significados —principal e invertido— para que puedas elegir la lectura que resuene más con tu situación.
+            </div>
+        </details>
+
+        <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+            <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: #2d3748; font-size: 1.05em; background: rgba(46,134,171,0.08);">
+                ¿Con qué frecuencia conviene consultar el tarot sobre lo mismo?
+            </summary>
+            <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
+                Una vez es suficiente para una misma pregunta en el mismo período. Consultar repetidamente la misma pregunta en el mismo día no genera más claridad —amplifica la ansiedad. El tarot funciona mejor cuando le das tiempo a la reflexión: consultar, anotar lo que sentiste, y dejarlo reposar. Si sentís la necesidad de releer constantemente la misma situación, esa urgencia es la información más importante —no la carta que salga.
+            </div>
+        </details>
+
+        <details style="margin-bottom: 0; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+            <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: #2d3748; font-size: 1.05em; background: rgba(46,134,171,0.08);">
+                ¿En qué se diferencia el tarot de las cartas de oráculo?
+            </summary>
+            <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
+                El tarot es un sistema cerrado y estandarizado: siempre 78 cartas, con una estructura específica (22 Arcanos Mayores + 56 Menores divididos en 4 palos). Las cartas de oráculo, en cambio, son colecciones libres: pueden tener cualquier cantidad de cartas, cualquier temática y cualquier sistema de significados definido por su autor. El tarot tiene siglos de interpretación acumulada; el oráculo es más intuitivo y personal. Ninguno es mejor —son herramientas distintas para momentos distintos.
+            </div>
+        </details>
+
+    </div>
+</section>
+
+<!-- FAQ Schema Markup -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué carta del tarot me representa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En numerología y tarot existe el concepto de carta natal o carta del alma: se calcula sumando los dígitos de tu fecha de nacimiento y reduciéndolos hasta obtener un número del 1 al 22, que corresponde a un Arcano Mayor. Por ejemplo, si naciste el 15/08/1985: 1+5+0+8+1+9+8+5 = 37, luego 3+7 = 10, La Rueda de la Fortuna. Esta carta describe arquetipos y energías que forman parte de tu camino. No es un destino fijo —es una lente para entenderte mejor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hace falta tener un don especial para leer el tarot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. El tarot no requiere habilidades psíquicas ni un don especial —requiere práctica, atención y disposición para la reflexión. Las 78 cartas tienen significados documentados, estudiados y accesibles para cualquiera. Lo que sí desarrollás con el tiempo es la capacidad de conectar los símbolos con tu situación personal: eso no es magia, es el mismo proceso que ocurre cuando un poema o una película te habla de manera inesperada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué significa que una carta salga invertida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Una carta invertida aparece girada 180° respecto a su posición normal. Su interpretación varía según la escuela: algunos lectores la ven como la energía de la carta bloqueada o en proceso interno, otros como una versión atenuada del significado original, y otros directamente invierten el mensaje. No hay una regla universal. Lo importante es elegir la lectura que resuene más con tu situación."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Con qué frecuencia conviene consultar el tarot sobre lo mismo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Una vez es suficiente para una misma pregunta en el mismo período. Consultar repetidamente la misma pregunta en el mismo día no genera más claridad —amplifica la ansiedad. El tarot funciona mejor cuando le das tiempo a la reflexión: consultar, anotar lo que sentiste, y dejarlo reposar. Si sentís la necesidad de releer constantemente la misma situación, esa urgencia es la información más importante —no la carta que salga."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué se diferencia el tarot de las cartas de oráculo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El tarot es un sistema cerrado y estandarizado: siempre 78 cartas, con 22 Arcanos Mayores y 56 Menores divididos en 4 palos. Las cartas de oráculo son colecciones libres: pueden tener cualquier cantidad de cartas y cualquier sistema de significados definido por su autor. El tarot tiene siglos de interpretación acumulada; el oráculo es más intuitivo y personal. Ninguno es mejor —son herramientas distintas para momentos distintos."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 
