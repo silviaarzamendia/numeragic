@@ -102,6 +102,108 @@ include 'includes/header.php';
     </div>
 </section>
 
+        <!-- Sección ¿Qué es la numerología? -->
+        <section style="border-radius: 20px; padding: 40px; margin-bottom: 40px; border: 1px solid rgba(46,134,171,0.3); background: rgba(46,134,171,0.05);">
+            <h2 style="color: #2E86AB; font-size: 1.9em; margin-bottom: 25px; font-weight: 600;">¿Qué es la numerología y para qué sirve?</h2>
+
+            <div style="color: white; line-height: 1.8; font-size: 1.05em; letter-spacing: .3px;">
+
+                <p style="margin-bottom: 18px;">
+                    La numerología es el estudio de la relación entre los números y los patrones de la vida humana. Su origen se remonta a la antigua Grecia: el filósofo Pitágoras —sí, el mismo del teorema— desarrolló la idea de que el universo tiene una base matemática y que los números son más que símbolos abstractos. Son <strong style="color: #2E86AB;">frecuencias, patrones, energías</strong> que se repiten en la naturaleza y en nuestra existencia.
+                </p>
+
+                <p style="margin-bottom: 18px;">
+                    En la práctica, la numerología funciona como un <strong>espejo</strong>. Cuando calculamos el número derivado de tu nombre completo o tu fecha de nacimiento, no estamos "adivinando" nada: estamos traduciendo información que ya existe en tu historia a un lenguaje que puede ayudarte a verla con más claridad.
+                </p>
+
+                <h3 style="color: #2E86AB; font-size: 1.25em; margin: 25px 0 15px; font-weight: 600;">¿Cómo funciona el cálculo?</h3>
+
+                <p style="margin-bottom: 18px;">
+                    Cada letra del alfabeto tiene un valor numérico del 1 al 9. Tu nombre completo, convertido en números y reducido, produce tu <strong style="color: #f7c50e;">número de destino</strong>: la energía central con la que llegaste al mundo. Tu fecha de nacimiento, sumada de la misma manera, revela tu <strong style="color: #f7c50e;">número de vida</strong>: el camino que viniste a recorrer. Estos números describen tendencias, fortalezas naturales y desafíos que —si mirás tu historia con honestidad— ya reconocés en vos mismo.
+                </p>
+
+                <h3 style="color: #2E86AB; font-size: 1.25em; margin: 25px 0 15px; font-weight: 600;">¿Para qué la usan las personas hoy?</h3>
+
+                <ul style="margin-bottom: 18px; padding-left: 0; list-style: none;">
+                    <li style="margin-bottom: 12px; padding-left: 18px; border-left: 3px solid #2E86AB;">Para <strong>elegir el nombre</strong> de una empresa con una vibración alineada a su misión</li>
+                    <li style="margin-bottom: 12px; padding-left: 18px; border-left: 3px solid #2E86AB;">Para <strong>entender dinámicas</strong> en sus relaciones desde una perspectiva nueva</li>
+                    <li style="margin-bottom: 12px; padding-left: 18px; border-left: 3px solid #2E86AB;">Para <strong>tomar decisiones</strong> con más confianza cuando la lógica no alcanza</li>
+                    <li style="margin-bottom: 12px; padding-left: 18px; border-left: 3px solid #2E86AB;">Para <strong>reconocer patrones</strong> propios y dejar de juzgarlos como defectos</li>
+                </ul>
+
+                <p style="margin-bottom: 18px;">
+                    La numerología no te dice qué va a pasar. Te muestra qué energía estás aportando a lo que ya está pasando. No reemplaza tu criterio: lo complementa.
+                </p>
+
+                <p style="padding: 20px; background: rgba(46,134,171,0.1); border-radius: 15px; border: 1px solid rgba(46,134,171,0.3); font-size: 1.05em; margin-bottom: 0;">
+                    En Numeragic presentamos la numerología como lo que es: un <strong>sistema simbólico milenario</strong> que puede revelar patrones que tu intuición ya percibía, pero que aún no sabía cómo nombrar. <strong style="color: #2E86AB;">Sin predicciones. Sin determinismos. Solo claridad.</strong>
+                </p>
+            </div>
+        </section>
+
+        <!-- FAQ de Numerología -->
+        <section style="border-radius: 20px; padding: 40px; margin-bottom: 40px; border: 1px solid rgba(255,255,255,0.15);">
+            <h2 style="color: #f7c50e; font-size: 1.9em; margin-bottom: 30px; font-weight: 600; text-align: center;">Preguntas frecuentes sobre numerología</h2>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+
+                <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+                    <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: white; font-size: 1.05em; background: rgba(46,134,171,0.1);">
+                        ¿Qué es la numerología y cómo funciona?
+                    </summary>
+                    <div style="padding: 20px 22px; color: rgba(255,255,255,0.85); line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.2);">
+                        La numerología es un sistema de conocimiento que estudia la relación entre los números y los patrones de la vida de una persona. Funciona asignando valores numéricos (del 1 al 9) a las letras de tu nombre y a los dígitos de tu fecha de nacimiento. Al reducir esas sumas obtenés un número que describe tu energía vital, tu propósito y tus tendencias naturales. No predice eventos: revela energías con las que ya estás trabajando.
+                    </div>
+                </details>
+
+                <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+                    <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: white; font-size: 1.05em; background: rgba(46,134,171,0.1);">
+                        ¿Cómo se calcula el número de vida?
+                    </summary>
+                    <div style="padding: 20px 22px; color: rgba(255,255,255,0.85); line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.2);">
+                        Sumás todos los dígitos de tu fecha de nacimiento y los reducís hasta llegar a un solo dígito. Por ejemplo, si naciste el 15/08/1990: 1+5+0+8+1+9+9+0 = 33 → 3+3 = 6. Tu número de vida sería el 6. Excepción importante: si en un paso intermedio obtenés 11, 22 o 33, no los reducís más: son números maestros. Podés calcularlo automáticamente en nuestra <a href="/numero-vida" style="color: #2E86AB;">calculadora de número de vida</a>.
+                    </div>
+                </details>
+
+                <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+                    <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: white; font-size: 1.05em; background: rgba(46,134,171,0.1);">
+                        ¿La numerología tiene base científica?
+                    </summary>
+                    <div style="padding: 20px 22px; color: rgba(255,255,255,0.85); line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.2);">
+                        No en el sentido académico convencional. La numerología es un sistema simbólico y filosófico, no una ciencia empírica. Su valor está en la utilidad práctica: muchas personas encuentran en ella un marco coherente para entender sus patrones, fortalezas y desafíos, de manera similar a otras herramientas de autoconocimiento como el MBTI o el eneagrama. En Numeragic la usamos exactamente así: como guía, no como verdad absoluta.
+                    </div>
+                </details>
+
+                <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+                    <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: white; font-size: 1.05em; background: rgba(46,134,171,0.1);">
+                        ¿Qué son los números maestros 11, 22 y 33?
+                    </summary>
+                    <div style="padding: 20px 22px; color: rgba(255,255,255,0.85); line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.2);">
+                        Son números que no se reducen porque poseen una vibración especialmente intensa. El <strong style="color: #f7c50e;">11</strong> representa la intuición elevada y la sensibilidad espiritual. El <strong style="color: #f7c50e;">22</strong>, el "Maestro Constructor", encarna la capacidad de materializar grandes visiones en el plano concreto. El <strong style="color: #f7c50e;">33</strong> es el número del maestro espiritual, asociado a la enseñanza y la compasión universal. Aparecen cuando los pasos intermedios de tu cálculo suman exactamente 11, 22 o 33.
+                    </div>
+                </details>
+
+                <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+                    <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: white; font-size: 1.05em; background: rgba(46,134,171,0.1);">
+                        ¿En qué se diferencia la numerología de la astrología?
+                    </summary>
+                    <div style="padding: 20px 22px; color: rgba(255,255,255,0.85); line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.2);">
+                        La astrología analiza la posición de los planetas al momento de tu nacimiento. La numerología trabaja exclusivamente con números derivados de tu nombre y fecha de nacimiento, sin referencia a posiciones celestiales. Son sistemas complementarios que comparten el mismo objetivo —el autoconocimiento— con lenguajes distintos. Muchas personas las usan en paralelo: la astrología describe el <em>contexto energético externo</em>, la numerología describe la <em>energía personal interna</em>.
+                    </div>
+                </details>
+
+                <details style="margin-bottom: 0; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+                    <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: white; font-size: 1.05em; background: rgba(46,134,171,0.1);">
+                        ¿Puedo cambiar mi destino si no me gusta mi número?
+                    </summary>
+                    <div style="padding: 20px 22px; color: rgba(255,255,255,0.85); line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.2);">
+                        La numerología no determina tu destino: lo describe como tendencia. No existe un número "malo": cada uno tiene desafíos y fortalezas. Lo que revela la numerología son las energías con las que trabajás, no una condena. La premisa central es que cuando entendés tu patrón energético, podés trabajar <em>con</em> él en lugar de contra él. Los números son el mapa, pero siempre sos vos quien decide cómo caminar el territorio.
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
         <!-- Sección del Tarot -->
         <section class="oracle-section" data-calculator="tarot">
             <img src="/images/tarot.svg" style="max-width: 80px;">    
@@ -150,6 +252,64 @@ include 'includes/header.php';
             </div>
         </section>
     </div>
+
+<!-- FAQ Schema Markup -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué es la numerología y cómo funciona?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La numerología es un sistema de conocimiento que estudia la relación entre los números y los patrones de la vida de una persona. Funciona asignando valores numéricos (del 1 al 9) a las letras de tu nombre y a los dígitos de tu fecha de nacimiento. Al reducir esas sumas obtenés un número que describe tu energía vital, tu propósito y tus tendencias naturales. No predice eventos: revela energías con las que ya estás trabajando."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se calcula el número de vida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sumás todos los dígitos de tu fecha de nacimiento y los reducís hasta llegar a un solo dígito. Por ejemplo, si naciste el 15/08/1990: 1+5+0+8+1+9+9+0 = 33, luego 3+3 = 6. Tu número de vida sería el 6. Excepción: si en un paso intermedio obtenés 11, 22 o 33, no los reducís más, son números maestros."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿La numerología tiene base científica?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No en el sentido académico convencional. La numerología es un sistema simbólico y filosófico, no una ciencia empírica. Su valor está en la utilidad práctica: muchas personas encuentran en ella un marco coherente para entender sus patrones, fortalezas y desafíos, de manera similar a herramientas de autoconocimiento como el MBTI o el eneagrama."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué son los números maestros 11, 22 y 33?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Son números que no se reducen porque poseen una vibración especialmente intensa. El 11 representa la intuición elevada y la sensibilidad espiritual. El 22, el Maestro Constructor, encarna la capacidad de materializar grandes visiones. El 33 es el número del maestro espiritual, asociado a la enseñanza y la compasión universal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué se diferencia la numerología de la astrología?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La astrología analiza la posición de los planetas al momento del nacimiento. La numerología trabaja con números derivados del nombre y la fecha de nacimiento, sin referencia a posiciones celestiales. Son sistemas complementarios: la astrología describe el contexto energético externo, la numerología describe la energía personal interna."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo cambiar mi destino si no me gusta mi número?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La numerología no determina tu destino: lo describe como tendencia. No existe un número malo, cada uno tiene desafíos y fortalezas. Cuando entendés tu patrón energético, podés trabajar con él en lugar de contra él. Los números son el mapa, pero siempre sos vos quien decide cómo caminar el territorio."
+      }
+    }
+  ]
+}
+</script>
 
 <?php include 'includes/footer.php'; ?>
 
