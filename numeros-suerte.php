@@ -150,6 +150,110 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: los números de la suerte son como una brújula que te ayuda a navegar, pero eres tú quien debe caminar. La verdadera suerte se construye con preparación, esfuerzo y buenas decisiones.</p>
 </aside>
 
+<!-- FAQ Números de la Suerte -->
+<section style="border-radius: 20px; padding: 40px; margin-bottom: 40px; background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+    <h2 style="color: #2E86AB; font-size: 1.9em; margin-bottom: 30px; font-weight: 600; text-align: center;">Preguntas frecuentes sobre los números de la suerte</h2>
+
+    <div style="max-width: 800px; margin: 0 auto;">
+
+        <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+            <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: #2d3748; font-size: 1.05em; background: rgba(46,134,171,0.08);">
+                ¿Los números de la suerte sirven para ganar en la lotería?
+            </summary>
+            <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
+                Esta es la pregunta más importante de responder con honestidad: no. Los juegos de azar dependen del azar matemático, y ningún sistema numerológico puede alterarlo. Lo que los números de la suerte sí hacen es darte una referencia energética personal: fechas o momentos que resuenan con tu vibración para tomar decisiones con más confianza. Si querés usar tus números en un sorteo por el valor simbólico, está bien —pero nunca como estrategia financiera.
+            </div>
+        </details>
+
+        <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+            <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: #2d3748; font-size: 1.05em; background: rgba(46,134,171,0.08);">
+                ¿Mis números de la suerte siempre son los mismos o cambian?
+            </summary>
+            <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
+                Tus números principales —derivados de tu nombre y fecha de nacimiento— son estables porque reflejan quien sos. Sin embargo, la numerología trabaja con ciclos: dependiendo del año personal en que te encontrás, algunos números cobran más protagonismo. Por eso tiene sentido recalcular en momentos de grandes transiciones: un cambio de trabajo, una mudanza, el inicio de un proyecto nuevo.
+            </div>
+        </details>
+
+        <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+            <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: #2d3748; font-size: 1.05em; background: rgba(46,134,171,0.08);">
+                ¿Cuál es la diferencia entre el número de la suerte y el número de vida?
+            </summary>
+            <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
+                Tu número de vida (calculado solo con tu fecha de nacimiento) describe el camino que viniste a recorrer: tu propósito central. Los números de la suerte combinan ese número de vida con tu número de destino y otros aspectos de tu carta numerológica, creando un conjunto de frecuencias que resuenan especialmente con vos. El número de vida es el camino; los números de la suerte son los momentos y elementos de ese camino que están más alineados con tu energía.
+            </div>
+        </details>
+
+        <details style="margin-bottom: 12px; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+            <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: #2d3748; font-size: 1.05em; background: rgba(46,134,171,0.08);">
+                ¿Por qué la calculadora me da varios números y no uno solo?
+            </summary>
+            <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
+                Porque tu energía numerológica no se resume en un único número. La calculadora genera entre 5 y 7 números porque cada uno refleja un aspecto distinto: números principales para uso general, número de poder para decisiones clave, números de abundancia, de armonía y de acción. No hay un único "número ganador" —hay un conjunto de frecuencias, y cada una es más útil en un contexto diferente.
+            </div>
+        </details>
+
+        <details style="margin-bottom: 0; border: 1px solid rgba(46,134,171,0.4); border-radius: 12px; overflow: hidden;">
+            <summary style="padding: 18px 22px; cursor: pointer; font-weight: 600; color: #2d3748; font-size: 1.05em; background: rgba(46,134,171,0.08);">
+                ¿Cómo sé si estoy usando bien mis números de la suerte?
+            </summary>
+            <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
+                La señal más clara es que los usás como un factor más, no como el único criterio. Si los usás para elegir entre opciones ya viables —una fecha de lanzamiento, el día de una reunión cuando tenés flexibilidad, el número de un local entre dos opciones similares— estás usando la herramienta correctamente. Si los estás usando para reemplazar análisis, posponer algo urgente o tomar decisiones financieras importantes, es momento de dar un paso atrás. Los números son la brújula; vos sos quien camina.
+            </div>
+        </details>
+
+    </div>
+</section>
+
+<!-- FAQ Schema Markup -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Los números de la suerte sirven para ganar en la lotería?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Los juegos de azar dependen del azar matemático, y ningún sistema numerológico puede alterarlo. Lo que los números de la suerte sí hacen es darte una referencia energética personal: fechas o momentos que resuenan con tu vibración para tomar decisiones con más confianza. Si querés usarlos en un sorteo por el valor simbólico, está bien —pero nunca como estrategia financiera."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Mis números de la suerte siempre son los mismos o cambian?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tus números principales —derivados de tu nombre y fecha de nacimiento— son estables porque reflejan quien sos. Sin embargo, la numerología trabaja con ciclos: dependiendo del año personal en que te encontrás, algunos números cobran más protagonismo. Por eso tiene sentido recalcular en momentos de grandes transiciones: un cambio de trabajo, una mudanza, el inicio de un proyecto nuevo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es la diferencia entre el número de la suerte y el número de vida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El número de vida (calculado con la fecha de nacimiento) describe el camino que viniste a recorrer: tu propósito central. Los números de la suerte combinan ese número de vida con el número de destino y otros aspectos de tu carta numerológica, creando un conjunto de frecuencias que resuenan especialmente con vos. El número de vida es el camino; los números de la suerte son los momentos y elementos de ese camino más alineados con tu energía."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué la calculadora me da varios números y no uno solo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Porque tu energía numerológica no se resume en un único número. La calculadora genera entre 5 y 7 números porque cada uno refleja un aspecto distinto: números principales para uso general, número de poder para decisiones clave, números de abundancia, de armonía y de acción. No hay un único número ganador —hay un conjunto de frecuencias, cada una más útil en un contexto diferente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo sé si estoy usando bien mis números de la suerte?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La señal más clara es que los usás como un factor más, no como el único criterio. Úsalos para elegir entre opciones ya viables: una fecha de lanzamiento, el día de una reunión cuando tenés flexibilidad, el número de un local entre dos opciones similares. Si los estás usando para reemplazar análisis o tomar decisiones financieras importantes, es momento de dar un paso atrás. Los números son la brújula; vos sos quien camina."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/lucky-numbers.js"></script>
