@@ -101,6 +101,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-style: italic; color: #666;">Remember: numerology is a self-knowledge tool. The most important thing is that your business name genuinely reflects your mission and values. Numbers help you validate if there's energetic coherence.</p>
 </aside>
 
+<!-- FAQ Business Numerology -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Frequently asked questions about business numerology</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Does a good numerological number guarantee my business will succeed?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">No. Business numerology isn't a success formula — it doesn't replace market research, a solid value proposition, or execution. What it can do is help you choose a name with internal coherence: one where what your company does and what it's called point in the same energetic direction. Tesla vibrates with 4 (structure, precision, methodical building) — consistent with a company built on engineering rigor and long-term infrastructure thinking. The alignment doesn't create the success; it reinforces the clarity behind it.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">What if my company already has a "bad" number?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Numbers in numerology aren't inherently good or bad — each carries strengths and challenges. Amazon vibrates with 7 (research, depth, data obsession) — not flashy, but deeply coherent with how the company actually operates. The useful question isn't "is my number good?" but "<strong>does my number's energy match what my company is actually trying to do?</strong>" If there's tension there, that's information worth reflecting on — not a verdict.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Should I use my legal business name or my brand name for the calculation?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">It depends on what you want to analyze. If your company trades as "Bloom Studio" but is legally registered as "Bloom Creative Solutions LLC," the most relevant name from a branding perspective is the one your customers and market actually encounter. Calculate both if you like — the difference between the two numbers can reveal interesting tensions between your legal identity and your market-facing identity. For startups that haven't launched yet, this is a useful exercise before committing to a name.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Does it make sense to rename an established company based on its numerological number?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Rarely. A well-established brand carries recognition, trust, and equity that far outweigh any numerological realignment. When Apple rebranded from "Apple Computer" to just "Apple" in 2007, it wasn't driven by numerology — but the shift did change its energetic number, reflecting the company's evolution from a computer maker into a lifestyle platform. Numerology has the most value at the <strong>naming stage</strong>, before you launch, when you still have full flexibility.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">How does numerology fit alongside other branding tools?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">As a final layer of coherence, not a starting point. A practical order: define your mission, values, and positioning → generate name options → filter by domain availability, trademark, and pronounceability → then, if you still have multiple viable options, use numerology to choose the one whose energy best matches what you're trying to project. Companies like Amazon and Nike weren't named for numerological reasons — but their numbers happen to align well with their brand DNA. That kind of coherence is worth seeking intentionally when you have the chance.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does a good numerological number guarantee my business will succeed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Business numerology isn't a success formula — it doesn't replace market research, a solid value proposition, or execution. What it can do is help you choose a name with internal coherence, where what your company does and what it's called point in the same energetic direction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my company already has a bad number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Numbers in numerology aren't inherently good or bad — each carries strengths and challenges. The useful question isn't whether your number is good, but whether your number's energy matches what your company is actually trying to do. If there's tension there, that's information worth reflecting on, not a verdict."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I use my legal business name or my brand name for the calculation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The most relevant name from a branding perspective is the one your customers and market actually encounter. Calculate both if you like — the difference between the two numbers can reveal tensions between your legal identity and your market-facing identity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it make sense to rename an established company based on its numerological number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rarely. A well-established brand carries recognition and equity that far outweigh any numerological realignment. Numerology has the most value at the naming stage, before you launch, when you still have full flexibility."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does numerology fit alongside other branding tools?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As a final layer of coherence, not a starting point. Define your mission and positioning first, generate name options, filter by domain availability and trademark — then use numerology to choose among equally viable options. Companies like Amazon and Nike weren't named for numerological reasons, but their numbers align well with their brand DNA."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/numerology.js"></script>
