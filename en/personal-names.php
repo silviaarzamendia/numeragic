@@ -112,12 +112,12 @@ include 'includes/header.php';
     
     <h4>💡 The right way to use it:</h4>
     <ul >
-        <li>✅ Use it as a self-knowledge and validation tool</li>
-        <li>✅ Let it confirm what you already intuited about yourself</li>
-        <li>✅ Apply it to better understand your reactions and preferences</li>
-        <li>❌ Don't use it as an excuse ("I'm like this because of my number")</li>
-        <li>❌ Don't limit your growth based only on numerology</li>
-        <li>❌ Don't make important decisions exclusively because of this</li>
+        <li>✅ Use it to put words to talents you'd already noticed but didn't know how to name</li>
+        <li>✅ Apply it to understand why certain careers or roles feel natural and others feel forced</li>
+        <li>✅ Share it with people close to you as a starting point for more honest conversations about who you are</li>
+        <li>❌ Don't use it to limit yourself: the number describes a tendency, not a ceiling</li>
+        <li>❌ Don't use it as an argument for avoiding developing skills that aren't "your number"</li>
+        <li>❌ Don't judge other people by their number before you know them — it describes potential, not guaranteed behavior</li>
     </ul>
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: your destiny number describes natural tendencies, not limitations. You can develop any skill with effort and practice, but knowing your natural energy helps you work with it, not against it.</p>

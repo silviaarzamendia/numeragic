@@ -114,12 +114,12 @@ include 'includes/header.php';
     
     <h4>💡 A forma correta de usá-lo:</h4>
     <ul >
-        <li>✅ Use-o como ferramenta de autoconhecimento e validação</li>
-        <li>✅ Permita que confirme o que você já intuía sobre si</li>
-        <li>✅ Aplique-o para entender melhor suas reações e preferências</li>
-        <li>❌ Não o use como desculpa ("sou assim por causa do meu número")</li>
-        <li>❌ Não limite seu crescimento baseando-se só em numerologia</li>
-        <li>❌ Não tome decisões importantes exclusivamente por isso</li>
+        <li>✅ Use-o para dar nome a talentos que você já notava mas não sabia como nomear</li>
+        <li>✅ Aplique-o para entender por que certas carreiras ou papéis parecem naturais e outros parecem forçados</li>
+        <li>✅ Compartilhe-o com pessoas próximas como ponto de partida para conversas mais honestas sobre quem você é</li>
+        <li>❌ Não o use para se autolimitar: o número descreve uma tendência, não um teto</li>
+        <li>❌ Não o use como argumento para evitar desenvolver habilidades que não são "do seu número"</li>
+        <li>❌ Não avalie outras pessoas pelo número antes de conhecê-las — descreve potencial, não comportamento garantizado</li>
     </ul>
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: seu número do destino descreve tendências naturais, não limitações. Você pode desenvolver qualquer habilidade com esforço e prática, mas conhecer sua energia natural te ajuda a trabalhar a favor dela, não contra ela.</p>

@@ -137,12 +137,12 @@ include 'includes/header.php';
     
     <h4>💡 The right way to use them:</h4>
     <ul>
-        <li>✅ Use them when you have several equally viable options</li>
-        <li>✅ Combine them with real planning and professional analysis</li>
-        <li>✅ Consider them one more factor, not the decisive factor</li>
-        <li>❌ Don't make important decisions ONLY based on numerology</li>
-        <li>❌ Don't use numbers to bet money or gamble</li>
-        <li>❌ Don't postpone something urgent just because "it's not your day"</li>
+        <li>✅ Use them as a tiebreaker when you've already weighed all the rational variables and still can't decide</li>
+        <li>✅ Apply them for dates, aesthetic choices, or low-stakes decisions where a personal "lean" counts</li>
+        <li>✅ Use them to reinforce confidence in a decision you've already made for good reasons</li>
+        <li>❌ Don't use them to avoid analysis: if you haven't run the numbers on your business yet, your lucky number doesn't replace that</li>
+        <li>❌ Don't use them for gambling, games of chance, or risky financial decisions — there's no statistical advantage there</li>
+        <li>❌ Don't postpone a necessary action because "the day isn't favorable" — opportunity doesn't wait for your number</li>
     </ul>
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: lucky numbers are like a compass that helps you navigate, but you're the one who must walk. True luck is built with preparation, effort, and good decisions.</p>

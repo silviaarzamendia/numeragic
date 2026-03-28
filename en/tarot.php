@@ -134,27 +134,26 @@ include 'includes/header.php';
     
     <h4>✅ Use it TO:</h4>
     <ul>
-        <li><strong>Self-knowledge:</strong> Explore your emotions, fears, and hopes from different angles</li>
-        <li><strong>Deep reflection:</strong> When you need to think about a complex situation and want new perspectives</li>
-        <li><strong>Explore options:</strong> See different possible paths and their potential consequences</li>
-        <li><strong>Validate intuition:</strong> When you feel something but don't know how to express it, Tarot can give you the language</li>
-        <li><strong>Creative journaling:</strong> Use the cards as prompts to write and process experiences</li>
+        <li><strong>Ask yourself questions you've been avoiding:</strong> A card can name something you know but don't want to see yet</li>
+        <li><strong>Explore scenarios:</strong> Not as a prediction of what will happen, but as a map of what could happen if you keep going in the same direction</li>
+        <li><strong>Process diffuse emotions:</strong> When something weighs on you but you can't name it, Tarot can give you the language</li>
+        <li><strong>Pause and reflect:</strong> In moments of decision, before acting on impulse</li>
+        <li><strong>Writing and creativity:</strong> Use the cards as a starting point to explore your own narratives</li>
     </ul>
-    
+
     <h4>❌ Do NOT use it TO:</h4>
     <ul>
-        <li><strong>Make medical decisions:</strong> "Should I have the surgery?" - consult doctors, not Tarot</li>
-        <li><strong>Important legal or financial decisions:</strong> Use qualified professionals for these matters</li>
-        <li><strong>Avoid responsibility:</strong> "The Tarot said..." is not an excuse for your decisions</li>
-        <li><strong>Obsess:</strong> If you consult the cards 10 times a day about the same thing, it's anxiety, not spirituality</li>
-        <li><strong>Manipulate others:</strong> "The cards say you must..." is manipulation, not guidance</li>
-        <li><strong>Replace therapy:</strong> Tarot can complement self-knowledge, but doesn't substitute professional help</li>
+        <li><strong>Health decisions:</strong> That's what doctors are for — Tarot doesn't diagnose or treat</li>
+        <li><strong>Replace legal or financial analysis:</strong> A card doesn't substitute an accountant or a lawyer</li>
+        <li><strong>Delegate your responsibility:</strong> "The cards said so..." isn't an argument for a decision you made</li>
+        <li><strong>Consult in loops about the same thing:</strong> That's anxiety dressed up as spirituality — Tarot doesn't change because you ask ten times</li>
+        <li><strong>Influence other people's decisions:</strong> Using Tarot to convince someone of something is manipulation, not guidance</li>
     </ul>
-    
+
     <h4>🔮 The healthy approach:</h4>
-    <p>Treat Tarot as a wise counselor who asks you important questions, not as a dictator giving orders. Cards show possibilities, not certainties. Your free will, actions, and decisions are always more powerful than any card.</p>
-    
-    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: the best use of Tarot is when it helps you think more deeply about your life, not when it tells you what to think. Use it as a flashlight that illuminates paths, not as a GPS that eliminates your ability to choose.</p>
+    <p>Treat Tarot as a mirror that reflects questions back at you, not as an oracle that gives you answers. Cards show possibilities, not certainties. Your free will, actions, and decisions are always more powerful than any card.</p>
+
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: the best use of Tarot is when it helps you think more honestly about your life, not when you avoid thinking by outsourcing it. Use it as an open question, not as a closed answer.</p>
 </aside>
 
 <!-- FAQ Tarot -->

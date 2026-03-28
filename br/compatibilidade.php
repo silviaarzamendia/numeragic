@@ -198,26 +198,25 @@ include 'includes/header.php';
     
     <h4>✅ Use-a PARA:</h4>
     <ul>
-        <li><strong>Entender diferenças:</strong> "Ah, por isso reagimos tão diferente ao mesmo problema - temos energias distintas"</li>
-        <li><strong>Melhorar comunicação:</strong> Saber que seu parceiro é número 7 (introspectivo) te ajuda a não pressioná-lo quando ele precisa de espaço</li>
-        <li><strong>Valorizar fortalezas:</strong> Reconhecer o que cada um traz ao relacionamento segundo seu número</li>
-        <li><strong>Trabalhar desafios conscientemente:</strong> Se sabem que seus números entram em conflito em certo aspecto, podem antecipar e manejar conflitos melhor</li>
-        <li><strong>Autoconhecimento:</strong> Ver como você interage com diferentes energias te ensina sobre si mesmo</li>
+        <li><strong>Entender estilos relacionais:</strong> Por que você processa conflitos de forma diferente do seu parceiro tem menos a ver com defeitos e mais com energias distintas</li>
+        <li><strong>Antecipar atritos:</strong> Saber que seus números colidem em certo território (ex.: independência vs. necessidade de união) permite se preparar antes que exploda</li>
+        <li><strong>Reconhecer o que o outro traz:</strong> Cada número tem pontos fortes; a compatibilidade também revela por que essa pessoa é complementar, não apenas diferente</li>
+        <li><strong>Melhorar como você se comunica:</strong> Nem todos processam igual nem precisam das mesmas coisas — isso te dá vocabulário para pedir o que precisa</li>
     </ul>
-    
+
     <h4>❌ NÃO a use PARA:</h4>
     <ul>
-        <li><strong>Decidir se deixar alguém:</strong> "Temos 30% de compatibilidade, melhor terminar" - isso é irresponsável</li>
-        <li><strong>Rejeitar pessoas sem conhecê-las:</strong> "Você é número 8 e eu 2, não podemos funcionar" - isso é preconceito numerológico</li>
-        <li><strong>Justificar comportamentos tóxicos:</strong> "Sou assim por causa do meu número, me aceite" - não é desculpa</li>
-        <li><strong>Escolher parceiro só por numerologia:</strong> Amor, valores compartilhados e compatibilidade emocional real importam muito mais</li>
-        <li><strong>Criar insegurança no relacionamento:</strong> Se você está feliz, uma porcentagem baixa não deveria te assustar</li>
+        <li><strong>Decidir o futuro de um relacionamento:</strong> Uma porcentagem baixa não condena nada; uma alta não garante nada</li>
+        <li><strong>Filtrar pessoas antes de conhecê-las:</strong> O número descreve energia, não caráter nem valores</li>
+        <li><strong>Justificar falta de esforço:</strong> "Somos incompatíveis por causa dos nossos números" é uma forma de não se responsabilizar</li>
+        <li><strong>Gerar ansiedade sobre um relacionamento que funciona:</strong> Se você está bem, nenhuma porcentagem deveria te assustar</li>
+        <li><strong>Tomar decisões unilaterais:</strong> A numerologia não é argumento em uma conversa de casal — é ferramenta pessoal</li>
     </ul>
-    
+
     <h4>🌟 A abordagem saudável:</h4>
-    <p>Use a compatibilidade numerológica como uma linguagem para entender melhor seu parceiro, não como um veredicto sobre seu relacionamento. É uma ferramenta para compreensão, não para decisão.</p>
-    
-    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: os melhores relacionamentos não são os que têm alta compatibilidade numerológica, mas os que têm alta compatibilidade de valores, respeito mútuo e disposição para crescer juntos. Os números apenas mostram o estilo, não o amor.</p>
+    <p>Use a compatibilidade numerológica como uma linguagem para entender melhor seu parceiro, não como um veredicto sobre o seu relacionamento. É uma ferramenta para compreensão, não para decisão.</p>
+
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: os melhores relacionamentos não são os que têm alta compatibilidade numerológica, mas os que têm compatibilidade de valores, respeito mútuo e disposição de crescer juntos. Os números mostram apenas o estilo, não o amor.</p>
 </aside>
 
 <!-- FAQ Compatibilidade -->

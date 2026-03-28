@@ -126,12 +126,12 @@ include 'includes/header.php';
     
     <h4>⚠️ The right way to use it:</h4>
     <ul>
-        <li>✅ Use it to understand why certain experiences repeat</li>
-        <li>✅ Let it guide you toward environments where you can flourish</li>
-        <li>✅ Recognize your challenges as growth opportunities</li>
-        <li>❌ Don't use it as an excuse not to try new things</li>
-        <li>❌ Don't assume you're limited only to your number's characteristics</li>
-        <li>❌ Don't ignore your free will in the name of "your life path"</li>
+        <li>✅ Use it when you notice certain themes or conflicts appearing over and over without seeking them out</li>
+        <li>✅ Consult it during transitions: a life stage change, long-term decisions, when something doesn't fit</li>
+        <li>✅ Use it to understand the cycles of your life, not to predict what's going to happen</li>
+        <li>❌ Don't use it to justify inaction: "it's just my number" isn't a reason — it's an evasion</li>
+        <li>❌ Don't consult it like a daily horoscope — its value lies in the long view, not the day-to-day</li>
+        <li>❌ Don't assume that knowing your number exempts you from working through your shadows — it describes them, it doesn't resolve them</li>
     </ul>
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: your life path number shows the path, but you decide how to walk it. Two people with the same life path number can have completely different lives, because each chooses how to respond to their lessons.</p>

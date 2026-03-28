@@ -109,6 +109,18 @@ include 'includes/header.php';
     
     <h4>Isso é um problema?</h4>
     <p style="margin-bottom: 0;">Não necessariamente. Seu número da personalidade pode ser uma "armadura" útil que te protege enquanto você desenvolve confiança com os outros. O desafio é quando você sente que está "atuando" constantemente e nunca mostra seu verdadeiro eu. A chave é a consciência: saber que você tem uma máscara permite escolher quando usá-la e quando tirá-la.</p>
+
+    <h4>💡 A forma correta de usá-lo:</h4>
+    <ul>
+        <li>✅ Use-o para entender que imagem você projeta antes de as pessoas te conhecerem bem</li>
+        <li>✅ Aplique-o quando se preparar para uma entrevista, apresentação ou qualquer contexto onde a primeira impressão pesa</li>
+        <li>✅ Use-o para detectar se a imagem que você projeta coincide com como quer ser percebido — e ajustar se não coincide</li>
+        <li>❌ Não finja ser alguém que não é porque "seu número projeta X" — a autenticidade sempre supera a imagem calculada</li>
+        <li>❌ Não confunda a camada exterior com sua identidade completa — a personalidade é a porta, não a casa</li>
+        <li>❌ Não use seu número para evitar mostrar vulnerabilidade onde ela é de fato apropriada</li>
+    </ul>
+
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: seu número da personalidade é a porta de entrada para quem você é, não a casa completa. É válido ter uma "versão pública" de si mesmo, desde que não esqueça quem você é quando fecha essa porta.</p>
 </aside>
 
 

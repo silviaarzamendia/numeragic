@@ -123,12 +123,12 @@ include 'includes/header.php';
     
     <h4>⚠️ A forma correta de usá-lo:</h4>
     <ul>
-        <li>✅ Use-o para entender por que certas experiências se repetem</li>
-        <li>✅ Permita que te guie para ambientes onde você possa florescer</li>
-        <li>✅ Reconheça seus desafios como oportunidades de crescimento</li>
-        <li>❌ Não o use como desculpa para não tentar coisas novas</li>
-        <li>❌ Não assuma que está limitado apenas às características do seu número</li>
-        <li>❌ Não ignore seu livre arbítrio em nome do "seu caminho de vida"</li>
+        <li>✅ Use-o quando notar que certos temas ou conflitos aparecem repetidamente sem que você os busque</li>
+        <li>✅ Consulte-o em momentos de transição: mudança de fase, decisões de longo prazo, quando algo não encaixa</li>
+        <li>✅ Use-o para entender os ciclos da sua vida, não para prever o que vai acontecer</li>
+        <li>❌ Não o use para justificar inação: "é que meu número é assim" não é uma razão — é uma evasão</li>
+        <li>❌ Não o consulte como se fosse um horóscopo diário — seu valor está na visão longa, não no dia a dia</li>
+        <li>❌ Não presuma que conhecer seu número te isenta de trabalhar suas sombras — ele as descreve, não as resolve</li>
     </ul>
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: seu número do caminho de vida mostra o caminho, mas você decide como caminhar. Duas pessoas com o mesmo número do caminho de vida podem ter vidas completamente diferentes, porque cada uma escolhe como responder às suas lições.</p>

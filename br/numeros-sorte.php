@@ -137,12 +137,12 @@ include 'includes/header.php';
     
     <h4>💡 A forma correta de usá-los:</h4>
     <ul>
-        <li>✅ Use-os quando você tem várias opções igualmente viáveis</li>
-        <li>✅ Combine-os com planejamento real e análise profissional</li>
-        <li>✅ Considere-os um fator a mais, não o fator decisivo</li>
-        <li>❌ Não tome decisões importantes SOMENTE por numerologia</li>
-        <li>❌ Não use números para apostar dinheiro ou jogos de azar</li>
-        <li>❌ Não adie algo urgente só porque "não é seu dia"</li>
+        <li>✅ Use-os como desempate quando já avaliou todas as variáveis racionais e ainda não consegue se decidir</li>
+        <li>✅ Aplique-os para datas, escolhas estéticas ou decisões de baixo risco onde a "inclinação" pessoal conta</li>
+        <li>✅ Use-os para reforçar a confiança em uma decisão que você já tomou por boas razões</li>
+        <li>❌ Não os use para fugir da análise: se você ainda não fez as contas do negócio, o número da sorte não as substitui</li>
+        <li>❌ Não os use em apostas, jogos de azar ou decisões financeiras de risco — não existe vantagem estatística aí</li>
+        <li>❌ Não adie uma ação necessária porque "o dia não é favorável" — a oportunidade não espera pelo seu número</li>
     </ul>
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: os números da sorte são como uma bússola que te ajuda a navegar, mas é você quem deve caminhar. A verdadeira sorte se constrói com preparação, esforço e boas decisões.</p>

@@ -99,6 +99,18 @@ include 'includes/header.php';
     <p>Numbers 4, 7, and 8 convey trust, expertise and solidity. Perfect for consultancies, law firms or financial services that need to project authority and professionalism.</p>
     
     <p style="margin-top: 20px; font-style: italic; color: #666;">Remember: numerology is a self-knowledge tool. The most important thing is that your business name genuinely reflects your mission and values. Numbers help you validate if there's energetic coherence.</p>
+
+    <h4>💡 The right way to use it:</h4>
+    <ul>
+        <li>✅ Use it to validate whether the name you've chosen reflects your company's mission</li>
+        <li>✅ Apply it as a final layer once you already have several viable name options</li>
+        <li>✅ Combine it with domain availability, trademark registration, and pronounceability</li>
+        <li>❌ Don't choose your business name exclusively based on numerology</li>
+        <li>❌ Don't rename an established brand just to change its number</li>
+        <li>❌ Don't use the number as a substitute for market research or branding strategy</li>
+    </ul>
+
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: energetic coherence reinforces clarity, but doesn't create the business. A well-chosen name accompanies — it doesn't replace — the value proposition.</p>
 </aside>
 
 <!-- FAQ Business Numerology -->

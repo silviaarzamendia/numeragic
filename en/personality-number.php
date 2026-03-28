@@ -115,12 +115,12 @@ include 'includes/header.php';
     
     <h4>💡 The right way to use it:</h4>
     <ul>
-        <li>Use it to understand the first impressions you make</li>
-        <li>Recognize it's a tool, not a prison - you can modify how you present yourself</li>
-        <li>Leverage it in professional contexts where first impressions matter</li>
-        <li>Don't pretend to be someone you're not just because "your number says..."</li>
-        <li>Don't use your personality number as an excuse not to show vulnerability</li>
-        <li>Don't assume you're only your outer mask - your essence is deeper</li>
+        <li>✅ Use it to understand what image you project before people know you well</li>
+        <li>✅ Apply it when preparing for an interview, presentation, or any context where first impressions matter</li>
+        <li>✅ Use it to detect whether the image you project matches how you want to be perceived — and adjust if not</li>
+        <li>❌ Don't pretend to be someone you're not because "your number projects X" — authenticity always beats a calculated image</li>
+        <li>❌ Don't confuse the outer layer with your complete identity — personality is the door, not the house</li>
+        <li>❌ Don't use your number to avoid showing vulnerability where it's actually appropriate to show it</li>
     </ul>
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: your personality number is the entrance door to who you are, not the entire house. It's valid to have a "public version" of yourself, as long as you don't forget who you are when you close that door.</p>
