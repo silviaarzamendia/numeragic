@@ -223,6 +223,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: the best relationships aren't those with high numerological compatibility, but those with high compatibility in values, mutual respect, and willingness to grow together. Numbers only show the style, not the love.</p>
 </aside>
 
+<!-- FAQ Compatibility -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Frequently asked questions about numerological compatibility</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Can I calculate compatibility using all three number types, or should I pick just one?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">You can — and it's richer to use all three. The <strong>Destiny Number</strong> shows whether you share purpose and direction in life; the <strong>Life Path Number</strong> reveals how your core journeys and instincts align; the <strong>Personality Number</strong> reflects how each person comes across socially and how you perceive each other day to day. A couple might have high Destiny compatibility and low Personality compatibility — which explains feeling deeply understood at a core level while still clashing in everyday interactions.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Does numerological compatibility apply to business partnerships too?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Yes, and it's often more practically useful there than in romantic contexts. In a business partnership, energy differences show up in decision-making styles, work pace, and risk tolerance. Knowing that one partner is a number 1 (vision, autonomy, first-mover instinct) and the other is a number 6 (responsibility, care, community-building) doesn't predict the business outcome — but it helps you understand where friction will likely come from, and design roles that leverage those differences rather than letting them become a source of conflict.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">What does it mean when two people share the same number?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Having the same number doesn't guarantee perfect harmony — nor does it complicate things. Two people with the same number share a similar energetic language: they tend to perceive situations alike, which can generate natural understanding or, conversely, competition and low complementarity. Two 1s, for example, might inspire each other or clash over leadership and control. The outcome depends more on how each person has worked through the shadow side of their own number than on the number itself.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">How do you interpret compatibility between parents and children?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Parent-child compatibility is particularly useful for understanding communication patterns and different energetic needs — without the weight of "do we work together?" that comes with romantic contexts. A parent with a number 8 (structure, achievement, results) may struggle to connect with a child who is a number 7 (introspection, inner world, needing space to process) if they interpret quiet as disengagement. Numerology here isn't a diagnosis — it's a vocabulary for recognizing that people who love each other can have genuinely different ways of experiencing the world.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Does the result change depending on whether I use my birth name or the name I currently go by?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Yes, and the difference can be informative. Your birth name carries the energy of your origin and deepest purpose. The name you go by day to day — including nicknames or a legally changed name — reflects the identity you're actively projecting in the present. For day-to-day social compatibility, your current name tends to be more relevant. For a deeper read on compatibility, the birth name adds a more essential layer. When in doubt, calculate both and compare.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I calculate compatibility using all three number types, or should I pick just one?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can use all three, and it's richer that way. The Destiny Number shows purpose compatibility; the Life Path Number reveals how your core journeys align; the Personality Number reflects how you perceive each other day to day. A couple can have high Destiny compatibility and low Personality compatibility, explaining why they feel deeply understood at a core level but still clash in everyday interactions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does numerological compatibility apply to business partnerships too?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, and it's often more practically useful there than in romantic contexts. Energy differences between partners show up in decision-making styles, work pace, and risk tolerance. Numerology helps you understand where friction will likely come from and design roles that leverage those differences."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does it mean when two people share the same number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Having the same number doesn't guarantee perfect harmony. Two people with the same number share a similar energetic language, which can generate natural understanding or competition and low complementarity. The outcome depends more on how each person has worked through the shadow side of their own number."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you interpret compatibility between parents and children?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Parent-child compatibility is useful for understanding communication patterns and different energetic needs. Numerology here isn't a diagnosis — it's a vocabulary for recognizing that people who love each other can have genuinely different ways of experiencing the world."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the result change depending on whether I use my birth name or the name I currently go by?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Your birth name carries the energy of your origin and deepest purpose. The name you currently go by reflects the identity you're actively projecting in the present. For day-to-day compatibility your current name tends to be more relevant; for a deeper read, the birth name adds a more essential layer."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/compatibility.js"></script>
