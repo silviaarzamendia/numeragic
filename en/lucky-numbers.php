@@ -148,6 +148,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: lucky numbers are like a compass that helps you navigate, but you're the one who must walk. True luck is built with preparation, effort, and good decisions.</p>
 </aside>
 
+<!-- FAQ Lucky Numbers -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Frequently Asked Questions about Lucky Numbers</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Can lucky numbers help me win the lottery?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">No. Lucky numbers in numerology aren't designed to predict random draws — that's not what they're for. Their value lies in helping you identify dates, decisions, and contexts that are in natural harmony with your personal energy. Using them to bet money treats numerology as a shortcut to fortune, which it isn't. It's a tool for self-awareness, not a gambling system.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">What's the difference between my lucky numbers and my Life Path number?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Your Life Path number is a single number derived solely from your birth date — it represents your core trajectory through life. Lucky numbers are a broader set (5–7 numbers) calculated from the combination of your birth date <strong>and</strong> your full name, capturing both your essential path and the energetic signature of your identity. Think of the Life Path as the road; lucky numbers are the conditions that make your journey feel more aligned.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Why do I get several lucky numbers instead of just one?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Because different numbers resonate with different areas of life. Some numbers in your set are especially aligned with beginnings and action, others with relationships and harmony, others with material decisions. Having a set rather than a single "magic number" reflects that you're a multidimensional person — not just one type of energy.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Do lucky numbers change over time?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Your core lucky numbers — based on your birth date and full name — remain stable throughout your life, since those facts don't change. What does shift are <strong>personal year cycles</strong>, which create temporary windows where certain numbers carry extra weight for a specific year or period. The stable numbers are your foundation; the cycles are the rhythm layered on top.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">How do I use my lucky numbers day-to-day without becoming obsessed?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">The healthiest approach is to use them as a gentle tiebreaker, not a rulebook. When you have two equally valid options — dates, addresses, timing — and one aligns with your numbers, it can give you extra confidence and intentionality. What to avoid: skipping necessary actions because "today isn't my day," or making important decisions exclusively based on numerology. The numbers support your clarity; they don't replace it.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can lucky numbers help me win the lottery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Lucky numbers in numerology aren't designed to predict random draws. Their value lies in helping you identify dates, decisions, and contexts that are in natural harmony with your personal energy. It's a tool for self-awareness, not a gambling system."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between my lucky numbers and my Life Path number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your Life Path number is a single number derived solely from your birth date, representing your core trajectory through life. Lucky numbers are a broader set calculated from your birth date and full name. Think of the Life Path as the road; lucky numbers are the conditions that make your journey feel more aligned."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do I get several lucky numbers instead of just one?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because different numbers resonate with different areas of life. Some are aligned with beginnings and action, others with relationships and harmony, others with material decisions. Having a set reflects that you're a multidimensional person — not just one type of energy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do lucky numbers change over time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your core lucky numbers remain stable throughout your life, since your birth date and name don't change. What shifts are personal year cycles, which create temporary windows where certain numbers carry extra weight for a specific year or period."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I use my lucky numbers day-to-day without becoming obsessed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use them as a gentle tiebreaker, not a rulebook. When you have two equally valid options and one aligns with your numbers, it can give you extra confidence. Avoid skipping necessary actions because today isn't your day, or making important decisions exclusively based on numerology."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/lucky-numbers.js"></script>

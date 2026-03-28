@@ -148,6 +148,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: os números da sorte são como uma bússola que te ajuda a navegar, mas é você quem deve caminhar. A verdadeira sorte se constrói com preparação, esforço e boas decisões.</p>
 </aside>
 
+<!-- FAQ Números da Sorte -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Perguntas Frequentes sobre Números da Sorte</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Os números da sorte servem para ganhar na loteria?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Não. Os números da sorte em numerologia não foram criados para prever sorteios aleatórios — esse não é o seu propósito. O valor deles está em ajudar você a identificar datas, decisões e contextos que estão em harmonia natural com sua energia pessoal. Usá-los para apostar dinheiro é tratar a numerologia como um atalho para a fortuna, o que não é. É uma ferramenta de autoconhecimento, não um sistema de jogo.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Qual é a diferença entre os números da sorte e o meu Número do Caminho de Vida?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">O Número do Caminho de Vida é um único número calculado apenas com sua data de nascimento — representa sua trajetória essencial ao longo da vida. Os números da sorte são um conjunto mais amplo (5 a 7 números) calculados a partir da combinação da data de nascimento <strong>e</strong> do nome completo, capturando tanto seu caminho quanto a assinatura energética da sua identidade. Pense no Caminho de Vida como a estrada; os números da sorte são as condições que tornam sua jornada mais alinhada.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Por que recebo vários números da sorte em vez de apenas um?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Porque números diferentes ressoam com áreas diferentes da vida. Alguns números do seu conjunto se conectam especialmente com novos começos e ação, outros com relacionamentos e harmonia, outros com decisões materiais. Ter um conjunto, e não um único "número mágico", reflete que você é uma pessoa multidimensional — não apenas um tipo de energia.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Os números da sorte mudam com o tempo?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Seus números da sorte centrais — baseados na sua data de nascimento e nome completo — permanecem estáveis ao longo da vida, já que esses dados não mudam. O que se transforma são os <strong>ciclos do ano pessoal</strong>, que criam janelas temporárias onde certos números ganham um peso extra durante um ano ou período específico. Os números estáveis são sua base; os ciclos são o ritmo que se sobrepõe a ela.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Como usar os números da sorte no dia a dia sem criar uma dependência?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">A abordagem mais saudável é usá-los como um desempate suave, não como um manual de regras. Quando você tem duas opções igualmente válidas — datas, endereços, momentos — e uma delas está alinhada com seus números, isso pode trazer confiança e intencionalidade extras. O que evitar: deixar de fazer algo necessário porque "hoje não é o meu dia", ou tomar decisões importantes exclusivamente com base na numerologia. Os números apoiam sua clareza; eles não a substituem.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Os números da sorte servem para ganhar na loteria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Os números da sorte em numerologia não foram criados para prever sorteios aleatórios. O valor deles está em ajudar você a identificar datas, decisões e contextos que estão em harmonia natural com sua energia pessoal. É uma ferramenta de autoconhecimento, não um sistema de jogo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a diferença entre os números da sorte e o meu Número do Caminho de Vida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Número do Caminho de Vida é um único número calculado apenas com sua data de nascimento. Os números da sorte são um conjunto mais amplo calculados a partir da combinação da data de nascimento e do nome completo. Pense no Caminho de Vida como a estrada; os números da sorte são as condições que tornam sua jornada mais alinhada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que recebo vários números da sorte em vez de apenas um?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Porque números diferentes ressoam com áreas diferentes da vida. Alguns se conectam com novos começos e ação, outros com relacionamentos e harmonia, outros com decisões materiais. Ter um conjunto reflete que você é uma pessoa multidimensional — não apenas um tipo de energia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os números da sorte mudam com o tempo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Seus números da sorte centrais permanecem estáveis ao longo da vida, já que sua data de nascimento e nome não mudam. O que se transforma são os ciclos do ano pessoal, que criam janelas temporárias onde certos números ganham um peso extra durante um período específico."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como usar os números da sorte no dia a dia sem criar uma dependência?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use-os como um desempate suave, não como um manual de regras. Quando você tem duas opções igualmente válidas e uma delas está alinhada com seus números, isso pode trazer confiança extra. Evite deixar de fazer algo necessário porque hoje não é o seu dia, ou tomar decisões importantes exclusivamente com base na numerologia."
+      }
+    }
+  ]
+}
+</script>
+
 <!-- JavaScript para a calculadora -->
 <script src="/br/js/lucky-numbers.js"></script>
 
