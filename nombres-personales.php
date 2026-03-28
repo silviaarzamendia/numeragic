@@ -123,6 +123,86 @@ include 'includes/header.php';
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: tu número de destino describe tendencias naturales, no limitaciones. Puedes desarrollar cualquier habilidad con esfuerzo y práctica, pero conocer tu energía natural te ayuda a trabajar a favor de ella, no en contra.</p>
 </aside>
+
+<!-- FAQ Nombres Personales -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Preguntas frecuentes sobre el número de destino</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Qué diferencia hay entre el número de destino y el número de vida?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Son los dos números más importantes de la carta numerológica y se confunden con frecuencia. El <strong>número de vida</strong> se calcula con la fecha de nacimiento y representa el camino, las lecciones y el tipo de experiencias que encontrarás repetidamente. El <strong>número de destino</strong> se calcula con el nombre completo de nacimiento y revela el propósito que viniste a expresar — los talentos y la misión que portás en tu identidad. Dicho de otro modo: el número de vida es el terreno que recorrés; el número de destino es lo que traés para recorrerlo.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Debo ingresar mi nombre con o sin tildes y caracteres especiales?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">En el sistema pitagórico tradicional — el que usa esta calculadora — se trabaja con el alfabeto latino básico sin tildes. Las letras con tilde (á, é, í, ó, ú) se tratan como su equivalente sin tilde, y la ñ como n. El acento no altera el valor numerológico de la letra. Lo que sí importa es incluir el nombre completo tal como aparece en el acta de nacimiento, con todos los nombres y apellidos.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Qué pasa si cambié mi nombre legalmente o uso un nombre artístico?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Tu número de destino de nacimiento sigue siendo el número base de tu identidad profunda — no cambia aunque hayas cambiado tu nombre legalmente. Lo interesante es calcular también el número del nombre que usás actualmente: ese número refleja la energía que proyectás en el presente y puede diferir del original. Muchos artistas o personas que cambian su nombre lo hacen intuitivamente buscando una vibración más afín a quiénes están deviniendo. Podés calcular ambos y compararlos.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿El número de destino describe cómo soy ahora o cómo podría llegar a ser?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Más lo segundo que lo primero. El número de destino describe un potencial y un propósito — no un estado fijo. Es frecuente que de joven no te reconozcas en tu número, especialmente si sus cualidades dominantes implican madurez o desarrollo consciente. Con el tiempo, a medida que trabajás sobre vos mismo, el número se vuelve más reconocible. Pensalo como una semilla: estaba desde el principio, pero necesita condiciones y tiempo para desplegarse.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Puedo calcular el número de destino de otra persona sin que lo sepa?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Técnicamente sí — solo necesitás el nombre completo. Pero la numerología es más útil como herramienta de autoconocimiento propio que como análisis de otros. Calcular el número de alguien para "entenderlo" sin que esa persona lo sepa puede llevar a proyecciones o interpretaciones sesgadas. Si querés usarla para mejorar una relación, lo más enriquecedor suele ser hacerlo juntos y conversar sobre qué resuena y qué no.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué diferencia hay entre el número de destino y el número de vida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El número de vida se calcula con la fecha de nacimiento y representa el camino y las lecciones recurrentes. El número de destino se calcula con el nombre completo y revela el propósito y los talentos que portás en tu identidad. El número de vida es el terreno que recorrés; el número de destino es lo que traés para recorrerlo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Debo ingresar mi nombre con o sin tildes y caracteres especiales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En el sistema pitagórico tradicional las tildes no alteran el valor numerológico: á, é, í, ó, ú se tratan como a, e, i, o, u, y la ñ como n. Lo que sí importa es incluir el nombre completo tal como aparece en el acta de nacimiento, con todos los nombres y apellidos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa si cambié mi nombre legalmente o uso un nombre artístico?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tu número de destino de nacimiento sigue siendo el número base de tu identidad profunda. El nombre que usás actualmente refleja la energía que proyectás en el presente. Podés calcular ambos y compararlos: muchas personas cambian su nombre intuitivamente buscando una vibración más afín a quiénes están deviniendo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿El número de destino describe cómo soy ahora o cómo podría llegar a ser?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Más lo segundo. El número de destino describe un potencial y un propósito, no un estado fijo. Es frecuente no reconocerse en él de joven. Con el tiempo, a medida que trabajás sobre vos mismo, el número se vuelve más reconocible — como una semilla que necesita condiciones y tiempo para desplegarse."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo calcular el número de destino de otra persona sin que lo sepa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Técnicamente sí, pero la numerología es más útil como herramienta de autoconocimiento propio. Calcular el número de alguien sin que lo sepa puede llevar a proyecciones sesgadas. Si querés usarla para mejorar una relación, lo más enriquecedor es hacerlo juntos y conversar sobre qué resuena y qué no."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/personal-numerology.js"></script>
