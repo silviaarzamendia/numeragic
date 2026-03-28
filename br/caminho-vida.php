@@ -134,6 +134,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: seu número do caminho de vida mostra o caminho, mas você decide como caminhar. Duas pessoas com o mesmo número do caminho de vida podem ter vidas completamente diferentes, porque cada uma escolhe como responder às suas lições.</p>
 </aside>
 
+<!-- FAQ Caminho de Vida -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Perguntas frequentes sobre o número do caminho de vida</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Meu número do caminho de vida muda se houver um erro na minha certidão de nascimento?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Sim e não. Se a data registrada no documento oficial for diferente da data real em que você nasceu, a numerologia trabalha sempre com a <strong>data biológica real</strong> — o momento em que você chegou ao mundo. O número do caminho de vida não é um dado jurídico: é um dado de origem. Por isso a calculadora indica que você use a data real, mesmo que haja divergências em documentos oficiais.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Duas pessoas com o mesmo número do caminho de vida podem ter personalidades completamente diferentes?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Com certeza. O número do caminho de vida descreve o terreno e as lições da jornada, não a personalidade em sentido estrito. Duas pessoas com número 3 compartilham uma tendência para a expressão e a criatividade — mas uma pode canalizar isso para a escrita, outra para os negócios, e outra para o humor. Além disso, outros números da carta numerológica (Destino, Personalidade) modulam como o número do caminho de vida se expressa em cada pessoa específica.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">O que são os números mestres 11, 22 e 33 e por que não são reduzidos?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Os números mestres carregam uma dupla vibração considerada qualitativamente distinta da sua redução. O <strong>11</strong> carrega a frequência do 2, mas amplificada em direção à intuição e à visão; o <strong>22</strong> carrega a energia do 4, mas orientada para construir algo de impacto real no mundo; o <strong>33</strong> carrega a frequência do 6, mas expressa como serviço compassivo e maestria. São mantidos sem redução porque seu potencial é específico — embora também impliquem desafios mais intensos do que os números de um único dígito.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">O número do caminho de vida explica por que certos tipos de situação são consistentemente difíceis para mim?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Em parte, sim. Cada número carrega não apenas oportunidades, mas também sua "sombra" — os desafios que esse caminho inevitavelmente apresenta. Um número 1, cujo caminho é independência e liderança, frequentemente enfrenta situações que testam seu ego e seu medo do fracasso. Um número 2, cujo caminho é colaboração e sensibilidade, tende a lutar com a dificuldade de estabelecer limites. Reconhecer a sombra do seu próprio número não a elimina, mas retira a sensação de que algo está fundamentalmente "errado" em você — e a transforma em uma lição que você pode trabalhar conscientemente.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Com que frequência devo "consultar" meu número do caminho de vida?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Não é necessário consultá-lo com frequência — ele não é uma previsão diária nem um horóscopo. Seu maior valor está nos momentos de revisão: quando uma etapa da sua vida se encerra, quando você toma decisões de longo prazo, ou quando um padrão se repete e você não entende por quê. O número do caminho de vida é mais uma bússola de fundo do que um mapa de rota detalhado. Uma vez que você internaliza sua energia, não precisa mais "consultá-lo" — simplesmente reconhece quando está agindo a partir dele e quando está se afastando.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Meu número do caminho de vida muda se houver um erro na minha certidão de nascimento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A numerologia trabalha sempre com a data biológica real — o momento em que você chegou ao mundo. O número do caminho de vida não é um dado jurídico: é um dado de origem. Use a data real mesmo que haja divergências em documentos oficiais."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Duas pessoas com o mesmo número do caminho de vida podem ter personalidades completamente diferentes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Com certeza. O número do caminho de vida descreve o terreno e as lições da jornada, não a personalidade em sentido estrito. Outros números da carta numerológica (Destino, Personalidade) modulam como o número do caminho de vida se expressa em cada pessoa específica."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que são os números mestres 11, 22 e 33 e por que não são reduzidos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os números mestres carregam uma dupla vibração qualitativamente distinta da sua redução. O 11 amplifica intuição e visão; o 22 orienta para construir algo de impacto real; o 33 expressa serviço compassivo e maestria. São mantidos sem redução porque seu potencial é específico, embora impliquem desafios mais intensos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O número do caminho de vida explica por que certos tipos de situação são consistentemente difíceis para mim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Em parte, sim. Cada número carrega sua sombra — os desafios que esse caminho inevitavelmente apresenta. Reconhecer a sombra do seu número não a elimina, mas retira a sensação de que algo está fundamentalmente errado em você e a transforma em uma lição que você pode trabalhar conscientemente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Com que frequência devo consultar meu número do caminho de vida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não é necessário consultá-lo com frequência — não é uma previsão diária nem um horóscopo. Seu maior valor está nos momentos de revisão: quando uma etapa se encerra, ao tomar decisões de longo prazo, ou quando um padrão se repete. É uma bússola de fundo, não um mapa de rota detalhado."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/life-path.js"></script>
