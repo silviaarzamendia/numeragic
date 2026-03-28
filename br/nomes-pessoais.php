@@ -125,6 +125,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: seu número do destino descreve tendências naturais, não limitações. Você pode desenvolver qualquer habilidade com esforço e prática, mas conhecer sua energia natural te ajuda a trabalhar a favor dela, não contra ela.</p>
 </aside>
 
+<!-- FAQ Nomes Pessoais -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Perguntas frequentes sobre numerologia de nomes</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Qual é a diferença entre o número do destino e o número da vida?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Eles vêm de fontes diferentes e revelam coisas distintas. O <strong>número do destino</strong> vem do seu nome completo de nascimento e mostra o potencial que você carrega — seus talentos naturais, características inatas e a direção para onde sua energia flui. O <strong>número da vida</strong> vem da sua data de nascimento e descreve o terreno da sua jornada — as lições que vão se repetir, os desafios que você vai enfrentar e as oportunidades disponíveis. Uma forma de pensar: o número do destino é <em>quem você é</em>, o número da vida é <em>para onde você vai</em>. Os dois se complementam — não competem entre si.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Devo usar acentos e caracteres especiais no meu nome?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Na numerologia pitagórica tradicional, cada letra tem um valor de 1 a 9 independentemente dos acentos. O "é" é tratado igual ao "e", o "ç" igual ao "c", e assim por diante. A letra em si carrega a vibração — o acento é uma convenção gráfica, não uma mudança fundamental na energia do som. Nossa calculadora faz essa normalização automaticamente, então você pode digitar seu nome exatamente como está escrito.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Mudar o nome legalmente altera meu número do destino?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Acrescenta uma nova camada, mas não substitui a original. Seu nome de nascimento continua sendo a base — a numerologia o considera o "projeto original" com o qual você chegou ao mundo. Um nome de casamento, um nome artístico ou um nome alterado legalmente cria sua própria energia e pode influenciar como você é percebido ou como opera no cotidiano. Muitos numerólogos calculam os dois: o nome de nascimento como energia central, e o nome atual como vibração ativa ou social. Nenhum anula o outro.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">E se meu número do destino não parecer nada a ver comigo?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Isso é mais comum do que as pessoas imaginam — especialmente antes dos 30 anos. O número do destino descreve potencial e tendências naturais, não uma personalidade já completamente formada. Muitas pessoas passam as primeiras décadas da vida expressando seu número de forma inconsciente ou resistindo ativamente a ele. Se a descrição parecer estranha, vale perguntar: <em>Isso é algo que tenho reprimido, ou algo que ainda estou desenvolvendo?</em> O que "não parece ser eu" hoje às vezes é exatamente o que está em processo de amadurecer.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Posso calcular o número do destino de outra pessoa usando o nome dela?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Sim, o cálculo funciona independentemente de quem seja o nome. Mas tenha em mente que o resultado descreve as tendências e o potencial <em>dessa pessoa</em> — não é uma previsão do comportamento dela nem uma ferramenta para julgá-la. Se você usar isso em um contexto de relacionamento ou profissional, a abordagem mais construtiva é usá-lo como ponto de partida para curiosidade e conversa, não como veredicto final sobre quem alguém é. Números descrevem padrões, não pessoas.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qual é a diferença entre o número do destino e o número da vida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O número do destino vem do seu nome completo de nascimento e mostra o potencial que você carrega — seus talentos naturais e a direção para onde sua energia flui. O número da vida vem da sua data de nascimento e descreve o terreno da sua jornada. O número do destino é quem você é, o número da vida é para onde você vai. Os dois se complementam."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Devo usar acentos e caracteres especiais no meu nome?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na numerologia pitagórica tradicional, cada letra tem um valor de 1 a 9 independentemente dos acentos. O 'é' é tratado igual ao 'e', o 'ç' igual ao 'c'. A letra carrega a vibração, não o acento. Nossa calculadora faz essa normalização automaticamente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mudar o nome legalmente altera meu número do destino?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Acrescenta uma nova camada, mas não substitui a original. Seu nome de nascimento continua sendo a base — o projeto original com o qual você chegou ao mundo. Um nome de casamento ou artístico cria sua própria energia. Muitos numerólogos calculam os dois: o nome de nascimento como energia central, e o nome atual como vibração ativa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "E se meu número do destino não parecer nada a ver comigo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Isso é mais comum do que as pessoas imaginam — especialmente antes dos 30 anos. O número do destino descreve potencial e tendências naturais, não uma personalidade já completamente formada. Se a descrição parecer estranha, vale perguntar: isso é algo que tenho reprimido, ou algo que ainda estou desenvolvendo? O que não parece ser você hoje pode ser exatamente o que está em processo de amadurecer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso calcular o número do destino de outra pessoa usando o nome dela?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, o cálculo funciona independentemente de quem seja o nome. Mas o resultado descreve as tendências e o potencial dessa pessoa — não é uma previsão do comportamento dela. Use-o como ponto de partida para curiosidade e conversa, não como veredicto final. Números descrevem padrões, não pessoas."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/personal-numerology.js"></script>
