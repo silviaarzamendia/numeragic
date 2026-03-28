@@ -137,6 +137,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: your life path number shows the path, but you decide how to walk it. Two people with the same life path number can have completely different lives, because each chooses how to respond to their lessons.</p>
 </aside>
 
+<!-- FAQ Life Path -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Frequently asked questions about the life path number</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Does my life path number change if there's an error on my birth certificate?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Yes and no. If the date on your official document differs from your actual birth date, numerology always works with the <strong>real biological date</strong> — the moment you arrived in the world. Your life path number isn't a legal record: it's a record of origin. That's why the calculator advises using your real birth date even if there are discrepancies in official documents.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Can two people with the same life path number have completely different personalities?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Absolutely. The life path number describes the terrain and lessons of the journey, not personality in the strict sense. Two people with a life path 3 share a tendency toward expression and creativity — but one might channel it into writing, another into business, and another into comedy. Beyond that, other numbers in the numerological chart (Destiny, Personality) shape how the life path number expresses itself in each specific person.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">What are master numbers 11, 22, and 33, and why aren't they reduced?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Master numbers carry a double vibration that's considered qualitatively distinct from their reduced digit. <strong>11</strong> carries the frequency of 2 but amplified toward intuition and vision; <strong>22</strong> carries the energy of 4 but directed toward building something of real-world impact; <strong>33</strong> carries the frequency of 6 but expressed as compassionate service and mastery. They're kept unreduced because their potential is specific — though they also bring more intense challenges than single-digit numbers.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Does the life path number explain why certain types of situations are consistently hard for me?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Partly, yes. Every number carries not just opportunities but also its "shadow" — the challenges that path inevitably presents. A number 1, whose path is independence and leadership, often faces situations that test their ego and fear of failure. A number 2, whose path is collaboration and sensitivity, tends to struggle with setting boundaries. Recognizing your number's shadow doesn't make it disappear, but it removes the feeling that something is fundamentally "wrong" with you — and turns it into a lesson you can work on consciously.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">How often should I "consult" my life path number?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">There's no need to consult it frequently — it's not a daily forecast or horoscope. Its greatest value comes in moments of reflection: when a chapter of your life is closing, when you're facing long-term decisions, or when a pattern keeps repeating and you don't understand why. The life path number is more of a background compass than a detailed roadmap. Once you've internalized its energy, you don't need to "look it up" — you simply recognize when you're acting from it and when you're drifting away.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does my life path number change if there's an error on my birth certificate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Numerology always works with the real biological date — the moment you arrived in the world. Your life path number isn't a legal record: it's a record of origin. Use your real birth date even if there are discrepancies in official documents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can two people with the same life path number have completely different personalities?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely. The life path number describes the terrain and lessons of the journey, not personality in the strict sense. Other numbers in the numerological chart (Destiny, Personality) shape how the life path number expresses itself in each specific person."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are master numbers 11, 22, and 33, and why aren't they reduced?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Master numbers carry a double vibration qualitatively distinct from their reduced digit. 11 amplifies intuition and vision; 22 directs energy toward building real-world impact; 33 expresses compassionate service and mastery. They're kept unreduced because their potential is specific, though they also bring more intense challenges."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the life path number explain why certain types of situations are consistently hard for me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Partly, yes. Every number carries its shadow — the challenges that path inevitably presents. Recognizing your number's shadow doesn't make it disappear, but it removes the feeling that something is fundamentally wrong with you and turns it into a lesson you can work on consciously."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should I consult my life path number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There's no need to consult it frequently — it's not a daily forecast or horoscope. Its greatest value comes in moments of reflection: when a chapter is closing, facing long-term decisions, or when a pattern keeps repeating. It's a background compass, not a detailed roadmap."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/life-path.js"></script>
