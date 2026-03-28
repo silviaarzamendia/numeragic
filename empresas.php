@@ -105,6 +105,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-style: italic; color: #666;">Recuerda: la numerología es una herramienta de autoconocimiento. Lo más importante es que tu nombre empresarial refleje genuinamente tu misión y valores. Los números te ayudan a validar si hay coherencia energética.</p>
 </aside>
 
+<!-- FAQ Empresas -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Preguntas frecuentes sobre numerología empresarial</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Un buen número numerológico garantiza el éxito de mi empresa?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">No. La numerología empresarial no es una fórmula de éxito ni reemplaza la planificación, la propuesta de valor o la ejecución. Lo que sí puede hacer es ayudarte a elegir un nombre con una coherencia interna: que lo que tu empresa hace y cómo se llama apunten en la misma dirección energética. Esa alineación no crea el éxito, pero puede reforzar la claridad y la confianza con la que lo construís.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Qué pasa si el nombre de mi empresa ya tiene un número "desfavorable"?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Los números en numerología no son favorables ni desfavorables en términos absolutos — cada uno tiene fortalezas y desafíos. Un número 4, por ejemplo, no es "malo": es estabilidad, método y construcción sólida. Lo importante es entender la energía de tu número actual y ver si encaja con la dirección real de tu negocio. Si hay tensión entre ambas, eso puede ser información útil — no una sentencia.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Debo usar el nombre legal o el nombre comercial para calcular la numerología?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Depende de lo que quieras analizar. Si tu empresa se presenta al mundo como "Mango Studio" pero el nombre legal es "Estudio de Diseño Mango S.R.L.", lo más relevante desde el punto de vista del branding es el nombre comercial — ese es el que resuena en la mente de tus clientes. Calculá ambos si querés: a veces la diferencia entre los dos números revela tensiones interesantes entre la identidad legal y la identidad de marca.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Tiene sentido cambiar el nombre de una empresa por su número numerológico?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Rara vez. Cambiar un nombre establecido tiene un costo real en reconocimiento, posicionamiento y confianza acumulada. La numerología tiene más valor en el momento de elegir el nombre — antes del lanzamiento — que como motivo para renombrar algo que ya funciona. Si tu empresa está en etapa de naming y tenés varias opciones igualmente buenas, ahí sí es una herramienta útil para inclinar la balanza.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Cómo se usa la numerología junto con otras herramientas de branding?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Como una capa adicional de coherencia, no como punto de partida. El proceso natural es: definir misión, valores y propuesta de valor → generar opciones de nombre → filtrar por disponibilidad, pronunciabilidad y registro de marca → y en ese punto, si todavía tenés varias opciones viables, la numerología puede ayudarte a elegir la que más se alinea con la energía que querés proyectar. Es la última capa, no la primera.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Un buen número numerológico garantiza el éxito de mi empresa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. La numerología empresarial no es una fórmula de éxito ni reemplaza la planificación, la propuesta de valor o la ejecución. Lo que sí puede hacer es ayudarte a elegir un nombre con coherencia interna: que lo que tu empresa hace y cómo se llama apunten en la misma dirección energética."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa si el nombre de mi empresa ya tiene un número desfavorable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los números en numerología no son favorables ni desfavorables en términos absolutos — cada uno tiene fortalezas y desafíos. Lo importante es entender la energía de tu número actual y ver si encaja con la dirección real de tu negocio. Si hay tensión entre ambas, eso puede ser información útil, no una sentencia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Debo usar el nombre legal o el nombre comercial para calcular la numerología?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lo más relevante desde el punto de vista del branding es el nombre comercial, que es el que resuena en la mente de tus clientes. Calculá ambos si querés: a veces la diferencia entre los dos números revela tensiones interesantes entre la identidad legal y la identidad de marca."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tiene sentido cambiar el nombre de una empresa por su número numerológico?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rara vez. Cambiar un nombre establecido tiene un costo real en reconocimiento y confianza acumulada. La numerología tiene más valor en el momento de elegir el nombre, antes del lanzamiento, que como motivo para renombrar algo que ya funciona."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se usa la numerología junto con otras herramientas de branding?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Como una capa adicional de coherencia, no como punto de partida. Primero definí misión, valores y propuesta de valor; generá opciones de nombre; filtrá por disponibilidad y registro de marca. Si todavía tenés varias opciones viables, la numerología puede ayudarte a elegir la que más se alinea con la energía que querés proyectar."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/numerology.js"></script>
