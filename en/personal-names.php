@@ -123,6 +123,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: your destiny number describes natural tendencies, not limitations. You can develop any skill with effort and practice, but knowing your natural energy helps you work with it, not against it.</p>
 </aside>
 
+<!-- FAQ Personal Names -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Frequently asked questions about name numerology</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">What's the difference between the destiny number and the life path number?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">They come from different sources and reveal different things. The <strong>destiny number</strong> comes from your full name at birth and shows the potential you carry — your natural talents, innate characteristics, and the direction your energy flows. The <strong>life path number</strong> comes from your birth date and describes the terrain of your journey — the lessons that will repeat, the challenges you'll face, and the opportunities available. Think of it this way: your destiny number is <em>who you are</em>, your life path number is <em>where you're headed</em>. Both are valuable — they're complementary, not competing.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Should I use accents and special characters in my name?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">In traditional Pythagorean numerology, each letter maps to a value from 1 to 9 regardless of diacritical marks. So "é" is treated the same as "e," "ñ" as "n," and so on. The letter itself carries the vibration — the accent is a written convention, not a fundamental shift in the sound's energy. Our calculator handles this automatically, so you can enter your name exactly as it's written and the system normalizes it correctly.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Does a legal name change affect my destiny number?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">It adds a new layer rather than replacing the original. Your birth name remains the foundation — numerology considers it the "original blueprint" you arrived with. A married name, a stage name, or a legally changed name creates its own energy and can influence how you're perceived or how you operate in daily life. Many numerologists calculate both: the birth name destiny number as your core energy, and the current name as your active or social vibration. Neither cancels the other out.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">What if my destiny number doesn't feel like me at all?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">That's more common than people expect — especially before age 30. The destiny number describes potential and natural tendencies, not a fully realized personality. Many people spend the first decades of their life either unconsciously expressing their number or actively resisting it. If the description feels foreign, it may be worth asking: <em>Is this something I've been suppressing, or something I'm still developing?</em> Sometimes what doesn't "feel like us" is exactly what we're in the process of growing into.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Can I calculate the destiny number of someone else using their name?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Yes, the math works regardless of whose name you enter. But keep in mind that the result describes <em>their</em> natural tendencies and potential — not a prediction of their behavior or a tool for judging them. If you use it in a relationship or professional context, the most constructive approach is to use it as a starting point for curiosity and conversation, not as a final verdict on who someone is. Numbers describe patterns, not people.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What's the difference between the destiny number and the life path number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The destiny number comes from your full name at birth and shows the potential you carry — your natural talents, innate characteristics, and the direction your energy flows. The life path number comes from your birth date and describes the terrain of your journey. Your destiny number is who you are, your life path number is where you're headed. Both are complementary, not competing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I use accents and special characters in my name?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In traditional Pythagorean numerology, each letter maps to a value from 1 to 9 regardless of diacritical marks. The letter itself carries the vibration — the accent is a written convention. Our calculator handles this automatically, normalizing accented characters correctly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a legal name change affect my destiny number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It adds a new layer rather than replacing the original. Your birth name remains the foundation — the original blueprint you arrived with. A married name, stage name, or legally changed name creates its own energy. Many numerologists calculate both: the birth name as your core energy, and the current name as your active or social vibration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my destiny number doesn't feel like me at all?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That's more common than people expect — especially before age 30. The destiny number describes potential and natural tendencies, not a fully realized personality. If the description feels foreign, ask yourself: Is this something I've been suppressing, or something I'm still developing? Sometimes what doesn't feel like us is exactly what we're in the process of growing into."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I calculate the destiny number of someone else using their name?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, the math works regardless of whose name you enter. But the result describes their natural tendencies and potential — not a prediction of their behavior. Use it as a starting point for curiosity and conversation, not as a final verdict on who someone is. Numbers describe patterns, not people."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/personal-numerology.js"></script>
