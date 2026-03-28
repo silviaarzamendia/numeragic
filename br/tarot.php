@@ -158,6 +158,85 @@ include 'includes/header.php';
 </aside>
 
 
+<!-- FAQ Tarot -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Perguntas Frequentes sobre Tarot</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Qual carta do tarot me representa?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Existe um conceito chamado <strong>carta natal</strong> ou carta de nascimento: obtém-se somando os dígitos da sua data de nascimento até chegar a um número entre 1 e 22 (os arcanos maiores). Por exemplo, se você nasceu em 15/04/1990, some 1+5+0+4+1+9+9+0 = 29, depois 2+9 = 11, que corresponde à carta A Justiça. Essa carta não "prediz" nada — reflete energias e padrões com os quais você tende a se identificar ao longo da vida.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">É preciso ter um "dom especial" para ler o tarot?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Não. O tarot é uma linguagem simbólica que qualquer pessoa pode aprender. Assim como um dicionário não exige telepatia para ser consultado, o tarot funciona como um sistema de imagens arquetípicas que dialogam com a intuição de quem interpreta. A prática constante, a observação honesta e a vontade de se conhecer melhor são as únicas "qualidades" necessárias.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">O que significa uma carta sair invertida?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Uma carta invertida (upside down) não significa necessariamente algo negativo. A interpretação mais útil é que a energia dessa carta está <strong>bloqueada, interiorizada ou em processo de integração</strong>. Por exemplo, A Estrela invertida pode indicar que a esperança existe, mas ainda não conseguiu se expressar plenamente. Essa leitura convida à reflexão, não ao alarmismo.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Com que frequência é recomendável consultar o tarot sobre o mesmo assunto?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Uma boa prática é <strong>não repetir a mesma pergunta em menos de um mês</strong>, a menos que a situação tenha mudado significativamente. Consultar repetidamente sobre o mesmo tema tende a gerar ansiedade e interpretações contraditórias. O tarot funciona melhor como ferramenta de reflexão periódica — não como oráculo a ser interrogado diariamente sobre as mesmas dúvidas.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Qual é a diferença entre o tarot e as cartas de oráculo?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">O tarot tem uma estrutura fixa: 78 cartas divididas em arcanos maiores (22) e menores (56), com um sistema simbólico reconhecível. As cartas de oráculo são <strong>sistemas abertos</strong>, sem estrutura padronizada — cada baralho tem seu próprio número de cartas, tema e simbologia. O tarot oferece profundidade estrutural; o oráculo oferece flexibilidade temática. Nenhum é superior: dependem do estilo e da afinidade de quem consulta.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qual carta do tarot me representa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Existe um conceito chamado carta natal ou carta de nascimento: obtém-se somando os dígitos da sua data de nascimento até chegar a um número entre 1 e 22 (os arcanos maiores). Essa carta reflete energias e padrões com os quais você tende a se identificar ao longo da vida."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "É preciso ter um dom especial para ler o tarot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O tarot é uma linguagem simbólica que qualquer pessoa pode aprender. A prática constante, a observação honesta e a vontade de se conhecer melhor são as únicas qualidades necessárias."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que significa uma carta sair invertida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uma carta invertida não significa necessariamente algo negativo. A interpretação mais útil é que a energia dessa carta está bloqueada, interiorizada ou em processo de integração. Essa leitura convida à reflexão, não ao alarmismo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Com que frequência é recomendável consultar o tarot sobre o mesmo assunto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uma boa prática é não repetir a mesma pergunta em menos de um mês, a menos que a situação tenha mudado significativamente. O tarot funciona melhor como ferramenta de reflexão periódica."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a diferença entre o tarot e as cartas de oráculo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O tarot tem uma estrutura fixa: 78 cartas divididas em arcanos maiores (22) e menores (56). As cartas de oráculo são sistemas abertos, sem estrutura padronizada — cada baralho tem seu próprio número de cartas, tema e simbologia."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/tarot.js"></script>

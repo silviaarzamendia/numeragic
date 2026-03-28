@@ -157,6 +157,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: the best use of Tarot is when it helps you think more deeply about your life, not when it tells you what to think. Use it as a flashlight that illuminates paths, not as a GPS that eliminates your ability to choose.</p>
 </aside>
 
+<!-- FAQ Tarot -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Frequently Asked Questions about Tarot</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Which tarot card represents me?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">There is a concept called the <strong>birth card</strong> or natal card: you get it by adding the digits of your birth date until you reach a number between 1 and 22 (the major arcana). For example, if you were born on 04/15/1990, add 0+4+1+5+1+9+9+0 = 29, then 2+9 = 11, which corresponds to the Justice card. This card doesn't "predict" anything — it reflects energies and patterns you tend to identify with throughout life.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Do you need a "special gift" to read tarot?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">No. Tarot is a symbolic language that anyone can learn. Just as a dictionary doesn't require telepathy to use, tarot works as a system of archetypal images that dialogue with the interpreter's intuition. Consistent practice, honest observation, and the desire to know yourself better are the only "qualities" required.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">What does it mean when a card comes up reversed?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">A reversed card doesn't necessarily mean something negative. The most useful interpretation is that the card's energy is <strong>blocked, internalized, or in the process of integration</strong>. For example, The Star reversed might indicate that hope exists but hasn't yet found full expression. This reading invites reflection, not alarm.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">How often should you consult tarot about the same question?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">A good practice is <strong>not to repeat the same question within less than a month</strong>, unless the situation has changed significantly. Consulting repeatedly on the same topic tends to generate anxiety and contradictory interpretations. Tarot works best as a tool for periodic reflection — not as an oracle to be interrogated daily about the same doubts.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">What is the difference between tarot and oracle cards?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Tarot has a fixed structure: 78 cards divided into major arcana (22) and minor arcana (56), with a recognizable symbolic system. Oracle cards are <strong>open systems</strong>, with no standardized structure — each deck has its own number of cards, theme, and symbolism. Tarot offers structural depth; oracle offers thematic flexibility. Neither is superior: it depends on the style and affinity of the person consulting.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which tarot card represents me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is a concept called the birth card or natal card: you get it by adding the digits of your birth date until you reach a number between 1 and 22 (the major arcana). This card reflects energies and patterns you tend to identify with throughout life."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you need a special gift to read tarot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Tarot is a symbolic language that anyone can learn. Consistent practice, honest observation, and the desire to know yourself better are the only qualities required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does it mean when a card comes up reversed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A reversed card doesn't necessarily mean something negative. The most useful interpretation is that the card's energy is blocked, internalized, or in the process of integration. This reading invites reflection, not alarm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should you consult tarot about the same question?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A good practice is not to repeat the same question within less than a month, unless the situation has changed significantly. Tarot works best as a tool for periodic reflection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between tarot and oracle cards?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tarot has a fixed structure: 78 cards divided into major arcana (22) and minor arcana (56). Oracle cards are open systems, with no standardized structure — each deck has its own number of cards, theme, and symbolism."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 
