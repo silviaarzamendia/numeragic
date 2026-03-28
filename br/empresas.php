@@ -101,6 +101,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-style: italic; color: #666;">Lembre-se: a numerologia é uma ferramenta de autoconhecimento. O mais importante é que seu nome empresarial reflita genuinamente sua missão e valores. Os números te ajudam a validar se há coerência energética.</p>
 </aside>
 
+<!-- FAQ Numerologia Empresarial -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Perguntas frequentes sobre numerologia empresarial</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Um bom número numerológico garante o sucesso da minha empresa?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Não. A numerologia empresarial não é uma fórmula de sucesso — ela não substitui pesquisa de mercado, proposta de valor sólida ou execução. O que ela pode fazer é ajudar você a escolher um nome com coerência interna: que o que sua empresa faz e como ela se chama apontem na mesma direção energética. A Nubank vibra com 3 (comunicação, inovação na forma de se expressar, conexão com o público) — coerente com uma fintech que se construiu sobre a ideia de simplificar e humanizar o relacionamento com o dinheiro. Essa coerência não cria o sucesso, mas reforça a clareza por trás dele.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">E se o nome da minha empresa já tiver um número "ruim"?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Os números em numerologia não são bons ou ruins em termos absolutos — cada um traz forças e desafios. A Natura vibra com 1 (liderança, pioneirismo, identidade forte) — consistente com uma empresa que construiu uma categoria inteira de beleza sustentável e se posicionou como referência global antes que isso fosse tendência. A pergunta útil não é "meu número é bom?" mas "<strong>a energia do meu número está alinhada com o que minha empresa realmente faz?</strong>" Se houver tensão entre os dois, isso é informação valiosa — não uma sentença.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Devo usar o nome jurídico ou o nome comercial para calcular a numerologia?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Depende do que você quer analisar. Se sua empresa se apresenta ao mercado como "Bloom Studio" mas está registrada como "Bloom Soluções Criativas Ltda.", o nome mais relevante do ponto de vista do branding é o que seus clientes e o mercado realmente conhecem. Calcule os dois se quiser — a diferença entre os dois números pode revelar tensões interessantes entre sua identidade jurídica e sua identidade de mercado. Para empreendimentos ainda na fase de naming, esse exercício vale muito antes de se comprometer com um nome.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Faz sentido mudar o nome de uma empresa já estabelecida por causa do número numerológico?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Raramente. Uma marca consolidada carrega reconhecimento, confiança e posicionamento que superam qualquer realinhamento numerológico. A Embraer, por exemplo, tem um número que reflete solidez e precisão técnica — e mudar esse nome implicaria perder décadas de reputação construída. A numerologia tem mais valor na <strong>fase de escolha do nome</strong>, antes do lançamento, quando você ainda tem total flexibilidade para decidir.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Como usar a numerologia junto com outras ferramentas de branding?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Como uma camada final de coerência, não como ponto de partida. Uma ordem prática: defina missão, valores e posicionamento → gere opções de nome → filtre por disponibilidade de domínio, registro de marca e pronunciabilidade → e então, se ainda tiver várias opções viáveis, use a numerologia para escolher a que melhor se alinha com a energia que você quer projetar. Empresas como Nubank e Natura não foram nomeadas por razões numerológicas — mas seus números estão em harmonia com o DNA das marcas. Esse tipo de coerência vale buscar intencionalmente quando você tem a chance.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Um bom número numerológico garante o sucesso da minha empresa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. A numerologia empresarial não é uma fórmula de sucesso — ela não substitui pesquisa de mercado, proposta de valor sólida ou execução. O que ela pode fazer é ajudar você a escolher um nome com coerência interna, onde o que sua empresa faz e como ela se chama apontem na mesma direção energética."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "E se o nome da minha empresa já tiver um número ruim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os números em numerologia não são bons ou ruins em termos absolutos. A pergunta útil não é se o número é bom, mas se a energia do número está alinhada com o que sua empresa realmente faz. Se houver tensão entre os dois, isso é informação valiosa — não uma sentença."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Devo usar o nome jurídico ou o nome comercial para calcular a numerologia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O nome mais relevante do ponto de vista do branding é o que seus clientes e o mercado realmente conhecem. Calcule os dois se quiser — a diferença entre os dois números pode revelar tensões interessantes entre sua identidade jurídica e sua identidade de mercado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faz sentido mudar o nome de uma empresa já estabelecida por causa do número numerológico?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Raramente. Uma marca consolidada carrega reconhecimento e posicionamento que superam qualquer realinhamento numerológico. A numerologia tem mais valor na fase de escolha do nome, antes do lançamento, quando você ainda tem total flexibilidade."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como usar a numerologia junto com outras ferramentas de branding?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Como uma camada final de coerência, não como ponto de partida. Defina missão e posicionamento primeiro, gere opções de nome, filtre por disponibilidade de domínio e registro de marca — então use a numerologia para escolher entre opções igualmente viáveis. Empresas como Nubank e Natura não foram nomeadas por razões numerológicas, mas seus números estão em harmonia com o DNA das marcas."
+      }
+    }
+  ]
+}
+</script>
+
 <!-- JavaScript para a calculadora -->
 <script src="/br/js/numerology.js"></script>
 
