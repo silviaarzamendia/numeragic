@@ -202,6 +202,8 @@ include 'includes/header.php';
 }
 </script>
 
+<p style="font-size: 0.78em; color: rgba(255,255,255,0.7); margin: 16px 0 4px; text-align: center;">Last updated: March 2026</p>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/personal-numerology.js"></script>
