@@ -126,6 +126,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Remember: your personality number is the entrance door to who you are, not the entire house. It's valid to have a "public version" of yourself, as long as you don't forget who you are when you close that door.</p>
 </aside>
 
+<!-- FAQ Personality Number -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Frequently asked questions about the personality number</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Why are only consonants — not vowels — used to calculate the personality number?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">In the Pythagorean tradition, consonants represent the outer structure of your name — the sounds that are clearly articulated and audible to others. Vowels, by contrast, are associated with your inner life: desires, motivations, and emotions (that's the Soul Urge number). The personality number is specifically about how you <em>project</em> yourself — the face you show the world before people know you deeply. Consonants aren't an arbitrary choice; they're the part of the name that most directly maps to outward expression.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Is my personality number the "real" me or just a mask?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Neither, exactly. The personality number describes the layer of you that others encounter first — how you naturally present yourself in new situations, professional settings, or with people you don't know well. It's not a mask in the sense of something false; it's more like the natural way your energy organizes itself when you're in social mode. Over time, as relationships deepen, other numbers (especially the destiny number) become more visible. The personality number doesn't hide who you are — it's just the first chapter people read.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">What does it mean if my personality number is the same as my destiny number?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">It generally signals strong alignment between how you appear to others and who you are at a deeper level. People tend to experience you as consistent and transparent — what you show is what you are. This can build trust quickly, but it also means you have less natural "buffer" between your inner world and external interactions. You may feel more exposed in social situations than someone whose personality and destiny numbers create a useful separation between public and private self.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Can my personality number influence how I come across in professional settings?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Yes — and it's one of the most practical applications of this number. Your personality number shapes the first impression you make: the tone you project in interviews, networking, or meetings with people who don't know you yet. A number 8, for instance, naturally projects authority and confidence — which opens certain doors but can also feel intimidating in collaborative environments. A number 2 projects warmth and approachability — great for building trust, but may be underestimated in competitive settings. Knowing your number lets you work with that energy intentionally rather than being unaware of it.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Does the personality number change if I go by a nickname or shortened version of my name?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Your core personality number — calculated from your full birth name — remains the baseline. But in practice, if you consistently introduce yourself as "Alex" instead of "Alexander," the consonants of the name people actually use carry their own energy in daily interactions. Many numerologists calculate both: the birth name as your foundational vibration, and the name in active use as a kind of operating layer. They don't cancel each other out — they give you a fuller picture of how your energy lands differently in different contexts.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why are only consonants — not vowels — used to calculate the personality number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the Pythagorean tradition, consonants represent the outer structure of your name — the sounds audible to others. Vowels are associated with your inner life (the Soul Urge number). The personality number is about how you project yourself outwardly, so consonants aren't arbitrary — they're the part of the name that most directly maps to outward expression."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my personality number the real me or just a mask?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Neither exactly. The personality number describes the layer others encounter first — how you naturally present yourself in new situations. It's not a false mask; it's the natural way your energy organizes in social mode. As relationships deepen, other numbers become more visible. The personality number doesn't hide who you are — it's just the first chapter people read."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does it mean if my personality number is the same as my destiny number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It generally signals strong alignment between how you appear to others and who you are at a deeper level. People experience you as consistent and transparent. This builds trust quickly, but also means you have less natural buffer between your inner world and external interactions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can my personality number influence how I come across in professional settings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Your personality number shapes the first impression you make in interviews, networking, or meetings. A number 8 projects authority and confidence; a number 2 projects warmth and approachability. Knowing your number lets you work with that energy intentionally rather than being unaware of it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the personality number change if I go by a nickname?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your core personality number from your full birth name remains the baseline. But if you consistently use a nickname, those consonants carry their own energy in daily interactions. Many numerologists calculate both: the birth name as your foundational vibration, and the name in active use as an operating layer. They give you a fuller picture of how your energy lands in different contexts."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/personality-number.js"></script>

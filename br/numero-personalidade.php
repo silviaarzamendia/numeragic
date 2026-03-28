@@ -112,6 +112,85 @@ include 'includes/header.php';
 </aside>
 
 
+<!-- FAQ Número da Personalidade -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Perguntas frequentes sobre o número da personalidade</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Por que só as consoantes — e não as vogais — são usadas para calcular o número da personalidade?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Na tradição pitagórica, as consoantes representam a estrutura externa do seu nome — os sons claramente articulados e audíveis para os outros. As vogais, por outro lado, estão associadas à sua vida interior: desejos, motivações e emoções (isso forma o número da alma). O número da personalidade trata especificamente de como você se <em>projeta</em> — a face que você mostra ao mundo antes de as pessoas te conhecerem profundamente. Usar só as consoantes não é arbitrário: é a parte do nome que mais diretamente mapeia a expressão exterior.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Meu número da personalidade é o "eu verdadeiro" ou apenas uma máscara?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Nenhum dos dois, exatamente. O número da personalidade descreve a camada de você que os outros encontram primeiro — como você naturalmente se apresenta em situações novas, ambientes profissionais ou com pessoas que ainda não te conhecem bem. Não é uma máscara no sentido de algo falso; é mais a forma como sua energia se organiza no modo social. Com o tempo, à medida que os relacionamentos se aprofundam, outros números (especialmente o do destino) ficam mais visíveis. O número da personalidade não esconde quem você é — é só o primeiro capítulo que as pessoas leem.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">O que significa ter o número da personalidade igual ao número do destino?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Em geral, indica forte alinhamento entre como você aparece para os outros e quem você é em um nível mais profundo. As pessoas tendem a te perceber como consistente e transparente — o que você mostra é o que você é. Isso pode construir confiança rapidamente, mas também significa que você tem menos "espaço de respiro" natural entre seu mundo interior e as interações externas. Você pode se sentir mais exposto em situações sociais do que alguém cujos números de personalidade e destino criam uma separação útil entre o eu público e o privado.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">O número da personalidade pode influenciar como me percebem no trabalho?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Sim — e essa é uma das aplicações mais práticas desse número. Ele molda a primeira impressão que você causa: o tom que você projeta em entrevistas, networking ou reuniões com pessoas que ainda não te conhecem. Um número 8, por exemplo, projeta naturalmente autoridade e confiança — o que abre certas portas mas também pode ser intimidador em ambientes colaborativos. Um número 2 projeta calor humano e acolhimento — ótimo para construir confiança, mas pode ser subestimado em ambientes competitivos. Conhecer seu número permite trabalhar com essa energia de forma intencional.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">O número da personalidade muda se eu usar um apelido ou versão abreviada do meu nome?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Seu número da personalidade central — calculado pelo nome completo de nascimento — continua sendo a base. Mas na prática, se você se apresenta consistentemente como "Dani" em vez de "Daniela", as consoantes do nome que as pessoas realmente usam carregam sua própria energia nas interações do dia a dia. Muitos numerólogos calculam os dois: o nome de nascimento como vibração fundamental, e o nome em uso ativo como uma camada operacional. Eles não se anulam — te dão um quadro mais completo de como sua energia aterissa em contextos diferentes.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Por que só as consoantes — e não as vogais — são usadas para calcular o número da personalidade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na tradição pitagórica, as consoantes representam a estrutura externa do nome — os sons audíveis para os outros. As vogais estão associadas à vida interior (o número da alma). O número da personalidade trata de como você se projeta para o mundo, então as consoantes não são arbitrárias: são a parte do nome que mais diretamente mapeia a expressão exterior."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Meu número da personalidade é o eu verdadeiro ou apenas uma máscara?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nenhum dos dois, exatamente. O número da personalidade descreve a camada que os outros encontram primeiro — como você se apresenta naturalmente em situações novas. Não é uma máscara falsa; é a forma como sua energia se organiza no modo social. À medida que os relacionamentos se aprofundam, outros números ficam mais visíveis. É o primeiro capítulo que as pessoas leem, não a história completa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que significa ter o número da personalidade igual ao número do destino?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Em geral, indica forte alinhamento entre como você aparece para os outros e quem você é em um nível mais profundo. As pessoas te percebem como consistente e transparente. Isso constrói confiança rapidamente, mas também significa menos espaço de respiro entre seu mundo interior e as interações externas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O número da personalidade pode influenciar como me percebem no trabalho?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Ele molda a primeira impressão que você causa em entrevistas, networking ou reuniões. Um número 8 projeta autoridade e confiança; um número 2 projeta calor humano e acolhimento. Conhecer seu número permite trabalhar com essa energia de forma intencional, em vez de ser inconsciente dela."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O número da personalidade muda se eu usar um apelido?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Seu número calculado pelo nome completo de nascimento continua sendo a base. Mas se você usa consistentemente um apelido, as consoantes desse nome carregam sua própria energia no dia a dia. Muitos numerólogos calculam os dois: o nome de nascimento como vibração fundamental e o nome em uso ativo como camada operacional."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/personality-number.js"></script>
