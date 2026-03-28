@@ -219,6 +219,86 @@ include 'includes/header.php';
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: os melhores relacionamentos não são os que têm alta compatibilidade numerológica, mas os que têm alta compatibilidade de valores, respeito mútuo e disposição para crescer juntos. Os números apenas mostram o estilo, não o amor.</p>
 </aside>
+
+<!-- FAQ Compatibilidade -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Perguntas frequentes sobre compatibilidade numerológica</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Posso calcular a compatibilidade usando os três tipos de número, ou devo escolher só um?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Pode — e é mais rico usar os três. O <strong>Número do Destino</strong> mostra se vocês compartilham propósito e direção de vida; o <strong>Número do Caminho de Vida</strong> revela como as jornadas essenciais e os instintos de cada um se alinham; o <strong>Número da Personalidade</strong> reflete como cada pessoa se apresenta socialmente e como se percebem mutuamente no dia a dia. Um casal pode ter alta compatibilidade de Destino e baixa de Personalidade — o que explica sentir uma compreensão profunda no plano essencial enquanto ainda entram em conflito nas interações cotidianas.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">A compatibilidade numerológica se aplica a sociedades empresariais também?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Sim, e muitas vezes é mais útil nesse contexto do que no romântico. Em uma sociedade comercial, as diferenças de energia se expressam no estilo de tomar decisões, no ritmo de trabalho e na tolerância ao risco. Saber que um sócio é número 1 (visão, autonomia, iniciativa) e o outro é número 6 (responsabilidade, cuidado, construção coletiva) não prevê o resultado do negócio — mas ajuda a entender de onde virão os atritos, e a desenhar papéis que aproveitem essas diferenças em vez de deixá-las se tornarem fonte de conflito.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">O que significa quando duas pessoas têm o mesmo número?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Ter o mesmo número não garante harmonia perfeita — e tampouco complica as coisas. Duas pessoas com o mesmo número compartilham uma linguagem energética similar: tendem a perceber as situações de forma parecida, o que pode gerar compreensão natural ou, ao contrário, competição e pouca complementaridade. Dois 1s, por exemplo, podem se inspirar mutuamente ou entrar em conflito pelo controle e pela liderança. O resultado depende mais de como cada pessoa trabalhou o lado sombra do seu próprio número do que do número em si.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">Como se interpreta a compatibilidade entre pais e filhos?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">A compatibilidade entre pais e filhos é especialmente útil para entender padrões de comunicação e necessidades energéticas distintas — sem o peso do "será que funcionamos juntos?" que existe nos contextos românticos. Um pai com número 8 (estrutura, conquista, resultados) pode ter dificuldade de se conectar com um filho número 7 (introspecção, mundo interior, necessidade de espaço para processar) se interpretar o silêncio como desinteresse. A numerologia aqui não é diagnóstico — é um vocabulário para reconhecer que pessoas que se amam podem ter formas genuinamente diferentes de vivenciar o mundo.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">O resultado muda se eu usar o nome de nascimento ou o nome que uso atualmente?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Sim, e a diferença pode ser informativa. O nome de nascimento carrega a energia da origem e do propósito mais profundo. O nome que você usa no dia a dia — incluindo apelidos ou nome alterado legalmente — reflete a identidade que você projeta ativamente no presente. Para compatibilidade cotidiana e social, o nome atual tende a ser mais relevante. Para uma leitura mais essencial, o nome de nascimento adiciona uma camada mais profunda. Na dúvida, calcule os dois e compare.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Posso calcular a compatibilidade usando os três tipos de número, ou devo escolher só um?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pode usar os três, e é mais rico assim. O Número do Destino mostra compatibilidade de propósito; o Número do Caminho de Vida revela como as jornadas essenciais se alinham; o Número da Personalidade reflete como se percebem mutuamente no dia a dia. Um casal pode ter alta compatibilidade de Destino e baixa de Personalidade, o que explica compreensão profunda no plano essencial com conflitos nas interações cotidianas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A compatibilidade numerológica se aplica a sociedades empresariais também?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, e muitas vezes é mais útil nesse contexto do que no romântico. As diferenças de energia entre sócios se expressam no estilo de tomar decisões, ritmo de trabalho e tolerância ao risco. A numerologia ajuda a entender de onde virão os atritos e a desenhar papéis que aproveitem essas diferenças."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que significa quando duas pessoas têm o mesmo número?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ter o mesmo número não garante harmonia perfeita. Duas pessoas com o mesmo número compartilham uma linguagem energética similar, o que pode gerar compreensão natural ou competição e pouca complementaridade. O resultado depende mais de como cada pessoa trabalhou o lado sombra do seu próprio número."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como se interpreta a compatibilidade entre pais e filhos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É especialmente útil para entender padrões de comunicação e necessidades energéticas distintas. A numerologia aqui não é diagnóstico — é um vocabulário para reconhecer que pessoas que se amam podem ter formas genuinamente diferentes de vivenciar o mundo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O resultado muda se eu usar o nome de nascimento ou o nome que uso atualmente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O nome de nascimento carrega a energia da origem e do propósito mais profundo. O nome atual reflete a identidade que você projeta no presente. Para compatibilidade cotidiana o nome atual tende a ser mais relevante; para uma leitura mais essencial, o nome de nascimento adiciona uma camada mais profunda."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="/br/js/compatibility.js"></script>
