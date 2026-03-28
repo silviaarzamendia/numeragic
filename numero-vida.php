@@ -136,6 +136,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: tu número de vida muestra el camino, pero tú decides cómo caminarlo. Dos personas con el mismo número de vida pueden tener vidas completamente diferentes, porque cada una elige cómo responder a sus lecciones.</p>
 </aside>
 
+<!-- FAQ Número de Vida -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Preguntas frecuentes sobre el número de vida</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Mi número de vida cambia si hay un error en mi partida de nacimiento?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Sí y no. Si la fecha registrada en el documento oficial difiere de la fecha real en que naciste, la numerología trabaja siempre con la <strong>fecha biológica real</strong> — el momento en que llegaste al mundo. El número de vida no es un dato legal: es un dato de origen. Por eso la calculadora indica que uses la fecha real incluso si hay discrepancias en documentos oficiales.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Pueden dos personas con el mismo número de vida tener caracteres completamente distintos?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Absolutamente. El número de vida describe el terreno y las lecciones del camino, no la personalidad en sentido estricto. Dos personas con número 3 comparten una tendencia hacia la expresión y la creatividad — pero una puede canalizarlo hacia la escritura, otra hacia los negocios, y otra hacia el humor. Además, otros números de la carta numerológica (Destino, Personalidad) modulan cómo se expresa el número de vida en cada persona.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Qué son los números maestros 11, 22 y 33 y por qué no se reducen?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Los números maestros contienen una doble vibración que se considera cualitativamente distinta a su reducción. El <strong>11</strong> lleva la frecuencia del 2 pero amplificada hacia la intuición y la visión; el <strong>22</strong> lleva la del 4 pero orientada a la construcción de algo de impacto real; el <strong>33</strong> lleva la del 6 pero expresada como servicio y maestría compasiva. Se mantienen sin reducir porque su potencial es específico — aunque también implican desafíos más intensos que los números simples.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿El número de vida explica por qué me cuesta tanto cierto tipo de situaciones?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">En parte, sí. Cada número trae no solo oportunidades sino también su "sombra": los desafíos que ese camino inevitablemente presenta. Un número 1 a menudo enfrenta situaciones que ponen a prueba su ego y su miedo al fracaso; un número 2 tiende a luchar con la dificultad de poner límites. Reconocer la sombra del propio número no la elimina, pero sí le quita la sensación de que algo está "mal" en vos — y la convierte en una lección que podés trabajar conscientemente.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Con qué frecuencia debería "consultar" mi número de vida?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">No hace falta consultarlo frecuentemente — no es una predicción diaria ni un horóscopo. Su mayor utilidad está en los momentos de revisión: cuando sentís que una etapa se cierra, cuando tomás decisiones de largo plazo, o cuando un patrón se repite y no entendés por qué. El número de vida es más una brújula de fondo que un mapa de ruta detallado. Una vez que internalizás su energía, ya no necesitás "consultarlo": simplemente sabés reconocer cuándo estás actuando desde él y cuándo te estás alejando.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Mi número de vida cambia si hay un error en mi partida de nacimiento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La numerología trabaja siempre con la fecha biológica real — el momento en que llegaste al mundo. El número de vida no es un dato legal: es un dato de origen. Usá la fecha real incluso si hay discrepancias en documentos oficiales."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Pueden dos personas con el mismo número de vida tener caracteres completamente distintos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutamente. El número de vida describe el terreno y las lecciones del camino, no la personalidad en sentido estricto. Otros números de la carta numerológica (Destino, Personalidad) modulan cómo se expresa el número de vida en cada persona."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué son los números maestros 11, 22 y 33 y por qué no se reducen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los números maestros contienen una doble vibración cualitativamente distinta a su reducción. El 11 amplifica la intuición y la visión; el 22 se orienta a la construcción de impacto real; el 33 expresa servicio y maestría compasiva. Se mantienen sin reducir porque su potencial es específico, aunque también implican desafíos más intensos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿El número de vida explica por qué me cuesta tanto cierto tipo de situaciones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En parte, sí. Cada número trae su sombra: los desafíos que ese camino inevitablemente presenta. Reconocer la sombra del propio número no la elimina, pero le quita la sensación de que algo está mal en vos y la convierte en una lección que podés trabajar conscientemente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Con qué frecuencia debería consultar mi número de vida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No hace falta consultarlo frecuentemente. Su mayor utilidad está en los momentos de revisión: cuando una etapa se cierra, al tomar decisiones de largo plazo, o cuando un patrón se repite. Es una brújula de fondo, no un horóscopo diario."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/life-path.js"></script>
