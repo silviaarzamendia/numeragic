@@ -139,12 +139,12 @@ include 'includes/header.php';
     
     <h4>💡 La forma correcta de usarlos:</h4>
     <ul>
-        <li>✅ Úsalos cuando tengas varias opciones igualmente viables</li>
-        <li>✅ Combínalos con planificación real y análisis profesional</li>
-        <li>✅ Considéralos un factor más, no el factor decisivo</li>
-        <li>❌ No tomes decisiones importantes SOLO por numerología</li>
-        <li>❌ No uses números para apostar dinero o juegos de azar</li>
-        <li>❌ No pospongas algo urgente solo porque "no es tu día"</li>
+        <li>✅ Úsalos como desempate cuando ya evaluaste todas las variables racionales y seguís sin decidirte</li>
+        <li>✅ Aplícalos para fechas, elecciones estéticas o decisiones de bajo riesgo donde la "inclinación" cuenta</li>
+        <li>✅ Úsalos para reforzar la confianza en una decisión que ya tomaste por buenas razones</li>
+        <li>❌ No los uses para evadir análisis: si todavía no hiciste los números del negocio, el número de la suerte no los reemplaza</li>
+        <li>❌ No los uses en apuestas, juegos de azar ni decisiones financieras de riesgo — no existe ventaja estadística ahí</li>
+        <li>❌ No postergues una acción necesaria porque "el día no es favorable" — la oportunidad no espera a tu número</li>
     </ul>
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: los números de la suerte son como una brújula que te ayuda a navegar, pero eres tú quien debe caminar. La verdadera suerte se construye con preparación, esfuerzo y buenas decisiones.</p>

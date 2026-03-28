@@ -113,13 +113,13 @@ include 'includes/header.php';
     <p>Pregúntate: ¿Me siento cómodo con la imagen que proyecto? ¿O siento que estoy "actuando" todo el tiempo? Si es lo segundo, tal vez estás forzando una personalidad que no te pertenece, o necesitas trabajar en integrar mejor tu interior con tu exterior.</p>
     
     <h4>💡 La forma correcta de usarlo:</h4>
-    <ul >
-        <li>Úsalo para entender las primeras impresiones que causas</li>
-        <li>Reconoce que es una herramienta, no una prisión - puedes modificar cómo te presentas</li>
-        <li>Aprovéchalo en contextos profesionales donde la primera impresión importa</li>
-        <li>No finjas ser alguien que no eres solo porque "tu número dice..."</li>
-        <li>No uses tu número de personalidad como excusa para no mostrar vulnerabilidad</li>
-        <li>No asumas que solo eres tu máscara exterior - tu esencia es más profunda</li>
+    <ul>
+        <li>✅ Úsalo para entender qué imagen proyectás antes de que la gente te conozca bien</li>
+        <li>✅ Aplícalo cuando prepares una entrevista, presentación o cualquier contexto donde la primera impresión pesa</li>
+        <li>✅ Úsalo para detectar si la imagen que proyectás coincide con cómo querés que te perciban — y ajustar si no</li>
+        <li>❌ No finjas ser alguien que no sos porque "tu número proyecta X" — la autenticidad siempre supera a la imagen calculada</li>
+        <li>❌ No confundas la capa exterior con tu identidad completa — la personalidad es la puerta, no la casa</li>
+        <li>❌ No uses tu número para evitar mostrar vulnerabilidad donde sí es apropiado mostrarla</li>
     </ul>
     
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: tu número de personalidad es la puerta de entrada a quien eres, no la casa completa. Es válido tener una "versión pública" de ti mismo, siempre que no olvides quién eres cuando cierras esa puerta.</p>

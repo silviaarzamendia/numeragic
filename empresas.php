@@ -103,6 +103,18 @@ include 'includes/header.php';
     <p>Los números 4, 7 y 8 transmiten confianza, expertise y solidez. Perfectos para consultoras, estudios legales o servicios financieros que necesitan proyectar autoridad y profesionalismo.</p>
     
     <p style="margin-top: 20px; font-style: italic; color: #666;">Recuerda: la numerología es una herramienta de autoconocimiento. Lo más importante es que tu nombre empresarial refleje genuinamente tu misión y valores. Los números te ayudan a validar si hay coherencia energética.</p>
+
+    <h4>💡 La forma correcta de usarla:</h4>
+    <ul>
+        <li>✅ Úsala para validar si el nombre que elegiste refleja la misión de tu empresa</li>
+        <li>✅ Aplícala como capa final cuando ya tienes varias opciones viables de nombre</li>
+        <li>✅ Combínala con disponibilidad de dominio, registro de marca y pronunciabilidad</li>
+        <li>❌ No elijas el nombre de tu empresa exclusivamente por numerología</li>
+        <li>❌ No renombres una marca establecida solo para cambiar su número</li>
+        <li>❌ No uses el número como sustituto de investigación de mercado o estrategia de branding</li>
+    </ul>
+
+    <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: la coherencia energética refuerza la claridad, pero no crea el negocio. Un nombre bien elegido acompaña — no reemplaza — la propuesta de valor.</p>
 </aside>
 
 <!-- FAQ Empresas -->

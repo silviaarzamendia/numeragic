@@ -201,25 +201,24 @@ include 'includes/header.php';
     
     <h4>✅ Úsala PARA:</h4>
     <ul>
-        <li><strong>Entender diferencias:</strong> "Ah, por eso reaccionamos tan diferente ante el mismo problema - tenemos energías distintas"</li>
-        <li><strong>Mejorar comunicación:</strong> Saber que tu pareja es un número 7 (introspectivo) te ayuda a no presionarla cuando necesita espacio</li>
-        <li><strong>Valorar fortalezas:</strong> Reconocer qué aporta cada uno a la relación según su número</li>
-        <li><strong>Trabajar desafíos conscientemente:</strong> Si saben que sus números chocan en cierto aspecto, pueden anticipar y manejar conflictos mejor</li>
-        <li><strong>Autoconocimiento:</strong> Ver cómo interactúas con diferentes energías te enseña sobre ti mismo</li>
+        <li><strong>Entender estilos relacionales:</strong> Por qué procesás los conflictos diferente a tu pareja tiene menos que ver con defectos y más con energías distintas</li>
+        <li><strong>Anticipar fricciones:</strong> Saber que tus números chocan en cierto territorio (ej. independencia vs. necesidad de unión) permite prepararte antes de que explote</li>
+        <li><strong>Reconocer lo que el otro aporta:</strong> Cada número tiene fortalezas; la compatibilidad también revela por qué esa persona es complementaria, no solo diferente</li>
+        <li><strong>Mejorar cómo te comunicás:</strong> No todos procesan igual ni necesitan lo mismo — esto te da vocabulario para pedirlo</li>
     </ul>
-    
+
     <h4>❌ NO la uses PARA:</h4>
     <ul>
-        <li><strong>Decidir si dejar a alguien:</strong> "Tenemos 30% de compatibilidad, mejor terminamos" - esto es irresponsable</li>
-        <li><strong>Rechazar personas sin conocerlas:</strong> "Eres número 8 y yo 2, no podemos funcionar" - esto es prejuicio numerológico</li>
-        <li><strong>Justificar comportamientos tóxicos:</strong> "Soy así por mi número, acéptame" - no es excusa</li>
-        <li><strong>Elegir pareja solo por numerología:</strong> El amor, los valores compartidos y la compatibilidad emocional real importan mucho más</li>
-        <li><strong>Crear inseguridad en tu relación:</strong> Si estás feliz, un porcentaje bajo no debería asustarte</li>
+        <li><strong>Decidir el futuro de una relación:</strong> Un porcentaje bajo no condena nada; uno alto no garantiza nada</li>
+        <li><strong>Filtrar personas antes de conocerlas:</strong> El número describe energía, no carácter ni valores</li>
+        <li><strong>Justificar falta de esfuerzo:</strong> "Somos incompatibles por nuestros números" es una forma de no hacerse responsable</li>
+        <li><strong>Generar ansiedad sobre una relación que funciona:</strong> Si estás bien, ningún porcentaje debería asustarte</li>
+        <li><strong>Tomar decisiones unilaterales:</strong> La numerología no es argumento en una conversación de pareja — es herramienta personal</li>
     </ul>
-    
+
     <h4>🌟 El enfoque saludable:</h4>
     <p>Usa la compatibilidad numerológica como un lenguaje para entender mejor a tu pareja, no como un veredicto sobre tu relación. Es una herramienta para la comprensión, no para la decisión.</p>
-    
+
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: las mejores relaciones no son las que tienen alta compatibilidad numerológica, sino las que tienen alta compatibilidad de valores, respeto mutuo y disposición a crecer juntos. Los números solo muestran el estilo, no el amor.</p>
 </aside>
 
