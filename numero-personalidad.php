@@ -125,6 +125,85 @@ include 'includes/header.php';
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Recuerda: tu número de personalidad es la puerta de entrada a quien eres, no la casa completa. Es válido tener una "versión pública" de ti mismo, siempre que no olvides quién eres cuando cierras esa puerta.</p>
 </aside>
 
+<!-- FAQ Número de Personalidad -->
+<section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
+    <h2 style="color: #2E86AB; font-size: 1.6em; margin-bottom: 24px;">Preguntas frecuentes sobre el número de personalidad</h2>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Por qué se usan solo las consonantes para calcular este número?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">En la tradición pitagórica, las vocales y las consonantes representan planos diferentes de la identidad. Las <strong>vocales</strong> — sonidos abiertos y fluidos — expresan el mundo interior, las emociones y el alma. Las <strong>consonantes</strong> — sonidos más estructurados — representan lo que se proyecta hacia afuera, lo que otros perciben antes de profundizar en vos. El número de personalidad es literalmente la "capa consonántica" de tu nombre: la parte de tu identidad que el mundo recibe primero.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿El número de personalidad cambia si uso mi apodo en lugar de mi nombre completo?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Sí, y esa diferencia puede ser reveladora. Tu nombre de nacimiento da el número de personalidad "base" — la imagen que portás desde el origen. Si usás habitualmente un apodo o una versión abreviada ("Santi" en vez de "Santiago"), ese nombre también genera su propio número, que refleja la imagen que proyectás en tu entorno cotidiano. No hay un número "correcto": el de nacimiento habla de la identidad profunda; el del nombre de uso habitual habla de la imagen presente.</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Es posible que mi número de personalidad me genere malentendidos con otras personas?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Sí, y es uno de los usos más prácticos de este número. Si tu número de personalidad proyecta una energía que no coincide con cómo te sentís internamente, podés generar lecturas equivocadas: que te vean más frío de lo que sos, más seguro de lo que te sentís, o más distante de lo que querés ser. Conocer ese desajuste te permite anticiparlo — trabajando en integrar mejor ambas capas, o simplemente explicándolo a quienes importan: "sé que parezco X, pero en realidad soy Y".</p>
+    </details>
+
+    <details style="border-bottom: 1px solid #e2e8f0; padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿El número de personalidad influye en mi presencia en redes sociales?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Sí, en cierta medida. Tu número de personalidad describe la imagen que proyectás naturalmente — y eso incluye cómo escribís, qué tipo de contenido te resulta auténtico publicar, y qué tono tomás espontáneamente online. Un número 3 (expresivo, comunicativo) tiende a generar presencia digital sin esfuerzo; un número 4 (metódico, reservado) puede sentir que "mostrarse" online requiere un esfuerzo mayor. Conocer tu número puede ayudarte a entender por qué ciertas plataformas o formatos te salen más naturalmente que otros.</p>
+    </details>
+
+    <details style="padding: 16px 0;">
+        <summary style="font-weight: 600; color: #2d3748; cursor: pointer; font-size: 1.05em;">¿Qué significa tener un número de personalidad 11 o 22?</summary>
+        <p style="color: #4a5568; margin-top: 12px; line-height: 1.7;">Los números maestros en el número de personalidad son poco frecuentes y añaden una capa de intensidad a la imagen que proyectás. Un <strong>11</strong> de personalidad proyecta una presencia magnética, casi intuitiva — otros suelen sentir algo especial en vos sin poder explicarlo. Un <strong>22</strong> proyecta solidez y capacidad constructiva: la sensación de que "esta persona puede hacer cosas grandes". El desafío es que la expectativa que generás en otros puede ser difícil de sostener cuando aún estás en proceso de desarrollar esas cualidades.</p>
+    </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Por qué se usan solo las consonantes para calcular este número?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En la tradición pitagórica, las vocales expresan el mundo interior y el alma, mientras que las consonantes representan lo que se proyecta hacia afuera. El número de personalidad es la capa consonántica del nombre: la parte de tu identidad que el mundo recibe primero."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿El número de personalidad cambia si uso mi apodo en lugar de mi nombre completo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. El nombre de nacimiento da el número de personalidad base. Un apodo o nombre de uso habitual genera su propio número, que refleja la imagen que proyectás en tu entorno cotidiano. El de nacimiento habla de la identidad profunda; el del nombre habitual habla de la imagen presente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es posible que mi número de personalidad me genere malentendidos con otras personas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Si tu número de personalidad proyecta una energía que no coincide con cómo te sentís internamente, podés generar lecturas equivocadas: que te vean más frío, más seguro o más distante de lo que realmente sos. Conocer ese desajuste te permite anticiparlo y trabajar en integrarlo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿El número de personalidad influye en mi presencia en redes sociales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. El número de personalidad describe la imagen que proyectás naturalmente, incluyendo el tono y estilo que tomás online. Un número 3 tiende a generar presencia digital sin esfuerzo; un número 4 puede sentir que mostrarse online requiere mayor esfuerzo consciente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué significa tener un número de personalidad 11 o 22?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los números maestros en la personalidad son poco frecuentes e intensifican la imagen proyectada. El 11 genera una presencia magnética e intuitiva. El 22 proyecta solidez y capacidad constructiva. El desafío es que la expectativa que generás en otros puede ser difícil de sostener mientras aún desarrollás esas cualidades."
+      }
+    }
+  ]
+}
+</script>
+
 <?php include 'includes/footer.php'; ?>
 
 <script src="js/personality-number.js"></script>
