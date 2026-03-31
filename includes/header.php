@@ -13,7 +13,7 @@
     'ad_personalization': 'denied',
     'analytics_storage': 'denied',
     'wait_for_update': 500 
-  });
+  }); 
   
   // Google Tag Manager
   (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
