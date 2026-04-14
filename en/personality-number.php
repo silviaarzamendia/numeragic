@@ -11,12 +11,6 @@ include 'includes/header.php';
     <h1>✨ Personality Number ✨</h1>
     <p>Discover how others perceive you and your outer image</p>
 </header>
-<div class="intro-section">
-    <p>Your personality number reveals the social mask you show the world: how others perceive you in first impressions, what energy you project in professional and social settings, and what your natural "personal brand" is. Public figures like Elon Musk (number 1, bold leader) or Michelle Obama (number 6, service and responsibility) project an image that perfectly matches their personality number.</p>
-    
-    <p>Each number from 1 to 9 represents a different outer image that may or may not match your inner self. Knowing your personality number helps you understand the difference between how you see yourself and how the world sees you, allowing you to consciously use this "first impression" to your advantage in social and professional situations. Use our free calculator to discover your outer image.</p>
-</div>
-
 <main class="card">
     <section class="input-section">
         <h2>Calculate Your Personality Number</h2>
@@ -44,6 +38,12 @@ include 'includes/header.php';
         </div>
     </section>
 </main>
+
+<div class="intro-section">
+    <p>Your personality number reveals the social mask you show the world: how others perceive you in first impressions, what energy you project in professional and social settings, and what your natural "personal brand" is. Public figures like Elon Musk (number 1, bold leader) or Michelle Obama (number 6, service and responsibility) project an image that perfectly matches their personality number.</p>
+    
+    <p>Each number from 1 to 9 represents a different outer image that may or may not match your inner self. Knowing your personality number helps you understand the difference between how you see yourself and how the world sees you, allowing you to consciously use this "first impression" to your advantage in social and professional situations. Use our free calculator to discover your outer image.</p>
+</div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>Why is it important to know your personality number?</h3>

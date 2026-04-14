@@ -11,12 +11,6 @@ include 'includes/header.php';
     <h1>✨ Calculadora de la Suerte ✨</h1>
     <p>Descubre tus números personales de la suerte y energía positiva con la calculadora de la suerte Numeragic</p>
 </header>
-<div class="intro-section">
-    <p>Tus números de la suerte son frecuencias personales que resuenan específicamente con tu energía vital. Basados en tu fecha de nacimiento y nombre, estos números tienen una conexión especial contigo y pueden servir como guía en decisiones importantes, desde elegir fechas para eventos clave hasta usar números en sorteos o simplemente como recordatorio de tu vibración personal única.</p>
-    
-    <p>Cada persona tiene un conjunto único de números que portan su firma energética. Estos números no garantizan resultados mágicos, pero muchas personas reportan sentirse más alineadas y confiadas cuando los usan conscientemente. Usa nuestra calculadora gratuita para descubrir tus números personales: aquellos que llevan tu vibración y pueden acompañarte como talismanes numéricos en tu camino.</p>
-</div>
-
 
 <main class="card">
     <section class="input-section">
@@ -79,6 +73,12 @@ include 'includes/header.php';
         </div>
     </section>
 </main>
+
+<div class="intro-section">
+    <p>Tus números de la suerte son frecuencias personales que resuenan específicamente con tu energía vital. Basados en tu fecha de nacimiento y nombre, estos números tienen una conexión especial contigo y pueden servir como guía en decisiones importantes, desde elegir fechas para eventos clave hasta usar números en sorteos o simplemente como recordatorio de tu vibración personal única.</p>
+    
+    <p>Cada persona tiene un conjunto único de números que portan su firma energética. Estos números no garantizan resultados mágicos, pero muchas personas reportan sentirse más alineadas y confiadas cuando los usan conscientemente. Usa nuestra calculadora gratuita para descubrir tus números personales: aquellos que llevan tu vibración y pueden acompañarte como talismanes numéricos en tu camino.</p>
+</div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>¿Qué son los números de la suerte en numerología?</h3>

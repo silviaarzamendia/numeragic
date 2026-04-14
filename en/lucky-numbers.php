@@ -11,11 +11,6 @@ include 'includes/header.php';
     <h1>✨ Lucky Number Calculator ✨</h1>
     <p>Discover your personal numbers of luck and positive energy with Numeragic Calculator</p>
 </header>
-<div class="intro-section">
-    <p>Your lucky numbers are personal frequencies that resonate specifically with your vital energy. Based on your birth date and name, these numbers have a special connection with you and can serve as guidance in important decisions, from choosing dates for key events to using numbers in lotteries or simply as a reminder of your unique personal vibration.</p>
-    
-    <p>Each person has a unique set of numbers that carry their energetic signature. These numbers don't guarantee magical results, but many people report feeling more aligned and confident when they use them consciously. Use our free calculator to discover your personal numbers: those that carry your vibration and can accompany you as numerical talismans on your path.</p>
-</div>
 <main class="card">
     <section class="input-section">
         <h2>Calculate Your Lucky Numbers</h2>
@@ -77,6 +72,12 @@ include 'includes/header.php';
         </div>
     </section>
 </main>
+
+<div class="intro-section">
+    <p>Your lucky numbers are personal frequencies that resonate specifically with your vital energy. Based on your birth date and name, these numbers have a special connection with you and can serve as guidance in important decisions, from choosing dates for key events to using numbers in lotteries or simply as a reminder of your unique personal vibration.</p>
+    
+    <p>Each person has a unique set of numbers that carry their energetic signature. These numbers don't guarantee magical results, but many people report feeling more aligned and confident when they use them consciously. Use our free calculator to discover your personal numbers: those that carry your vibration and can accompany you as numerical talismans on your path.</p>
+</div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>What are lucky numbers in numerology?</h3>

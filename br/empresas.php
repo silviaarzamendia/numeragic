@@ -11,12 +11,6 @@ include 'includes/header.php';
     <h1>✨ Numerologia para Empresas e Startups ✨</h1>
     <p>Descubra a energia numerológica da sua marca e seu potencial de sucesso</p>
 </header>
-<div class="intro-section">
-    <p>A numerologia empresarial é uma ferramenta ancestral que ajuda a escolher nomes comerciais que vibram com energias de sucesso e prosperidade. Grandes empresas como Apple, cujo nome soma 22 (um número mestre de inovação), ou Google que vibra com o 7 (busca do conhecimento), têm nomes que refletem perfeitamente sua missão e propósito no mercado.</p>
-    
-    <p>Cada número de 1 a 9 carrega uma energia única que pode influenciar como sua marca é percebida por clientes, investidores e o mercado em geral. Um nome bem escolhido não garante o sucesso, mas cria uma coerência energética entre o que sua empresa faz e como se apresenta ao mundo. Use nossa calculadora gratuita para descobrir o número da sua empresa atual ou explorar opções para seu novo empreendimento.</p>
-</div>
-
 <main class="card">
     <section class="input-section">
         <h2>Calcule a Numerologia da sua Empresa</h2>
@@ -40,6 +34,12 @@ include 'includes/header.php';
         </div>
     </section>
 </main>
+
+<div class="intro-section">
+    <p>A numerologia empresarial é uma ferramenta ancestral que ajuda a escolher nomes comerciais que vibram com energias de sucesso e prosperidade. Grandes empresas como Apple, cujo nome soma 22 (um número mestre de inovação), ou Google que vibra com o 7 (busca do conhecimento), têm nomes que refletem perfeitamente sua missão e propósito no mercado.</p>
+    
+    <p>Cada número de 1 a 9 carrega uma energia única que pode influenciar como sua marca é percebida por clientes, investidores e o mercado em geral. Um nome bem escolhido não garante o sucesso, mas cria uma coerência energética entre o que sua empresa faz e como se apresenta ao mundo. Use nossa calculadora gratuita para descobrir o número da sua empresa atual ou explorar opções para seu novo empreendimento.</p>
+</div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>Como calculamos a numerologia da sua empresa?</h3>

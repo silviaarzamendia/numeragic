@@ -13,11 +13,6 @@ include 'includes/header.php';
         <h1>🔮 Rider-Waite Tarot Guide</h1>
         <p>Discover the meaning of every card in the world's most popular tarot deck</p>
     </header>
-    <div class="intro-section">
-        <p>The Rider-Waite Tarot is the world's most popular and studied deck, created in 1909 by Arthur Edward Waite and artist Pamela Colman Smith. Its 78 cards combine universal symbolism, deep psychology, and ancestral wisdom to offer perspectives on present situations, unconscious patterns, and possible paths. Each card functions as a mirror reflecting aspects of your life you may not have consciously seen.</p>
-        
-        <p>Tarot doesn't predict a fixed future, but rather illuminates the energies present in your life and helps you make more conscious decisions. Great thinkers like Carl Jung recognized tarot's value as a tool for introspection and self-knowledge. Use our complete guide to explore the meaning of each card and discover how tarot can serve as a compass on your personal growth journey.</p>
-    </div>
     <!-- Calculadora Principal -->
      <main class="calculator-container" style="text-align: center;">
         <section class="card calculator-card">
@@ -76,6 +71,11 @@ include 'includes/header.php';
         </section>
     </main>
 
+    <div class="intro-section">
+        <p>The Rider-Waite Tarot is the world's most popular and studied deck, created in 1909 by Arthur Edward Waite and artist Pamela Colman Smith. Its 78 cards combine universal symbolism, deep psychology, and ancestral wisdom to offer perspectives on present situations, unconscious patterns, and possible paths. Each card functions as a mirror reflecting aspects of your life you may not have consciously seen.</p>
+        
+        <p>Tarot doesn't predict a fixed future, but rather illuminates the energies present in your life and helps you make more conscious decisions. Great thinkers like Carl Jung recognized tarot's value as a tool for introspection and self-knowledge. Use our complete guide to explore the meaning of each card and discover how tarot can serve as a compass on your personal growth journey.</p>
+    </div>
 
     <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>What is Tarot and how does it work?</h3>
@@ -127,7 +127,6 @@ include 'includes/header.php';
         <p><strong>Life Path Number:</strong> Your path according to your birth date. <a href="life-path" class="link">→ Calculate here</a></p>
         <p><strong>Compatibility:</strong> Analyze harmony between two people. <a href="compatibility" class="link">→ Calculate here</a></p>
     </aside>
-
 
     <aside class="card info-section">
     <h3>How to use Tarot responsibly and ethically?</h3>
@@ -238,7 +237,5 @@ include 'includes/header.php';
 <p style="font-size: 0.78em; color: rgba(255,255,255,0.7); margin: 16px 0 4px; text-align: center;">Last updated: March 2026</p>
 
 <?php include 'includes/footer.php'; ?>
-
-
 
 <script src="js/tarot.js"></script>

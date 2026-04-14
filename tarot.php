@@ -14,12 +14,6 @@ include 'includes/header.php';
         <h1>🔮 Guía de Tarot Rider-Waite</h1>
         <p>Descubre el significado de cada carta del tarot más popular del mundo</p>
     </header>
-    <div class="intro-section">
-        <p>El Tarot Rider-Waite es el mazo más popular y estudiado del mundo, creado en 1909 por Arthur Edward Waite y la artista Pamela Colman Smith. Sus 78 cartas combinan simbolismo universal, psicología profunda y sabiduría ancestral para ofrecer perspectivas sobre situaciones presentes, patrones inconscientes y caminos posibles. Cada carta funciona como un espejo que refleja aspectos de tu vida que quizás no habías visto conscientemente.</p>
-        
-        <p>El tarot no predice un futuro fijo, sino que ilumina las energías presentes en tu vida y te ayuda a tomar decisiones más conscientes. Grandes pensadores como Carl Jung reconocieron el valor del tarot como herramienta de introspección y autoconocimiento. Usa nuestra guía completa para explorar el significado de cada carta y descubrir cómo el tarot puede servir como brújula en tu camino de crecimiento personal.</p>
-    </div>
-
     <!-- Calculadora Principal -->
     <main class="calculator-container" style="text-align: center;">
         <section class="card calculator-card">
@@ -77,6 +71,12 @@ include 'includes/header.php';
             </div>
         </section>
     </main>
+
+    <div class="intro-section">
+        <p>El Tarot Rider-Waite es el mazo más popular y estudiado del mundo, creado en 1909 por Arthur Edward Waite y la artista Pamela Colman Smith. Sus 78 cartas combinan simbolismo universal, psicología profunda y sabiduría ancestral para ofrecer perspectivas sobre situaciones presentes, patrones inconscientes y caminos posibles. Cada carta funciona como un espejo que refleja aspectos de tu vida que quizás no habías visto conscientemente.</p>
+        
+        <p>El tarot no predice un futuro fijo, sino que ilumina las energías presentes en tu vida y te ayuda a tomar decisiones más conscientes. Grandes pensadores como Carl Jung reconocieron el valor del tarot como herramienta de introspección y autoconocimiento. Usa nuestra guía completa para explorar el significado de cada carta y descubrir cómo el tarot puede servir como brújula en tu camino de crecimiento personal.</p>
+    </div>
 
     <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>¿Qué es el Tarot y cómo funciona?</h3>
@@ -264,7 +264,5 @@ include 'includes/header.php';
 <p style="font-size: 0.78em; color: rgba(255,255,255,0.7); margin: 16px 0 4px; text-align: center;">Última actualización: marzo 2026</p>
 
 <?php include 'includes/footer.php'; ?>
-
-
 
 <script src="js/tarot.js"></script>

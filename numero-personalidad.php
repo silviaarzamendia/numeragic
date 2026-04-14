@@ -11,12 +11,6 @@ include 'includes/header.php';
     <h1>✨ Número de Personalidad ✨</h1>
     <p>Descubre cómo te perciben otros y tu imagen exterior</p>
 </header>
-<div class="intro-section">
-    <p>Tu número de personalidad revela la máscara social que muestras al mundo: cómo te perciben los demás en primeras impresiones, qué energía proyectas en entornos profesionales y sociales, y cuál es tu "marca personal" natural. Figuras públicas como Elon Musk (número 1, líder audaz) o Michelle Obama (número 6, servicio y responsabilidad) proyectan una imagen que coincide perfectamente con su número de personalidad.</p>
-    
-    <p>Cada número del 1 al 9 representa una imagen exterior diferente que puede o no coincidir con tu ser interior. Conocer tu número de personalidad te ayuda a entender la diferencia entre cómo te ves a ti mismo y cómo te ve el mundo, permitiéndote usar conscientemente esta "primera impresión" a tu favor en situaciones sociales y profesionales. Usa nuestra calculadora gratuita para descubrir tu imagen exterior.</p>
-</div>
-
 <main class="card">
     <section class="input-section">
         <h2>Calcula tu Número de Personalidad</h2>
@@ -44,6 +38,12 @@ include 'includes/header.php';
         </div>
     </section>
 </main>
+
+<div class="intro-section">
+    <p>Tu número de personalidad revela la máscara social que muestras al mundo: cómo te perciben los demás en primeras impresiones, qué energía proyectas en entornos profesionales y sociales, y cuál es tu "marca personal" natural. Figuras públicas como Elon Musk (número 1, líder audaz) o Michelle Obama (número 6, servicio y responsabilidad) proyectan una imagen que coincide perfectamente con su número de personalidad.</p>
+    
+    <p>Cada número del 1 al 9 representa una imagen exterior diferente que puede o no coincidir con tu ser interior. Conocer tu número de personalidad te ayuda a entender la diferencia entre cómo te ves a ti mismo y cómo te ve el mundo, permitiéndote usar conscientemente esta "primera impresión" a tu favor en situaciones sociales y profesionales. Usa nuestra calculadora gratuita para descubrir tu imagen exterior.</p>
+</div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>¿Por qué es importante conocer tu número de personalidad?</h3>

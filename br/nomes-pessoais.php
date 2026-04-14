@@ -11,12 +11,6 @@ include 'includes/header.php';
     <h1>✨ Numerologia de Nomes Pessoais ✨</h1>
     <p>Descubra seu número do destino e as características da sua personalidade</p>
 </header>
-<div class="intro-section">
-    <p>Seu nome completo não é coincidência. Segundo a numerologia, cada letra carrega uma vibração específica que, ao somar-se, revela seu número de destino: a energia com a qual você veio a este mundo e o potencial que carrega dentro de si. Grandes personalidades como Oprah Winfrey (número 11, mestra inspiradora) ou Steve Jobs (número 1, líder pioneiro) tiveram nomes que refletiam perfeitamente seu propósito de vida.</p>
-    
-    <p>Cada número de 1 a 9 representa um arquétipo diferente de personalidade, talentos naturais e desafios de vida. Conhecer seu número de destino não muda quem você é, mas ajuda a entender por que certas coisas saem naturalmente enquanto outras requerem mais esforço. Use nossa calculadora gratuita para descobrir o que seu nome diz sobre seu verdadeiro ser.</p>
-</div>
-
 <main class="card">
     <section class="input-section">
         <h2>Calcule a Numerologia do seu Nome</h2>
@@ -44,6 +38,12 @@ include 'includes/header.php';
         </div>
     </section>
 </main>
+
+<div class="intro-section">
+    <p>Seu nome completo não é coincidência. Segundo a numerologia, cada letra carrega uma vibração específica que, ao somar-se, revela seu número de destino: a energia com a qual você veio a este mundo e o potencial que carrega dentro de si. Grandes personalidades como Oprah Winfrey (número 11, mestra inspiradora) ou Steve Jobs (número 1, líder pioneiro) tiveram nomes que refletiam perfeitamente seu propósito de vida.</p>
+    
+    <p>Cada número de 1 a 9 representa um arquétipo diferente de personalidade, talentos naturais e desafios de vida. Conhecer seu número de destino não muda quem você é, mas ajuda a entender por que certas coisas saem naturalmente enquanto outras requerem mais esforço. Use nossa calculadora gratuita para descobrir o que seu nome diz sobre seu verdadeiro ser.</p>
+</div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>Por que é importante conhecer seu número do destino?</h3>
@@ -98,7 +98,6 @@ include 'includes/header.php';
     
     
 </aside>
-
 
 <aside class="card info-section">
     <h3>Como usar seu número do destino na vida prática?</h3>

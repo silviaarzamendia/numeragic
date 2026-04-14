@@ -11,12 +11,6 @@ include 'includes/header.php';
     <h1>✨ Numerología de<br>Nombres Personales ✨</h1>
     <p>Descubre tu número de destino y las características de tu personalidad</p>
 </header>
-<div class="intro-section">
-    <p>Tu nombre completo no es casualidad. Según la numerología, cada letra porta una vibración específica que, al sumarse, revela tu número de destino: la energía con la que viniste a este mundo y el potencial que llevas dentro. Grandes personalidades como Oprah Winfrey (número 11, maestra inspiradora) o Steve Jobs (número 1, líder pionero) tuvieron nombres que reflejaban perfectamente su propósito de vida.</p>
-    
-    <p>Cada número del 1 al 9 representa un arquetipo diferente de personalidad, talentos naturales y desafíos de vida. Conocer tu número de destino no cambia quién eres, pero te ayuda a entender por qué ciertas cosas te salen naturalmente mientras otras requieren más esfuerzo. Usa nuestra calculadora gratuita para descubrir qué dice tu nombre sobre tu verdadero ser.</p>
-</div>
-
 <main class="card">
     <section class="input-section">
         <h2>Calcula la Numerología de tu Nombre</h2>
@@ -44,6 +38,12 @@ include 'includes/header.php';
         </div>
     </section>
 </main>
+
+<div class="intro-section">
+    <p>Tu nombre completo no es casualidad. Según la numerología, cada letra porta una vibración específica que, al sumarse, revela tu número de destino: la energía con la que viniste a este mundo y el potencial que llevas dentro. Grandes personalidades como Oprah Winfrey (número 11, maestra inspiradora) o Steve Jobs (número 1, líder pionero) tuvieron nombres que reflejaban perfectamente su propósito de vida.</p>
+    
+    <p>Cada número del 1 al 9 representa un arquetipo diferente de personalidad, talentos naturales y desafíos de vida. Conocer tu número de destino no cambia quién eres, pero te ayuda a entender por qué ciertas cosas te salen naturalmente mientras otras requieren más esfuerzo. Usa nuestra calculadora gratuita para descubrir qué dice tu nombre sobre tu verdadero ser.</p>
+</div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>¿Por qué es importante conocer tu número de destino?</h3>
@@ -97,7 +97,6 @@ include 'includes/header.php';
     <p><strong>Número de Vida:</strong> Se basa en tu fecha de nacimiento y revela tu camino de vida. <a href="numero-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aquí</a></p>
     <p><strong>Número de Personalidad:</strong> Se basa solo en las consonantes de tu nombre. <a href="numero-personalidad" style="color: #667eea; text-decoration: underline;">→ Calcular aquí</a></p>
 </aside>
-
 
 <aside class="card info-section">
     <h3>¿Cómo usar tu número de destino en la vida práctica?</h3>

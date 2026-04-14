@@ -11,12 +11,6 @@ include 'includes/header.php';
     <h1>✨ Número da Personalidade ✨</h1>
     <p>Descubra como os outros te percebem e sua imagem exterior</p>
 </header>
-<div class="intro-section">
-    <p>Seu número de personalidade revela a máscara social que você mostra ao mundo: como os outros te percebem nas primeiras impressões, que energia você projeta em ambientes profissionais e sociais, e qual é sua "marca pessoal" natural. Figuras públicas como Elon Musk (número 1, líder audaz) ou Michelle Obama (número 6, serviço e responsabilidade) projetam uma imagem que coincide perfeitamente com seu número de personalidade.</p>
-    
-    <p>Cada número de 1 a 9 representa uma imagem exterior diferente que pode ou não coincidir com seu ser interior. Conhecer seu número de personalidade ajuda a entender a diferença entre como você se vê e como o mundo te vê, permitindo usar conscientemente esta "primeira impressão" a seu favor em situações sociais e profissionais. Use nossa calculadora gratuita para descobrir sua imagem exterior.</p>
-</div>
-
 <main class="card">
     <section class="input-section">
         <h2>Calcule seu Número da Personalidade</h2>
@@ -45,7 +39,11 @@ include 'includes/header.php';
     </section>
 </main>
 
-
+<div class="intro-section">
+    <p>Seu número de personalidade revela a máscara social que você mostra ao mundo: como os outros te percebem nas primeiras impressões, que energia você projeta em ambientes profissionais e sociais, e qual é sua "marca pessoal" natural. Figuras públicas como Elon Musk (número 1, líder audaz) ou Michelle Obama (número 6, serviço e responsabilidade) projetam uma imagem que coincide perfeitamente com seu número de personalidade.</p>
+    
+    <p>Cada número de 1 a 9 representa uma imagem exterior diferente que pode ou não coincidir com seu ser interior. Conhecer seu número de personalidade ajuda a entender a diferença entre como você se vê e como o mundo te vê, permitindo usar conscientemente esta "primeira impressão" a seu favor em situações sociais e profissionais. Use nossa calculadora gratuita para descobrir sua imagem exterior.</p>
+</div>
 
 <aside class="card info-section">
     <h3>O que é o Número da Personalidade?</h3>
@@ -122,7 +120,6 @@ include 'includes/header.php';
 
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: seu número da personalidade é a porta de entrada para quem você é, não a casa completa. É válido ter uma "versão pública" de si mesmo, desde que não esqueça quem você é quando fecha essa porta.</p>
 </aside>
-
 
 <!-- FAQ Número da Personalidade -->
 <section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">

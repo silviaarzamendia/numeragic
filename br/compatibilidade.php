@@ -11,12 +11,6 @@ include 'includes/header.php';
     <h1>✨ Compatibilidade Numerológica ✨</h1>
     <p>Descubra a compatibilidade entre dois números e seu potencial de relacionamento</p>
 </header>
-<div class="intro-section">
-    <p>A compatibilidade numerológica entre duas pessoas vai além da simples atração: revela como duas energias podem se complementar, desafiar ou potencializar mutuamente. Casais famosos como Barack e Michelle Obama (números que se complementam em liderança e serviço) ou Beyoncé e Jay-Z (combinação de criatividade e poder) têm números que explicam a dinâmica de seu relacionamento.</p>
-    
-    <p>Cada combinação de números cria uma química diferente com suas próprias forças e áreas de crescimento. Uma compatibilidade numerológica alta não garante o sucesso de um relacionamento, mas entender as energias de ambos ajuda a navegar conflitos com mais consciência e aproveitar as forças naturais do casal. Use nossa calculadora gratuita para descobrir a dinâmica energética entre duas pessoas.</p>
-</div>
-
 <main class="card">
     <section class="input-section">
         <h2>Calcule a Compatibilidade</h2>
@@ -137,6 +131,12 @@ include 'includes/header.php';
         </div>
     </section>
 </main>
+
+<div class="intro-section">
+    <p>A compatibilidade numerológica entre duas pessoas vai além da simples atração: revela como duas energias podem se complementar, desafiar ou potencializar mutuamente. Casais famosos como Barack e Michelle Obama (números que se complementam em liderança e serviço) ou Beyoncé e Jay-Z (combinação de criatividade e poder) têm números que explicam a dinâmica de seu relacionamento.</p>
+    
+    <p>Cada combinação de números cria uma química diferente com suas próprias forças e áreas de crescimento. Uma compatibilidade numerológica alta não garante o sucesso de um relacionamento, mas entender as energias de ambos ajuda a navegar conflitos com mais consciência e aproveitar as forças naturais do casal. Use nossa calculadora gratuita para descobrir a dinâmica energética entre duas pessoas.</p>
+</div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>Como funciona a compatibilidade numerológica?</h3>

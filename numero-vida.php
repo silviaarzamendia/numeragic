@@ -11,12 +11,6 @@ include 'includes/header.php';
     <h1>✨ Número de Vida ✨</h1>
     <p>Descubre tu camino de vida y las lecciones que viniste a aprender</p>
 </header>
-<div class="intro-section">
-    <p>Tu fecha de nacimiento no es aleatoria. Según la numerología, el día que llegaste a este mundo marca tu camino de vida: el propósito central que viniste a cumplir, las lecciones que aprenderás y los talentos que desarrollarás. Figuras como Albert Einstein (número 8, dominio material y logros) o Mother Teresa (número 9, servicio humanitario) nacieron en fechas que reflejaban su misión de vida.</p>
-    
-    <p>Cada número del 1 al 9 representa un camino diferente con sus propias oportunidades y desafíos. Conocer tu número de vida no dicta tu destino, pero te muestra el terreno natural donde florecerás y te ayuda a entender por qué ciertas experiencias se repiten en tu vida. Usa nuestra calculadora gratuita para descubrir el mapa de tu existencia.</p>
-</div>
-
 <main class="card">
     <section class="input-section">
         <h2>Calcula tu Número de Vida</h2>
@@ -62,6 +56,12 @@ include 'includes/header.php';
         </div>
     </section>
 </main>
+
+<div class="intro-section">
+    <p>Tu fecha de nacimiento no es aleatoria. Según la numerología, el día que llegaste a este mundo marca tu camino de vida: el propósito central que viniste a cumplir, las lecciones que aprenderás y los talentos que desarrollarás. Figuras como Albert Einstein (número 8, dominio material y logros) o Mother Teresa (número 9, servicio humanitario) nacieron en fechas que reflejaban su misión de vida.</p>
+    
+    <p>Cada número del 1 al 9 representa un camino diferente con sus propias oportunidades y desafíos. Conocer tu número de vida no dicta tu destino, pero te muestra el terreno natural donde florecerás y te ayuda a entender por qué ciertas experiencias se repiten en tu vida. Usa nuestra calculadora gratuita para descubrir el mapa de tu existencia.</p>
+</div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>¿Por qué el número de vida es el más importante en numerología?</h3>

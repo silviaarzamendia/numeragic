@@ -11,12 +11,6 @@ include 'includes/header.php';
     <h1>✨ Life Path Number ✨</h1>
     <p>Discover your life path and the lessons you came to learn</p>
 </header>
-<div class="intro-section">
-    <p>Your birth date is not random. According to numerology, the day you arrived in this world marks your life path: the central purpose you came to fulfill, the lessons you will learn, and the talents you will develop. Figures like Albert Einstein (number 8, material mastery and achievements) or Mother Teresa (number 9, humanitarian service) were born on dates that reflected their life mission.</p>
-    
-    <p>Each number from 1 to 9 represents a different path with its own opportunities and challenges. Knowing your life path number doesn't dictate your destiny, but it shows you the natural terrain where you'll flourish and helps you understand why certain experiences repeat in your life. Use our free calculator to discover the map of your existence.</p>
-</div>
-
 <main class="card">
     <section class="input-section">
         <h2>Calculate Your Life Path Number</h2>
@@ -63,6 +57,11 @@ include 'includes/header.php';
     </section>
 </main>
 
+<div class="intro-section">
+    <p>Your birth date is not random. According to numerology, the day you arrived in this world marks your life path: the central purpose you came to fulfill, the lessons you will learn, and the talents you will develop. Figures like Albert Einstein (number 8, material mastery and achievements) or Mother Teresa (number 9, humanitarian service) were born on dates that reflected their life mission.</p>
+    
+    <p>Each number from 1 to 9 represents a different path with its own opportunities and challenges. Knowing your life path number doesn't dictate your destiny, but it shows you the natural terrain where you'll flourish and helps you understand why certain experiences repeat in your life. Use our free calculator to discover the map of your existence.</p>
+</div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>Why is the life path number the most important in numerology?</h3>

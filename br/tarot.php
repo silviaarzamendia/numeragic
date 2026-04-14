@@ -13,12 +13,6 @@ include 'includes/header.php';
         <h1>🔮 Guia de Tarot Rider-Waite</h1>
         <p>Descubra o significado de cada carta do tarot mais popular do mundo</p>
     </header>
-    <div class="intro-section">
-        <p>O Tarot Rider-Waite é o baralho mais popular e estudado do mundo, criado em 1909 por Arthur Edward Waite e a artista Pamela Colman Smith. Suas 78 cartas combinam simbolismo universal, psicologia profunda e sabedoria ancestral para oferecer perspectivas sobre situações presentes, padrões inconscientes e caminhos possíveis. Cada carta funciona como um espelho que reflete aspectos de sua vida que talvez você não tenha visto conscientemente.</p>
-        
-        <p>O tarot não prevê um futuro fixo, mas ilumina as energias presentes em sua vida e ajuda a tomar decisões mais conscientes. Grandes pensadores como Carl Jung reconheceram o valor do tarot como ferramenta de introspecção e autoconhecimento. Use nosso guia completo para explorar o significado de cada carta e descobrir como o tarot pode servir como bússola em seu caminho de crescimento pessoal.</p>
-    </div>
-
     <!-- Calculadora Principal -->
      <main class="calculator-container" style="text-align: center;">
         <section class="card calculator-card">
@@ -77,6 +71,12 @@ include 'includes/header.php';
         </section>
     </main>
 
+    <div class="intro-section">
+        <p>O Tarot Rider-Waite é o baralho mais popular e estudado do mundo, criado em 1909 por Arthur Edward Waite e a artista Pamela Colman Smith. Suas 78 cartas combinam simbolismo universal, psicologia profunda e sabedoria ancestral para oferecer perspectivas sobre situações presentes, padrões inconscientes e caminhos possíveis. Cada carta funciona como um espelho que reflete aspectos de sua vida que talvez você não tenha visto conscientemente.</p>
+        
+        <p>O tarot não prevê um futuro fixo, mas ilumina as energias presentes em sua vida e ajuda a tomar decisões mais conscientes. Grandes pensadores como Carl Jung reconheceram o valor do tarot como ferramenta de introspecção e autoconhecimento. Use nosso guia completo para explorar o significado de cada carta e descobrir como o tarot pode servir como bússola em seu caminho de crescimento pessoal.</p>
+    </div>
+
     <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>O que é o Tarot e como funciona?</h3>
     <p>O Tarot é um sistema de 78 cartas ilustradas que é usado como ferramenta de reflexão e autoconhecimento há séculos. Embora muitos o associem com "adivinhar o futuro," seu verdadeiro valor está em te ajudar a explorar sua situação atual de diferentes perspectivas.</p>
@@ -128,7 +128,6 @@ include 'includes/header.php';
         <p><strong>Compatibilidade:</strong> Analise a harmonia entre duas pessoas. <a href="compatibilidade" class="link">→ Calcular aqui</a></p>
     </aside>
 
-
     <aside class="card info-section">
     <h3>Como usar o Tarot de forma responsável e ética?</h3>
     
@@ -155,7 +154,6 @@ include 'includes/header.php';
 
     <p style="margin-top: 20px; font-weight: 500; color: #2E86AB;">Lembre-se: o melhor uso do Tarot é quando ele te ajuda a pensar com mais honestidade sobre a sua vida, não quando você evita pensar delegando isso a ele. Use-o como uma pergunta aberta, não como uma resposta fechada.</p>
 </aside>
-
 
 <!-- FAQ Tarot -->
 <section style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border-radius: 20px; padding: 40px; max-width: 860px; margin: 40px auto;">
