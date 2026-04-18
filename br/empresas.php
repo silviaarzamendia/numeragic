@@ -36,9 +36,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>A numerologia empresarial é uma ferramenta ancestral que ajuda a escolher nomes comerciais que vibram com energias de sucesso e prosperidade. Grandes empresas como Apple, cujo nome soma 22 (um número mestre de inovação), ou Google que vibra com o 7 (busca do conhecimento), têm nomes que refletem perfeitamente sua missão e propósito no mercado.</p>
+    <p>Natura carrega o número 6 em seu nome — cuidado, harmonia e conexão com a natureza, exatamente o que a marca representa no mercado. Nubank vibra no 5, número da inovação disruptiva e da quebra de regras. Embraer soma 9, o número do serviço global e da contribuição que transcende fronteiras. No Brasil, onde a intuição empresarial e a espiritualidade caminham juntas, não surpreende que alguns dos nomes mais fortes do mercado ressoem com energias favoráveis.</p>
     
-    <p>Cada número de 1 a 9 carrega uma energia única que pode influenciar como sua marca é percebida por clientes, investidores e o mercado em geral. Um nome bem escolhido não garante o sucesso, mas cria uma coerência energética entre o que sua empresa faz e como se apresenta ao mundo. Use nossa calculadora gratuita para descobrir o número da sua empresa atual ou explorar opções para seu novo empreendimento.</p>
+    <p>Para quem está abrindo um negócio no Brasil — seja uma MEI, uma startup ou uma empresa consolidada — a numerologia pode ser uma ferramenta de triagem criativa: quando dois nomes são igualmente bons em termos práticos, a energia do número pode ser o critério de desempate. Use nossa calculadora gratuita para descobrir o número do seu nome comercial atual ou explorar alternativas para o seu próximo negócio.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

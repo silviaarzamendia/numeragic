@@ -74,9 +74,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Seus números da sorte são frequências pessoais que ressoam especificamente com sua energia vital. Baseados em sua data de nascimento e nome, estes números têm uma conexão especial com você e podem servir como guia em decisões importantes, desde escolher datas para eventos-chave até usar números em sorteios ou simplesmente como lembrança de sua vibração pessoal única.</p>
+    <p>No Brasil, a relação com números de sorte tem raízes culturais profundas — da Mega-Sena ao jogo do bicho, da escolha da data do casamento ao número da placa do carro. Mas há uma diferença entre escolher números por tradição ou por acaso e escolher números que genuinamente ressoam com sua energia pessoal. A numerologia traz um método para essa escolha: os números que saem do seu nome e da sua data de nascimento são sua assinatura numérica.</p>
     
-    <p>Cada pessoa tem um conjunto único de números que carregam sua assinatura energética. Estes números não garantem resultados mágicos, mas muitas pessoas relatam sentir-se mais alinhadas e confiantes quando os usam conscientemente. Use nossa calculadora gratuita para descobrir seus números pessoais: aqueles que carregam sua vibração e podem acompanhá-lo como talismãs numéricos em seu caminho.</p>
+    <p>Seus números da sorte numerológicos não vão garantir um prêmio na loteria — mas podem te dar uma base mais intencional para as escolhas que dependem de intuição: datas de abertura de empresa, números de conta, datas de casamento. Muitos brasileiros já escolhem esses números com algum critério pessoal; a numerologia transforma esse critério em algo sistemático. Use nossa calculadora gratuita para descobrir seus números pessoais e ver se algum já aparecia na sua vida.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

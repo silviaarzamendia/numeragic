@@ -58,9 +58,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Sua data de nascimento não é aleatória. Segundo a numerologia, o dia em que você chegou a este mundo marca seu caminho de vida: o propósito central que você veio cumprir, as lições que aprenderá e os talentos que desenvolverá. Figuras como Albert Einstein (número 8, domínio material e conquistas) ou Madre Teresa (número 9, serviço humanitário) nasceram em datas que refletiam sua missão de vida.</p>
+    <p>Pelé nasceu em 23 de outubro de 1940 — número de vida 2: harmonia, trabalho em equipe e a capacidade de elevar os que estão ao redor. Coincidência ou não, nenhum atleta na história do futebol foi tão unanimemente amado por companheiros, adversários e torcidas. Ayrton Senna, nascido em 21 de março de 1960, carrega o número 4: disciplina, precisão e construção metódica da excelência. Dois brasileiros que mudaram seus esportes para sempre, com números que explicam <em>como</em> o fizeram.</p>
     
-    <p>Cada número de 1 a 9 representa um caminho diferente com suas próprias oportunidades e desafios. Conhecer seu número de vida não dita seu destino, mas mostra o terreno natural onde você florescerá e ajuda a entender por que certas experiências se repetem em sua vida. Use nossa calculadora gratuita para descobrir o mapa da sua existência.</p>
+    <p>No Brasil, onde a espiritualidade está entranhada na cultura — do candomblé ao espiritismo kardecista — a ideia de que a data de nascimento carrega um significado profundo ressoa de forma natural. O número de vida não dita o que você vai ser, mas revela o tipo de energia com que você veio equipado. Use nossa calculadora gratuita para descobrir o número que define seu caminho desde o momento em que chegou a este mundo.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

@@ -40,9 +40,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Seu número de personalidade revela a máscara social que você mostra ao mundo: como os outros te percebem nas primeiras impressões, que energia você projeta em ambientes profissionais e sociais, e qual é sua "marca pessoal" natural. Figuras públicas como Elon Musk (número 1, líder audaz) ou Michelle Obama (número 6, serviço e responsabilidade) projetam uma imagem que coincide perfeitamente com seu número de personalidade.</p>
+    <p>Gisele Bündchen projeta elegância e força — e as consoantes de seu nome carregam exatamente essa vibração: presença que comanda atenção sem precisar pedi-la. Xuxa, cujo nome artístico foi cuidadosamente construído, projeta leveza e alegria, qualidades que definiram décadas de conexão com crianças e adultos no Brasil. No país onde a imagem pessoal e o carisma têm tanto peso — na política, no entretenimento, nos negócios — entender o que você projeta antes de falar pode ser uma vantagem real.</p>
     
-    <p>Cada número de 1 a 9 representa uma imagem exterior diferente que pode ou não coincidir com seu ser interior. Conhecer seu número de personalidade ajuda a entender a diferença entre como você se vê e como o mundo te vê, permitindo usar conscientemente esta "primeira impressão" a seu favor em situações sociais e profissionais. Use nossa calculadora gratuita para descobrir sua imagem exterior.</p>
+    <p>No Brasil, onde as relações pessoais são a base de quase tudo, a primeira impressão que você causa tem um peso enorme. Seu número de personalidade é a vibração que você emite antes que as pessoas te conheçam de verdade. Pode ser mais forte, mais suave, mais autoritária ou mais acolhedora do que você se sente por dentro — e entender essa diferença é o primeiro passo para usá-la conscientemente. Use nossa calculadora gratuita para descobrir sua imagem exterior.</p>
 </div>
 
 <aside class="card info-section">

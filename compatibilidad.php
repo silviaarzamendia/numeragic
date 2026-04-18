@@ -133,9 +133,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>La compatibilidad numerológica entre dos personas va más allá de la simple atracción: revela cómo dos energías pueden complementarse, desafiarse o potenciarse mutuamente. Parejas famosas como Barack y Michelle Obama (números que se complementan en liderazgo y servicio) o Beyoncé y Jay-Z (combinación de creatividad y poder) tienen números que explican la dinámica de su relación.</p>
+    <p>Frida Kahlo (número de vida 3) y Diego Rivera (número de vida 9) son quizás la pareja más icónica del arte latinoamericano, y también uno de los ejemplos más fascinantes de compatibilidad numerológica: el 3 crea y el 9 trasciende, generando una tensión que produjo arte extraordinario al mismo tiempo que conflicto constante. La numerología no habría predicho que funcionaran —pero sí habría explicado por qué era tan difícil que dejaran de estar juntos.</p>
     
-    <p>Cada combinación de números crea una química diferente con sus propias fortalezas y áreas de crecimiento. Una compatibilidad numerológica alta no garantiza el éxito de una relación, pero entender las energías de ambos ayuda a navegar conflictos con más consciencia y aprovechar las fortalezas naturales de la pareja. Usa nuestra calculadora gratuita para descubrir la dinámica energética entre dos personas.</p>
+    <p>En las relaciones hispanohablantes, donde la familia, el compromiso y la intensidad emocional tienen tanto peso cultural, entender la dinámica energética puede ser especialmente útil. No para juzgar si una pareja "es compatible" antes de conocerse, sino para comprender los patrones que se repiten y las fortalezas que ya existen. Usa nuestra calculadora gratuita para explorar la dinámica entre dos personas —pareja, socio o familia.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

@@ -72,10 +72,10 @@ include 'includes/header.php';
     </main>
 
     <div class="intro-section">
-        <p>O Tarot Rider-Waite é o baralho mais popular e estudado do mundo, criado em 1909 por Arthur Edward Waite e a artista Pamela Colman Smith. Suas 78 cartas combinam simbolismo universal, psicologia profunda e sabedoria ancestral para oferecer perspectivas sobre situações presentes, padrões inconscientes e caminhos possíveis. Cada carta funciona como um espelho que reflete aspectos de sua vida que talvez você não tenha visto conscientemente.</p>
+        <p>No Brasil, o tarot nunca foi apenas uma prática importada da Europa — foi incorporado e transformado por uma das culturas espirituais mais ricas do mundo. A convivência do tarot com o espiritismo kardecista, com as tradições dos orixás e com a umbanda criou no Brasil um tipo de leitura que é simultaneamente analítica e intuitiva, pessoal e transpessoal. Não é casual que o Brasil seja um dos países com mais leitores de tarot per capita no mundo.</p>
         
-        <p>O tarot não prevê um futuro fixo, mas ilumina as energias presentes em sua vida e ajuda a tomar decisões mais conscientes. Grandes pensadores como Carl Jung reconheceram o valor do tarot como ferramenta de introspecção e autoconhecimento. Use nosso guia completo para explorar o significado de cada carta e descobrir como o tarot pode servir como bússola em seu caminho de crescimento pessoal.</p>
-    </div>
+        <p>O Tarot Rider-Waite, com suas 78 cartas de simbolismo universal, funciona especialmente bem na tradição brasileira porque faz o que os brasileiros sempre souberam fazer: combinar o visível com o invisível, o racional com o sensível, a análise com a intuição. Cada carta é um espelho — e às vezes o que esse espelho mostra é exatamente o que você sabia, mas ainda não estava pronto para ver. Use nosso guia completo para explorar cada carta e descobrir o que o tarot pode revelar sobre o seu momento atual.</p>
+</div>
 
     <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>O que é o Tarot e como funciona?</h3>

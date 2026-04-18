@@ -40,9 +40,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Seu nome completo não é coincidência. Segundo a numerologia, cada letra carrega uma vibração específica que, ao somar-se, revela seu número de destino: a energia com a qual você veio a este mundo e o potencial que carrega dentro de si. Grandes personalidades como Oprah Winfrey (número 11, mestra inspiradora) ou Steve Jobs (número 1, líder pioneiro) tiveram nomes que refletiam perfeitamente seu propósito de vida.</p>
+    <p>Chico Buarque carrega em seu nome uma vibração de 9 — serviço, universalidade e a capacidade de tocar o que há de mais humano em cada pessoa. Clarice Lispector vibra no 7 — profundidade interior, busca do essencial, linguagem que não se satisfaz com a superfície. No Brasil, onde o naming tem forte tradição cultural e espiritual — nomes de santos, de orixás, de avós — a ideia de que um nome carrega energia não é estranha: é quase óbvia.</p>
     
-    <p>Cada número de 1 a 9 representa um arquétipo diferente de personalidade, talentos naturais e desafios de vida. Conhecer seu número de destino não muda quem você é, mas ajuda a entender por que certas coisas saem naturalmente enquanto outras requerem mais esforço. Use nossa calculadora gratuita para descobrir o que seu nome diz sobre seu verdadeiro ser.</p>
+    <p>Seu número de destino vem do seu nome completo de registro — aquele que foi escolhido antes que ninguém soubesse quem você seria. É exatamente essa "neutralidade" que o torna numerologicamente relevante: é a assinatura energética que você trouxe, não a que construiu. Use nossa calculadora gratuita para descobrir o que seu nome revela sobre seus talentos naturais e o potencial que carrega dentro de você.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

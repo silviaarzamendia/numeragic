@@ -37,9 +37,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>La numerología empresarial es una herramienta ancestral que ayuda a elegir nombres comerciales que vibren con energías de éxito y prosperidad. Grandes empresas como Apple, cuyo nombre suma 22 (un número maestro de innovación), o Google que vibra con el 7 (búsqueda del conocimiento), tienen nombres que reflejan perfectamente su misión y propósito en el mercado.</p>
+    <p>Cuando el fundador de Mercado Libre eligió ese nombre, probablemente no pensaba en numerología. Pero "Mercado Libre" suma 6: servicio, comunidad y crecimiento armónico. Lo mismo ocurre con Televisa (vibra en 4, estructura y audiencia masiva) o Pemex (número 8, poder e infraestructura). En el mundo hispanohablante existe una larga tradición de dar nombres con intención a los negocios, aunque no siempre con consciencia numerológica.</p>
     
-    <p>Cada número del 1 al 9 porta una energía única que puede influir en cómo tu marca es percibida por clientes, inversores y el mercado en general. Un nombre bien elegido no garantiza el éxito, pero sí crea una coherencia energética entre lo que tu empresa hace y cómo se presenta al mundo. Usa nuestra calculadora gratuita para descubrir el número de tu empresa actual o explorar opciones para tu nuevo emprendimiento.</p>
+    <p>Para un emprendedor latinoamericano, la numerología empresarial funciona como una capa adicional de validación: no reemplaza el análisis de mercado ni el modelo de negocio, pero puede ayudarte a elegir entre dos opciones igualmente buenas el nombre que mejor resuena con tu visión. Usa nuestra calculadora gratuita antes de registrar tu empresa o lanzar tu próxima marca.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

@@ -40,9 +40,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Tu número de personalidad revela la máscara social que muestras al mundo: cómo te perciben los demás en primeras impresiones, qué energía proyectas en entornos profesionales y sociales, y cuál es tu "marca personal" natural. Figuras públicas como Elon Musk (número 1, líder audaz) o Michelle Obama (número 6, servicio y responsabilidad) proyectan una imagen que coincide perfectamente con su número de personalidad.</p>
+    <p>Penélope Cruz proyecta magnetismo intenso y profundidad emocional —exactamente lo que las consonantes de su nombre describen en numerología. Rafael Nadal, cuyas consonantes suman 8, proyecta lo que el mundo ve: determinación, poder y una voluntad que no reconoce límites. En el mundo hispanohablante, los grandes referentes públicos son a menudo los mejores ejemplos de personas que viven alineadas con la imagen que su nombre proyecta antes de que digan una sola palabra.</p>
     
-    <p>Cada número del 1 al 9 representa una imagen exterior diferente que puede o no coincidir con tu ser interior. Conocer tu número de personalidad te ayuda a entender la diferencia entre cómo te ves a ti mismo y cómo te ve el mundo, permitiéndote usar conscientemente esta "primera impresión" a tu favor en situaciones sociales y profesionales. Usa nuestra calculadora gratuita para descubrir tu imagen exterior.</p>
+    <p>La diferencia entre el número de personalidad y el número de destino es la diferencia entre cómo entras a una habitación y quién eres cuando te quedas. Tu número de personalidad es lo que la gente percibe en los primeros minutos —antes de que se hayan formado una opinión real. Conocerlo te ayuda a entender por qué la gente te ve de una manera determinada aunque tú te sientas muy diferente por dentro. Usa nuestra calculadora gratuita para descubrir tu imagen exterior.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

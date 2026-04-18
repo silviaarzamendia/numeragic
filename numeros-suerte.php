@@ -75,9 +75,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Tus números de la suerte son frecuencias personales que resuenan específicamente con tu energía vital. Basados en tu fecha de nacimiento y nombre, estos números tienen una conexión especial contigo y pueden servir como guía en decisiones importantes, desde elegir fechas para eventos clave hasta usar números en sorteos o simplemente como recordatorio de tu vibración personal única.</p>
+    <p>En las culturas hispanohablantes, los números con significado personal tienen una presencia cotidiana que va más allá de la suerte: el número de la casa donde creciste, la fecha de un aniversario que se usa para la lotería, el número de camiseta que un ídolo llevó durante su mejor temporada. La numerología no inventa esta relación con los números —la sistematiza, dándole un origen en la fecha y el nombre de cada persona.</p>
     
-    <p>Cada persona tiene un conjunto único de números que portan su firma energética. Estos números no garantizan resultados mágicos, pero muchas personas reportan sentirse más alineadas y confiadas cuando los usan conscientemente. Usa nuestra calculadora gratuita para descubrir tus números personales: aquellos que llevan tu vibración y pueden acompañarte como talismanes numéricos en tu camino.</p>
+    <p>Tus números de la suerte personales no son mejores ni peores que los de cualquier otra persona: son simplemente los que vibran en la misma frecuencia que tu energía. Usarlos conscientemente no es superstición, es prestarle atención a las señales que ya están en tu vida. Muchas personas descubren que sus números numerológicos coinciden exactamente con los que ya usan intuitivamente. Usa nuestra calculadora gratuita para descubrir los tuyos y ver si reconoces alguno.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

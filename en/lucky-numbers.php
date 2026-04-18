@@ -74,9 +74,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Your lucky numbers are personal frequencies that resonate specifically with your vital energy. Based on your birth date and name, these numbers have a special connection with you and can serve as guidance in important decisions, from choosing dates for key events to using numbers in lotteries or simply as a reminder of your unique personal vibration.</p>
+    <p>American athletes are famously attached to their jersey numbers — Michael Jordan's 23, Tom Brady's 12, LeBron James alternating between 23 and 6. Most describe it as a felt sense of identity, of being themselves in a way that other numbers don't capture. Numerology offers an explanation: certain numbers resonate with your personal energetic frequency in ways that feel right before you can explain why.</p>
     
-    <p>Each person has a unique set of numbers that carry their energetic signature. These numbers don't guarantee magical results, but many people report feeling more aligned and confident when they use them consciously. Use our free calculator to discover your personal numbers: those that carry your vibration and can accompany you as numerical talismans on your path.</p>
+    <p>Lucky numbers in numerology aren't about probability — they're about resonance. Your personal numbers won't change the odds in a lottery, but they can act as a focusing mechanism: a date that feels right for an important decision, a number that grounds you before a high-stakes moment, a reminder of your own energetic signature when things feel scattered. Use our free calculator to find the numbers that carry your frequency — and notice whether you've already been using them without knowing why.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

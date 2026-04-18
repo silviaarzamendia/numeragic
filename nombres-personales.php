@@ -40,9 +40,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Tu nombre completo no es casualidad. Según la numerología, cada letra porta una vibración específica que, al sumarse, revela tu número de destino: la energía con la que viniste a este mundo y el potencial que llevas dentro. Grandes personalidades como Oprah Winfrey (número 11, maestra inspiradora) o Steve Jobs (número 1, líder pionero) tuvieron nombres que reflejaban perfectamente su propósito de vida.</p>
+    <p>Pablo Neruda —cuyo nombre real era Ricardo Eliécer Neftalí Reyes Basoalto— eligió su seudónimo artístico intuitivamente, y ese nombre vibra en el 11: el número maestro del inspirador, del poeta que toca almas. Gabriela Mistral, otra voz monumental de las letras latinoamericanas, lleva en su nombre una energía de 7: profundidad, búsqueda interior y sabiduría que trasciende lo aparente. En la literatura hispanoamericana, los nombres —reales o elegidos— parecen resonar siempre con el legado que dejan.</p>
     
-    <p>Cada número del 1 al 9 representa un arquetipo diferente de personalidad, talentos naturales y desafíos de vida. Conocer tu número de destino no cambia quién eres, pero te ayuda a entender por qué ciertas cosas te salen naturalmente mientras otras requieren más esfuerzo. Usa nuestra calculadora gratuita para descubrir qué dice tu nombre sobre tu verdadero ser.</p>
+    <p>Tu número de destino no decide quién eres, pero describe la energía con la que navegas el mundo con mayor naturalidad. Si tu número indica comunicación y expresión (3), probablemente las palabras son tu herramienta más poderosa. Si indica análisis y profundidad (7), es posible que hayas pasado años buscando respuestas que otros ni siquiera se preguntan. Usa nuestra calculadora gratuita para descubrir qué dice la numerología sobre el potencial que lleva tu nombre.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

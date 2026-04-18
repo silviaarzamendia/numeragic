@@ -58,9 +58,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Your birth date is not random. According to numerology, the day you arrived in this world marks your life path: the central purpose you came to fulfill, the lessons you will learn, and the talents you will develop. Figures like Albert Einstein (number 8, material mastery and achievements) or Mother Teresa (number 9, humanitarian service) were born on dates that reflected their life mission.</p>
+    <p>Martin Luther King Jr. was born on January 15, 1929 — a life path number 1: the pioneer, the one who walks first. Walt Disney, born December 5, 1901, also carries a 1. So does Steve Jobs. That's not to say every number 1 becomes an icon — but numerologists note that the life path doesn't create your potential; it describes the channel through which your energy naturally flows most powerfully.</p>
     
-    <p>Each number from 1 to 9 represents a different path with its own opportunities and challenges. Knowing your life path number doesn't dictate your destiny, but it shows you the natural terrain where you'll flourish and helps you understand why certain experiences repeat in your life. Use our free calculator to discover the map of your existence.</p>
+    <p>Americans tend to be pragmatic about tools like numerology — and that's actually the right instinct. Your life path number is most useful not as a prediction but as a framework: why certain careers feel effortless while others drain you, why you keep ending up in the same kind of role even when you try to avoid it. Use our free calculator to find your life path number and explore what numerology says about the terrain you were built to navigate.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

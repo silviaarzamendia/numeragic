@@ -40,9 +40,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Your full name is no coincidence. According to numerology, each letter carries a specific vibration that, when added together, reveals your destiny number: the energy you came into this world with and the potential you carry within. Great personalities like Oprah Winfrey (number 11, inspiring teacher) or Steve Jobs (number 1, pioneering leader) had names that perfectly reflected their life purpose.</p>
+    <p>Maya Angelou's name carries the vibration of 7 — the seeker, the one who transforms suffering into wisdom through deep introspection. Elvis Presley resonates with 8 — power, magnetism, and material mastery on a scale the world had never seen before. These aren't retroactive justifications; they're patterns that numerologists point to when explaining why certain people seem to fully inhabit who they are: their name's energy and their lived expression are in alignment.</p>
     
-    <p>Each number from 1 to 9 represents a different archetype of personality, natural talents, and life challenges. Knowing your destiny number doesn't change who you are, but it helps you understand why certain things come naturally to you while others require more effort. Use our free calculator to discover what your name says about your true self.</p>
+    <p>Your destiny number is calculated from your full birth name — the one on your birth certificate, before nicknames, stage names, or legal changes. That name was given before anyone knew who you'd become, which is part of what makes it numerologically significant. Use our free calculator to find your destiny number and explore what numerology says about the talents and tendencies you've been carrying since before you had a say in it.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

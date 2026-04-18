@@ -72,10 +72,10 @@ include 'includes/header.php';
     </main>
 
     <div class="intro-section">
-        <p>The Rider-Waite Tarot is the world's most popular and studied deck, created in 1909 by Arthur Edward Waite and artist Pamela Colman Smith. Its 78 cards combine universal symbolism, deep psychology, and ancestral wisdom to offer perspectives on present situations, unconscious patterns, and possible paths. Each card functions as a mirror reflecting aspects of your life you may not have consciously seen.</p>
+        <p>When Carl Jung wrote about tarot in the context of archetypes and the collective unconscious, he was not endorsing fortune-telling — he was recognizing that the deck's 78 images map onto universal psychological patterns with remarkable precision. That Jungian connection is part of why tarot has found a home in American therapy circles, life coaching, and journaling practices: not as prediction, but as a visual language for the parts of experience that resist ordinary description.</p>
         
-        <p>Tarot doesn't predict a fixed future, but rather illuminates the energies present in your life and helps you make more conscious decisions. Great thinkers like Carl Jung recognized tarot's value as a tool for introspection and self-knowledge. Use our complete guide to explore the meaning of each card and discover how tarot can serve as a compass on your personal growth journey.</p>
-    </div>
+        <p>In contemporary American culture, tarot has gone mainstream in ways its medieval originators could not have imagined: celebrity tarot readers, app-based daily draws, social media card pulls. What drives the interest is not belief in magic — it's the search for frameworks that help people think through complex emotional situations. The Rider-Waite deck's enduring power is that its images are specific enough to mean something, but open enough to mean something different for everyone. Use our complete guide to explore what each card might be saying in your situation.</p>
+</div>
 
     <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>What is Tarot and how does it work?</h3>

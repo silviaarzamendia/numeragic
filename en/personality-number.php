@@ -40,9 +40,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Your personality number reveals the social mask you show the world: how others perceive you in first impressions, what energy you project in professional and social settings, and what your natural "personal brand" is. Public figures like Elon Musk (number 1, bold leader) or Michelle Obama (number 6, service and responsibility) project an image that perfectly matches their personality number.</p>
+    <p>Barack Obama's consonants project calm authority and measured confidence — qualities that defined how the world perceived him before and beyond anything he said. Oprah Winfrey's personality number resonates with warmth and genuine connection, which is precisely why audiences trusted her unconditionally from her first appearance on screen. In American public life, where first impressions shape careers in minutes, your personality number is the energy you're broadcasting before you've said a word.</p>
     
-    <p>Each number from 1 to 9 represents a different outer image that may or may not match your inner self. Knowing your personality number helps you understand the difference between how you see yourself and how the world sees you, allowing you to consciously use this "first impression" to your advantage in social and professional situations. Use our free calculator to discover your outer image.</p>
+    <p>The gap between your personality number and your destiny number is one of the most revealing things numerology can show you. It explains why some people feel like they're performing in social situations even when they're being genuine — their outer vibration simply lands differently than their inner experience. Use our free calculator to discover what energy others pick up from you, and whether it matches how you actually feel on the inside.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

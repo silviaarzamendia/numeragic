@@ -36,9 +36,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Business numerology is an ancient tool that helps choose business names that vibrate with energies of success and prosperity. Major companies like Apple, whose name adds up to 22 (a master number of innovation), or Google which vibrates with 7 (search for knowledge), have names that perfectly reflect their mission and purpose in the market.</p>
+    <p>Amazon's name carries the vibration of 1 — pioneering, first, leading. Netflix resonates with 5 — freedom, disruption, change on your own terms. Tesla vibrates with 8 — power, ambition, transforming the material world. These aren't coincidences numerologists point to: they're patterns in how successful American brands unconsciously chose names that aligned with their core mission.</p>
     
-    <p>Each number from 1 to 9 carries a unique energy that can influence how your brand is perceived by clients, investors, and the market in general. A well-chosen name doesn't guarantee success, but it does create energetic coherence between what your company does and how it presents itself to the world. Use our free calculator to discover your current company's number or explore options for your new venture.</p>
+    <p>In the startup ecosystem, founders obsess over brand names — but usually only for memorability and domain availability. Numerology adds a third lens: energetic alignment. A company doing humanitarian work that picks a name resonating with 9 is not just clever — it's consistent. Use our free calculator to check whether your business name's energy matches what you're actually trying to build.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

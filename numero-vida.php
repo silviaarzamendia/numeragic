@@ -58,9 +58,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Tu fecha de nacimiento no es aleatoria. Según la numerología, el día que llegaste a este mundo marca tu camino de vida: el propósito central que viniste a cumplir, las lecciones que aprenderás y los talentos que desarrollarás. Figuras como Albert Einstein (número 8, dominio material y logros) o Mother Teresa (número 9, servicio humanitario) nacieron en fechas que reflejaban su misión de vida.</p>
+    <p>Gabriel García Márquez nació el 6 de marzo de 1927: número de vida 1, el pionero que abre caminos donde no los había. No es casual que haya creado un género literario propio y se convirtiera en la voz de toda una generación latinoamericana. Frida Kahlo, nacida el 6 de julio de 1907, tiene número de vida 3: expresión, arte y la capacidad de convertir el dolor en lenguaje universal. Los grandes referentes del mundo hispanohablante muestran una y otra vez una coherencia notable entre su fecha de nacimiento y su misión.</p>
     
-    <p>Cada número del 1 al 9 representa un camino diferente con sus propias oportunidades y desafíos. Conocer tu número de vida no dicta tu destino, pero te muestra el terreno natural donde florecerás y te ayuda a entender por qué ciertas experiencias se repiten en tu vida. Usa nuestra calculadora gratuita para descubrir el mapa de tu existencia.</p>
+    <p>El número de vida no es determinismo: es un mapa del terreno donde tus talentos florecen con menos esfuerzo. Un número 2 puede llegar a ser líder, pero probablemente construirá ese liderazgo desde el consenso, no desde el mando unilateral. Conocer ese terreno no limita —orienta. Usa nuestra calculadora gratuita para descubrir el número que marca tu camino desde el día en que naciste.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

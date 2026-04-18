@@ -132,9 +132,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>Numerological compatibility between two people goes beyond simple attraction: it reveals how two energies can complement, challenge, or enhance each other. Famous couples like Barack and Michelle Obama (numbers that complement in leadership and service) or Beyoncé and Jay-Z (combination of creativity and power) have numbers that explain their relationship dynamics.</p>
+    <p>John Lennon and Yoko Ono — one of history's most scrutinized couples — had life path numbers 8 and 9. The 8 seeks control and achievement; the 9 seeks transcendence and giving. Numerologists describe this combination as beautifully mismatched: enough friction to generate creative tension, enough shared vision to hold together through extraordinary pressure. Whether or not you believe in numerology, their dynamic is a textbook case of two strong numbers in constant negotiation.</p>
     
-    <p>Each number combination creates a different chemistry with its own strengths and growth areas. High numerological compatibility doesn't guarantee a relationship's success, but understanding both energies helps navigate conflicts more consciously and leverage the couple's natural strengths. Use our free calculator to discover the energetic dynamics between two people.</p>
+    <p>Compatibility tools are most useful not as verdict machines but as conversation starters. Knowing that your number leans toward independence (1, 5) while your partner's leans toward security (4, 6) doesn't mean you'll fail — it means those needs will surface and you'll benefit from naming them early. Use our free calculator to explore the numerological dynamic between any two people — romantic partners, business co-founders, or close friends.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">

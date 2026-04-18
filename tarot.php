@@ -73,10 +73,10 @@ include 'includes/header.php';
     </main>
 
     <div class="intro-section">
-        <p>El Tarot Rider-Waite es el mazo más popular y estudiado del mundo, creado en 1909 por Arthur Edward Waite y la artista Pamela Colman Smith. Sus 78 cartas combinan simbolismo universal, psicología profunda y sabiduría ancestral para ofrecer perspectivas sobre situaciones presentes, patrones inconscientes y caminos posibles. Cada carta funciona como un espejo que refleja aspectos de tu vida que quizás no habías visto conscientemente.</p>
+        <p>El tarot llegó a España por las rutas comerciales mediterráneas en el siglo XV, y desde entonces ha tenido una presencia constante en la cultura esotérica hispanohablante. En México, Argentina y España existen tradiciones lectoras propias que mezclan el simbolismo del Rider-Waite con influencias locales: el curanderismo, la santería, el espiritismo kardecista. El resultado es una práctica del tarot que en el mundo hispanohablante rara vez es puramente intelectual — siempre hay una dimensión emocional y espiritual que la hace más viva.</p>
         
-        <p>El tarot no predice un futuro fijo, sino que ilumina las energías presentes en tu vida y te ayuda a tomar decisiones más conscientes. Grandes pensadores como Carl Jung reconocieron el valor del tarot como herramienta de introspección y autoconocimiento. Usa nuestra guía completa para explorar el significado de cada carta y descubrir cómo el tarot puede servir como brújula en tu camino de crecimiento personal.</p>
-    </div>
+        <p>Las 78 cartas del Tarot Rider-Waite funcionan como un vocabulario visual para lo que es difícil de nombrar directamente: miedos, patrones que se repiten, decisiones que se evitan. No predicen el futuro — reflejan el presente con más honestidad de la que a veces uno se permite. Úsalo como herramienta de reflexión: formula una pregunta concreta, extrae una carta y observa qué parte de tu situación te devuelve el espejo. Usa nuestra guía completa para explorar cada carta del mazo.</p>
+</div>
 
     <aside class="card info-section" style="margin-bottom: 30px;">
     <h3>¿Qué es el Tarot y cómo funciona?</h3>

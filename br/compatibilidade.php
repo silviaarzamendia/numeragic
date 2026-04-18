@@ -133,9 +133,9 @@ include 'includes/header.php';
 </main>
 
 <div class="intro-section">
-    <p>A compatibilidade numerológica entre duas pessoas vai além da simples atração: revela como duas energias podem se complementar, desafiar ou potencializar mutuamente. Casais famosos como Barack e Michelle Obama (números que se complementam em liderança e serviço) ou Beyoncé e Jay-Z (combinação de criatividade e poder) têm números que explicam a dinâmica de seu relacionamento.</p>
+    <p>Caetano Veloso e Paula Lavigne têm uma diferença de 18 anos e energias numerológicas que se complementam em maneiras que poucos esperariam: onde um é impulso criativo, o outro é ancoragem. No Brasil, onde relações afetivas e parcerias profissionais muitas vezes se misturam — sócios que são amigos, famílias que são empresas — entender a dinâmica numérica entre duas pessoas vai além do casal romântico.</p>
     
-    <p>Cada combinação de números cria uma química diferente com suas próprias forças e áreas de crescimento. Uma compatibilidade numerológica alta não garante o sucesso de um relacionamento, mas entender as energias de ambos ajuda a navegar conflitos com mais consciência e aproveitar as forças naturais do casal. Use nossa calculadora gratuita para descobrir a dinâmica energética entre duas pessoas.</p>
+    <p>A compatibilidade numerológica brasileira tem uma dimensão extra: em uma cultura tão diversa e relacional, entender as energias complementares ajuda não só nos relacionamentos amorosos, mas nas sociedades comerciais, nas amizades de longa data e nas dinâmicas familiares. Use nossa calculadora gratuita para descobrir como dois números interagem — e o que isso revela sobre a química entre vocês.</p>
 </div>
 
 <aside class="card info-section" style="margin-bottom: 30px;">
