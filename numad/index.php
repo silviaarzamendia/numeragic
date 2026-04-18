@@ -42,24 +42,94 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         if ($action === 'update_sitemaps') {
-            // TEST MÍNIMO - solo lectura, sin escribir nada
             try {
-                $testPath = realpath(__DIR__ . '/../sitemap-es.xml');
-                if (!$testPath || !file_exists($testPath)) {
-                    throw new Exception("Archivo no encontrado. __DIR__=" . __DIR__ . " | path intentado: " . __DIR__ . "/../sitemap-es.xml");
+                $posts = $db->fetchAll(
+                    "SELECT slug_es, slug_en, slug_br, published_at
+                     FROM posts
+                     WHERE status = 'published'
+                     AND slug_es IS NOT NULL AND slug_en IS NOT NULL AND slug_br IS NOT NULL
+                     ORDER BY published_at DESC"
+                );
+
+                $today = date('Y-m-d') . 'T10:00:00Z';
+
+                $sitemaps = [
+                    'es' => ['path' => realpath(__DIR__ . '/../sitemap-es.xml'), 'base' => 'https://numeragic.com/blog/',    'slug' => 'slug_es'],
+                    'en' => ['path' => realpath(__DIR__ . '/../sitemap-en.xml'), 'base' => 'https://numeragic.com/en/blog/', 'slug' => 'slug_en'],
+                    'br' => ['path' => realpath(__DIR__ . '/../sitemap-br.xml'), 'base' => 'https://numeragic.com/br/blog/', 'slug' => 'slug_br'],
+                ];
+
+                $updated = 0; $added = 0;
+
+                foreach ($sitemaps as $lang => $cfg) {
+                    $path = $cfg['path'];
+                    if (!$path || !file_exists($path)) {
+                        throw new Exception("Sitemap $lang no encontrado: " . __DIR__ . "/../sitemap-$lang.xml");
+                    }
+                    if (!is_writable($path)) {
+                        throw new Exception("Sin permiso de escritura: $path");
+                    }
+
+                    // Usar DOM para todo — más robusto que SimpleXML para modificar nodos
+                    libxml_use_internal_errors(true);
+                    $dom = new DOMDocument('1.0', 'UTF-8');
+                    $dom->preserveWhiteSpace = false;
+                    $dom->formatOutput = true;
+                    if (!$dom->load($path)) {
+                        $errs = array_map(fn($e) => trim($e->message), libxml_get_errors());
+                        throw new Exception("Error leyendo sitemap-$lang.xml: " . implode('; ', $errs));
+                    }
+
+                    $xpath = new DOMXPath($dom);
+                    $xpath->registerNamespace('sm', 'http://www.sitemaps.org/schemas/sitemap/0.9');
+
+                    // Indexar <loc> existentes
+                    $existingLocs = [];
+                    foreach ($xpath->query('//sm:url/sm:loc') as $locNode) {
+                        $existingLocs[$locNode->nodeValue] = $locNode->parentNode;
+                    }
+                    // Fallback sin namespace
+                    if (empty($existingLocs)) {
+                        foreach ($xpath->query('//url/loc') as $locNode) {
+                            $existingLocs[$locNode->nodeValue] = $locNode->parentNode;
+                        }
+                    }
+
+                    foreach ($posts as $post) {
+                        $loc = $cfg['base'] . $post[$cfg['slug']];
+                        if (isset($existingLocs[$loc])) {
+                            // Actualizar lastmod del nodo existente
+                            $urlNode = $existingLocs[$loc];
+                            $lastmodNodes = $urlNode->getElementsByTagName('lastmod');
+                            if ($lastmodNodes->length > 0) {
+                                $lastmodNodes->item(0)->nodeValue = $today;
+                            } else {
+                                $lm = $dom->createElement('lastmod', $today);
+                                $urlNode->appendChild($lm);
+                            }
+                            $updated++;
+                        } else {
+                            // Agregar nuevo <url>
+                            $urlNode = $dom->createElement('url');
+                            $urlNode->appendChild($dom->createElement('loc', $loc));
+                            $urlNode->appendChild($dom->createElement('lastmod', $today));
+                            $urlNode->appendChild($dom->createElement('changefreq', 'monthly'));
+                            $urlNode->appendChild($dom->createElement('priority', '0.7'));
+                            $dom->documentElement->appendChild($urlNode);
+                            $added++;
+                        }
+                    }
+
+                    if ($dom->save($path) === false) {
+                        throw new Exception("Error escribiendo sitemap-$lang.xml en $path");
+                    }
                 }
-                libxml_use_internal_errors(true);
-                $xml = simplexml_load_file($testPath);
-                if ($xml === false) {
-                    $xmlErrors = array_map(fn($e) => $e->message, libxml_get_errors());
-                    throw new Exception("simplexml_load_file falló en $testPath. Errores: " . implode('; ', $xmlErrors));
-                }
-                $urlCount = count($xml->url);
-                $writable = is_writable($testPath) ? 'sí' : 'NO';
-                $success_message = "✅ TEST OK — sitemap-es.xml leído correctamente ($urlCount URLs). Path: $testPath. Escribible: $writable.";
+
+                $success_message = "🗺️ Sitemaps actualizados: $updated URLs actualizadas, $added URLs nuevas agregadas.";
+                logActivity('sitemaps_updated', "Sitemaps blog actualizados: $updated actualizadas, $added nuevas");
             } catch (Exception $e) {
-                $error_message = 'Error en test sitemaps: ' . $e->getMessage();
-                error_log("Error update_sitemaps test: " . $e->getMessage());
+                $error_message = 'Error actualizando sitemaps: ' . $e->getMessage();
+                error_log("Error update_sitemaps: " . $e->getMessage());
             }
         }
     }
