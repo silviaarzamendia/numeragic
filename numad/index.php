@@ -39,6 +39,76 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $error_message = 'Error regenerando mapeos: ' . $e->getMessage();
             }
         }
+
+        if ($action === 'update_sitemaps') {
+            try {
+                $posts = $db->fetchAll(
+                    "SELECT slug_es, slug_en, slug_br, published_at
+                     FROM posts
+                     WHERE status = 'published'
+                     AND slug_es IS NOT NULL AND slug_en IS NOT NULL AND slug_br IS NOT NULL
+                     ORDER BY published_at DESC"
+                );
+
+                $today = date('Y-m-d') . 'T10:00:00Z';
+
+                $sitemaps = [
+                    'es' => '../sitemap-es.xml',
+                    'en' => '../sitemap-en.xml',
+                    'br' => '../sitemap-br.xml',
+                ];
+                $baseUrls = [
+                    'es' => 'https://numeragic.com/blog/',
+                    'en' => 'https://numeragic.com/en/blog/',
+                    'br' => 'https://numeragic.com/br/blog/',
+                ];
+                $slugKeys = ['es' => 'slug_es', 'en' => 'slug_en', 'br' => 'slug_br'];
+
+                $updated = 0; $added = 0;
+
+                foreach ($sitemaps as $lang => $sitemapPath) {
+                    $fullPath = __DIR__ . '/' . $sitemapPath;
+                    $xml = simplexml_load_file($fullPath);
+                    if (!$xml) throw new Exception("No se pudo leer $sitemapPath");
+
+                    $baseUrl = $baseUrls[$lang];
+                    $slugKey = $slugKeys[$lang];
+
+                    // Indexar URLs existentes con su posición en el XML
+                    $existingUrls = [];
+                    foreach ($xml->url as $i => $urlNode) {
+                        $existingUrls[(string)$urlNode->loc] = $i;
+                    }
+
+                    foreach ($posts as $post) {
+                        $loc = $baseUrl . $post[$slugKey];
+                        if (isset($existingUrls[$loc])) {
+                            $xml->url[$existingUrls[$loc]]->lastmod = $today;
+                            $updated++;
+                        } else {
+                            $urlNode = $xml->addChild('url');
+                            $urlNode->addChild('loc', $loc);
+                            $urlNode->addChild('lastmod', $today);
+                            $urlNode->addChild('changefreq', 'monthly');
+                            $urlNode->addChild('priority', '0.7');
+                            $added++;
+                        }
+                    }
+
+                    $dom = new DOMDocument('1.0', 'UTF-8');
+                    $dom->preserveWhiteSpace = false;
+                    $dom->formatOutput = true;
+                    $dom->loadXML($xml->asXML());
+                    file_put_contents($fullPath, $dom->saveXML());
+                }
+
+                $success_message = "🗺️ Sitemaps actualizados: $updated URLs actualizadas, $added URLs nuevas agregadas.";
+                logActivity('sitemaps_updated', "Sitemaps blog actualizados: $updated actualizadas, $added nuevas");
+            } catch (Exception $e) {
+                $error_message = 'Error actualizando sitemaps: ' . $e->getMessage();
+                error_log("Error update_sitemaps: " . $e->getMessage());
+            }
+        }
     }
 }
 
@@ -416,8 +486,30 @@ if ($auto_published > 0) {
                     </form>
                 </div>
             </div>
+
+            <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border: 1px solid #e9ecef; margin-top: 1rem;">
+                <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+                    <div>
+                        <h4 style="margin: 0 0 0.5rem 0; color: #495057;">Sitemaps del Blog</h4>
+                        <p style="margin: 0; font-size: 0.9rem; color: #6c757d;">
+                            Sincroniza sitemap-es.xml, sitemap-en.xml y sitemap-br.xml con todos los posts publicados.
+                            Actualiza el lastmod de los existentes y agrega los que falten.
+                        </p>
+                    </div>
+                    <form method="POST" style="display: inline;">
+                        <input type="hidden" name="csrf_token" value="<?= generateCSRFToken() ?>">
+                        <input type="hidden" name="action" value="update_sitemaps">
+                        <button type="submit"
+                                class="btn btn-secondary"
+                                onclick="return confirm('¿Actualizar sitemaps del blog?\n\nSe actualizará el lastmod de los posts existentes y se agregarán los que falten en los 3 sitemaps.')"
+                                style="white-space: nowrap;">
+                            🗺️ Actualizar Sitemaps
+                        </button>
+                    </form>
+                </div>
+            </div>
         </div>
-        
+
         <div class="dashboard-grid">
             <!-- Posts Recientes -->
             <div class="content-section">
