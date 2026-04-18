@@ -1723,7 +1723,18 @@ function startAutoSave() {
             
             const form = document.getElementById('postForm');
             if (!form) return;
-            
+
+            // Saltear si algún campo requerido está vacío para evitar errores de validación
+            const requiredForAutoSave = ['title_es', 'title_en', 'title_br', 'content_es', 'content_en', 'content_br'];
+            const missingFields = requiredForAutoSave.filter(id => {
+                const el = document.getElementById(id);
+                return !el || !el.value.trim();
+            });
+            if (missingFields.length > 0) {
+                console.log('Auto-guardado omitido: campos incompletos:', missingFields);
+                return;
+            }
+
             const formData = new FormData(form);
             
             // Forzar status como draft para auto-guardado
