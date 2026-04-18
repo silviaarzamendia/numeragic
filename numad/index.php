@@ -42,6 +42,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         if ($action === 'update_sitemaps') {
             try {
+                // Verificar permisos antes de procesar
+                $sitemapPaths = [
+                    'es' => realpath(__DIR__ . '/../sitemap-es.xml'),
+                    'en' => realpath(__DIR__ . '/../sitemap-en.xml'),
+                    'br' => realpath(__DIR__ . '/../sitemap-br.xml'),
+                ];
+                foreach ($sitemapPaths as $lang => $path) {
+                    if (!$path || !file_exists($path)) {
+                        throw new Exception("Sitemap $lang no encontrado. Path intentado: " . __DIR__ . "/../sitemap-$lang.xml");
+                    }
+                    if (!is_writable($path)) {
+                        throw new Exception("Sin permisos de escritura en sitemap-$lang.xml. Path: $path. Owner/perms: " . decoct(fileperms($path) & 0777));
+                    }
+                }
+
                 $posts = $db->fetchAll(
                     "SELECT slug_es, slug_en, slug_br, published_at
                      FROM posts
