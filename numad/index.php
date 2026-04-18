@@ -59,7 +59,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     'br' => ['path' => realpath(__DIR__ . '/../sitemap-br.xml'), 'base' => 'https://numeragic.com/br/blog/', 'slug' => 'slug_br'],
                 ];
 
-                $updated = 0; $added = 0;
+                $updated = 0;
+                $added = 0;
 
                 foreach ($sitemaps as $lang => $cfg) {
                     $path = $cfg['path'];
@@ -70,46 +71,38 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         throw new Exception("Sin permiso de escritura: $path");
                     }
 
-                    // Usar DOM para todo — más robusto que SimpleXML para modificar nodos
                     libxml_use_internal_errors(true);
                     $dom = new DOMDocument('1.0', 'UTF-8');
                     $dom->preserveWhiteSpace = false;
                     $dom->formatOutput = true;
                     if (!$dom->load($path)) {
-                        $errs = array_map(fn($e) => trim($e->message), libxml_get_errors());
-                        throw new Exception("Error leyendo sitemap-$lang.xml: " . implode('; ', $errs));
+                        $errs = implode('; ', array_map(fn($e) => trim($e->message), libxml_get_errors()));
+                        throw new Exception("Error cargando sitemap-$lang.xml: $errs");
                     }
 
-                    $xpath = new DOMXPath($dom);
-                    $xpath->registerNamespace('sm', 'http://www.sitemaps.org/schemas/sitemap/0.9');
-
-                    // Indexar <loc> existentes
+                    // Indexar <loc> existentes usando getElementsByTagName — sin XPath ni namespace
                     $existingLocs = [];
-                    foreach ($xpath->query('//sm:url/sm:loc') as $locNode) {
-                        $existingLocs[$locNode->nodeValue] = $locNode->parentNode;
-                    }
-                    // Fallback sin namespace
-                    if (empty($existingLocs)) {
-                        foreach ($xpath->query('//url/loc') as $locNode) {
-                            $existingLocs[$locNode->nodeValue] = $locNode->parentNode;
-                        }
+                    $locNodes = $dom->getElementsByTagName('loc');
+                    for ($i = 0; $i < $locNodes->length; $i++) {
+                        $locNode = $locNodes->item($i);
+                        $existingLocs[trim($locNode->textContent)] = $locNode->parentNode;
                     }
 
                     foreach ($posts as $post) {
                         $loc = $cfg['base'] . $post[$cfg['slug']];
+
                         if (isset($existingLocs[$loc])) {
-                            // Actualizar lastmod del nodo existente
+                            // Buscar <lastmod> como hijo directo del <url> y actualizar su texto
                             $urlNode = $existingLocs[$loc];
-                            $lastmodNodes = $urlNode->getElementsByTagName('lastmod');
-                            if ($lastmodNodes->length > 0) {
-                                $lastmodNodes->item(0)->nodeValue = $today;
+                            $lastmodList = $urlNode->getElementsByTagName('lastmod');
+                            if ($lastmodList->length > 0) {
+                                $lastmodList->item(0)->nodeValue = $today;
                             } else {
-                                $lm = $dom->createElement('lastmod', $today);
-                                $urlNode->appendChild($lm);
+                                $urlNode->appendChild($dom->createElement('lastmod', $today));
                             }
                             $updated++;
                         } else {
-                            // Agregar nuevo <url>
+                            // Crear nuevo <url> con sus hijos
                             $urlNode = $dom->createElement('url');
                             $urlNode->appendChild($dom->createElement('loc', $loc));
                             $urlNode->appendChild($dom->createElement('lastmod', $today));
