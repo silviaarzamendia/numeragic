@@ -99,7 +99,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     $dom->preserveWhiteSpace = false;
                     $dom->formatOutput = true;
                     $dom->loadXML($xml->asXML());
-                    file_put_contents($fullPath, $dom->saveXML());
+                    if (file_put_contents($fullPath, $dom->saveXML()) === false) {
+                        throw new Exception("Sin permisos de escritura en $sitemapPath");
+                    }
                 }
 
                 $success_message = "🗺️ Sitemaps actualizados: $updated URLs actualizadas, $added URLs nuevas agregadas.";
