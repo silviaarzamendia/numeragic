@@ -23,6 +23,14 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://numeragic.com/$1 [R=301,L]
 
+# 2. Redirects de URLs con errores en Google Search Console
+RewriteRule ^cookie-policy$ /politica-cookies [R=301,L]
+RewriteRule ^en/oraculo-numerologia$ /en/numerology-oracle [R=301,L]
+RewriteRule ^br/numero-vida$ /br/caminho-vida [R=301,L]
+RewriteRule ^br/en/numerology-oracle$ /en/numerology-oracle [R=301,L]
+RewriteRule ^numerology-oracle$ /en/numerology-oracle [R=301,L]
+RewriteRule ^br$ /br/ [R=301,L]
+
 # Convertir intentos de WordPress en visitas a la home
 RewriteRule ^wp-admin/.*$ / [R=301,L]
 RewriteRule ^wp-content/.*$ / [R=301,L]
