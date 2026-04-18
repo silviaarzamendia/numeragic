@@ -121,6 +121,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 <!-- BANNER DE ENCUESTA - AGREGAR AQUÍ -->
+<!-- BANNER DESACTIVADO TEMPORALMENTE
    <div id="survey-banner" style="background: #e91e63; color: white; padding: 8px 0; text-align: center; position: fixed; display: none; width: 100%; z-index: 2000; top: 0; font-size: 14px;">
     <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px; position: relative;">
         <span>🎯 <strong>Tu opinión nos ayuda a mejorar Numeragic</strong> - Solo 2 min</span>
@@ -132,6 +133,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </button>
     </div>
 </div>
+-->
 
 
     <!-- Menú de Navegación -->
@@ -446,5 +448,5 @@ function getCookie(name) {
     return null;
 }
 
-document.addEventListener('DOMContentLoaded', showSurveyBanner);
+// document.addEventListener('DOMContentLoaded', showSurveyBanner); // DESACTIVADO TEMPORALMENTE
 </script>
