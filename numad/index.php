@@ -481,7 +481,7 @@ if ($auto_published > 0) {
         <div class="content-section" style="margin-bottom: 2rem;">
             <h2 class="section-title">🔧 Herramientas de Mantenimiento</h2>
             
-            <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border: 1px solid #e9ecef;">
+            <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; border: 1px solid #e9ecef; display: none;">
                 <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
                     <div>
                         <h4 style="margin: 0 0 0.5rem 0; color: #495057;">Mapeos de URL</h4>
@@ -525,6 +525,10 @@ if ($auto_published > 0) {
                     </form>
                 </div>
             </div>
+        </div>
+
+        <div style="background: #fff3cd; border: 1px solid #ffc107; border-radius: 8px; padding: 0.9rem 1.2rem; margin-bottom: 1.5rem; font-size: 0.9rem; color: #856404;">
+            📸 <strong>Tamaños de imagen:</strong> Lista del blog: 400×300px &nbsp;|&nbsp; Contenido del post: 1200×450px
         </div>
 
         <div class="dashboard-grid">
