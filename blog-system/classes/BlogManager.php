@@ -823,6 +823,24 @@ public function getTotalPublishedPosts($category_id = null) {
 }
 
 /**
+ * Obtener todos los posts publicados de un tag (por slug del idioma)
+ */
+public function getPublishedPostsByTag($lang, $tag_slug) {
+    $sql = "SELECT p.id, p.title_$lang as title, p.slug_$lang as slug,
+                   p.excerpt_$lang as excerpt, p.published_at, p.reading_time,
+                   p.image_list, p.image_alt_$lang as image_alt,
+                   c.name_$lang as category_name, c.slug_$lang as category_slug
+            FROM posts p
+            LEFT JOIN categories c ON p.category_id = c.id
+            INNER JOIN post_tags pt ON p.id = pt.post_id
+            INNER JOIN tags t ON pt.tag_id = t.id
+            WHERE p.status = 'published' AND t.slug_$lang = ?
+            ORDER BY p.published_at DESC";
+
+    return $this->db->fetchAll($sql, [$tag_slug]);
+}
+
+/**
  * Obtener posts relacionados
  */
 public function getRelatedPosts($post_id, $lang, $category_id = null, $limit = 3) {
