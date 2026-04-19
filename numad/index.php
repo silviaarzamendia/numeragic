@@ -51,7 +51,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                      ORDER BY published_at DESC"
                 );
 
-                $today = date('Y-m-d') . 'T10:00:00Z';
+                $today = date('Y-m-d\TH:i:s\Z');
 
                 $sitemaps = [
                     'es' => ['path' => realpath(__DIR__ . '/../sitemap-es.xml'), 'base' => 'https://numeragic.com/blog/',    'slug' => 'slug_es'],
@@ -90,19 +90,20 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                     foreach ($posts as $post) {
                         $loc = $cfg['base'] . $post[$cfg['slug']];
+                        $postLastmod = $post['published_at']
+                            ? date('Y-m-d\TH:i:s\Z', strtotime($post['published_at']))
+                            : $today;
 
                         if (isset($existingLocs[$loc])) {
-                            // Buscar <lastmod> como hijo directo del <url> y actualizar su texto
                             $urlNode = $existingLocs[$loc];
                             $lastmodList = $urlNode->getElementsByTagName('lastmod');
                             if ($lastmodList->length > 0) {
-                                $lastmodList->item(0)->nodeValue = $today;
+                                $lastmodList->item(0)->nodeValue = $postLastmod;
                             } else {
-                                $urlNode->appendChild($dom->createElement('lastmod', $today));
+                                $urlNode->appendChild($dom->createElement('lastmod', $postLastmod));
                             }
                             $updated++;
                         } else {
-                            // Crear nuevo <url> con sus hijos
                             $urlNode = $dom->createElement('url');
                             $urlNode->appendChild($dom->createElement('loc', $loc));
                             $urlNode->appendChild($dom->createElement('lastmod', $today));
