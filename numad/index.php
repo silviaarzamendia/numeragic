@@ -118,6 +118,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     }
                 }
 
+                // Actualizar lastmod de todas las entradas en sitemap.xml general
+                $mainSitemapPath = realpath(__DIR__ . '/../sitemap.xml');
+                if ($mainSitemapPath && file_exists($mainSitemapPath) && is_writable($mainSitemapPath)) {
+                    $mainDom = new DOMDocument('1.0', 'UTF-8');
+                    $mainDom->preserveWhiteSpace = false;
+                    $mainDom->formatOutput = true;
+                    if ($mainDom->load($mainSitemapPath)) {
+                        $lastmodNodes = $mainDom->getElementsByTagName('lastmod');
+                        for ($i = 0; $i < $lastmodNodes->length; $i++) {
+                            $lastmodNodes->item($i)->nodeValue = $today;
+                        }
+                        $mainDom->save($mainSitemapPath);
+                    }
+                }
+
                 $success_message = "🗺️ Sitemaps actualizados: $updated URLs actualizadas, $added URLs nuevas agregadas.";
                 logActivity('sitemaps_updated', "Sitemaps blog actualizados: $updated actualizadas, $added nuevas");
             } catch (Exception $e) {
