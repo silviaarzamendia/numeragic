@@ -9,6 +9,7 @@
         <a href="/terminos-uso">Términos de Uso</a>
         <a href="/aviso-legal">Aviso Legal</a>
         <a href="/acerca-de">Acerca de</a>
+        <a href="/contacto">Contacto</a>
         <a href="https://forms.gle/9ci6nFRgAumb4Kf79" target="_blank">🎯 Encuesta</a>
     </footer>
 

@@ -8,6 +8,7 @@
         <a href="/en/terms-of-use">Terms of Use</a>
         <a href="/en/legal-notice">Legal Notice</a>
         <a href="/en/about">About</a>
+        <a href="/en/contact">Contact</a>
         <a href="https://forms.gle/bvm5rSfdiA4Vw8oc7" target="_blank">🎯 Survey</a>
     </footer>
 
