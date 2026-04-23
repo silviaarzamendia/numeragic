@@ -77,6 +77,28 @@ include 'includes/header.php';
         </div>
 
         <div class="legal-section">
+            <h2>Quem está por trás do Numeragic 👩‍💻</h2>
+
+            <img src="/images/silvia-numeragic.webp"
+                 alt="Silvia Arzamendia, criadora do Numeragic, designer web paraguaia"
+                 style="max-width: 280px; border-radius: 12px; margin: 16px 0;">
+
+            <p>Sou designer web e desenvolvedora freelance com mais de 20 anos de experiência
+            na área digital. Trabalho desde o Paraguai desde 2006, colaborando com agências e
+            empresas da região em projetos de HTML/CSS, WordPress e desenvolvimento web
+            personalizado.</p>
+
+            <p>Falo espanhol, inglês e português com fluência — por isso o Numeragic existe nos
+            três idiomas desde o primeiro dia. Construí o site completamente sozinha, desde o
+            design até o código PHP.</p>
+
+            <p>Você pode ver mais do meu trabalho profissional em
+            <a href="https://silviaarzamendia.com" target="_blank" rel="noopener">silviaarzamendia.com</a>
+            e se conectar comigo no
+            <a href="https://linkedin.com/in/sarzamendia" target="_blank" rel="noopener">LinkedIn</a>.</p>
+        </div>
+
+        <div class="legal-section">
             <h2>Contato e feedback</h2>
             <p>A Numeragic é um projeto em constante evolução, e suas sugestões são fundamentais para melhorá-lo.</p>
             

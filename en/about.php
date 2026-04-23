@@ -77,6 +77,28 @@ include 'includes/header.php';
         </div>
 
         <div class="legal-section">
+            <h2>The person behind Numeragic 👩‍💻</h2>
+
+            <img src="/images/silvia-numeragic.webp"
+                 alt="Silvia Arzamendia, Numeragic creator, Paraguayan web designer"
+                 style="max-width: 280px; border-radius: 12px; margin: 16px 0;">
+
+            <p>I'm a freelance web designer and developer with over 20 years of experience
+            in the digital field. I've been working from Paraguay since 2006, collaborating
+            with agencies and companies across the region on HTML/CSS, WordPress and custom
+            web development projects.</p>
+
+            <p>I speak Spanish, English and Portuguese fluently — which is why Numeragic has
+            existed in all three languages from day one. I built the entire site myself, from
+            design to PHP code.</p>
+
+            <p>You can see more of my professional work at
+            <a href="https://silviaarzamendia.com" target="_blank" rel="noopener">silviaarzamendia.com</a>
+            and connect with me on
+            <a href="https://linkedin.com/in/sarzamendia" target="_blank" rel="noopener">LinkedIn</a>.</p>
+        </div>
+
+        <div class="legal-section">
             <h2>Contact and feedback</h2>
             <p>Numeragic is a constantly evolving project, and your suggestions are essential to improving it.</p>
             
