@@ -4,12 +4,13 @@ $page_description = "Entre em contato com a equipe do Numeragic no Paraguai. Lem
 $page_keywords = "contato numeragic, sugestões numerologia, reportar erro";
 $current_page = "contato";
 
+require_once '../includes/send-mail.php';
+
 $form_sent = false;
 $form_error = '';
 $form_values = ['nombre' => '', 'email' => '', 'mensaje' => ''];
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    // Honeypot anti-spam
     if (!empty($_POST['website'])) {
         exit;
     }
@@ -25,12 +26,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     } elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
         $form_error = 'Por favor insira um endereço de e-mail válido.';
     } else {
-        $to      = 'info@numeragic.com';
         $subject = 'Contato Numeragic (BR): ' . mb_substr($nombre, 0, 50);
         $body    = "Nome: $nombre\nEmail: $email\n\nMensagem:\n$mensaje";
-        $headers = "From: no-reply@numeragic.com\r\nReply-To: $email\r\nContent-Type: text/plain; charset=UTF-8";
+        $result  = sendContactMail($nombre, $email, $subject, $body);
 
-        if (mail($to, $subject, $body, $headers)) {
+        if ($result === true) {
             $form_sent = true;
         } else {
             $form_error = 'Houve um problema ao enviar sua mensagem. Por favor escreva diretamente para info@numeragic.com.';

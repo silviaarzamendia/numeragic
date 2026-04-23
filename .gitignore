@@ -3,3 +3,6 @@ sitemap.xml
 sitemap-es.xml
 sitemap-en.xml
 sitemap-br.xml
+config/smtp.php
+vendor/
+composer.lock
