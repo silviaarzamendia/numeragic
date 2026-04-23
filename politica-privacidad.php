@@ -129,7 +129,7 @@ include 'includes/header.php';
             </ul>
 
             <h4>2. Desactivación de publicidad personalizada (opt-out):</h4>
-            <p>Visitá <a href="http://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info/choices</a> para:</p>
+            <p>Visitá <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Ads Settings</a> o <a href="http://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info/choices</a> para:</p>
             <ul>
                 <li>Desactivar cookies de múltiples proveedores de publicidad</li>
                 <li>Gestionar preferencias de varios partners publicitarios a la vez</li>

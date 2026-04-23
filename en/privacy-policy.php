@@ -134,7 +134,7 @@ include 'includes/header.php';
             </ul>
 
             <h4>2. Opt-out of personalized advertising:</h4>
-            <p>Visit <a href="http://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info/choices</a> to:</p>
+            <p>Visit <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Ads Settings</a> or <a href="http://www.aboutads.info/choices/" target="_blank" rel="noopener">www.aboutads.info/choices</a> to:</p>
             <ul>
                 <li>Disable cookies from multiple advertising providers</li>
                 <li>Manage preferences for various advertising partners at once</li>
