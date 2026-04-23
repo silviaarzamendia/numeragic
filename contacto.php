@@ -1,4 +1,5 @@
 <?php
+ini_set('display_errors', 1); error_reporting(E_ALL); // TEMPORAL - quitar después de diagnosticar
 $page_title = "Contacto | Numeragic";
 $page_description = "Contactá al equipo de Numeragic desde Paraguay. Respondemos sugerencias, errores reportados y consultas generales sobre el sitio.";
 $page_keywords = "contacto numeragic, sugerencias numerología, reportar error";
