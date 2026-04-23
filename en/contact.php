@@ -33,7 +33,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($result === true) {
             $form_sent = true;
         } else {
-            $form_error = 'There was a problem sending your message. Please write to us directly at info@numeragic.com.';
+            $form_error = 'There was a problem sending your message. Please write to us directly at hola@numeragic.com.';
         }
     }
 }
@@ -47,7 +47,7 @@ include '../includes/header.php';
 
         <div class="intro-section" style="color: black;">
             <p>Found a bug, have a suggestion, or just want to say something? We're based in Paraguay and read every message. We reply in English, Spanish and Portuguese.</p>
-            <p>You can also reach us directly at <strong>info@numeragic.com</strong></p>
+            <p>You can also reach us directly at <strong>hola@numeragic.com</strong></p>
         </div>
 
         <div class="legal-section">
@@ -107,7 +107,7 @@ include '../includes/header.php';
         <div class="legal-section">
             <h2>Contact information</h2>
             <ul>
-                <li><strong>Email:</strong> info@numeragic.com</li>
+                <li><strong>Email:</strong> hola@numeragic.com</li>
                 <li><strong>Country:</strong> Paraguay</li>
             </ul>
         </div>
