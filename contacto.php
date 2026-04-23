@@ -34,7 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($result === true) {
             $form_sent = true;
         } else {
-            $form_error = 'Hubo un problema al enviar el mensaje. Por favor escribinos directamente a info@numeragic.com.';
+            $form_error = 'Error SMTP: ' . $result; // TEMPORAL - reemplazar por mensaje amigable después
         }
     }
 }

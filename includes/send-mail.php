@@ -38,6 +38,6 @@ function sendContactMail(string $from_name, string $from_email, string $subject,
         return true;
     } catch (PHPMailer\PHPMailer\Exception $e) {
         error_log('PHPMailer error: ' . $e->getMessage());
-        return false;
+        return $e->getMessage();
     }
 }
