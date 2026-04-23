@@ -4,7 +4,7 @@ $page_description = "Entre em contato com a equipe do Numeragic no Paraguai. Lem
 $page_keywords = "contato numeragic, sugestões numerologia, reportar erro";
 $current_page = "contato";
 
-require_once '../includes/send-mail.php';
+require_once __DIR__ . '/../includes/send-mail.php';
 
 $form_sent = false;
 $form_error = '';
