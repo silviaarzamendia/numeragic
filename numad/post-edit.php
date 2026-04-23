@@ -114,7 +114,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     $publish_date = $_POST['publish_date'];
                     $publish_time = $_POST['publish_time'] ?? '12:00';
                     $post_data['published_at'] = $publish_date . ' ' . $publish_time . ':00';
-                    echo "<!-- DEBUG: Usando fecha personalizada para published: " . ($publish_date . ' ' . $publish_time . ':00') . " -->";
                 } elseif (empty($post_data['published_at'])) {
                     // Si no hay fecha personalizada, usar fecha actual
                     $post_data['published_at'] = date('Y-m-d H:i:s');

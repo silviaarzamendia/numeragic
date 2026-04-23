@@ -525,8 +525,7 @@ $csrf_token = generateCSRFToken();
                                             </a>
                                         <?php endif; ?>
                                         
-                                        <form method="POST" style="display: inline;"
-                                              onsubmit="return confirm('¿Eliminar este post? Esta acción no se puede deshacer.')">
+                                        <form method="POST" style="display: inline;">
                                             <input type="hidden" name="action" value="delete_post">
                                             <input type="hidden" name="post_id" value="<?php echo $post['id']; ?>">
                                             <input type="hidden" name="csrf_token" value="<?php echo $csrf_token; ?>">
@@ -542,33 +541,33 @@ $csrf_token = generateCSRFToken();
                 </table>
                 
                 <!-- Paginación -->
-                <?php if ($posts_data['total_pages'] > 1): ?>
+                <?php if ($posts_data['pages'] > 1): ?>
                     <div class="pagination">
                         <?php
                         $current_params = $_GET;
-                        
+
                         // Botón anterior
-                        if ($posts_data['page'] > 1) {
-                            $current_params['page'] = $posts_data['page'] - 1;
+                        if ($posts_data['current_page'] > 1) {
+                            $current_params['page'] = $posts_data['current_page'] - 1;
                             echo '<a href="?' . http_build_query($current_params) . '">« Anterior</a>';
                         }
-                        
+
                         // Números de página
-                        $start = max(1, $posts_data['page'] - 2);
-                        $end = min($posts_data['total_pages'], $posts_data['page'] + 2);
-                        
+                        $start = max(1, $posts_data['current_page'] - 2);
+                        $end = min($posts_data['pages'], $posts_data['current_page'] + 2);
+
                         for ($i = $start; $i <= $end; $i++) {
                             $current_params['page'] = $i;
-                            if ($i == $posts_data['page']) {
+                            if ($i == $posts_data['current_page']) {
                                 echo '<span class="current">' . $i . '</span>';
                             } else {
                                 echo '<a href="?' . http_build_query($current_params) . '">' . $i . '</a>';
                             }
                         }
-                        
+
                         // Botón siguiente
-                        if ($posts_data['page'] < $posts_data['total_pages']) {
-                            $current_params['page'] = $posts_data['page'] + 1;
+                        if ($posts_data['current_page'] < $posts_data['pages']) {
+                            $current_params['page'] = $posts_data['current_page'] + 1;
                             echo '<a href="?' . http_build_query($current_params) . '">Siguiente »</a>';
                         }
                         ?>
