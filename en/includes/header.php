@@ -244,15 +244,16 @@ function getCurrentPageEnglishUrl() {
         '/terminos-uso' => '/en/terms-of-use',
         '/aviso-legal' => '/en/legal-notice',
         '/acerca-de' => '/en/about',
+        '/contacto'  => '/en/contact',
         // Blog posts específicos
-        
+
     ];
-    
+
     // If direct mapping exists, use it
     if (isset($pageMapping[$currentPath])) {
         return $pageMapping[$currentPath];
     }
-    
+
     // Default: add /en/ to the beginning
     return '/en' . $currentPath;
 }
@@ -287,16 +288,17 @@ function getCurrentPageSpanishUrl() {
         '/en/cookie-policy' => '/politica-cookies',
         '/en/terms-of-use' => '/terminos-uso',
         '/en/legal-notice' => '/aviso-legal',
-        '/en/about' => '/acerca-de',
+        '/en/about'   => '/acerca-de',
+        '/en/contact' => '/contacto',
         // Blog posts específicos
-        
+
     ];
-    
+
     // If direct mapping exists, use it
     if (isset($pageMapping[$currentPath])) {
         return $pageMapping[$currentPath];
     }
-    
+
     // If not in English path, return same URL
     if (strpos($currentPath, '/en/') !== 0) {
         return $currentPath;
@@ -336,9 +338,10 @@ function getCurrentPageBrazilianUrl() {
         '/en/cookie-policy' => '/br/politica-cookies',
         '/en/terms-of-use' => '/br/termos-uso',
         '/en/legal-notice' => '/br/aviso-legal',
-        '/en/about' => '/br/sobre',
+        '/en/about'   => '/br/sobre',
+        '/en/contact' => '/br/contato',
         // Blog posts específicos español -> brasileño
-        
+
     ];
     
      // Si existe mapeo directo, usarlo

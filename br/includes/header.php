@@ -258,9 +258,10 @@ function getCurrentPageEnglishUrl() {
         '/br/politica-cookies' => '/en/cookie-policy',
         '/br/termos-uso' => '/en/terms-of-use',
         '/br/aviso-legal' => '/en/legal-notice',
-        '/br/sobre' => '/en/about'
+        '/br/sobre'   => '/en/about',
+        '/br/contato' => '/en/contact'
         // Blog posts específicos español -> brasileño
-        
+
     ];
     
     // Si existe mapeo directo, usarlo
@@ -302,7 +303,8 @@ function getCurrentPageSpanishUrl() {
         '/br/politica-cookies' => '/politica-cookies',
         '/br/termos-uso' => '/terminos-uso',
         '/br/aviso-legal' => '/aviso-legal',
-        '/br/sobre' => '/acerca-de'
+        '/br/sobre'   => '/acerca-de',
+        '/br/contato' => '/contacto'
         // Blog posts específicos
     ];
     
