@@ -43,7 +43,7 @@
             }
         });
     </script>
-    <script src="/en/js/cookie-banner.js"></script>
+    <script src="/js/cookie-banner.js"></script>
     <script src="/en/js/gtm-events-v3.js?v=<?php echo time(); ?>"></script>
 </body>
 </html>
