@@ -28,6 +28,7 @@ RewriteRule ^cookie-policy$ /politica-cookies [R=301,L]
 RewriteRule ^en/oraculo-numerologia$ /en/numerology-oracle [R=301,L]
 RewriteRule ^br/numero-vida$ /br/caminho-vida [R=301,L]
 RewriteRule ^br/en/numerology-oracle$ /en/numerology-oracle [R=301,L]
+RewriteRule ^br/en/contact$ /en/contact [R=301,L]
 RewriteRule ^numerology-oracle$ /en/numerology-oracle [R=301,L]
 RewriteRule ^br$ /br/ [R=301,L]
 
