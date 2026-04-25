@@ -17,6 +17,15 @@ class Auth {
             ini_set('session.cookie_httponly', 1);
             ini_set('session.cookie_secure', 1);
             ini_set('session.use_only_cookies', 1);
+
+            // Directorio privado para evitar que el GC de otros sitios en hosting compartido
+            // borre nuestras sesiones usando su propio gc_maxlifetime más corto
+            $session_dir = dirname(__DIR__, 2) . '/cache/sessions';
+            if (!is_dir($session_dir)) {
+                mkdir($session_dir, 0700, true);
+            }
+            session_save_path($session_dir);
+
             session_name($this->session_name);
             session_start();
         }
