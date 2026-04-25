@@ -39,16 +39,6 @@ class Auth {
             return false;
         }
         
-        // Verificar timeout de sesión
-        if (isset($_SESSION['last_activity']) && 
-            (time() - $_SESSION['last_activity']) > ADMIN_SESSION_LIFETIME) {
-            $this->logout();
-            return false;
-        }
-        
-        // Actualizar última actividad
-        $_SESSION['last_activity'] = time();
-        
         // Verificar en base de datos
         return $this->verifySessionInDB();
     }
