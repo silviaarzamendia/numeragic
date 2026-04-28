@@ -118,7 +118,7 @@ class BlogManager {
             
             logActivity('mappings_updated', 'Mapeos de URL actualizados automáticamente');
             
-        } catch (Exception $e) {
+        } catch (\Throwable $e) {
             // No fallar si hay error en los mapeos, solo loguearlo
             error_log("Error regenerating URL mappings: " . $e->getMessage());
             logActivity('mappings_error', 'Error actualizando mapeos: ' . $e->getMessage());

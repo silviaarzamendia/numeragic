@@ -572,6 +572,12 @@ private function getBlogIndexDescription($lang) {
     /**
      * Actualizar archivo de header con mapeos
      */
+    public function updateHeaderMappings($mappings) {
+        $this->updateHeaderFile('/includes/header.php', $mappings, 'es');
+        $this->updateHeaderFile('/en/includes/header.php', $mappings, 'en');
+        $this->updateHeaderFile('/br/includes/header.php', $mappings, 'br');
+    }
+
     private function updateHeaderFile($header_path, $mappings, $lang) {
         $file_path = $this->root_path . $header_path;
         
