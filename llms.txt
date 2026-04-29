@@ -1,0 +1,88 @@
+# Numeragic
+
+> Free numerology platform with calculators for names, life path, compatibility, lucky numbers, tarot, and more. Available in Spanish, English, and Portuguese. All calculations run entirely in the browser — no data is stored or tracked.
+
+Numeragic was created by Silvia Arzamendia, a freelance web designer and developer from Paraguay with over 20 years of experience. The site is built with PHP and serves a global audience across three languages.
+
+## Calculators
+
+All calculators work client-side (JavaScript). No user data is sent to any server.
+
+- [Business Name Calculator (ES)](https://numeragic.com/empresas): Calculates the numerological value of a business name using Pythagorean method.
+- [Business Name Calculator (EN)](https://numeragic.com/en/business): English version.
+- [Business Name Calculator (BR)](https://numeragic.com/br/empresas): Portuguese version.
+
+- [Personal Name Calculator (ES)](https://numeragic.com/nombres-personales): Destiny number from a person's full name.
+- [Personal Name Calculator (EN)](https://numeragic.com/en/personal-names)
+- [Personal Name Calculator (BR)](https://numeragic.com/br/nomes-pessoais)
+
+- [Life Path Number (ES)](https://numeragic.com/numero-vida): Calculated from birth date.
+- [Life Path Number (EN)](https://numeragic.com/en/life-path)
+- [Life Path Number (BR)](https://numeragic.com/br/caminho-vida)
+
+- [Compatibility Calculator (ES)](https://numeragic.com/compatibilidad): Numerological compatibility between two people (couples, partners, friends).
+- [Compatibility Calculator (EN)](https://numeragic.com/en/compatibility)
+- [Compatibility Calculator (BR)](https://numeragic.com/br/compatibilidade)
+
+- [Lucky Numbers (ES)](https://numeragic.com/numeros-suerte): Personal lucky number frequencies.
+- [Lucky Numbers (EN)](https://numeragic.com/en/lucky-numbers)
+- [Lucky Numbers (BR)](https://numeragic.com/br/numeros-sorte)
+
+- [Personality Number (ES)](https://numeragic.com/numero-personalidad)
+- [Personality Number (EN)](https://numeragic.com/en/personality-number)
+- [Personality Number (BR)](https://numeragic.com/br/numero-personalidade)
+
+- [Numerology Oracle (ES)](https://numeragic.com/oraculo-numerologia)
+- [Numerology Oracle (EN)](https://numeragic.com/en/numerology-oracle)
+- [Numerology Oracle (BR)](https://numeragic.com/br/oraculo-numerologia)
+
+- [Tarot Card Meanings (ES)](https://numeragic.com/tarot): Reference for all 78 Rider-Waite tarot cards.
+- [Tarot Card Meanings (EN)](https://numeragic.com/en/tarot)
+- [Tarot Card Meanings (BR)](https://numeragic.com/br/tarot)
+
+## Blog
+
+The blog publishes educational articles on numerology in all three languages (Spanish, English, Portuguese). Each post is fully translated and available at its own URL per language.
+
+- [Blog ES](https://numeragic.com/blog): Spanish articles on numerology, tarot, compatibility, business numerology, and more.
+- [Blog EN](https://numeragic.com/en/blog): English articles.
+- [Blog BR](https://numeragic.com/br/blog): Portuguese articles.
+
+Categories: Basic guides, Relationships and love, Business numerology, Power numbers.
+
+## About
+
+- [About (ES)](https://numeragic.com/acerca-de)
+- [About (EN)](https://numeragic.com/en/about)
+- [About (BR)](https://numeragic.com/br/sobre)
+
+Creator: Silvia Arzamendia — web designer and developer from Paraguay. Speaks Spanish, English, and Portuguese. Website: https://silviaarzamendia.com
+
+## Contact
+
+- [Contact (ES)](https://numeragic.com/contacto)
+- [Contact (EN)](https://numeragic.com/en/contact)
+- [Contact (BR)](https://numeragic.com/br/contato)
+- Email: hola@numeragic.com
+
+## Legal
+
+- [Privacy Policy (ES)](https://numeragic.com/politica-privacidad)
+- [Privacy Policy (EN)](https://numeragic.com/en/privacy-policy)
+- [Privacy Policy (BR)](https://numeragic.com/br/politica-privacidade)
+- [Terms of Use (ES)](https://numeragic.com/terminos-uso)
+- [Terms of Use (EN)](https://numeragic.com/en/terms-of-use)
+- [Terms of Use (BR)](https://numeragic.com/br/termos-uso)
+- [Cookie Policy (ES)](https://numeragic.com/politica-cookies)
+- [Cookie Policy (EN)](https://numeragic.com/en/cookie-policy)
+- [Cookie Policy (BR)](https://numeragic.com/br/politica-cookies)
+- [Legal Notice (ES)](https://numeragic.com/aviso-legal)
+- [Legal Notice (EN)](https://numeragic.com/en/legal-notice)
+- [Legal Notice (BR)](https://numeragic.com/br/aviso-legal)
+
+## Technical notes
+
+- All numerology calculations use the Pythagorean system unless otherwise noted.
+- The site uses Google AdSense for monetization. Cookie consent (GDPR/LGPD compliant) is required before ads load.
+- No user accounts or registration required for any feature.
+- No personal data (names, birth dates, calculation results) is stored server-side.
