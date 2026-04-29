@@ -1,4 +1,4 @@
-# Numeragic
+﻿# Numeragic
 
 > Free numerology platform with calculators for names, life path, compatibility, lucky numbers, tarot, and more. Available in Spanish, English, and Portuguese. All calculations run entirely in the browser — no data is stored or tracked.
 
