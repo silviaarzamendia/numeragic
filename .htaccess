@@ -53,6 +53,7 @@ RewriteRule ^en$ /en/ [R=301,L]
 
 # 4. Blog redirects
 RewriteRule ^blog/index\.php$ /blog/ [R=301,L]
+RewriteRule ^blog/index$ /blog/ [R=301,L]
 RewriteRule ^blog$ /blog/ [R=301,L]
 
 # 5. Index.php redirects (español e inglés)
@@ -67,7 +68,7 @@ RewriteRule ^en/blog/empresas-exitosas-numerologia-apple-google/?$ /en/blog/succ
 
 # Redirect específico: aviso-legal EN → ES
 RewriteRule ^en/aviso-legal/?$ /aviso-legal [R=301,L]
-RewriteRule ^en/empresas/?$ /empresas [R=301,L]
+RewriteRule ^en/empresas/?$ /en/business [R=301,L]
 
 # Redirect de business (sin idioma) a versión inglesa
 RewriteRule ^business/?$ /en/business [R=301,L]
@@ -84,6 +85,7 @@ RewriteRule ^blog/analisis-numerologico-donald-trump-imperio-empresarial/?$ /blo
 # Otros redirects similares que podrías necesitar
 RewriteRule ^en/politica-privacidad/?$ /en/privacy-policy [R=301,L]
 RewriteRule ^en/terminos-uso/?$ /en/terms-of-use [R=301,L]
+RewriteRule ^en/terms-conditions/?$ /en/terms-of-use [R=301,L]
 RewriteRule ^en/politica-cookies/?$ /en/cookie-policy [R=301,L]
 # ========== FIN NUEVOS REDIRECTS ==========
 
