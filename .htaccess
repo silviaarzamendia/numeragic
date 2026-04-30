@@ -59,6 +59,7 @@ RewriteRule ^blog$ /blog/ [R=301,L]
 RewriteRule ^index\.php$ / [R=301,L]
 RewriteRule ^en/index\.php$ /en/ [R=301,L]
 RewriteRule ^index$ / [R=301,L]
+RewriteRule ^en/index$ /en/ [R=301,L]
 RewriteRule ^br/index$ /br/ [R=301,L]
 # ========== REDIRECTS PARA URLs INCORRECTAS EN INGLÉS ==========
 # Redirect de términos en español a inglés correcto
