@@ -58,6 +58,8 @@ RewriteRule ^blog$ /blog/ [R=301,L]
 # 5. Index.php redirects (español e inglés)
 RewriteRule ^index\.php$ / [R=301,L]
 RewriteRule ^en/index\.php$ /en/ [R=301,L]
+RewriteRule ^index$ / [R=301,L]
+RewriteRule ^br/index$ /br/ [R=301,L]
 # ========== REDIRECTS PARA URLs INCORRECTAS EN INGLÉS ==========
 # Redirect de términos en español a inglés correcto
 RewriteRule ^en/blog/empresas-exitosas-numerologia-apple-google/?$ /en/blog/successful-companies-numerology-apple-google [R=301,L]
