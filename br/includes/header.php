@@ -259,7 +259,8 @@ function getCurrentPageEnglishUrl() {
         '/br/termos-uso' => '/en/terms-of-use',
         '/br/aviso-legal' => '/en/legal-notice',
         '/br/sobre'   => '/en/about',
-        '/br/contato' => '/en/contact'
+        '/br/contato' => '/en/contact',
+        '/br/oraculo-numerologia' => '/en/numerology-oracle',
         // Blog posts específicos español -> brasileño
 
     ];
@@ -304,7 +305,8 @@ function getCurrentPageSpanishUrl() {
         '/br/termos-uso' => '/terminos-uso',
         '/br/aviso-legal' => '/aviso-legal',
         '/br/sobre'   => '/acerca-de',
-        '/br/contato' => '/contacto'
+        '/br/contato' => '/contacto',
+        '/br/oraculo-numerologia' => '/oraculo-numerologia',
         // Blog posts específicos
     ];
     

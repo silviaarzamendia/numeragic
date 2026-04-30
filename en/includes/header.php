@@ -290,6 +290,7 @@ function getCurrentPageSpanishUrl() {
         '/en/legal-notice' => '/aviso-legal',
         '/en/about'   => '/acerca-de',
         '/en/contact' => '/contacto',
+        '/en/numerology-oracle' => '/oraculo-numerologia',
         // Blog posts específicos
 
     ];
@@ -303,7 +304,7 @@ function getCurrentPageSpanishUrl() {
     if (strpos($currentPath, '/en/') !== 0) {
         return $currentPath;
     }
-    
+
     // Default: remove /en/ from beginning
     return str_replace('/en/', '/', $currentPath);
 }
@@ -340,6 +341,7 @@ function getCurrentPageBrazilianUrl() {
         '/en/legal-notice' => '/br/aviso-legal',
         '/en/about'   => '/br/sobre',
         '/en/contact' => '/br/contato',
+        '/en/numerology-oracle' => '/br/oraculo-numerologia',
         // Blog posts específicos español -> brasileño
 
     ];

@@ -262,6 +262,7 @@ function getCurrentPageEnglishUrl() {
         '/aviso-legal' => '/en/legal-notice',
         '/acerca-de' => '/en/about',
         '/contacto'  => '/en/contact',
+        '/oraculo-numerologia' => '/en/numerology-oracle',
         // Blog posts específicos
 
     ];
@@ -358,7 +359,8 @@ function getCurrentPageBrazilianUrl() {
         '/terminos-uso' => '/br/termos-uso',
         '/aviso-legal' => '/br/aviso-legal',
         '/acerca-de' => '/br/sobre',
-        '/contacto'  => '/br/contato'
+        '/contacto'  => '/br/contato',
+        '/oraculo-numerologia' => '/br/oraculo-numerologia',
         // Blog posts específicos español -> brasileño
 
     ];
