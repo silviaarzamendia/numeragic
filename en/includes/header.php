@@ -221,12 +221,16 @@ if (!function_exists('getDB')) {
 // Function to get English URL of current page
 function getCurrentPageEnglishUrl() {
     $currentPath = $_SERVER['REQUEST_URI'];
-    
+
+    $parts = explode('?', $currentPath, 2);
+    $pathOnly = $parts[0];
+    $queryString = isset($parts[1]) ? '?' . $parts[1] : '';
+
     // If already in English, return same URL
-    if (strpos($currentPath, '/en/') === 0) {
+    if (strpos($pathOnly, '/en/') === 0) {
         return $currentPath;
     }
-    
+
     // Mapping from Spanish -> English pages
     $pageMapping = [
         '/' => '/en/',
@@ -250,20 +254,24 @@ function getCurrentPageEnglishUrl() {
     ];
 
     // If direct mapping exists, use it
-    if (isset($pageMapping[$currentPath])) {
-        return $pageMapping[$currentPath];
+    if (isset($pageMapping[$pathOnly])) {
+        return $pageMapping[$pathOnly] . $queryString;
     }
 
     // Default: add /en/ to the beginning
-    return '/en' . $currentPath;
+    return '/en' . $pathOnly . $queryString;
 }
 
 // Function to get Spanish URL of current page
 function getCurrentPageSpanishUrl() {
     $currentPath = $_SERVER['REQUEST_URI'];
-    
+
+    $parts = explode('?', $currentPath, 2);
+    $pathOnly = $parts[0];
+    $queryString = isset($parts[1]) ? '?' . $parts[1] : '';
+
     // Si estamos en un post de blog INGLÉS, buscar en BD
-    if (preg_match('/\/en\/blog\/([^\/]+)$/', $currentPath, $matches)) {
+    if (preg_match('/\/en\/blog\/([^\/]+)$/', $pathOnly, $matches)) {
         $current_slug = $matches[1];
         $db = getDB();
         $post = $db->fetch("SELECT slug_es FROM posts WHERE slug_en = ? AND status = 'published'", [$current_slug]);
@@ -271,7 +279,7 @@ function getCurrentPageSpanishUrl() {
             return "/blog/" . $post['slug_es'];
         }
     }
-    
+
     // Mapping from English -> Spanish pages
     $pageMapping = [
         '/en/' => '/',
@@ -296,25 +304,29 @@ function getCurrentPageSpanishUrl() {
     ];
 
     // If direct mapping exists, use it
-    if (isset($pageMapping[$currentPath])) {
-        return $pageMapping[$currentPath];
+    if (isset($pageMapping[$pathOnly])) {
+        return $pageMapping[$pathOnly] . $queryString;
     }
 
     // If not in English path, return same URL
-    if (strpos($currentPath, '/en/') !== 0) {
+    if (strpos($pathOnly, '/en/') !== 0) {
         return $currentPath;
     }
 
     // Default: remove /en/ from beginning
-    return str_replace('/en/', '/', $currentPath);
+    return str_replace('/en/', '/', $pathOnly) . $queryString;
 }
 
 // Function to get Brazilian Portuguese URL of current page
 function getCurrentPageBrazilianUrl() {
     $currentPath = $_SERVER['REQUEST_URI'];
-    
+
+    $parts = explode('?', $currentPath, 2);
+    $pathOnly = $parts[0];
+    $queryString = isset($parts[1]) ? '?' . $parts[1] : '';
+
     // Si estamos en un post de blog INGLÉS, buscar en BD
-    if (preg_match('/\/en\/blog\/([^\/]+)$/', $currentPath, $matches)) {
+    if (preg_match('/\/en\/blog\/([^\/]+)$/', $pathOnly, $matches)) {
         $current_slug = $matches[1];
         $db = getDB();
         $post = $db->fetch("SELECT slug_br FROM posts WHERE slug_en = ? AND status = 'published'", [$current_slug]);
@@ -322,7 +334,7 @@ function getCurrentPageBrazilianUrl() {
             return "/br/blog/" . $post['slug_br'];
         }
     }
-    
+
     // Mapping from English -> Brazilian pages
     $pageMapping = [
         '/en/' => '/br/',
@@ -345,14 +357,14 @@ function getCurrentPageBrazilianUrl() {
         // Blog posts específicos español -> brasileño
 
     ];
-    
-     // Si existe mapeo directo, usarlo
-    if (isset($pageMapping[$currentPath])) {
-        return $pageMapping[$currentPath];
+
+    // Si existe mapeo directo, usarlo
+    if (isset($pageMapping[$pathOnly])) {
+        return $pageMapping[$pathOnly] . $queryString;
     }
-    
+
     // Default: agregar /br/ al inicio
-    return '/br' . $currentPath;
+    return '/br' . $pathOnly . $queryString;
 }
 ?>
 
