@@ -64,10 +64,10 @@
     <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image2.jpg'; ?>">
     
     <!-- Alternate language versions - CORREGIDO -->
-    <link rel="alternate" hreflang="es" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
+    <link rel="alternate" hreflang="es" href="<?php echo 'https://numeragic.com' . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
     <link rel="alternate" hreflang="en" href="<?php echo 'https://numeragic.com' . strtok(getCurrentPageEnglishUrl(), '?'); ?>">
     <link rel="alternate" hreflang="pt-BR" href="<?php echo 'https://numeragic.com' . strtok(getCurrentPageBrazilianUrl(), '?'); ?>">
-    <link rel="alternate" hreflang="x-default" href="https://numeragic.com/">
+    <link rel="alternate" hreflang="x-default" href="<?php echo 'https://numeragic.com' . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
     
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
