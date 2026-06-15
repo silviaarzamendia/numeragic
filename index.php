@@ -1,5 +1,5 @@
 <?php
-$page_title = "Blog de Numerología | Guías, Consejos y Análisis Numerológicos";
+$page_title = "Calculadora de Numerología Gratis | Nombres, Empresas, Vida y Pareja | Numeragic";
 $page_description = "Calculadoras de numerologia gratis para descubrir tu camino de vida, número do destino, compatibilidad y numerologia empresarial. Descubrí tus secretos numerológicos ahora!";
 $page_keywords = "oráculo numerologico gratis, preguntas numerología gratis, respuestas numerológicas, guía numerológica entretenimiento, oráculo online gratuito, numerología gratis, preguntas místicas";
 $current_page = "home";

@@ -211,7 +211,7 @@ include 'includes/header.php';
                 <li>Prevención de fraude</li>
             </ul>
 
-            <h3>8.3 Hostinger (Hosting):</h3>
+            <h3>8.3 InfinityFree (Hosting):</h3>
             <ul>
                 <li>Cookies técnicas de servidor</li>
                 <li>Seguridad y rendimiento</li>
@@ -233,7 +233,7 @@ include 'includes/header.php';
             <h2>10. Contacto</h2>
             <p>Para preguntas sobre cookies o esta política:</p>
             <ul>
-                <li><strong>Email:</strong> hola@numeragic.com</li>
+                <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Asunto sugerido:</strong> "Consulta sobre Cookies"</li>
             </ul>
         </div>

@@ -1,5 +1,5 @@
 <?php
-$page_title = "Calculadoras de Numerologia Grátis | Descubra Sua Energia Numerológica - Numeragic";
+$page_title = "Calculadoras de Numerologia Grátis | Nomes, Empresas, Vida e Compatibilidade | Numeragic";
 $page_description = "Calculadoras de numerologia gratuitas para descobrir seu caminho de vida, número do destino, compatibilidade e numerologia empresarial. Desvende seus segredos numerológicos agora!";
 $page_keywords = "calculadora numerologia grátis, número do caminho da vida, número do destino, compatibilidade numerologia, numerologia empresarial, números da sorte calculadora";
 $current_page = "home";

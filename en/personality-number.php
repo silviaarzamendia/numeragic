@@ -1,5 +1,5 @@
 <?php
-$page_title = "Personality Number | Outer Image Numerological Calculator";
+$page_title = "Personality Number | Reveal Your Outer Image with Numerology | Numeragic";
 $page_description = "Discover your personality number based on the consonants of your name. Learn how others perceive you and your outer image according to numerology.";
 $page_keywords = "personality number, outer image numerology, name consonants, others perception numerology, external personality";
 $current_page = "personality-number";

@@ -1,5 +1,5 @@
 <?php
-$page_title = "Numerología de Nombres Personales | Descubre tu Número de Destino";
+$page_title = "Numerología de Nombres Personales | Descubre tu Número de Destino | Numeragic";
 $page_description = "Calcula la numerología de tu nombre completo y descubre tu número de destino. Análisis gratuito de personalidad y características según la numerología.";
 $page_keywords = "numerología nombres personales, número destino, numerología personalidad, calculadora nombres, significado nombres numerología, análisis numerológico personal";
 $current_page = "nombres-personales";

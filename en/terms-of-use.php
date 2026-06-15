@@ -17,7 +17,7 @@ include 'includes/header.php';
             <p>Welcome to <strong>Numeragic</strong>, a free numerological calculator platform operated by Numeragic Team from San Lorenzo, Paraguay.</p>
             <ul>
                 <li><strong>Website:</strong> numeragic.com</li>
-                <li><strong>Contact:</strong> hola@numeragic.com</li>
+                <li><strong>Contact:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Nature of service:</strong> Entertainment and self-knowledge tool</li>
             </ul>
         </div>
@@ -248,7 +248,7 @@ include 'includes/header.php';
             
             <h3>For inquiries about these terms:</h3>
             <ul>
-                <li><strong>Main email:</strong> hola@numeragic.com</li>
+                <li><strong>Main email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Suggested subject:</strong> "Terms of Use Inquiry"</li>
                 <li><strong>Response time:</strong> Up to 5 business days</li>
             </ul>
@@ -299,7 +299,7 @@ include 'includes/header.php';
             <h2>📞 Have Questions?</h2>
             <p>If you have doubts about these terms or need clarifications, don't hesitate to contact us:</p>
             <div class="contact-info">
-                <p><strong>📧 Email:</strong> hola@numeragic.com</p>
+                <p><strong>📧 Email:</strong> silvia.arzamendia@gmail.com</p>
                 <p><strong>🌐 Website:</strong> <a href="/en/">numeragic.com</a></p>
                 <p><strong>📍 Location:</strong> San Lorenzo, Paraguay</p>
             </div>

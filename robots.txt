@@ -42,11 +42,6 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# Solo aplicar crawl-delay a bots específicos si es necesario
-User-agent: *
-Allow: /
-# Sin crawl-delay global
-
 
 # Ubicación del sitemap
 Sitemap: https://numeragic.com/sitemap.xml

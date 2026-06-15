@@ -1,5 +1,5 @@
 <?php
-$page_title = "🔮 FREE Tarot Guide | Rider-Waite Card Meanings & Daily Reading";
+$page_title = "Tarot Card Meanings | Complete Rider-Waite Guide for Beginners | Numeragic";
 $page_description = "Discover the meaning of every Tarot Rider-Waite card. Complete guide with interpretations, daily card reading and quick search. Perfect for beginners!";
 $page_keywords = "tarot rider waite, tarot card meanings, daily tarot card, tarot guide beginners, free tarot, major minor arcana";
 $current_page = "tarot";

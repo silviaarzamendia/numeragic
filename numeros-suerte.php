@@ -1,5 +1,5 @@
 <?php
-$page_title = "🍀 Encuentra Tus Números de la Suerte GRATIS | Calculadora Personal 2025";
+$page_title = "Números de la Suerte | Descubre tus Números Personales para 2026 | Numeragic";
 $page_description = "Descubre tus números de la suerte personalizados con tu nombre y fecha de nacimiento. Calculadora gratuita para encontrar tu código de la suerte.";
 $page_keywords = "numeros de la suerte, calculadora suerte personal, numeros suerte, suerte numerologia, codigo fortuna";
 $current_page = "numeros-suerte";

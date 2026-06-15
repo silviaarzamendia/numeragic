@@ -17,7 +17,7 @@ include 'includes/header.php';
             <p><strong>Numeragic Team</strong> es responsable del tratamiento de los datos personales que nos proporciones.</p>
             <ul>
                 <li><strong>Sitio web:</strong> numeragic.com</li>
-                <li><strong>Email de contacto:</strong> hola@numeragic.com</li>
+                <li><strong>Email de contacto:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Ubicación:</strong> San Lorenzo, Paraguay</li>
             </ul>
         </div>
@@ -188,7 +188,7 @@ include 'includes/header.php';
                 <li><strong>Oposición:</strong> Oponerte al tratamiento</li>
                 <li><strong>Limitación:</strong> Restringir el procesamiento</li>
             </ul>
-            <p>Para ejercer estos derechos, contacta: <strong>hola@numeragic.com</strong></p>
+            <p>Para ejercer estos derechos, contacta: <strong>silvia.arzamendia@gmail.com</strong></p>
             <p><strong>Nota importante:</strong> Como no almacenamos resultados de cálculos, nombres introducidos ni fechas de nacimiento de las calculadoras, los derechos de acceso y supresión aplican únicamente a:</p>
             <ul>
                 <li>Tu email si te suscribiste al newsletter</li>
@@ -202,7 +202,7 @@ include 'includes/header.php';
             <p>Implementamos medidas técnicas y organizativas apropiadas para proteger tus datos:</p>
             <ul>
                 <li>Conexión HTTPS cifrada</li>
-                <li>Servidores seguros con Hostinger</li>
+                <li>Servidores seguros con InfinityFree</li>
                 <li>Acceso limitado a datos personales</li>
                 <li>Monitoreo regular de seguridad</li>
             </ul>
@@ -224,7 +224,7 @@ include 'includes/header.php';
             <p>Algunos datos pueden ser procesados en servidores fuera de Paraguay:</p>
             <ul>
                 <li><strong>Google (Analytics/AdSense):</strong> EE.UU. bajo Marco de Privacidad UE-EE.UU.</li>
-                <li><strong>Hostinger:</strong> Servidores en Brasil (Sudamérica) con protecciones de seguridad estándar</li>
+                <li><strong>InfinityFree:</strong> Servidores en Estados Unidos (Norteamérica) con protecciones de seguridad estándar</li>
                 <li><strong>Cloudflare (DNS):</strong> Red global de servidores con protecciones de privacidad</li>
             </ul>
         </div>
@@ -243,7 +243,7 @@ include 'includes/header.php';
             <h2>13. Contacto</h2>
             <p>Para preguntas sobre esta política de privacidad o el tratamiento de tus datos:</p>
             <ul>
-                <li><strong>Email:</strong> hola@numeragic.com</li>
+                <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Sitio web:</strong> <a href="/">numeragic.com</a></li>
             </ul>
         </div>

@@ -48,7 +48,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="<?php echo isset($page_title) ? $page_title : 'Calculadora de Numerología Gratis | Nombre, Empresa, Pareja - Numeragic'; ?>">
     <meta property="og:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerología para nombres, empresas y compatibilidad de pareja. Descubre tu energía numerológica al instante.'; ?>">
-    <meta property="og:url" content="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
+    <meta property="og:url" content="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
     <meta property="og:site_name" content="Numeragic">
     <meta property="og:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image2.jpg'; ?>">
     <meta property="og:image:width" content="1200">
@@ -64,10 +64,10 @@
     <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image2.jpg'; ?>">
     
     <!-- Alternate language versions - CORREGIDO -->
-    <link rel="alternate" hreflang="es" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
-    <link rel="alternate" hreflang="en" href="<?php echo 'https://numeragic.com' . getCurrentPageEnglishUrl(); ?>">
-    <link rel="alternate" hreflang="pt-BR" href="<?php echo 'https://numeragic.com' . getCurrentPageBrazilianUrl(); ?>">
-    <link rel="alternate" hreflang="x-default" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
+    <link rel="alternate" hreflang="es" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
+    <link rel="alternate" hreflang="en" href="<?php echo 'https://numeragic.com' . strtok(getCurrentPageEnglishUrl(), '?'); ?>">
+    <link rel="alternate" hreflang="pt-BR" href="<?php echo 'https://numeragic.com' . strtok(getCurrentPageBrazilianUrl(), '?'); ?>">
+    <link rel="alternate" hreflang="x-default" href="https://numeragic.com/">
     
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -101,7 +101,7 @@
     }
     </script>
     
-    <link rel="canonical" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
+    <link rel="canonical" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
     
     <!-- Preload critical resources -->
     <link rel="preconnect" href="https://fonts.googleapis.com">

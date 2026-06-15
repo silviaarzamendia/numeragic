@@ -1,5 +1,5 @@
 <?php
-$page_title = "🔮 Guía de Tarot GRATIS | Significados y Cartas Rider-Waite";
+$page_title = "Guía de Tarot | Significados Completos de las Cartas Rider-Waite | Numeragic";
 $page_description = "Descubre el significado de cada carta del Tarot Rider-Waite. Guía completa con interpretaciones, carta del día y búsqueda rápida. ¡Ideal para principiantes!";
 $page_keywords = "tarot rider waite, significado cartas tarot, carta del dia, guia tarot principiantes, tarot gratis, arcanos mayores menores";
 $current_page = "tarot";

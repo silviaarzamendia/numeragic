@@ -21,7 +21,7 @@ include 'includes/header.php';
             <h2>1. Responsável pelo Tratamento de Dados</h2>
             <ul>
                 <li><strong>Denominação:</strong> Numeragic Team</li>
-                <li><strong>Email de contato:</strong> hola@numeragic.com</li>
+                <li><strong>Email de contato:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Localização:</strong> San Lorenzo, Paraguai</li>
                 <li><strong>Atividade:</strong> Plataforma de ferramentas numerológicas gratuitas</li>
             </ul>
@@ -104,7 +104,7 @@ include 'includes/header.php';
             <ul>
                 <li><strong>Google Analytics:</strong> Análise de tráfego (dados anonimizados)</li>
                 <li><strong>Google AdSense:</strong> Publicidade personalizada</li>
-                <li><strong>Hostinger:</strong> Hospedagem do site (Brasil)</li>
+                <li><strong>InfinityFree:</strong> Hospedagem do site (Estados Unidos)</li>
                 <li><strong>Cloudflare:</strong> Proteção e otimização</li>
             </ul>
 
@@ -208,7 +208,7 @@ include 'includes/header.php';
             </ul>
 
             <h3>5.3 Como Exercer seus Direitos:</h3>
-            <p>Envie email para <strong>hola@numeragic.com</strong> com:</p>
+            <p>Envie email para <strong>silvia.arzamendia@gmail.com</strong> com:</p>
             <ul>
                 <li>Assunto: "Solicitação LGPD"</li>
                 <li>Identificação clara do pedido</li>
@@ -241,7 +241,7 @@ include 'includes/header.php';
             <p>Implementamos medidas técnicas e organizacionais apropriadas para proteger seus dados:</p>
             <ul>
                 <li>Conexão HTTPS criptografada</li>
-                <li>Servidores seguros com Hostinger</li>
+                <li>Servidores seguros com InfinityFree</li>
                 <li>Acesso limitado a dados pessoais</li>
                 <li>Monitoramento regular de segurança</li>
                 <li>Atualizações constantes de segurança</li>
@@ -266,7 +266,7 @@ include 'includes/header.php';
             <p>Alguns dados podem ser processados em servidores fora do Brasil:</p>
             <ul>
                 <li><strong>Google (Analytics/AdSense):</strong> EUA sob Marco de Privacidade UE-EUA</li>
-                <li><strong>Hostinger:</strong> Servidores no Brasil (América do Sul) com proteções de segurança padrão</li>
+                <li><strong>InfinityFree:</strong> Servidores nos Estados Unidos (América do Norte) com proteções de segurança padrão</li>
                 <li><strong>Cloudflare (DNS):</strong> Rede global de servidores com proteções de privacidade</li>
             </ul>
             <p>Todas as transferências seguem salvaguardas adequadas conforme LGPD e padrões internacionais.</p>
@@ -301,7 +301,7 @@ include 'includes/header.php';
             <h2>12. Contato</h2>
             <p>Para questões sobre esta política de privacidade ou o tratamento de seus dados:</p>
             <ul>
-                <li><strong>Email:</strong> hola@numeragic.com</li>
+                <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Site:</strong> <a href="/br/">numeragic.com/br</a></li>
                 <li><strong>Assunto:</strong> "Privacidade - LGPD" (para questões de dados)</li>
             </ul>

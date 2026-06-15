@@ -18,7 +18,7 @@ include 'includes/header.php';
                 <ul>
                     <li><strong>Denominação:</strong> Numeragic Team</li>
                     <li><strong>Site:</strong> numeragic.com</li>
-                    <li><strong>Email de contato:</strong> hola@numeragic.com</li>
+                    <li><strong>Email de contato:</strong> silvia.arzamendia@gmail.com</li>
                     <li><strong>Localização:</strong> San Lorenzo, Paraguai</li>
                     <li><strong>Natureza:</strong> Pessoa física - Freelancer</li>
                     <li><strong>Atividade:</strong> Desenvolvimento de ferramentas digitais para autoconhecimento e entretenimento</li>
@@ -78,7 +78,7 @@ include 'includes/header.php';
             <ul>
                 <li><strong>Google Analytics:</strong> Propriedade do Google LLC</li>
                 <li><strong>Google AdSense:</strong> Propriedade do Google LLC</li>
-                <li><strong>Hospedagem:</strong> Serviços fornecidos pela Hostinger (Brasil)</li>
+                <li><strong>Hospedagem:</strong> Serviços fornecidos pela InfinityFree (Estados Unidos)</li>
                 <li><strong>DNS:</strong> Cloudflare</li>
             </ul>
 
@@ -138,7 +138,7 @@ include 'includes/header.php';
             </ul>
 
             <h3>6.3 Seus Direitos:</h3>
-            <p>Contate <strong>hola@numeragic.com</strong> para exercer seus direitos de acesso, retificação, supressão e portabilidade sobre os dados que sim armazenamos (emails de newsletter e consultas).</p>
+            <p>Contate <strong>silvia.arzamendia@gmail.com</strong> para exercer seus direitos de acesso, retificação, supressão e portabilidade sobre os dados que sim armazenamos (emails de newsletter e consultas).</p>
         </div>
 
         <div class="legal-section">
@@ -237,7 +237,7 @@ include 'includes/header.php';
             <h3>12.1 Informações de contato:</h3>
             <div class="contact-info">
                 <ul>
-                    <li><strong>📧 Email principal:</strong> hola@numeragic.com</li>
+                    <li><strong>📧 Email principal:</strong> silvia.arzamendia@gmail.com</li>
                     <li><strong>🌐 Site:</strong> numeragic.com</li>
                     <li><strong>📍 Localização:</strong> San Lorenzo, Paraguai</li>
                 </ul>

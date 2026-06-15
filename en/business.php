@@ -1,5 +1,5 @@
 <?php
-$page_title = "🚀 FREE Business and Startup Name Numerology Calculator | Find Your Lucky Company Name";
+$page_title = "Business Name Numerology | Find the Perfect Name for Your Company | Numeragic";
 $page_description = "Discover your business numerological energy with our free calculator. Get complete analysis + recommended brand colors for your company. Find the perfect startup name.";
 $page_keywords = "business numerology, startup numerology, company name numerology, numerology calculator, business numbers, brand energy, commercial numerology, startup name numerology, entrepreneur numerology, business success numbers";
 $current_page = "business";

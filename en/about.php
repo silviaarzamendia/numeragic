@@ -105,7 +105,7 @@ include 'includes/header.php';
             <p><strong>Have ideas, found a bug, or just want to share your experience?</strong></p>
             
             <ul>
-                <li><strong>Email:</strong> hola@numeragic.com</li>
+                <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Satisfaction survey:</strong> <a href="https://forms.gle/bvm5rSfdiA4Vw8oc7" target="_blank" rel="noopener">Just 2 minutes</a></li>
             </ul>
             

@@ -1,5 +1,5 @@
 <?php
-$page_title = "🚀 Elige el Nombre PERFECTO para Tu Empresa, Startup o Emprendimiento | Calculadora Gratis";
+$page_title = "Numerología para Empresas | Elige el Nombre con Mejor Energía | Numeragic";
 $page_description ="Descubre la energía numerológica de tu empresa con nuestra calculadora gratuita. Obtén análisis completo + colores recomendados para tu marca. Encuentra el nombre perfecto para tu startup.";
 $page_keywords = "numerología empresas, numerología startup, numerología emprendimiento, numerología nombres comerciales, calculadora numerología, números empresas, energía marca, numerología negocios, nombre empresa numerología, startup numerología, emprendedores numerología, emprendimiento numerología, colores empresa, colores logo";
 $current_page = "empresas";

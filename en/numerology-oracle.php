@@ -1,5 +1,5 @@
 <?php
-$page_title = "Free Numerological Oracle | Mystical Questions & Answers - Numeragic";
+$page_title = "Numerology Oracle | Free Mystical Answers to Your Questions | Numeragic";
 $page_description = "Ask the Numerology Oracle about love, work, money and more. Receive instant numerological guidance for entertainment. Try it free now!";
 $page_keywords = "mystical oracle numerology, spiritual oracle free, numerology divination free, esoteric numerology oracle, mystical questions answers, spiritual guidance entertainment, fortune oracle free";
 $current_page = "numerology-oracle";

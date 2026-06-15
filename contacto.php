@@ -48,7 +48,7 @@ include 'includes/header.php';
 
         <div class="intro-section" style="color: black;">
             <p>¿Encontraste un error, tenés una sugerencia, o simplemente querés decirnos algo? Estamos en Paraguay y leemos todos los mensajes. Respondemos en español, inglés y portugués.</p>
-            <p>También podés escribirnos directamente a <strong>hola@numeragic.com</strong></p>
+            <p>También podés escribirnos directamente a <strong>silvia.arzamendia@gmail.com</strong></p>
         </div>
 
         <div class="legal-section">
@@ -108,7 +108,8 @@ include 'includes/header.php';
         <div class="legal-section">
             <h2>Información de contacto</h2>
             <ul>
-                <li><strong>Email:</strong> hola@numeragic.com</li>
+                <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
+                <li><strong>Web:</strong> <a href="https://silviaarzamendia.com" target="_blank" rel="noopener">silviaarzamendia.com</a></li>
                 <li><strong>País:</strong> Paraguay</li>
             </ul>
         </div>

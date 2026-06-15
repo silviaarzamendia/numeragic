@@ -19,7 +19,7 @@ include 'includes/header.php';
             <ul>
                 <li><strong>Name:</strong> Numeragic Team</li>
                 <li><strong>Website:</strong> <a href="https://numeragic.com">numeragic.com</a></li>
-                <li><strong>Email:</strong> hola@numeragic.com</li>
+                <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Service:</strong> Free numerology calculators and educational content</li>
             </ul>
 
@@ -139,7 +139,7 @@ include 'includes/header.php';
             </ul>
 
             <h3>6.3 Your Rights:</h3>
-            <p>Contact <strong>hola@numeragic.com</strong> to exercise your rights of access, rectification, erasure, and portability.</p>
+            <p>Contact <strong>silvia.arzamendia@gmail.com</strong> to exercise your rights of access, rectification, erasure, and portability.</p>
         </div>
 
         <div class="legal-section">
@@ -289,7 +289,7 @@ include 'includes/header.php';
             <h3>16.1 Amicable Resolution:</h3>
             <ul>
                 <li>We encourage direct communication to resolve any issues</li>
-                <li>Contact us at: <strong>hola@numeragic.com</strong></li>
+                <li>Contact us at: <strong>silvia.arzamendia@gmail.com</strong></li>
                 <li>We will respond within 72 business hours</li>
                 <li>Most issues can be resolved through dialogue</li>
             </ul>
@@ -306,7 +306,7 @@ include 'includes/header.php';
             <h2>17. Contact</h2>
             <p>For questions about these terms and conditions:</p>
             <ul>
-                <li><strong>Email:</strong> hola@numeragic.com</li>
+                <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Subject suggested:</strong> "Terms and Conditions Inquiry"</li>
                 <li><strong>Website:</strong> <a href="/en/">numeragic.com</a></li>
             </ul>

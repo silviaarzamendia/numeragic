@@ -1,5 +1,5 @@
 <?php
-$page_title = "Life Path Number | Numerological Life Path Calculator";
+$page_title = "Life Path Number | Calculate Your Numerological Life Path for Free | Numeragic";
 $page_description = "Discover your life path number based on your birth date. Learn about your life path, main lessons, and purpose according to numerology.";
 $page_keywords = "life path number, life path numerology, birth date numerology, life lessons, life purpose numerology";
 $current_page = "life-path";

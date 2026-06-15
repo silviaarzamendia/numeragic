@@ -17,7 +17,7 @@ include 'includes/header.php';
             <p>Bem-vindo ao <strong>Numeragic</strong>, uma plataforma gratuita de calculadoras numerológicas operada pela Numeragic Team desde San Lorenzo, Paraguai.</p>
             <ul>
                 <li><strong>Site:</strong> numeragic.com</li>
-                <li><strong>Contato:</strong> hola@numeragic.com</li>
+                <li><strong>Contato:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Natureza do serviço:</strong> Ferramenta de entretenimento e autoconhecimento</li>
             </ul>
         </div>
@@ -247,7 +247,7 @@ include 'includes/header.php';
             <h2>16. Contato</h2>
             <p>Para questões sobre estes termos:</p>
             <ul>
-                <li><strong>Email:</strong> hola@numeragic.com</li>
+                <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Site:</strong> <a href="/br/">numeragic.com/br</a></li>
                 <li><strong>Resposta:</strong> Dentro de 15 dias úteis</li>
             </ul>

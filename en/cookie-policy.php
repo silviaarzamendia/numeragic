@@ -205,7 +205,7 @@ include 'includes/header.php';
                 <li>Fraud prevention</li>
             </ul>
 
-            <h3>8.3 Hostinger (Hosting):</h3>
+            <h3>8.3 InfinityFree (Hosting):</h3>
             <ul>
                 <li>Technical server cookies</li>
                 <li>Security and performance</li>
@@ -227,7 +227,7 @@ include 'includes/header.php';
             <h2>10. Contact</h2>
             <p>For questions about cookies or this policy:</p>
             <ul>
-                <li><strong>Email:</strong> hola@numeragic.com</li>
+                <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Suggested subject:</strong> "Cookie Inquiry"</li>
             </ul>
         </div>

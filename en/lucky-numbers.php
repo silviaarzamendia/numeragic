@@ -1,5 +1,5 @@
 <?php
-$page_title = "Lucky Number Calculator | Free Personal Calculator - Numeragic";
+$page_title = "Lucky Numbers | Find Your Personal Lucky Numbers for 2026 | Numeragic";
 $page_description = "Discover your personalized lucky numbers with your name and birth date. Free calculator to find your fortune code and personal lucky numbers.";
 $page_keywords = "lucky numbers, personal lucky numbers calculator, fortune numbers, numerology luck, lucky code, personal luck calculator";
 $current_page = "lucky-numbers";

@@ -7,23 +7,14 @@
     RewriteRule .* - [E=SOCIAL_BOT:1]
 </IfModule>
 
-# Activar rewrite engine
 RewriteEngine On
+RewriteBase /
 
 # ========== SISTEMA DE SHARING ==========
-# Manejar URLs compartidas: /s/ABC123 -> /s/index.php
 RewriteRule ^s/([a-zA-Z0-9]{6,10})/?$ /s/index.php [QSA,L]
-
-# Permitir acceso directo a /s/index.php (por si acaso)
 RewriteRule ^s/?$ /s/index.php [QSA,L]
 
-# ========== NUEVOS REDIRECTS PARA GOOGLE SEARCH CONSOLE ==========
-# 1. HTTPS y www redirects (siempre primero)
-RewriteCond %{HTTPS} off [OR]
-RewriteCond %{HTTP_HOST} ^www\. [NC]
-RewriteRule ^(.*)$ https://numeragic.com/$1 [R=301,L]
-
-# 2. Redirects de URLs con errores en Google Search Console
+# ========== REDIRECTS PARA GOOGLE SEARCH CONSOLE ==========
 RewriteRule ^cookie-policy$ /politica-cookies [R=301,L]
 RewriteRule ^en/oraculo-numerologia$ /en/numerology-oracle [R=301,L]
 RewriteRule ^br/numero-vida$ /br/caminho-vida [R=301,L]
@@ -46,94 +37,89 @@ RewriteRule ^wp-.*\.php$ / [R=301,L]
 RewriteRule ^admin/.*$ / [R=301,L]
 RewriteRule ^administrator/.*$ / [R=301,L]
 
-# 2. Redirect /en sin slash a /en/ 
+# Redirect /en sin slash a /en/
 RewriteRule ^en$ /en/ [R=301,L]
 
-# 3. Redirect old números de suerte page to new home
-
-# 4. Blog redirects
+# Blog redirects
 RewriteRule ^blog/index\.php$ /blog/ [R=301,L]
 RewriteRule ^blog/index$ /blog/ [R=301,L]
 RewriteRule ^blog$ /blog/ [R=301,L]
 
-# 5. Index.php redirects (español e inglés)
+# Index.php redirects
 RewriteRule ^index\.php$ / [R=301,L]
 RewriteRule ^en/index\.php$ /en/ [R=301,L]
 RewriteRule ^index$ / [R=301,L]
 RewriteRule ^en/index$ /en/ [R=301,L]
 RewriteRule ^br/index$ /br/ [R=301,L]
-# ========== REDIRECTS PARA URLs INCORRECTAS EN INGLÉS ==========
-# Redirect de términos en español a inglés correcto
-RewriteRule ^en/blog/empresas-exitosas-numerologia-apple-google/?$ /en/blog/successful-companies-numerology-apple-google [R=301,L]
 
-# Redirect específico: aviso-legal EN → ES
+# ========== REDIRECTS PARA URLs INCORRECTAS EN INGLÉS ==========
+RewriteRule ^en/blog/empresas-exitosas-numerologia-apple-google/?$ /en/blog/successful-companies-numerology-apple-google [R=301,L]
 RewriteRule ^en/aviso-legal/?$ /aviso-legal [R=301,L]
 RewriteRule ^en/empresas/?$ /en/business [R=301,L]
-
-# Redirect de business (sin idioma) a versión inglesa
 RewriteRule ^business/?$ /en/business [R=301,L]
-
-# Redirect de blog posts en inglés (sin /en/) a versión inglesa
 RewriteRule ^blog/numbers-that-attract-love-lasting-relationships/?$ /en/blog/numbers-that-attract-love-lasting-relationships [R=301,L]
-
 
 RewriteRule ^en/blog/numerological-analysis-donald-trump-business-empire/?$ /en/blog/ [R=301,L]
 RewriteRule ^br/blog/analise-numerologica-donald-trump-imperio-empresarial/?$ /br/blog/ [R=301,L]
 RewriteRule ^blog/analisis-numerologico-donald-trump-imperio-empresarial/?$ /blog/ [R=301,L]
 
-
-# Otros redirects similares que podrías necesitar
 RewriteRule ^en/politica-privacidad/?$ /en/privacy-policy [R=301,L]
 RewriteRule ^en/terminos-uso/?$ /en/terms-of-use [R=301,L]
 RewriteRule ^en/terms-conditions/?$ /en/terms-of-use [R=301,L]
 RewriteRule ^en/politica-cookies/?$ /en/cookie-policy [R=301,L]
-# ========== FIN NUEVOS REDIRECTS ==========
 
 # ========== EXCEPCIÓN PARA ARCHIVOS XML Y TXT ==========
-# Permitir archivos XML (sitemaps, feeds, etc.) y TXT (robots.txt)
 RewriteCond %{REQUEST_FILENAME} \.(xml|txt)$ [NC]
 RewriteRule ^.*$ - [L]
 
+# ========== BLOG DINÁMICO ESPAÑOL ==========
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^blog/([^/]+)/?$ /blog/post.php [QSA,L]
+
+# ========== BLOG DINÁMICO INGLÉS ==========
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^en/blog/([^/]+)/?$ /en/blog/post.php [QSA,L]
+
+# ========== BLOG DINÁMICO PORTUGUÉS ==========
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^br/blog/([^/]+)/?$ /br/blog/post.php [QSA,L]
+
 # ========== MANEJO DE EXTENSIONES PHP ==========
-# Remover la extensión .php de las URLs
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^([^\.]+)$ $1.php [NC,L]
 
-# Redireccionar URLs con .php a versión sin extensión (para evitar contenido duplicado)
 RewriteCond %{THE_REQUEST} /([^.]+)\.php [NC]
 RewriteRule ^ /%1 [NC,L,R=301]
 
-# ========== CONFIGURACIONES DE SEGURIDAD Y PERFORMANCE ==========
-# Ocultar información del servidor
-ServerSignature Off
+# ========== SEGURIDAD ==========
+# ServerSignature Off  # no permitido en InfinityFree
 
-# Prevenir acceso a archivos sensibles
 <Files ~ "^\.">
     Order allow,deny
     Deny from all
 </Files>
 
-# Headers de seguridad optimizados para bots sociales
+# ========== HEADERS DE SEGURIDAD ==========
 <IfModule mod_headers.c>
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-XSS-Protection "1; mode=block"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
-    # NUEVO: Headers CORS para imágenes OG (soluciona ERR_BLOCKED_BY_ORB)
     <FilesMatch "\.(avif|jpg|jpeg|png|gif|webp)$">
         Header always set Access-Control-Allow-Origin "*"
         Header always set Access-Control-Allow-Methods "GET"
         Header always set Access-Control-Allow-Headers "Accept, Accept-Language, Content-Language, Content-Type"
         Header always set Cross-Origin-Resource-Policy "cross-origin"
     </FilesMatch>
-    
-    # X-Frame-Options condicional - más permisivo para bots sociales
     SetEnvIf User-Agent "facebookexternalhit|Twitterbot|LinkedInBot|Googlebot" social_bot
     Header always set X-Frame-Options "SAMEORIGIN" env=!social_bot
     Header always unset X-Frame-Options env=social_bot
 </IfModule>
 
-# Configurar compresión (mejora velocidad)
+# ========== COMPRESIÓN ==========
 <IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE text/plain
     AddOutputFilterByType DEFLATE text/html
@@ -146,7 +132,7 @@ ServerSignature Off
     AddOutputFilterByType DEFLATE application/x-javascript
 </IfModule>
 
-# Configurar cache para archivos estáticos
+# ========== CACHE ==========
 <IfModule mod_expires.c>
     ExpiresActive On
     ExpiresByType text/css "access plus 1 month"
@@ -170,14 +156,3 @@ ServerSignature Off
     ExpiresByType text/x-cross-domain-policy "access plus 1 week"
     ExpiresByType image/avif "access plus 1 month"
 </IfModule>
-# ========== BLOG DINÁMICO ESPAÑOL ==========
-# Redirigir URLs del blog español a post.php
-RewriteRule ^blog/([^/]+)/?$ /blog/post.php [QSA,L]
-
-# ========== BLOG DINÁMICO INGLÉS ==========
-# Redirigir URLs del blog inglés a post.php
-RewriteRule ^en/blog/([^/]+)/?$ /en/blog/post.php [QSA,L]
-
-# ========== BLOG DINÁMICO PORTUGUÉS ==========
-# Redirigir URLs del blog portugués a post.php
-RewriteRule ^br/blog/([^/]+)/?$ /br/blog/post.php [QSA,L]

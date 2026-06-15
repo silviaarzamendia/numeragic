@@ -1,4 +1,6 @@
 .DS_Store
+*.sql
+*.zip
 sitemap.xml
 sitemap-es.xml
 sitemap-en.xml
@@ -6,3 +8,13 @@ sitemap-br.xml
 config/smtp.php
 vendor/
 composer.lock
+
+# Archivos temporales y backups
+.htaccessBAK
+.claude/
+
+# Sesiones PHP
+cache/sessions/
+
+# Imágenes subidas por el admin (se gestionan por FTP/hosting)
+images/blog/

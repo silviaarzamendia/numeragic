@@ -8,9 +8,9 @@
 
 // Configuración de la base de datos
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'u763283130_numeragic_blog');
-define('DB_USER', 'u763283130_numeragic_user');
-define('DB_PASS', '61Fu>81ih8>Y');
+define('DB_NAME', 'numepxzv_numebd');
+define('DB_USER', 'numepxzv_numuser');
+define('DB_PASS', 'SZ-3PT^nMrv2[T{~');
 define('DB_CHARSET', 'utf8mb4');
 
 // Configuración del sistema
@@ -36,9 +36,9 @@ define('CACHE_LIFETIME', 3600); // 1 hora
 define('CACHE_PATH', $_SERVER['DOCUMENT_ROOT'] . '/cache/blog/');
 
 // También agregar configuración de PHP para sesiones largas:
-ini_set('session.gc_maxlifetime', ADMIN_SESSION_LIFETIME);
-ini_set('session.cookie_lifetime', ADMIN_SESSION_LIFETIME);
-ini_set('max_execution_time', 300); // 5 minutos para scripts largos
+// ini_set('session.gc_maxlifetime', ADMIN_SESSION_LIFETIME);
+// ini_set('session.cookie_lifetime', ADMIN_SESSION_LIFETIME);
+// ini_set('max_execution_time', 300); // 5 minutos para scripts largos
 
 // Timezone
 date_default_timezone_set('America/Asuncion');

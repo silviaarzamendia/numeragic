@@ -18,7 +18,7 @@ include 'includes/header.php';
                 <ul>
                     <li><strong>Name:</strong> Numeragic Team</li>
                     <li><strong>Website:</strong> numeragic.com</li>
-                    <li><strong>Contact email:</strong> hola@numeragic.com</li>
+                    <li><strong>Contact email:</strong> silvia.arzamendia@gmail.com</li>
                     <li><strong>Location:</strong> San Lorenzo, Paraguay</li>
                     <li><strong>Nature:</strong> Individual - Freelancer</li>
                     <li><strong>Activity:</strong> Development of digital tools for self-knowledge and entertainment</li>
@@ -78,7 +78,7 @@ include 'includes/header.php';
             <ul>
                 <li><strong>Google Analytics:</strong> Property of Google LLC</li>
                 <li><strong>Google AdSense:</strong> Property of Google LLC</li>
-                <li><strong>Hosting:</strong> Services provided by Hostinger (Brazil)</li>
+                <li><strong>Hosting:</strong> Services provided by InfinityFree (United States)</li>
                 <li><strong>DNS:</strong> Cloudflare</li>
             </ul>
 
@@ -138,7 +138,7 @@ include 'includes/header.php';
             </ul>
 
             <h3>6.3 Your Rights:</h3>
-            <p>Contact <strong>hola@numeragic.com</strong> to exercise your rights of access, rectification, erasure and portability over the data we do store (newsletter and inquiry emails).</p>
+            <p>Contact <strong>silvia.arzamendia@gmail.com</strong> to exercise your rights of access, rectification, erasure and portability over the data we do store (newsletter and inquiry emails).</p>
         </div>
 
         <div class="legal-section">
@@ -236,7 +236,7 @@ include 'includes/header.php';
             <h3>12.1 Contact information:</h3>
             <div class="contact-info">
                 <ul>
-                    <li><strong>📧 Main email:</strong> hola@numeragic.com</li>
+                    <li><strong>📧 Main email:</strong> silvia.arzamendia@gmail.com</li>
                     <li><strong>🌐 Website:</strong> numeragic.com</li>
                     <li><strong>📍 Location:</strong> San Lorenzo, Paraguay</li>
                 </ul>

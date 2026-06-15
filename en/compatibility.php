@@ -1,5 +1,5 @@
 <?php
-$page_title = "Numerology Compatibility | Calculate Numerology Compatibility Between People";
+$page_title = "Numerology Compatibility | Discover if You and Your Partner Are Meant to Be | Numeragic";
 $page_description = "Discover numerological compatibility between two people. Detailed analysis of relationships, partnerships, and bonds according to numerology.";
 $page_keywords = "numerology compatibility, compatible numbers, numerology relationships, couple compatibility numerology, business partners numerology, relationship analysis";
 $current_page = "compatibility";

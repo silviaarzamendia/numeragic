@@ -1,5 +1,5 @@
 <?php
-$page_title = "Oráculo Numerológico Gratuito | Perguntas e Respostas Místicas - Numeragic";
+$page_title = "Oráculo Numerológico | Respostas Místicas para suas Perguntas | Numeragic";
 $page_description = "Pergunte ao Oráculo da Numerologia sobre amor, trabalho, dinheiro e mais. Receba orientação numerológica instantânea para entretenimento. Experimente grátis agora!";
 $page_keywords = "oráculo místico numerologia, oráculo espiritual grátis, numerologia divinação grátis, oráculo esotérico numerologia, perguntas místicas respostas, orientação espiritual entretenimento, oráculo da sorte grátis";
 $current_page = "oraculo-numerologia";

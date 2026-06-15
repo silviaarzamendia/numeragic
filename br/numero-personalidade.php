@@ -1,5 +1,5 @@
 <?php
-$page_title = "Número da Personalidade | Calculadora de Imagem Exterior Numerológica";
+$page_title = "Número da Personalidade | Conheça sua Imagem Exterior Numerológica | Numeragic";
 $page_description = "Descubra seu número da personalidade baseado nas consoantes do seu nome. Saiba como os outros te percebem e sua imagem exterior segundo a numerologia.";
 $page_keywords = "número personalidade, imagem exterior numerologia, consoantes nome, percepção outros numerologia, personalidade exterior";
 $current_page = "numero-personalidade";

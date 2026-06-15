@@ -17,7 +17,7 @@ include 'includes/header.php';
             <p>Bienvenido a <strong>Numeragic</strong>, una plataforma gratuita de calculadoras numerológicas operada por Numeragic Team desde San Lorenzo, Paraguay.</p>
             <ul>
                 <li><strong>Sitio web:</strong> numeragic.com</li>
-                <li><strong>Contacto:</strong> hola@numeragic.com</li>
+                <li><strong>Contacto:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Naturaleza del servicio:</strong> Herramienta de entretenimiento y autoconocimiento</li>
             </ul>
         </div>
@@ -248,7 +248,7 @@ include 'includes/header.php';
             
             <h3>Para consultas sobre estos términos:</h3>
             <ul>
-                <li><strong>Email principal:</strong> hola@numeragic.com</li>
+                <li><strong>Email principal:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Asunto sugerido:</strong> "Consulta sobre Términos de Uso"</li>
                 <li><strong>Tiempo de respuesta:</strong> Hasta 5 días hábiles</li>
             </ul>
@@ -299,7 +299,7 @@ include 'includes/header.php';
             <h2>📞 ¿Tienes Preguntas?</h2>
             <p>Si tienes dudas sobre estos términos o necesitas aclaraciones, no dudes en contactarnos:</p>
             <div class="contact-info">
-                <p><strong>📧 Email:</strong> hola@numeragic.com</p>
+                <p><strong>📧 Email:</strong> silvia.arzamendia@gmail.com</p>
                 <p><strong>🌐 Sitio web:</strong> <a href="/">numeragic.com</a></p>
                 <p><strong>📍 Ubicación:</strong> San Lorenzo, Paraguay</p>
             </div>
