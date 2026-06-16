@@ -228,7 +228,7 @@ include 'includes/header.php';
                                 }
                             ?>');"></div>
                             <div class="blog-content">
-                                <?php if ($post['category_name']): ?>
+                                <?php if ($post['category_name'] ?? null): ?>
                                     <span class="blog-category"><?php echo htmlspecialchars($post['category_name']); ?></span>
                                 <?php endif; ?>
                                 <h3 class="blog-title"><?php echo htmlspecialchars($post['title']); ?></h3>
