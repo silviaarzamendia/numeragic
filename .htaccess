@@ -8,7 +8,7 @@
 </IfModule>
 
 RewriteEngine On
-RewriteBase /
+RewriteBase /numeragic/
 
 # ========== SISTEMA DE SHARING ==========
 RewriteRule ^s/([a-zA-Z0-9]{6,10})/?$ /s/index.php [QSA,L]
