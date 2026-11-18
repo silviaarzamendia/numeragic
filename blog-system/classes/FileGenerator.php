@@ -41,9 +41,12 @@ class FileGenerator {
             
             // Generar redirects
             $this->generateRedirects($post);
-            
+
+            // ✅ NUEVO: Actualizar sitemaps automáticamente
+            $this->updateSitemaps();
+
             logActivity('files_generated', "Archivos generados para post ID: $post_id");
-            
+
             return ['success' => true, 'message' => 'Archivos generados exitosamente'];
             
         } catch (Exception $e) {
@@ -829,14 +832,43 @@ private function getBlogIndexDescription($lang) {
             
             // Limpiar archivos obsoletos
             $this->cleanupObsoleteFiles();
-            
+
+            // ✅ NUEVO: Actualizar sitemaps tras regeneración completa
+            $this->updateSitemaps();
+
             logActivity('full_regeneration', "Regeneración completa del blog completada");
-            
+
             return ['success' => true, 'message' => 'Todos los archivos regenerados exitosamente'];
             
         } catch (Exception $e) {
             error_log("Error in full regeneration: " . $e->getMessage());
             return ['success' => false, 'message' => 'Error en la regeneración: ' . $e->getMessage()];
+        }
+    }
+
+    /**
+     * ✅ NUEVO: Actualizar sitemaps automáticamente
+     */
+    private function updateSitemaps() {
+        try {
+            // Cargar SitemapGenerator si no está cargado
+            if (!class_exists('SitemapGenerator')) {
+                require_once __DIR__ . '/SitemapGenerator.php';
+            }
+
+            $sitemap_generator = new SitemapGenerator();
+            $result = $sitemap_generator->generateAllSitemaps();
+
+            if ($result['success']) {
+                logActivity('sitemap_updated', 'Sitemaps actualizados tras publicación de post');
+            }
+
+            return $result;
+
+        } catch (Exception $e) {
+            error_log("Error updating sitemaps: " . $e->getMessage());
+            // No fallar la generación de archivos si falla el sitemap
+            return ['success' => false, 'message' => 'Error al actualizar sitemaps: ' . $e->getMessage()];
         }
     }
 }

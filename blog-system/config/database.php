@@ -7,16 +7,18 @@
  */
 
 // Configuración de la base de datos
+// ⚠️ IMPORTANTE: Cambiar estas credenciales por las de tu hosting
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'numepxzv_numebd');
-define('DB_USER', 'numepxzv_numuser');
-define('DB_PASS', 'SZ-3PT^nMrv2[T{~');
+define('DB_NAME', 'TU_NOMBRE_BD');  // ← Cambiar por tu BD en cPanel
+define('DB_USER', 'TU_USUARIO_BD'); // ← Cambiar por tu usuario
+define('DB_PASS', 'TU_PASSWORD_BD'); // ← Cambiar por tu password
 define('DB_CHARSET', 'utf8mb4');
 
 // Configuración del sistema
 define('ADMIN_URL', '/numad/');
 define('BLOG_SYSTEM_PATH', '/blog-system/');
-define('SITE_URL', 'https://numeragic.com');
+define('SITE_URL', 'https://silviaarzamendia.com/numeragic');
+define('BASE_PATH', '/numeragic'); // ✅ NUEVO: Base path para subdirectorio
 
 // Configuración de seguridad
 define('ADMIN_SESSION_NAME', 'numeragic_admin_session');

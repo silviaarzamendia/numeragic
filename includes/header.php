@@ -1,3 +1,7 @@
+<?php
+// Cargar funciones helper
+require_once __DIR__ . '/functions.php';
+?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -37,12 +41,12 @@
     <meta name="author" content="Numeragic">
     <meta name="robots" content="index, follow">
     
-    <link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
-    <link rel="shortcut icon" href="/images/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="<?php echo image_url('favicon-96x96.png'); ?>" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="<?php echo image_url('favicon.svg'); ?>" />
+    <link rel="shortcut icon" href="<?php echo image_url('favicon.ico'); ?>" />
+    <link rel="apple-touch-icon" sizes="180x180" href="<?php echo image_url('apple-touch-icon.png'); ?>" />
     <meta name="apple-mobile-web-app-title" content="Numeragic" />
-    <link rel="manifest" href="/images/site.webmanifest" />
+    <link rel="manifest" href="<?php echo image_url('site.webmanifest'); ?>" />
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -50,7 +54,7 @@
     <meta property="og:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerología para nombres, empresas y compatibilidad de pareja. Descubre tu energía numerológica al instante.'; ?>">
     <meta property="og:url" content="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
     <meta property="og:site_name" content="Numeragic">
-    <meta property="og:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image2.jpg'; ?>">
+    <meta property="og:image" content="<?php echo isset($og_image) ? $og_image : site_url('/images/og-image2.jpg'); ?>">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
@@ -61,13 +65,13 @@
     <meta name="twitter:title" content="<?php echo isset($page_title) ? $page_title : 'Calculadora de Numerología Gratis | Nombre, Empresa, Pareja - Numeragic'; ?>">
     <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerología para nombres, empresas y compatibilidad de pareja. Descubre tu energía numerológica al instante.'; ?>">
     <meta property="og:locale:alternate" content="en_US">
-    <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image2.jpg'; ?>">
+    <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : site_url('/images/og-image2.jpg'); ?>">
     
     <!-- Alternate language versions - CORREGIDO -->
-    <link rel="alternate" hreflang="es" href="<?php echo 'https://numeragic.com' . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
-    <link rel="alternate" hreflang="en" href="<?php echo 'https://numeragic.com' . strtok(getCurrentPageEnglishUrl(), '?'); ?>">
-    <link rel="alternate" hreflang="pt-BR" href="<?php echo 'https://numeragic.com' . strtok(getCurrentPageBrazilianUrl(), '?'); ?>">
-    <link rel="alternate" hreflang="x-default" href="<?php echo 'https://numeragic.com' . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
+    <link rel="alternate" hreflang="es" href="<?php echo SITE_URL . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
+    <link rel="alternate" hreflang="en" href="<?php echo SITE_URL . strtok(getCurrentPageEnglishUrl(), '?'); ?>">
+    <link rel="alternate" hreflang="pt-BR" href="<?php echo SITE_URL . strtok(getCurrentPageBrazilianUrl(), '?'); ?>">
+    <link rel="alternate" hreflang="x-default" href="<?php echo SITE_URL . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
     
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -109,8 +113,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=4.11">
-    <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.9">
+    <link rel="stylesheet" href="<?php echo asset('css/styles.css?v=4.11'); ?>">
+    <link rel="stylesheet" href="<?php echo asset('css/blog-nuevo.css?v=1.9'); ?>">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -140,65 +144,65 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <nav class="main-nav">
         <div class="nav-container">
             <div class="nav-logo">
-                <a href="/" title="Ir a la página principal de Numeragic - Calculadora de numerología">
-                    <img src="/images/logo-numeragic.svg" 
-                         alt="Numeragic - Números de la Suerte y Calculadoras de Numerología" 
+                <a href="<?php echo base_url('/'); ?>" title="Ir a la página principal de Numeragic - Calculadora de numerología">
+                    <img src="<?php echo image_url('logo-numeragic.svg'); ?>"
+                         alt="Numeragic - Números de la Suerte y Calculadoras de Numerología"
                          class="logo">
                 </a>
             </div>
             <div class="nav-menu" id="navMenu">
-                <a href="/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
-                    <span class="nav-icon"><img src="/images/inicio.svg" /></span>
+                <a href="<?php echo base_url("/"); ?>" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
+                    <span class="nav-icon"><img src="<?php echo image_url("inicio.svg"); ?>"</span>
                     <span class="nav-text">Inicio</span>
                 </a>
-               <a href="/empresas" class="nav-link <?php echo ($current_page == 'empresas') ? 'active' : ''; ?>">
-                    <span class="nav-icon"><img src="/images/empresas.svg" /></span>
+               <a href="<?php echo base_url("/empresas"); ?>" class="nav-link <?php echo ($current_page == 'empresas') ? 'active' : ''; ?>">
+                    <span class="nav-icon"><img src="<?php echo image_url("empresas.svg"); ?>"</span>
                     <span class="nav-text">Empresas</span>
                 </a>
-                <a href="/numeros-suerte" class="nav-link <?php echo ($current_page == 'numeros-suerte') ? 'active' : ''; ?>">
-                    <span class="nav-icon"><img src="/images/suerte.svg" /></span>
+                <a href="<?php echo base_url("/numeros-suerte"); ?>" class="nav-link <?php echo ($current_page == 'numeros-suerte') ? 'active' : ''; ?>">
+                    <span class="nav-icon"><img src="<?php echo image_url("suerte.svg"); ?>"</span>
                     <span class="nav-text">Suerte</span>
                     </a>
                     
-                <a href="/nombres-personales" class="nav-link <?php echo ($current_page == 'nombres-personales') ? 'active' : ''; ?>">
-                    <span class="nav-icon"><img src="/images/nombres.svg" /></span>
+                <a href="<?php echo base_url("/nombres-personales"); ?>" class="nav-link <?php echo ($current_page == 'nombres-personales') ? 'active' : ''; ?>">
+                    <span class="nav-icon"><img src="<?php echo image_url("nombres.svg"); ?>"</span>
                     <span class="nav-text">Nombres</span>
                 </a>
-                <a href="/numero-vida" class="nav-link <?php echo ($current_page == 'numero-vida') ? 'active' : ''; ?>">
-                    <span class="nav-icon"><img src="/images/camino.svg" /></span>
+                <a href="<?php echo base_url("/numero-vida"); ?>" class="nav-link <?php echo ($current_page == 'numero-vida') ? 'active' : ''; ?>">
+                    <span class="nav-icon"><img src="<?php echo image_url("camino.svg"); ?>"</span>
                     <span class="nav-text">Vida</span>
                 </a>
-                <a href="/numero-personalidad" class="nav-link <?php echo ($current_page == 'numero-personalidad') ? 'active' : ''; ?>">
-                    <span class="nav-icon"><img src="/images/personalidad.svg" /></span>
+                <a href="<?php echo base_url("/numero-personalidad"); ?>" class="nav-link <?php echo ($current_page == 'numero-personalidad') ? 'active' : ''; ?>">
+                    <span class="nav-icon"><img src="<?php echo image_url("personalidad.svg"); ?>"</span>
                     <span class="nav-text">Personalidad</span>
                 </a>
-                <a href="/compatibilidad" class="nav-link <?php echo ($current_page == 'compatibilidad') ? 'active' : ''; ?>">
-                    <span class="nav-icon"><img src="/images/compatibilidad.svg" /></span>
+                <a href="<?php echo base_url("/compatibilidad"); ?>" class="nav-link <?php echo ($current_page == 'compatibilidad') ? 'active' : ''; ?>">
+                    <span class="nav-icon"><img src="<?php echo image_url("compatibilidad.svg"); ?>"</span>
                     <span class="nav-text">Compatibilidad</span>
                 </a>
-                 <a href="/tarot" class="nav-link <?php echo ($current_page == 'tarot') ? 'active' : ''; ?>">
-                    <span class="nav-icon"><img src="/images/tarot.svg" /></span>
+                 <a href="<?php echo base_url("/tarot"); ?>" class="nav-link <?php echo ($current_page == 'tarot') ? 'active' : ''; ?>">
+                    <span class="nav-icon"><img src="<?php echo image_url("tarot.svg"); ?>"</span>
                     <span class="nav-text">Tarot</span>
                 </a>
                 
                 
-                <a href="/blog" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
-                    <span class="nav-icon"><img src="/images/blog.svg" /></span>
+                <a href="<?php echo base_url("/blog"); ?>" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
+                    <span class="nav-icon"><img src="<?php echo image_url("blog.svg"); ?>"</span>
                     <span class="nav-text">Blog</span>
                 </a>
                 
                 <!-- Selector de idiomas -->
                 <div class="language-selector">
                     <a href="<?php echo getCurrentPageEnglishUrl(); ?>" class="language-link" title="English version">
-                        <span class="flag-icon"><img src="/images/en.svg" /></span>
+                        <span class="flag-icon"><img src="<?php echo image_url("en.svg"); ?>"</span>
                         <span class="lang-text">EN</span>
                     </a>
                     <a href="<?php echo getCurrentPageSpanishUrl(); ?>" class="language-link active" title="Versión en español">
-                        <span class="flag-icon"><img src="/images/es.svg" /></span>
+                        <span class="flag-icon"><img src="<?php echo image_url("es.svg"); ?>"</span>
                         <span class="lang-text">ES</span>
                     </a>
                     <a href="<?php echo getCurrentPageBrazilianUrl(); ?>" class="language-link" title="Versão em português">
-                        <span class="flag-icon"><img src="/images/br.svg" /></span>
+                        <span class="flag-icon"><img src="<?php echo image_url("br.svg"); ?>"</span>
                         <span class="lang-text">BR</span>
                     </a>
                 </div>
