@@ -18,6 +18,7 @@ define('DB_CHARSET', 'utf8mb4');
 define('ADMIN_URL', '/numad/');
 define('BLOG_SYSTEM_PATH', '/blog-system/');
 define('SITE_URL', 'https://silviaarzamendia.com/numeragic');
+define('BASE_PATH', '/numeragic'); // ✅ NUEVO: Base path para subdirectorio
 
 // Configuración de seguridad
 define('ADMIN_SESSION_NAME', 'numeragic_admin_session');
