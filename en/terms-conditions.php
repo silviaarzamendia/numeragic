@@ -121,7 +121,7 @@ include 'includes/header.php';
 
         <div class="legal-section">
             <h2>6. Personal Data Protection</h2>
-            <p>Personal data processing is governed by our <a href="/en/privacy-policy">Privacy Policy</a>. Key points:</p>
+            <p>Personal data processing is governed by our <a href="<?php echo base_url('/en/privacy-policy'); ?>">Privacy Policy</a>. Key points:</p>
             
             <h3>6.1 Data We DO NOT Store:</h3>
             <ul>
@@ -144,7 +144,7 @@ include 'includes/header.php';
 
         <div class="legal-section">
             <h2>7. Cookies and Tracking Technologies</h2>
-            <p>We use cookies to improve your experience. Complete details in our <a href="/en/cookie-policy">Cookie Policy</a>.</p>
+            <p>We use cookies to improve your experience. Complete details in our <a href="<?php echo base_url('/en/cookie-policy'); ?>">Cookie Policy</a>.</p>
             
             <h3>7.1 Types of Cookies:</h3>
             <ul>
@@ -216,7 +216,7 @@ include 'includes/header.php';
 
         <div class="legal-section">
             <h2>11. Privacy and Data</h2>
-            <p>Data processing is governed by our <a href="/en/privacy-policy">Privacy Policy</a>. Key points:</p>
+            <p>Data processing is governed by our <a href="<?php echo base_url('/en/privacy-policy'); ?>">Privacy Policy</a>. Key points:</p>
             <ul>
                 <li>We do not store calculation results</li>
                 <li>We use Google Analytics for analysis</li>
@@ -308,7 +308,7 @@ include 'includes/header.php';
             <ul>
                 <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Subject suggested:</strong> "Terms and Conditions Inquiry"</li>
-                <li><strong>Website:</strong> <a href="/en/">numeragic.com</a></li>
+                <li><strong>Website:</strong> <a href="<?php echo base_url('/en/'); ?>">numeragic.com</a></li>
             </ul>
         </div>
 

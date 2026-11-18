@@ -116,7 +116,7 @@ include 'includes/header.php';
 
         <div class="legal-section">
             <h2>7. Privacy and Data</h2>
-            <p>Data processing is governed by our <a href="/en/privacy-policy">Privacy Policy</a>. Key points:</p>
+            <p>Data processing is governed by our <a href="<?php echo base_url('/en/privacy-policy'); ?>">Privacy Policy</a>. Key points:</p>
             <ul>
                 <li>We do not store calculation results</li>
                 <li>We use Google Analytics for analysis</li>
@@ -300,7 +300,7 @@ include 'includes/header.php';
             <p>If you have doubts about these terms or need clarifications, don't hesitate to contact us:</p>
             <div class="contact-info">
                 <p><strong>📧 Email:</strong> silvia.arzamendia@gmail.com</p>
-                <p><strong>🌐 Website:</strong> <a href="/en/">numeragic.com</a></p>
+                <p><strong>🌐 Website:</strong> <a href="<?php echo base_url('/en/'); ?>">numeragic.com</a></p>
                 <p><strong>📍 Location:</strong> San Lorenzo, Paraguay</p>
             </div>
         </div>

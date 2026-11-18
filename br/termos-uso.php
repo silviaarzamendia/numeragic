@@ -116,7 +116,7 @@ include 'includes/header.php';
 
         <div class="legal-section">
             <h2>7. Privacidade e Dados</h2>
-            <p>O tratamento de dados é regido por nossa <a href="/br/politica-privacidade">Política de Privacidade</a>. Pontos-chave:</p>
+            <p>O tratamento de dados é regido por nossa <a href="<?php echo base_url('/br/politica-privacidade'); ?>">Política de Privacidade</a>. Pontos-chave:</p>
             <ul>
                 <li>Não armazenamos resultados de cálculos</li>
                 <li>Usamos Google Analytics para análise</li>
@@ -248,7 +248,7 @@ include 'includes/header.php';
             <p>Para questões sobre estes termos:</p>
             <ul>
                 <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
-                <li><strong>Site:</strong> <a href="/br/">numeragic.com/br</a></li>
+                <li><strong>Site:</strong> <a href="<?php echo base_url('/br/'); ?>">numeragic.com/br</a></li>
                 <li><strong>Resposta:</strong> Dentro de 15 dias úteis</li>
             </ul>
         </div>

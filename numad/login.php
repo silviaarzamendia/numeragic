@@ -277,7 +277,7 @@ $csrf_token = generateCSRFToken();
         </form>
         
         <div class="footer-links">
-            <a href="/">← Volver al sitio principal</a>
+            <a href="<?php echo base_url('/'); ?>">← Volver al sitio principal</a>
         </div>
         
         <div class="security-info">

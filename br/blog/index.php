@@ -56,10 +56,10 @@ include '../includes/header.php';
     <!-- Filtros por categoria e nuvem de tags -->
     <div class="blog-filters">
         <div class="category-filters">
-            <a href="/br/blog/" class="filter-btn <?php echo !$filter_categoria && !$filter_tag ? 'active' : ''; ?>">Todos</a>
+            <a href="<?php echo base_url('/br/blog/'); ?>" class="filter-btn <?php echo !$filter_categoria && !$filter_tag ? 'active' : ''; ?>">Todos</a>
             <?php foreach ($all_categories as $cat): ?>
                 <?php if ($cat['post_count'] > 0): ?>
-                <a href="/br/blog/?categoria=<?php echo htmlspecialchars($cat['slug_br']); ?>"
+                <a href="<?php echo base_url('/br/blog/?categoria=<?php echo htmlspecialchars($cat['slug_br']); ?>'); ?>"
                    class="filter-btn <?php echo $filter_categoria === $cat['slug_br'] ? 'active' : ''; ?>">
                     <?php echo htmlspecialchars($cat['name_br']); ?>
                     <span class="filter-count">(<?php echo $cat['post_count']; ?>)</span>
@@ -73,7 +73,7 @@ include '../includes/header.php';
         ?>
         <div class="tag-cloud">
             <?php foreach ($tags_with_posts as $tag): ?>
-            <a href="/br/blog/?tag=<?php echo htmlspecialchars($tag['slug_br']); ?>"
+            <a href="<?php echo base_url('/br/blog/?tag=<?php echo htmlspecialchars($tag['slug_br']); ?>'); ?>"
                class="tag-btn <?php echo $filter_tag === $tag['slug_br'] ? 'active' : ''; ?>">
                 <?php echo htmlspecialchars($tag['name_br']); ?>
             </a>
@@ -86,7 +86,7 @@ include '../includes/header.php';
     <?php if (empty($posts)): ?>
         <div class="no-posts">
             <p>Nenhum artigo nesta categoria ainda.</p>
-            <a href="/br/blog/" class="btn btn-primary">Ver todos os artigos</a>
+            <a href="<?php echo base_url('/br/blog/'); ?>" class="btn btn-primary">Ver todos os artigos</a>
         </div>
     <?php else: ?>
         <div class="articles-grid">
@@ -115,7 +115,7 @@ include '../includes/header.php';
                             </p>
                         <?php endif; ?>
                         <div class="article-meta">
-                            <span style="display: flex; align-items: center;"><img src="/images/calendar.png" style="width: 20px" /> <?php
+                            <span style="display: flex; align-items: center;"><img src="<?php echo image_url('calendar.png'); ?>" style="width: 20px" /> <?php
                                 $meses = [
                                     1 => 'Janeiro', 2 => 'Fevereiro', 3 => 'Março', 4 => 'Abril',
                                     5 => 'Maio', 6 => 'Junho', 7 => 'Julho', 8 => 'Agosto',
@@ -134,19 +134,19 @@ include '../includes/header.php';
         <?php if ($total_pages > 1): ?>
             <nav class="pagination">
                 <?php if ($page > 1): ?>
-                    <a href="/br/blog/?page=<?php echo $page - 1; ?>" class="pagination-prev">← Anterior</a>
+                    <a href="<?php echo base_url('/br/blog/?page=<?php echo $page - 1; ?>'); ?>" class="pagination-prev">← Anterior</a>
                 <?php endif; ?>
 
                 <?php for ($i = 1; $i <= $total_pages; $i++): ?>
                     <?php if ($i === $page): ?>
                         <span class="pagination-current"><?php echo $i; ?></span>
                     <?php else: ?>
-                        <a href="/br/blog/?page=<?php echo $i; ?>"><?php echo $i; ?></a>
+                        <a href="<?php echo base_url('/br/blog/?page=<?php echo $i; ?>'); ?>"><?php echo $i; ?></a>
                     <?php endif; ?>
                 <?php endfor; ?>
 
                 <?php if ($page < $total_pages): ?>
-                    <a href="/br/blog/?page=<?php echo $page + 1; ?>" class="pagination-next">Próximo →</a>
+                    <a href="<?php echo base_url('/br/blog/?page=<?php echo $page + 1; ?>'); ?>" class="pagination-next">Próximo →</a>
                 <?php endif; ?>
             </nav>
         <?php endif; ?>

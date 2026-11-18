@@ -116,7 +116,7 @@ include 'includes/header.php';
 
         <div class="legal-section">
             <h2>7. Privacidad y Datos</h2>
-            <p>El tratamiento de datos se rige por nuestra <a href="/politica-privacidad">Política de Privacidad</a>. Puntos clave:</p>
+            <p>El tratamiento de datos se rige por nuestra <a href="<?php echo base_url('/politica-privacidad'); ?>">Política de Privacidad</a>. Puntos clave:</p>
             <ul>
                 <li>No almacenamos resultados de cálculos</li>
                 <li>Usamos Google Analytics para análisis</li>
@@ -300,7 +300,7 @@ include 'includes/header.php';
             <p>Si tienes dudas sobre estos términos o necesitas aclaraciones, no dudes en contactarnos:</p>
             <div class="contact-info">
                 <p><strong>📧 Email:</strong> silvia.arzamendia@gmail.com</p>
-                <p><strong>🌐 Sitio web:</strong> <a href="/">numeragic.com</a></p>
+                <p><strong>🌐 Sitio web:</strong> <a href="<?php echo base_url('/'); ?>">numeragic.com</a></p>
                 <p><strong>📍 Ubicación:</strong> San Lorenzo, Paraguay</p>
             </div>
         </div>

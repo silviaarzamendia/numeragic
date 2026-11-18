@@ -57,13 +57,13 @@ include '../includes/header.php';
 <div class="blog-container">
     <article class="article-single">
         <?php if ($post['image_content']): ?>
-                    <img src="/images/blog/<?php echo $post['image_content']; ?>" 
+                    <img src="<?php echo image_url('blog/<?php echo $post['image_content']; ?>'); ?>" 
                         alt="<?php echo htmlspecialchars($post['image_alt_es']); ?>" class="heroimg">
             <?php endif; ?>
         <!-- Breadcrumbs -->
         <nav class="breadcrumbs">
-            <a href="/">Inicio</a> 
-            &raquo; <a href="/blog/">Blog</a>
+            <a href="<?php echo base_url('/'); ?>">Inicio</a> 
+            &raquo; <a href="<?php echo base_url('/blog/'); ?>">Blog</a>
             <?php if ($post['category_name']): ?>
                 &raquo; <span><?php echo htmlspecialchars($post['category_name']); ?></span>
             <?php endif; ?>
@@ -77,10 +77,10 @@ include '../includes/header.php';
             
             <div class="article-meta">
                 <span class="article-date"  style="display: flex; align-items: center;">
-                    <img src="/images/calendar.png" style="width: 20px" /> <?php echo date('d/m/Y', strtotime($post['published_at'])); ?>
+                    <img src="<?php echo image_url('calendar.png'); ?>" style="width: 20px" /> <?php echo date('d/m/Y', strtotime($post['published_at'])); ?>
                 </span>
                 <span class="reading-time" style="display: flex; align-items: center;">
-                    <img src="/images/stopwatch.png" style="width: 20px" />  <?php echo $post['reading_time']; ?> min de lectura
+                    <img src="<?php echo image_url('stopwatch.png'); ?>" style="width: 20px" />  <?php echo $post['reading_time']; ?> min de lectura
                 </span>
                 <?php if ($post['category_name']): ?>
                     <span class="article-category">
@@ -112,11 +112,11 @@ include '../includes/header.php';
         <div class="social-share">
             <h4>Compartir este artículo:</h4>
             <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://numeragic.com/blog/' . $post['slug_es']); ?>" 
-               target="_blank" rel="noopener"><img src="/images/facebook-f.svg" style="width: 24px; margin-right: 3px"> Facebook</a>
+               target="_blank" rel="noopener"><img src="<?php echo image_url('facebook-f.svg'); ?>" style="width: 24px; margin-right: 3px"> Facebook</a>
             <a href="https://twitter.com/intent/tweet?url=<?php echo urlencode('https://numeragic.com/blog/' . $post['slug_es']); ?>&text=<?php echo urlencode($post['title_es']); ?>" 
-               target="_blank" rel="noopener"><img src="/images/twitter-x.svg" style="width: 24px; margin-right: 3px"> Twitter</a>
+               target="_blank" rel="noopener"><img src="<?php echo image_url('twitter-x.svg'); ?>" style="width: 24px; margin-right: 3px"> Twitter</a>
             <a href="https://wa.me/?text=<?php echo urlencode($post['title_es'] . ' https://numeragic.com/blog/' . $post['slug_es']); ?>" 
-               target="_blank" rel="noopener"><img src="/images/whatsapp.svg" style="width: 24px; margin-right: 3px"> WhatsApp</a>
+               target="_blank" rel="noopener"><img src="<?php echo image_url('whatsapp.svg'); ?>" style="width: 24px; margin-right: 3px"> WhatsApp</a>
         </div>
     </article>
     
@@ -126,9 +126,9 @@ include '../includes/header.php';
             <div class="related-posts-grid">
                 <?php foreach ($related_posts as $related): ?>
                     <article class="related-post">
-                        <a href="/blog/<?php echo $related['slug']; ?>">
+                        <a href="<?php echo base_url('/blog/<?php echo $related['slug']; ?>'); ?>">
                             <?php if ($related['image_list']): ?>
-                                <img src="/images/blog/<?php echo $related['image_list']; ?>" 
+                                <img src="<?php echo image_url('blog/<?php echo $related['image_list']; ?>'); ?>" 
                                      alt="<?php echo htmlspecialchars($related['image_alt']); ?>">
                             <?php endif; ?>
                             <h4><?php echo htmlspecialchars($related['title']); ?></h4>

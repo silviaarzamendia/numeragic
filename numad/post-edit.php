@@ -695,7 +695,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
         <h1><?php echo $editing_post ? 'Editar Post: ' . htmlspecialchars($editing_post['title_es']) : 'Nuevo Post'; ?></h1>
         <div class="header-actions">
             <?php if ($editing_post && $editing_post['status'] === 'published'): ?>
-                <a href="/blog/<?php echo $editing_post['slug_es']; ?>" target="_blank" class="btn btn-secondary">
+                <a href="<?php echo base_url('/blog/<?php echo $editing_post['slug_es']; ?>'); ?>" target="_blank" class="btn btn-secondary">
                     👁️ Ver Post
                 </a>
             <?php endif; ?>
@@ -1134,7 +1134,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 
                 <div class="image-upload" data-type="list" onclick="document.getElementById('imageListInput').click()">
                     <?php if ($form_data && $form_data['image_list']): ?>
-                        <img src="/images/blog/<?php echo $form_data['image_list']; ?>" class="image-preview" alt="Preview">
+                        <img src="<?php echo image_url('blog/<?php echo $form_data['image_list']; ?>'); ?>" class="image-preview" alt="Preview">
                         <div class="image-filename"><?php echo $form_data['image_list']; ?></div>
                     <?php else: ?>
                         <div>📷 Click para subir imagen</div>
@@ -1162,7 +1162,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 
                 <div class="image-upload" data-type="content" onclick="document.getElementById('imageContentInput').click()">
                     <?php if ($form_data && $form_data['image_content']): ?>
-                        <img src="/images/blog/<?php echo $form_data['image_content']; ?>" class="image-preview" alt="Preview">
+                        <img src="<?php echo image_url('blog/<?php echo $form_data['image_content']; ?>'); ?>" class="image-preview" alt="Preview">
                         <div class="image-filename"><?php echo $form_data['image_content']; ?></div>
                     <?php else: ?>
                         <div>📷 Click para subir imagen</div>
@@ -1565,7 +1565,7 @@ function handleImageUpload(inputElement, type) {
                 
                 // Actualizar vista previa
                 uploadDiv.innerHTML = `
-                    <img src="/images/blog/${data.filename}" class="image-preview" alt="Preview" style="max-width: 100%; border-radius: 8px;">
+                    <img src="<?php echo image_url('blog/${data.filename}'); ?>" class="image-preview" alt="Preview" style="max-width: 100%; border-radius: 8px;">
                     <div class="image-filename" style="margin-top: 8px; font-size: 0.8rem; color: #666;">
                         📷 ${data.filename}
                     </div>

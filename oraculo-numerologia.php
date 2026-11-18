@@ -38,7 +38,7 @@ include 'includes/header.php';
             
             <div class="oracle-crystal-container" id="crystalContainer">
                 <div class="oracle-crystal-ball" id="crystalBall">
-                    <img src="/images/magic-ball.webp" alt="Bola de cristal mística">
+                    <img src="<?php echo image_url('magic-ball.webp'); ?>" alt="Bola de cristal mística">
                     <div class="oracle-number-reveal" id="numberReveal"></div>
                 </div>
             </div>

@@ -93,8 +93,8 @@ include 'includes/header.php';
     
     <h4>Diferença com outros números numerológicos:</h4>
     <p><strong>Número do Destino:</strong> Baseado no seu nome completo e mostra seu propósito de vida.</p>
-    <p><strong>Número da Vida:</strong> Baseado na sua data de nascimento e revela seu caminho de vida. <a href="/br/caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Número da Personalidade:</strong> Baseado apenas nas consoantes do seu nome. <a href="/br/numero-personalidade" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número da Vida:</strong> Baseado na sua data de nascimento e revela seu caminho de vida. <a href="<?php echo base_url('/br/caminho-vida'); ?>" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número da Personalidade:</strong> Baseado apenas nas consoantes do seu nome. <a href="<?php echo base_url('/br/numero-personalidade'); ?>" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
     
     
 </aside>

@@ -17,55 +17,55 @@ include 'includes/header.php';
 <div class="container">
         <!-- Cabeçalho Principal -->
         <header class="header">
-            <img src="/images/logo-numeragic-blanco.svg" alt="Numeragic" class="logo-home" >
+            <img src="<?php echo image_url('logo-numeragic-blanco.svg'); ?>" alt="Numeragic" class="logo-home" >
             <p>Calculadoras de numerologia gratuitas para descobrir sua energia numerológica</p>
         </header>
 
         <!-- Grade Principal de Calculadoras -->
         <section class="calculators-grid">
             <!-- Empresas (sua calculadora principal) -->
-            <a href="/br/empresas" class="calculator-card calculator-nav-link" data-calculator="empresas">
-                <h3><img src="/images/empresas.svg" style="max-width: 30px;">Numerologia Empresarial</h3>
+            <a href="<?php echo base_url('/br/empresas'); ?>" class="calculator-card calculator-nav-link" data-calculator="empresas">
+                <h3><img src="<?php echo image_url('empresas.svg'); ?>" style="max-width: 30px;">Numerologia Empresarial</h3>
                 <p>Descubra a energia numerológica da sua empresa e encontre o nome perfeito para seu negócio. Por exemplo, se sua empresa se chama 'Luna Digital', calcularemos sua vibração numerológica e te diremos se está alinhada com sua missão.</p>
 <p>Ideal para empreendedores que buscam um nome que ressoe com seu propósito.</p>
                 <span class="calculator-badge">Ver Calculadora Empresarial</span>
             </a>
 
             <!-- Nomes Pessoais -->
-            <a href="/br/nomes-pessoais" class="calculator-card calculator-nav-link" data-calculator="nombres-personales">
-                <h3><img src="/images/nombres.svg" style="max-width: 30px;"> Nomes Pessoais</h3>
+            <a href="<?php echo base_url('/br/nomes-pessoais'); ?>" class="calculator-card calculator-nav-link" data-calculator="nombres-personales">
+                <h3><img src="<?php echo image_url('nombres.svg'); ?>" style="max-width: 30px;"> Nomes Pessoais</h3>
                 <p>Calcule seu número do destino e descubra as características da sua personalidade segundo a numerologia. Por exemplo, se você se chama 'Maria Gonzalez', revelaremos que talentos naturais você tem e como os outros te percebem.</p>
 <p>Conheça a energia do seu nome e entenda melhor quem você realmente é.</p>
                 <span class="calculator-badge">Ver Calculadora de Nomes</span>
             </a>
 
             <!-- Número da Vida -->
-            <a href="/br/caminho-vida" class="calculator-card calculator-nav-link" data-calculator="numero-vida">
-                <h3><img src="/images/camino.svg" style="max-width: 30px;"> Caminho de Vida</h3>
+            <a href="<?php echo base_url('/br/caminho-vida'); ?>" class="calculator-card calculator-nav-link" data-calculator="numero-vida">
+                <h3><img src="<?php echo image_url('camino.svg'); ?>" style="max-width: 30px;"> Caminho de Vida</h3>
                 <p>Encontre seu caminho de vida e o propósito que você veio cumprir nesta existência. Se você nasceu em 15/08/1990, descobrirá qual é sua missão principal e que desafios enfrentará no seu desenvolvimento pessoal.</p>
 <p>Sua data de nascimento revela o mapa da sua vida e destino.</p>
                 <span class="calculator-badge">Ver Calculadora de Vida</span>
             </a>
 
             <!-- Compatibilidade -->
-            <a href="/br/compatibilidade" class="calculator-card calculator-nav-link" data-calculator="compatibilidad">
-                <h3><img src="/images/compatibilidad.svg" style="max-width: 30px;"> Compatibilidade de Casal</h3>
+            <a href="<?php echo base_url('/br/compatibilidade'); ?>" class="calculator-card calculator-nav-link" data-calculator="compatibilidad">
+                <h3><img src="<?php echo image_url('compatibilidad.svg'); ?>" style="max-width: 30px;"> Compatibilidade de Casal</h3>
                 <p>Analise a compatibilidade numerológica entre duas pessoas e descubra seu potencial amoroso. Por exemplo, compare 'João Pereira' e 'Ana Lopez' para ver se suas energias se complementam ou se precisam trabalhar certos aspectos.</p>
 <p>Ideal para entender melhor seu relacionamento e fortalecer vínculos afetivos.</p>
                 <span class="calculator-badge">Ver Calculadora de Compatibilidade</span>
             </a>
 
             <!-- Personalidade -->
-            <a href="/br/numero-personalidade" class="calculator-card calculator-nav-link" data-calculator="numero-personalidad">
-                <h3><img src="/images/personalidad.svg" style="max-width: 30px;"> Número da Personalidade</h3>
+            <a href="<?php echo base_url('/br/numero-personalidade'); ?>" class="calculator-card calculator-nav-link" data-calculator="numero-personalidad">
+                <h3><img src="<?php echo image_url('personalidad.svg'); ?>" style="max-width: 30px;"> Número da Personalidade</h3>
                 <p>Descubra como os outros te percebem e qual é sua imagem exterior segundo a numerologia. Seu número da personalidade revela a primeira impressão que você causa e como é visto no âmbito social e profissional.</p>
 <p>Conheça a máscara que você mostra ao mundo e aprenda a usá-la conscientemente.</p>
                 <span class="calculator-badge">Ver Calculadora de Personalidade</span>
             </a>
 
             <!-- Números da Sorte -->
-            <a href="/br/numeros-sorte" class="calculator-card calculator-nav-link" data-calculator="numeros-suerte">
-                <h3><img src="/images/suerte.svg" style="max-width: 30px;"> Números da Sorte</h3>
+            <a href="<?php echo base_url('/br/numeros-sorte'); ?>" class="calculator-card calculator-nav-link" data-calculator="numeros-suerte">
+                <h3><img src="<?php echo image_url('suerte.svg'); ?>" style="max-width: 30px;"> Números da Sorte</h3>
                 <p>Encontre seus números pessoais da sorte baseados na sua data de nascimento e nome. Estes números têm uma vibração especial com você e podem te ajudar em decisões importantes, sorteios ou simplesmente como guia energética.</p>
 <p>Descubra quais números levam sua assinatura vibratória e use-os a seu favor.</p>
                 <span class="calculator-badge">Ver Calculadora da Sorte</span>
@@ -156,7 +156,7 @@ include 'includes/header.php';
                         Como calcular meu número do caminho de vida?
                     </summary>
                     <div style="padding: 20px 22px; color: #4a5568; line-height: 1.7; border-top: 1px solid rgba(46,134,171,0.15);">
-                        Some todos os dígitos da sua data de nascimento e reduza-os até chegar a um único dígito. Por exemplo, se você nasceu em 15/08/1990: 1+5+0+8+1+9+9+0 = 33 → 3+3 = 6. Seu número do caminho de vida seria o 6. Exceção importante: se em alguma etapa intermediária você obtiver 11, 22 ou 33, não reduza mais — são números mestres. Você pode calculá-lo automaticamente em nossa <a href="/br/caminho-vida" style="color: #2E86AB;">calculadora de caminho de vida</a>.
+                        Some todos os dígitos da sua data de nascimento e reduza-os até chegar a um único dígito. Por exemplo, se você nasceu em 15/08/1990: 1+5+0+8+1+9+9+0 = 33 → 3+3 = 6. Seu número do caminho de vida seria o 6. Exceção importante: se em alguma etapa intermediária você obtiver 11, 22 ou 33, não reduza mais — são números mestres. Você pode calculá-lo automaticamente em nossa <a href="<?php echo base_url('/br/caminho-vida'); ?>" style="color: #2E86AB;">calculadora de caminho de vida</a>.
                     </div>
                 </details>
 
@@ -201,7 +201,7 @@ include 'includes/header.php';
 
         <!-- Seção do Oráculo  -->
         <section class="oracle-section" data-calculator="tarot">
-            <img src="/images/tarot.svg" style="max-width: 80px;">
+            <img src="<?php echo image_url('tarot.svg'); ?>" style="max-width: 80px;">
             <h2>Guia de Tarot Rider-Waite</h2>
             <p>Quer aprender tarot ou consultar uma carta específica? Descubra o significado das 78 cartas do tarot mais popular do mundo</p>
             <a href="tarot" class="oracle-btn">Ver Tarot</a>
@@ -209,12 +209,12 @@ include 'includes/header.php';
 
         <!-- Seção do Blog -->
         <section class="blog-section">
-            <h2><img src="/images/blog.svg" style="max-width: 40px;"> Últimos artigos de numerologia</h2>
+            <h2><img src="<?php echo image_url('blog.svg'); ?>" style="max-width: 40px;"> Últimos artigos de numerologia</h2>
             
             <div class="blog-articles">
                 <?php if (!empty($recent_posts)): ?>
                     <?php foreach ($recent_posts as $post): ?>
-                        <a href="/br/blog/<?php echo $post['slug']; ?>" class="blog-article">
+                        <a href="<?php echo base_url('/br/blog/<?php echo $post['slug']; ?>'); ?>" class="blog-article">
                             <div class="blog-image" style="background-image: url('<?php 
                                 if ($post['image_list']) {
                                     echo '/images/blog/' . $post['image_list'];
@@ -243,7 +243,7 @@ include 'includes/header.php';
             </div>
 
             <div class="blog-footer">
-                <a href="/br/blog">Ver todos</a>
+                <a href="<?php echo base_url('/br/blog'); ?>">Ver todos</a>
             </div>
         </section>
 </div>

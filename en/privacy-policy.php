@@ -45,7 +45,7 @@ include 'includes/header.php';
         <li><strong>IP address:</strong> For anonymous geographic analysis</li>
         <li><strong>Device and browser type:</strong> To improve experience</li>
         <li><strong>Pages visited:</strong> To understand site usage</li>
-        <li><strong>Cookies:</strong> See our <a href="/en/cookie-policy">Cookie Policy</a></li>
+        <li><strong>Cookies:</strong> See our <a href="<?php echo base_url('/en/cookie-policy'); ?>">Cookie Policy</a></li>
         <li><strong>Survey responses:</strong> Only through Google Forms (anonymous)</li>
         <li><strong>Banner preferences:</strong> Cookies to remember if you closed the survey</li>
     </ul> 
@@ -141,7 +141,7 @@ include 'includes/header.php';
             </ul>
 
             <h4>3. Browser settings:</h4>
-            <p>You can also block or delete cookies directly from your browser (see <a href="/en/cookie-policy">Cookie Policy</a>)</p>
+            <p>You can also block or delete cookies directly from your browser (see <a href="<?php echo base_url('/en/cookie-policy'); ?>">Cookie Policy</a>)</p>
 
             <div class="important-notice">
                 <p><strong>Important note:</strong> If you disable personalized advertising, you will still see ads, but they will be less relevant to your interests. Ads help keep Numeragic free for all users.</p>
@@ -221,7 +221,7 @@ include 'includes/header.php';
                 <li>Google Analytics analysis</li>
                 <li>Google AdSense advertising</li>
             </ul>
-            <p>For more information, see our <a href="/en/cookie-policy">Cookie Policy</a>.</p>
+            <p>For more information, see our <a href="<?php echo base_url('/en/cookie-policy'); ?>">Cookie Policy</a>.</p>
         </div>
 
         <div class="legal-section">
@@ -249,7 +249,7 @@ include 'includes/header.php';
             <p>For questions about this privacy policy or data processing:</p>
             <ul>
                 <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
-                <li><strong>Website:</strong> <a href="/en/">numeragic.com</a></li>
+                <li><strong>Website:</strong> <a href="<?php echo base_url('/en/'); ?>">numeragic.com</a></li>
             </ul>
         </div>
 

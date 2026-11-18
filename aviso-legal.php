@@ -121,7 +121,7 @@ include 'includes/header.php';
 
         <div class="legal-section">
             <h2>6. Protección de Datos Personales</h2>
-            <p>El tratamiento de datos personales se rige por nuestra <a href="/politica-privacidad">Política de Privacidad</a>. Puntos clave:</p>
+            <p>El tratamiento de datos personales se rige por nuestra <a href="<?php echo base_url('/politica-privacidad'); ?>">Política de Privacidad</a>. Puntos clave:</p>
             
             <h3>6.1 Datos que NO almacenamos:</h3>
             <ul>
@@ -144,7 +144,7 @@ include 'includes/header.php';
 
         <div class="legal-section">
             <h2>7. Cookies y Tecnologías de Seguimiento</h2>
-            <p>Utilizamos cookies para mejorar tu experiencia. Detalles completos en nuestra <a href="/politica-cookies">Política de Cookies</a>.</p>
+            <p>Utilizamos cookies para mejorar tu experiencia. Detalles completos en nuestra <a href="<?php echo base_url('/politica-cookies'); ?>">Política de Cookies</a>.</p>
             
             <h3>7.1 Tipos de cookies:</h3>
             <ul>
@@ -267,7 +267,7 @@ include 'includes/header.php';
                 <p>Este aviso legal entra en vigor desde su publicación en el sitio web y permanece vigente hasta nueva modificación.</p>
 
                 <h3>13.2 Prevalencia:</h3>
-                <p>En caso de discrepancia entre este aviso legal y otros documentos del sitio, prevalecen los <a href="/terminos-uso">Términos de Uso</a> específicos.</p>
+                <p>En caso de discrepancia entre este aviso legal y otros documentos del sitio, prevalecen los <a href="<?php echo base_url('/terminos-uso'); ?>">Términos de Uso</a> específicos.</p>
 
                 <h3>13.3 Idioma:</h3>
                 <p>Este documento está redactado en español. En caso de traducciones, la versión en español prevalece en caso de conflicto.</p>

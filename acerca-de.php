@@ -79,7 +79,7 @@ include 'includes/header.php';
         <div class="legal-section">
             <h2>Quién está detrás de Numeragic 👩‍💻</h2>
 
-            <img src="/images/silvia-numeragic.webp"
+            <img src="<?php echo image_url('silvia-numeragic.webp'); ?>"
                  alt="Silvia Arzamendia, creadora de Numeragic, diseñadora web paraguaya"
                  style="max-width: 280px; border-radius: 12px; margin: 16px 0;">
 

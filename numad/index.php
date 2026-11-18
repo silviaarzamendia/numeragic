@@ -640,7 +640,7 @@ if ($auto_published > 0) {
                     <small>Regenerar archivos</small>
                 </a>
                 
-                <a href="/" target="_blank" class="quick-action">
+                <a href="<?php echo base_url('/'); ?>" target="_blank" class="quick-action">
                     <strong>🌐 Ver Sitio</strong><br>
                     <small>Abrir en nueva pestaña</small>
                 </a>

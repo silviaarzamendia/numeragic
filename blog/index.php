@@ -56,10 +56,10 @@ include '../includes/header.php';
     <!-- Filtros por categoría y tags -->
     <div class="blog-filters">
         <div class="category-filters">
-            <a href="/blog/" class="filter-btn <?php echo !$filter_categoria && !$filter_tag ? 'active' : ''; ?>">Todos</a>
+            <a href="<?php echo base_url('/blog/'); ?>" class="filter-btn <?php echo !$filter_categoria && !$filter_tag ? 'active' : ''; ?>">Todos</a>
             <?php foreach ($all_categories as $cat): ?>
                 <?php if ($cat['post_count'] > 0): ?>
-                <a href="/blog/?categoria=<?php echo htmlspecialchars($cat['slug_es']); ?>"
+                <a href="<?php echo base_url('/blog/?categoria=<?php echo htmlspecialchars($cat['slug_es']); ?>'); ?>"
                    class="filter-btn <?php echo $filter_categoria === $cat['slug_es'] ? 'active' : ''; ?>">
                     <?php echo htmlspecialchars($cat['name_es']); ?>
                     <span class="filter-count">(<?php echo $cat['post_count']; ?>)</span>
@@ -73,7 +73,7 @@ include '../includes/header.php';
         ?>
         <div class="tag-cloud">
             <?php foreach ($tags_with_posts as $tag): ?>
-            <a href="/blog/?tag=<?php echo htmlspecialchars($tag['slug_es']); ?>"
+            <a href="<?php echo base_url('/blog/?tag=<?php echo htmlspecialchars($tag['slug_es']); ?>'); ?>"
                class="tag-btn <?php echo $filter_tag === $tag['slug_es'] ? 'active' : ''; ?>">
                 <?php echo htmlspecialchars($tag['name_es']); ?>
             </a>
@@ -86,7 +86,7 @@ include '../includes/header.php';
     <?php if (empty($posts)): ?>
         <div class="no-posts">
             <p>No hay artículos en esta categoría todavía.</p>
-            <a href="/blog/" class="btn btn-primary">Ver todos los artículos</a>
+            <a href="<?php echo base_url('/blog/'); ?>" class="btn btn-primary">Ver todos los artículos</a>
         </div>
     <?php else: ?>
         <div class="articles-grid">
@@ -115,7 +115,7 @@ include '../includes/header.php';
                             </p>
                         <?php endif; ?>
                         <div class="article-meta">
-                            <span style="display: flex; align-items: center;"><img src="/images/calendar.png" style="width: 20px" /> <?php
+                            <span style="display: flex; align-items: center;"><img src="<?php echo image_url('calendar.png'); ?>" style="width: 20px" /> <?php
                                 $meses = [
                                     1 => 'Enero', 2 => 'Febrero', 3 => 'Marzo', 4 => 'Abril',
                                     5 => 'Mayo', 6 => 'Junio', 7 => 'Julio', 8 => 'Agosto',
@@ -134,19 +134,19 @@ include '../includes/header.php';
         <?php if ($total_pages > 1): ?>
             <nav class="pagination">
                 <?php if ($page > 1): ?>
-                    <a href="/blog/?page=<?php echo $page - 1; ?>" class="pagination-prev">← Anterior</a>
+                    <a href="<?php echo base_url('/blog/?page=<?php echo $page - 1; ?>'); ?>" class="pagination-prev">← Anterior</a>
                 <?php endif; ?>
 
                 <?php for ($i = 1; $i <= $total_pages; $i++): ?>
                     <?php if ($i === $page): ?>
                         <span class="pagination-current"><?php echo $i; ?></span>
                     <?php else: ?>
-                        <a href="/blog/?page=<?php echo $i; ?>"><?php echo $i; ?></a>
+                        <a href="<?php echo base_url('/blog/?page=<?php echo $i; ?>'); ?>"><?php echo $i; ?></a>
                     <?php endif; ?>
                 <?php endfor; ?>
 
                 <?php if ($page < $total_pages): ?>
-                    <a href="/blog/?page=<?php echo $page + 1; ?>" class="pagination-next">Siguiente →</a>
+                    <a href="<?php echo base_url('/blog/?page=<?php echo $page + 1; ?>'); ?>" class="pagination-next">Siguiente →</a>
                 <?php endif; ?>
             </nav>
         <?php endif; ?>

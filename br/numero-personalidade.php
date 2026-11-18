@@ -69,8 +69,8 @@ include 'includes/header.php';
     </ul>
     
     <h4>A trindade numerológica completa:</h4>
-    <p><strong>Número do Destino:</strong> Seu propósito de vida (nome completo). <a href="/br/nomes-pessoais" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
-    <p><strong>Número do Caminho de Vida:</strong> Seu caminho de vida (data de nascimento). <a href="/br/caminho-vida" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número do Destino:</strong> Seu propósito de vida (nome completo). <a href="<?php echo base_url('/br/nomes-pessoais'); ?>" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
+    <p><strong>Número do Caminho de Vida:</strong> Seu caminho de vida (data de nascimento). <a href="<?php echo base_url('/br/caminho-vida'); ?>" style="color: #667eea; text-decoration: underline;">→ Calcular aqui</a></p>
     <p><strong>Número da Personalidade:</strong> Sua imagem exterior (consoantes do nome).</p>
     
     <h4>Diferença chave:</h4>

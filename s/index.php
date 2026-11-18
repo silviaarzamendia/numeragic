@@ -97,7 +97,7 @@ include '../includes/header.php';
             <p style="color: #666; margin-bottom: 30px; font-size: 1.1rem;">
                 Este enlace compartido ya no está disponible. Los enlaces expiran después de 7 días por motivos de privacidad.
             </p>
-            <a href="/" style="display: inline-block; background: #7c3aed; color: white; padding: 15px 30px; text-decoration: none; border-radius: 8px; font-weight: 500;">
+            <a href="<?php echo base_url('/'); ?>" style="display: inline-block; background: #7c3aed; color: white; padding: 15px 30px; text-decoration: none; border-radius: 8px; font-weight: 500;">
                 ← Volver al Inicio
             </a>
         </div>

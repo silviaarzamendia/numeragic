@@ -45,7 +45,7 @@ include 'includes/header.php';
         <li><strong>Dirección IP:</strong> Para análisis geográfico anónimo</li>
         <li><strong>Tipo de dispositivo y navegador:</strong> Para mejorar la experiencia</li>
         <li><strong>Páginas visitadas:</strong> Para entender el uso del sitio</li>
-        <li><strong>Cookies:</strong> Ver nuestra <a href="/politica-cookies">Política de Cookies</a></li>
+        <li><strong>Cookies:</strong> Ver nuestra <a href="<?php echo base_url('/politica-cookies'); ?>">Política de Cookies</a></li>
         <li><strong>Respuestas de encuestas:</strong> Solo a través de Google Forms (anónimas)</li>
         <li><strong>Preferencias del banner:</strong> Cookies para recordar si cerraste la encuesta</li>
     </ul>
@@ -136,7 +136,7 @@ include 'includes/header.php';
             </ul>
 
             <h4>3. Configuración del navegador:</h4>
-            <p>También podés bloquear o eliminar cookies directamente desde tu navegador (ver <a href="/politica-cookies">Política de Cookies</a>)</p>
+            <p>También podés bloquear o eliminar cookies directamente desde tu navegador (ver <a href="<?php echo base_url('/politica-cookies'); ?>">Política de Cookies</a>)</p>
 
             <div class="important-notice">
                 <p><strong>Nota importante:</strong> Si desactivás la publicidad personalizada, seguirás viendo anuncios, pero serán menos relevantes para tus intereses. Los anuncios ayudan a mantener Numeragic gratuito para todos los usuarios.</p>
@@ -216,7 +216,7 @@ include 'includes/header.php';
                 <li>Análisis de Google Analytics</li>
                 <li>Publicidad de Google AdSense</li>
             </ul>
-            <p>Para más información, consulta nuestra <a href="/politica-cookies">Política de Cookies</a>.</p>
+            <p>Para más información, consulta nuestra <a href="<?php echo base_url('/politica-cookies'); ?>">Política de Cookies</a>.</p>
         </div>
 
         <div class="legal-section">
@@ -244,7 +244,7 @@ include 'includes/header.php';
             <p>Para preguntas sobre esta política de privacidad o el tratamiento de tus datos:</p>
             <ul>
                 <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
-                <li><strong>Sitio web:</strong> <a href="/">numeragic.com</a></li>
+                <li><strong>Sitio web:</strong> <a href="<?php echo base_url('/'); ?>">numeragic.com</a></li>
             </ul>
         </div>
 

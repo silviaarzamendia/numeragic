@@ -120,7 +120,7 @@ include 'includes/header.php';
 
         <div class="legal-section">
             <h2>6. Personal Data Protection</h2>
-            <p>Personal data processing is governed by our <a href="/en/privacy-policy">Privacy Policy</a>. Key points:</p>
+            <p>Personal data processing is governed by our <a href="<?php echo base_url('/en/privacy-policy'); ?>">Privacy Policy</a>. Key points:</p>
             
             <h3>6.1 Data We DO NOT Store:</h3>
             <ul>
@@ -143,7 +143,7 @@ include 'includes/header.php';
 
         <div class="legal-section">
             <h2>7. Cookies and Tracking Technologies</h2>
-            <p>We use cookies to improve your experience. Complete details in our <a href="/en/cookie-policy">Cookie Policy</a>.</p>
+            <p>We use cookies to improve your experience. Complete details in our <a href="<?php echo base_url('/en/cookie-policy'); ?>">Cookie Policy</a>.</p>
              
             <h3>7.1 Types of cookies:</h3>
             <ul>
@@ -266,7 +266,7 @@ include 'includes/header.php';
                 <p>This legal notice takes effect from its publication on the website and remains valid until further modification.</p>
 
                 <h3>13.2 Prevalence:</h3>
-                <p>In case of discrepancy between this legal notice and other site documents, the specific <a href="/en/terms-conditions">Terms of Use</a> prevail.</p>
+                <p>In case of discrepancy between this legal notice and other site documents, the specific <a href="<?php echo base_url('/en/terms-conditions'); ?>">Terms of Use</a> prevail.</p>
 
                 <h3>13.3 Language:</h3>
                 <p>This document is written in English. In case of translations, the Spanish version prevails in case of conflict.</p>
