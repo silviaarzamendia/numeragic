@@ -24,18 +24,18 @@ RewriteRule ^numerology-oracle$ /en/numerology-oracle [R=301,L]
 RewriteRule ^br$ /br/ [R=301,L]
 
 # Convertir intentos de WordPress en visitas a la home
-RewriteRule ^wp-admin/.*$ / [R=301,L]
-RewriteRule ^wp-content/.*$ / [R=301,L]
-RewriteRule ^wp-includes/.*$ / [R=301,L]
-RewriteRule ^wordpress/.*$ / [R=301,L]
-RewriteRule ^xmlrpc\.php$ / [R=301,L]
-RewriteRule ^wp-login\.php$ / [R=301,L]
-RewriteRule ^wp-config\.php$ / [R=301,L]
-RewriteRule ^wp-.*\.php$ / [R=301,L]
+RewriteRule ^wp-admin/.*$ /numeragic/ [R=301,L]
+RewriteRule ^wp-content/.*$ /numeragic/ [R=301,L]
+RewriteRule ^wp-includes/.*$ /numeragic/ [R=301,L]
+RewriteRule ^wordpress/.*$ /numeragic/ [R=301,L]
+RewriteRule ^xmlrpc\.php$ /numeragic/ [R=301,L]
+RewriteRule ^wp-login\.php$ /numeragic/ [R=301,L]
+RewriteRule ^wp-config\.php$ /numeragic/ [R=301,L]
+RewriteRule ^wp-.*\.php$ /numeragic/ [R=301,L]
 
 # Otros intentos comunes de exploit
-RewriteRule ^admin/.*$ / [R=301,L]
-RewriteRule ^administrator/.*$ / [R=301,L]
+RewriteRule ^admin/.*$ /numeragic/ [R=301,L]
+RewriteRule ^administrator/.*$ /numeragic/ [R=301,L]
 
 # Redirect /en sin slash a /en/
 RewriteRule ^en$ /en/ [R=301,L]
@@ -46,7 +46,7 @@ RewriteRule ^blog/index$ /blog/ [R=301,L]
 RewriteRule ^blog$ /blog/ [R=301,L]
 
 # Index.php redirects
-RewriteRule ^index\.php$ / [R=301,L]
+RewriteRule ^index\.php$ /numeragic/ [R=301,L]
 RewriteRule ^en/index\.php$ /en/ [R=301,L]
 RewriteRule ^index$ / [R=301,L]
 RewriteRule ^en/index$ /en/ [R=301,L]
