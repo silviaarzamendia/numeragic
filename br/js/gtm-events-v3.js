@@ -1,24 +1,24 @@
-// 🚀 GTM Events - ENFOQUE COMERCIAL para Numeragic (PORTUGUÊS BRASILEIRO) - DEBUG VERSION
-// Dados estratégicos para aumentar tráfego e otimizar publicidade
+// 🚀 GTM Events - ENFOQUE COMERCIAL para Numeragic (ESPAÑOL) - DEBUG VERSION
+// Datos estratégicos para aumentar tráfico y optimizar publicidad
 
-////console.log('🟢 GTM Events v3 CARREGANDO...', new Date().toLocaleTimeString());
+////console.log('🟢 GTM Events v3 CARGANDO...', new Date().toLocaleTimeString());
 
 document.addEventListener('DOMContentLoaded', function() {
-    //console.log('🟢 DOMContentLoaded executado em GTM Events v3');
+    //console.log('🟢 DOMContentLoaded ejecutado en GTM Events v3');
     
-    // 1. TRACKEAR NAVEGAÇÃO ENTRE CALCULADORAS
-    const calculatorLinks = document.querySelectorAll('a[href*="empresas"], a[href*="compatibilidade"], a[href*="caminho-vida"], a[href*="numero-personalidade"], a[href*="nomes-pessoais"], a[href*="numeros-suerte"]');
+    // 1. TRACKEAR NAVEGACIÓN ENTRE CALCULADORAS
+    const calculatorLinks = document.querySelectorAll('a[href*="empresas"], a[href*="compatibilidad"], a[href*="numero-vida"], a[href*="numero-personalidad"], a[href*="nombres-personales"], a[href*="numeros-suerte"]');
     
-    //console.log('🔗 Links de calculadoras encontrados:', calculatorLinks.length);
+    //console.log('🔗 Enlaces de calculadoras encontrados:', calculatorLinks.length);
     
     calculatorLinks.forEach(link => {
         link.addEventListener('click', function(e) {
             const destination = this.getAttribute('href');
             const linkText = this.textContent.trim();
             
-            //console.log('🎯 Click em link:', destination);
+            //console.log('🎯 Click en enlace:', destination);
             
-            gtag('event', 'internal_link_click', {
+            if (typeof gtag !== 'undefined') gtag('event', 'internal_link_click', {
                 'link_destination': destination,
                 'link_text': linkText,
                 'source_page': window.location.pathname,
@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     setTimeout(() => {
         //console.log('📊 Enviando evento: 30 segundos engagement');
-        gtag('event', 'page_engagement', {
+        if (typeof gtag !== 'undefined') gtag('event', 'page_engagement', {
             'engagement_time': '30_seconds',
             'page_type': 'calculator',
             'page_location': window.location.pathname
@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     setTimeout(() => {
         //console.log('📊 Enviando evento: 60 segundos engagement');
-        gtag('event', 'page_engagement_deep', {
+        if (typeof gtag !== 'undefined') gtag('event', 'page_engagement_deep', {
             'engagement_time': '60_seconds',
             'calculator_type': getCurrentCalculatorType(),
             'user_type': getUserType()
@@ -55,7 +55,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const scrollPercent = getScrollPercentage();
             if (scrollPercent > 75) {
                 //console.log('📜 Scroll profundo detectado:', scrollPercent + '%');
-                gtag('event', 'scroll_deep', {
+                if (typeof gtag !== 'undefined') gtag('event', 'scroll_deep', {
                     'scroll_depth': '75_percent',
                     'page_location': window.location.pathname,
                     'calculator_type': getCurrentCalculatorType()
@@ -66,18 +66,18 @@ document.addEventListener('DOMContentLoaded', function() {
     });
     
     // 4. CONVERSION FUNNEL
-    //console.log('🔄 Iniciando tracking de funil de conversão...');
+    //console.log('🔄 Iniciando tracking de conversion funnel...');
     trackConversionFunnel();
 });
 
-// FUNÇÕES PRINCIPAIS PARA CALCULADORAS
+// FUNCIONES PRINCIPALES PARA CALCULADORAS
 function trackCalculatorUsage(calculatorType, additionalData = {}) {
-    //console.log('🎯 trackCalculatorUsage chamada com:', calculatorType, additionalData);
+    //console.log('🎯 trackCalculatorUsage llamada con:', calculatorType, additionalData);
     
     const baseData = {
         'calculator_type': calculatorType,
         'page_location': window.location.pathname,
-        'language': 'pt-br',
+        'language': 'es',
         'session_calculator_count': getSessionCalculatorCount(),
         'user_type': getUserType(),
         'device_category': getDeviceCategory()
@@ -87,48 +87,50 @@ function trackCalculatorUsage(calculatorType, additionalData = {}) {
     
     //console.log('📤 Enviando eventos GTM:', eventData);
     
-    gtag('event', 'calculator_used', eventData);
-    gtag('event', `calculator_${calculatorType}`, eventData);
+    if (typeof gtag !== 'undefined') gtag('event', 'calculator_used', eventData);
+    if (typeof gtag !== 'undefined') gtag('event', `calculator_${calculatorType}`, eventData);
 }
 
 function trackBusinessError(errorType, impact = 'low') {
-    //console.log('🚨 Erro trackeado:', errorType, 'impacto:', impact);
-    
-    gtag('event', 'calculator_error', {
-        'error_type': errorType,
-        'business_impact': impact,
-        'calculator_type': getCurrentCalculatorType(),
-        'user_type': getUserType()
-    });
+    //console.log('🚨 Error trackeado:', errorType, 'impacto:', impact);
+
+    if (typeof gtag !== 'undefined') {
+        if (typeof gtag !== 'undefined') gtag('event', 'calculator_error', {
+            'error_type': errorType,
+            'business_impact': impact,
+            'calculator_type': getCurrentCalculatorType(),
+            'user_type': getUserType()
+        });
+    }
 }
 
 // CONVERSION FUNNEL
 function trackConversionFunnel() {
     //console.log('🔄 trackConversionFunnel iniciando...');
     
-    // Passo 1: Página carregada
+    // Paso 1: Página cargada
     const pageLoadData = {
         'calculator_type': getCurrentCalculatorType(),
         'loading_time': getPageLoadTime()
     };
     
     //console.log('📊 Enviando funnel_page_loaded:', pageLoadData);
-    gtag('event', 'funnel_page_loaded', pageLoadData);
+    if (typeof gtag !== 'undefined') gtag('event', 'funnel_page_loaded', pageLoadData);
     
-    // Passo 2: Interação com formulário
+    // Paso 2: Interacción con formulario
     const inputs = document.querySelectorAll('input, select');
     //console.log('📝 Inputs encontrados para tracking:', inputs.length);
     
     let formInteractionTracked = false;
     
     inputs.forEach((input, index) => {
-        //console.log(`📝 Configurando listener em input ${index}:`, input.id || input.name || 'sem-id');
+        //console.log(`📝 Configurando listener en input ${index}:`, input.id || input.name || 'sin-id');
         
         input.addEventListener('focus', function() {
             if (!formInteractionTracked) {
-                //console.log('🎯 Primeira interação com formulário detectada');
+                //console.log('🎯 Primera interacción con formulario detectada');
                 
-                gtag('event', 'funnel_form_start', {
+                if (typeof gtag !== 'undefined') gtag('event', 'funnel_form_start', {
                     'calculator_type': getCurrentCalculatorType(),
                     'time_to_interaction': getTimeOnPage()
                 });
@@ -138,67 +140,41 @@ function trackConversionFunnel() {
     });
 }
 
-// FUNÇÕES AUXILIARES
+// FUNCIONES AUXILIARES
 function getCurrentCalculatorType() {
     const path = window.location.pathname;
     
-    //console.log('🔍 getCurrentCalculatorType chamada');
+    //console.log('🔍 getCurrentCalculatorType llamada');
     //console.log('🔍 URL pathname:', path);
     //console.log('🔍 URL completa:', window.location.href);
     
-    // Checks mais específicos primeiro - Brasil
-    if (path === '/br/empresas') {
-        //console.log('✅ Detectado: empresas BR (exato)');
+    // Checks más específicos primero
+    if (path === '/empresas') {
+        //console.log('✅ Detectado: empresas (exacto)');
         return 'business';
     }
-    if (path === '/br/compatibilidade') {
-        //console.log('✅ Detectado: compatibilidade BR (exato)');
+    if (path === '/compatibilidad') {
+        //console.log('✅ Detectado: compatibilidad (exacto)');
         return 'compatibility';
     }
-    if (path === '/br/caminho-vida') {
-        //console.log('✅ Detectado: caminho-vida BR (exato)');
+    if (path === '/numero-vida') {
+        //console.log('✅ Detectado: numero-vida (exacto)');
         return 'life_path';
     }
-    if (path === '/br/numero-personalidade') {
-        //console.log('✅ Detectado: numero-personalidade BR (exato)');
+    if (path === '/numero-personalidad') {
+        //console.log('✅ Detectado: numero-personalidad (exacto)');
         return 'personality';
     }
-    if (path === '/br/nomes-pessoais') {
-        //console.log('✅ Detectado: nomes-pessoais BR (exato)');
+    if (path === '/nombres-personales') {
+        //console.log('✅ Detectado: nombres-personales (exacto)');
         return 'personal_names';
     }
-    if (path === '/br/') {
-        //console.log('✅ Detectado: homepage BR');
+    if (path === '/numeros-suerte') {
+        //console.log('✅ Detectado: numeros-suerte (exacto)');
         return 'lucky_numbers';
     }
     
-    // Checks com includes como fallback - Brasil
-    if (path.includes('br/empresas')) {
-        //console.log('✅ Detectado: empresas BR (includes)');
-        return 'business';
-    }
-    if (path.includes('br/compatibilidade')) {
-        //console.log('✅ Detectado: compatibilidade BR (includes)');
-        return 'compatibility';
-    }
-    if (path.includes('br/caminho-vida')) {
-        //console.log('✅ Detectado: caminho-vida BR (includes)');
-        return 'life_path';
-    }
-    if (path.includes('br/numero-personalidade')) {
-        //console.log('✅ Detectado: numero-personalidade BR (includes)');
-        return 'personality';
-    }
-    if (path.includes('br/nomes-pessoais')) {
-        //console.log('✅ Detectado: nomes-pessoais BR (includes)');
-        return 'personal_names';
-    }
-    
-    // Español
-    if (path === '/' || path === '') {
-        //console.log('✅ Detectado: homepage ES');
-        return 'homepage';
-    }
+    // Checks con includes como fallback
     if (path.includes('empresas')) {
         //console.log('✅ Detectado: empresas (includes)');
         return 'business';
@@ -254,13 +230,19 @@ function getCurrentCalculatorType() {
         return 'lucky_numbers';
     }
     
-    //console.log('❌ NÃO DETECTADO - path:', path);
-    //console.log('❌ Retornando: unknown');
+    // Homepage al final
+    if (path === '/' || path === '') {
+        //console.log('✅ Detectado: homepage ES');
+        return 'homepage';
+    }
+    
+    //console.log('❌ NO DETECTADO - path:', path);
+    //console.log('❌ Devolviendo: unknown');
     return 'unknown';
 }
 
 function getUserType() {
-    //console.log('👤 getUserType chamada');
+    //console.log('👤 getUserType llamada');
     
     const visits = parseInt(localStorage.getItem('numeragic_visits') || '0') + 1;
     localStorage.setItem('numeragic_visits', visits.toString());
@@ -275,12 +257,12 @@ function getUserType() {
 }
 
 function getSessionCalculatorCount() {
-    //console.log('🔢 getSessionCalculatorCount chamada');
+    //console.log('🔢 getSessionCalculatorCount llamada');
     
     const count = parseInt(sessionStorage.getItem('calculators_used') || '0') + 1;
     sessionStorage.setItem('calculators_used', count.toString());
     
-    //console.log('🔢 Calculadoras usadas na sessão:', count);
+    //console.log('🔢 Calculadoras usadas en sesión:', count);
     return count;
 }
 
@@ -292,7 +274,7 @@ function getDeviceCategory() {
     else if (width < 1024) category = 'tablet';
     else category = 'desktop';
     
-    //console.log('📱 Dispositivo:', category, 'largura:', width);
+    //console.log('📱 Dispositivo:', category, 'ancho:', width);
     return category;
 }
 
@@ -307,21 +289,21 @@ function getScrollPercentage() {
 
 function getTimeOnPage() {
     const time = Math.round((Date.now() - (window.pageStartTime || Date.now())) / 1000);
-    //console.log('⏰ Tempo na página:', time + 's');
+    //console.log('⏰ Tiempo en página:', time + 's');
     return time;
 }
 
 function getPageLoadTime() {
     const loadTime = window.performance ? window.performance.timing.loadEventEnd - window.performance.timing.navigationStart : 0;
-    //console.log('⚡ Tempo de carregamento:', loadTime + 'ms');
+    //console.log('⚡ Tiempo de carga:', loadTime + 'ms');
     return loadTime;
 }
 
 // Inicializar
 window.pageStartTime = Date.now();
-//console.log('🟢 GTM Events v3 COMPLETAMENTE CARREGADO', new Date().toLocaleTimeString());
+//console.log('🟢 GTM Events v3 COMPLETAMENTE CARGADO', new Date().toLocaleTimeString());
 
-// Test com delay para timing
+// Test con delay para timing
 setTimeout(() => {
     //console.log('🧪 TEST - Tipo de calculadora:', getCurrentCalculatorType());
 }, 100);

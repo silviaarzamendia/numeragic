@@ -34,7 +34,9 @@ function calculatePersonalityNumber() {
     // 🚨 TRACKING: Errores
     if (!firstName || !lastName) {
         //console.log('🚨 Error: Faltan nombres');
-        trackBusinessError('missing_names_personality', 'medium');
+        if (typeof trackBusinessError !== 'undefined') {
+            trackBusinessError('missing_names_personality', 'medium');
+        }
         alert('Por favor, ingresa tu nombre y apellido completos');
         return;
     }

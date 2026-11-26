@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function() {
             
             //console.log('🎯 Click en enlace:', destination);
             
-            gtag('event', 'internal_link_click', {
+            if (typeof gtag !== 'undefined') gtag('event', 'internal_link_click', {
                 'link_destination': destination,
                 'link_text': linkText,
                 'source_page': window.location.pathname,
@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     setTimeout(() => {
         //console.log('📊 Enviando evento: 30 segundos engagement');
-        gtag('event', 'page_engagement', {
+        if (typeof gtag !== 'undefined') gtag('event', 'page_engagement', {
             'engagement_time': '30_seconds',
             'page_type': 'calculator',
             'page_location': window.location.pathname
@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     setTimeout(() => {
         //console.log('📊 Enviando evento: 60 segundos engagement');
-        gtag('event', 'page_engagement_deep', {
+        if (typeof gtag !== 'undefined') gtag('event', 'page_engagement_deep', {
             'engagement_time': '60_seconds',
             'calculator_type': getCurrentCalculatorType(),
             'user_type': getUserType()
@@ -55,7 +55,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const scrollPercent = getScrollPercentage();
             if (scrollPercent > 75) {
                 //console.log('📜 Scroll profundo detectado:', scrollPercent + '%');
-                gtag('event', 'scroll_deep', {
+                if (typeof gtag !== 'undefined') gtag('event', 'scroll_deep', {
                     'scroll_depth': '75_percent',
                     'page_location': window.location.pathname,
                     'calculator_type': getCurrentCalculatorType()
@@ -87,19 +87,21 @@ function trackCalculatorUsage(calculatorType, additionalData = {}) {
     
     //console.log('📤 Enviando eventos GTM:', eventData);
     
-    gtag('event', 'calculator_used', eventData);
-    gtag('event', `calculator_${calculatorType}`, eventData);
+    if (typeof gtag !== 'undefined') gtag('event', 'calculator_used', eventData);
+    if (typeof gtag !== 'undefined') gtag('event', `calculator_${calculatorType}`, eventData);
 }
 
 function trackBusinessError(errorType, impact = 'low') {
     //console.log('🚨 Error trackeado:', errorType, 'impacto:', impact);
-    
-    gtag('event', 'calculator_error', {
-        'error_type': errorType,
-        'business_impact': impact,
-        'calculator_type': getCurrentCalculatorType(),
-        'user_type': getUserType()
-    });
+
+    if (typeof gtag !== 'undefined') {
+        if (typeof gtag !== 'undefined') gtag('event', 'calculator_error', {
+            'error_type': errorType,
+            'business_impact': impact,
+            'calculator_type': getCurrentCalculatorType(),
+            'user_type': getUserType()
+        });
+    }
 }
 
 // CONVERSION FUNNEL
@@ -113,7 +115,7 @@ function trackConversionFunnel() {
     };
     
     //console.log('📊 Enviando funnel_page_loaded:', pageLoadData);
-    gtag('event', 'funnel_page_loaded', pageLoadData);
+    if (typeof gtag !== 'undefined') gtag('event', 'funnel_page_loaded', pageLoadData);
     
     // Paso 2: Interacción con formulario
     const inputs = document.querySelectorAll('input, select');
@@ -128,7 +130,7 @@ function trackConversionFunnel() {
             if (!formInteractionTracked) {
                 //console.log('🎯 Primera interacción con formulario detectada');
                 
-                gtag('event', 'funnel_form_start', {
+                if (typeof gtag !== 'undefined') gtag('event', 'funnel_form_start', {
                     'calculator_type': getCurrentCalculatorType(),
                     'time_to_interaction': getTimeOnPage()
                 });
