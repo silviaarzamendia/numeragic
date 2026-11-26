@@ -44,5 +44,5 @@
             }
         });
     </script>
-    <script src="<?php echo asset("cookie-banner.js"); ?>"></script>
-    <script src="<?php echo asset("gtm-events-v3.js?v=<?php echo time(); ?>"></script>    
+    <script src="<?php echo asset('cookie-banner.js'); ?>"></script>
+    <script src="<?php echo asset('gtm-events-v3.js?v=' . time()); ?>"></script>    

@@ -59,7 +59,7 @@ include '../includes/header.php';
             <a href="<?php echo base_url('/blog/'); ?>" class="filter-btn <?php echo !$filter_categoria && !$filter_tag ? 'active' : ''; ?>">Todos</a>
             <?php foreach ($all_categories as $cat): ?>
                 <?php if ($cat['post_count'] > 0): ?>
-                <a href="<?php echo base_url('/blog/?categoria=<?php echo htmlspecialchars($cat['slug_es']); ?>'); ?>"
+                <a href="<?php echo base_url('/blog/?categoria=' . htmlspecialchars($cat['slug_es'])); ?>"
                    class="filter-btn <?php echo $filter_categoria === $cat['slug_es'] ? 'active' : ''; ?>">
                     <?php echo htmlspecialchars($cat['name_es']); ?>
                     <span class="filter-count">(<?php echo $cat['post_count']; ?>)</span>
@@ -73,7 +73,7 @@ include '../includes/header.php';
         ?>
         <div class="tag-cloud">
             <?php foreach ($tags_with_posts as $tag): ?>
-            <a href="<?php echo base_url('/blog/?tag=<?php echo htmlspecialchars($tag['slug_es']); ?>'); ?>"
+            <a href="<?php echo base_url('/blog/?tag=' . htmlspecialchars($tag['slug_es'])); ?>"
                class="tag-btn <?php echo $filter_tag === $tag['slug_es'] ? 'active' : ''; ?>">
                 <?php echo htmlspecialchars($tag['name_es']); ?>
             </a>
@@ -134,19 +134,19 @@ include '../includes/header.php';
         <?php if ($total_pages > 1): ?>
             <nav class="pagination">
                 <?php if ($page > 1): ?>
-                    <a href="<?php echo base_url('/blog/?page=<?php echo $page - 1; ?>'); ?>" class="pagination-prev">← Anterior</a>
+                    <a href="<?php echo base_url('/blog/?page=' . ($page - 1)); ?>" class="pagination-prev">← Anterior</a>
                 <?php endif; ?>
 
                 <?php for ($i = 1; $i <= $total_pages; $i++): ?>
                     <?php if ($i === $page): ?>
                         <span class="pagination-current"><?php echo $i; ?></span>
                     <?php else: ?>
-                        <a href="<?php echo base_url('/blog/?page=<?php echo $i; ?>'); ?>"><?php echo $i; ?></a>
+                        <a href="<?php echo base_url('/blog/?page=' . $i); ?>"><?php echo $i; ?></a>
                     <?php endif; ?>
                 <?php endfor; ?>
 
                 <?php if ($page < $total_pages): ?>
-                    <a href="<?php echo base_url('/blog/?page=<?php echo $page + 1; ?>'); ?>" class="pagination-next">Siguiente →</a>
+                    <a href="<?php echo base_url('/blog/?page=' . ($page + 1)); ?>" class="pagination-next">Siguiente →</a>
                 <?php endif; ?>
             </nav>
         <?php endif; ?>

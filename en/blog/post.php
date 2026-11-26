@@ -47,7 +47,7 @@ include '../includes/header.php';
 <div class="blog-container">
     <article class="article-single">
         <?php if ($post['image_content']): ?>
-                <img src="<?php echo image_url('blog/<?php echo $post['image_content']; ?>'); ?>" 
+                <img src="<?php echo image_url('blog/' . $post['image_content']); ?>" 
                      alt="<?php echo htmlspecialchars($post['image_alt_en']); ?>" class="heroimg">
         <?php endif; ?>
 
@@ -116,9 +116,9 @@ include '../includes/header.php';
             <div class="related-posts-grid">
                 <?php foreach ($related_posts as $related): ?>
                     <article class="related-post">
-                        <a href="<?php echo base_url('/en/blog/<?php echo $related['slug']; ?>'); ?>">
+                        <a href="<?php echo base_url('/en/blog/' . $related['slug']); ?>">
                             <?php if ($related['image_list']): ?>
-                                <img src="<?php echo image_url('blog/<?php echo $related['image_list']; ?>'); ?>" 
+                                <img src="<?php echo image_url('blog/' . $related['image_content']); ?>" 
                                      alt="<?php echo htmlspecialchars($related['image_alt']); ?>">
                             <?php endif; ?>
                             <h4><?php echo htmlspecialchars($related['title']); ?></h4>

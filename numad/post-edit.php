@@ -1134,7 +1134,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 
                 <div class="image-upload" data-type="list" onclick="document.getElementById('imageListInput').click()">
                     <?php if ($form_data && $form_data['image_list']): ?>
-                        <img src="<?php echo image_url('blog/<?php echo $form_data['image_list']; ?>'); ?>" class="image-preview" alt="Preview">
+                        <img src="<?php echo image_url('blog/' . $form_data['image_content']); ?>" class="image-preview" alt="Preview">
                         <div class="image-filename"><?php echo $form_data['image_list']; ?></div>
                     <?php else: ?>
                         <div>📷 Click para subir imagen</div>
@@ -1162,7 +1162,7 @@ if (isset($_GET['success']) && $_GET['success'] == '1') {
                 
                 <div class="image-upload" data-type="content" onclick="document.getElementById('imageContentInput').click()">
                     <?php if ($form_data && $form_data['image_content']): ?>
-                        <img src="<?php echo image_url('blog/<?php echo $form_data['image_content']; ?>'); ?>" class="image-preview" alt="Preview">
+                        <img src="<?php echo image_url('blog/' . $form_data['image_content']); ?>" class="image-preview" alt="Preview">
                         <div class="image-filename"><?php echo $form_data['image_content']; ?></div>
                     <?php else: ?>
                         <div>📷 Click para subir imagen</div>

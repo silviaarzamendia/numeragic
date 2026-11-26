@@ -215,7 +215,7 @@ include 'includes/header.php';
             <div class="blog-articles">
                 <?php if (!empty($recent_posts)): ?>
                     <?php foreach ($recent_posts as $post): ?>
-                        <a href="<?php echo base_url('/en/blog/<?php echo $post['slug']; ?>'); ?>" class="blog-article">
+                        <a href="<?php echo base_url('/en/blog/' . $post['slug']); ?>" class="blog-article">
                             <div class="blog-image" style="background-image: url('<?php 
                                 if ($post['image_list']) {
                                     echo '/images/blog/' . $post['image_list'];
