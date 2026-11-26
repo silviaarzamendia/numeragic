@@ -35,7 +35,7 @@ function calculatePersonalityNumber() {
     if (!firstName || !lastName) {
         //console.log('🚨 Error: Faltan nombres');
         trackBusinessError('missing_names_personality', 'medium');
-        alert('Please enter your complete first and last name');
+        alert('Por favor, ingresa tu nombre y apellido completos');
         return;
     }
 
@@ -45,7 +45,7 @@ function calculatePersonalityNumber() {
     try {
         //console.log('🔢 Calculando número de personalidad...');
         
-        // Calculate the sum of only the consonants
+        // Calcular la suma de solo las consonantes
         let sum = 0;
         for (let char of fullName) {
             if (isConsonant(char)) {
@@ -54,10 +54,10 @@ function calculatePersonalityNumber() {
             }
         }
 
-        // Reduce to a single digit (except master numbers)
+        // Reducir a un solo dígito (excepto números maestros)
         const finalNumber = reduceToSingleDigit(sum);
 
-        // Show result
+        // Mostrar resultado
         document.getElementById('personalityResultName').textContent = fullName;
         document.getElementById('personalityNumberDisplay').textContent = finalNumber;
         document.getElementById('personalityMeaningContent').innerHTML = getPersonalityMeaning(finalNumber, consonantsUsed);
@@ -80,148 +80,149 @@ function calculatePersonalityNumber() {
         });
         
         // Evento específico
-        gtag('event', 'personality_number_calculated', {
-            'user_engagement': getUserEngagementLevel(),
-            'adsense_value': calculateAdsenseValue(),
-            'calculation_successful': true
-        });
-        
-        
+        if (typeof gtag !== 'undefined') {
+            gtag('event', 'calculator_used', {
+
+                'user_engagement': getUserEngagementLevel(),
+                'adsense_value': calculateAdsenseValue(),
+                'calculation_successful': true
+            });
+        }
         
         //console.log('📊 Tracking de número de personalidad enviado');
         
-        // Scroll to result
+        // Scroll al resultado
         document.getElementById('personalityResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
         //console.log('🚨 Error en cálculo:', error);
         trackCalculatorError('personality', 'calculation_failed');
         console.error('Error:', error);
-        alert('Calculation error. Please try again.');
+        alert('Error en el cálculo. Intenta nuevamente.');
     }
 }
 
 function getPersonalityMeaning(number, consonants) {
     const meanings = {
         1: {
-            title: "The Leader Personality",
-            description: "You project an image of leadership and confidence. Others see you as someone independent, ambitious, and with natural authority.",
-            firstImpression: "Strong, decisive, independent, and with leadership presence",
-            socialMask: "You present yourself as someone confident, pioneering, and with initiative",
-            strengths: "Natural charisma, commanding presence, originality, determination",
-            style: "Direct, professional, elegant but functional, with innovative touches",
-            magnetism: "You attract people who seek leadership and clear direction",
-            advice: "Your leadership image is natural. Use your presence to inspire, not intimidate."
+            title: "Personalidad del Líder",
+            description: "Proyectas una imagen de liderazgo y confianza. Los demás te ven como alguien independiente, ambicioso y con autoridad natural.",
+            firstImpression: "Fuerte, decidido, independiente y con presencia de liderazgo",
+            socialMask: "Te presentas como alguien seguro de sí mismo, pionero y con iniciativa",
+            strengths: "Carisma natural, presencia de comando, originalidad, determinación",
+            style: "Directo, profesional, elegante pero funcional, con toques de innovación",
+            magnetism: "Atraes a personas que buscan liderazgo y dirección clara",
+            advice: "Tu imagen de liderago es natural. Úsa tu presencia para inspirar, no intimidar."
         },
         2: {
-            title: "The Diplomat Personality",
-            description: "You project calm and harmony. Others perceive you as someone cooperative, sensitive, and easy to approach.",
-            firstImpression: "Kind, approachable, collaborative, and peaceful",
-            socialMask: "You present yourself as someone who seeks harmony and avoids conflicts",
-            strengths: "Visible empathy, listening ability, social tact, sensitivity",
-            style: "Soft, harmonious, calming colors, discrete elegance",
-            magnetism: "You attract people who seek peace, understanding, and emotional support",
-            advice: "Your gift for creating harmony is evident. Don't be afraid to show your opinions too."
+            title: "Personalidad del Diplomático",
+            description: "Proyectas calma y armonía. Los demás te perciben como alguien cooperativo, sensible y fácil de abordar.",
+            firstImpression: "Amable, accesible, colaborativo y pacífico",
+            socialMask: "Te presentas como alguien que busca la armonía y evita los conflictos",
+            strengths: "Empatía visible, capacidad de escucha, tacto social, sensibilidad",
+            style: "Suave, armónico, colores calmados, elegancia discreta",
+            magnetism: "Atraes a personas que buscan paz, comprensión y apoyo emocional",
+            advice: "Tu don para crear armonía es evidente. No tengas miedo de mostrar tus opiniones también."
         },
         3: {
-            title: "The Communicator Personality",
-            description: "You radiate joy and creativity. Others see you as someone expressive, optimistic, and with great communicative energy.",
-            firstImpression: "Cheerful, expressive, creative, and socially brilliant",
-            socialMask: "You present yourself as someone fun, artistic, and with great communication skills",
-            strengths: "Communicative charisma, evident creativity, contagious optimism, humor",
-            style: "Colorful, expressive, artistic, with creative and original touches",
-            magnetism: "You attract people who seek inspiration, fun, and creative expression",
-            advice: "Your joy is magnetic. Use your expressiveness to lift others' spirits."
+            title: "Personalidad del Comunicador",
+            description: "Irradias alegría y creatividad. Los demás te ven como alguien expresivo, optimista y con gran energía comunicativa.",
+            firstImpression: "Alegre, expresivo, creativo y socialmente brillante",
+            socialMask: "Te presentas como alguien divertido, artístico y con gran capacidad de comunicación",
+            strengths: "Carisma comunicativo, creatividad evidente, optimismo contagioso, humor",
+            style: "Colorido, expresivo, artístico, con toques creativos y originales",
+            magnetism: "Atraes a personas que buscan inspiración, diversión y expresión creativa",
+            advice: "Tu alegría es magnética. Úsa tu expresividad para elevar el ánimo de otros."
         },
         4: {
-            title: "The Builder Personality",
-            description: "You project stability and reliability. Others perceive you as someone organized, practical, and trustworthy.",
-            firstImpression: "Reliable, organized, stable, and very hardworking",
-            socialMask: "You present yourself as someone methodical, responsible, and down-to-earth",
-            strengths: "Evident reliability, natural organization, practicality, persistence",
-            style: "Classic, functional, well-structured, quality over quantity",
-            magnetism: "You attract people who seek stability, security, and trust",
-            advice: "Your image of solidity reassures others. Allow yourself to show your more flexible side too."
+            title: "Personalidad del Constructor",
+            description: "Proyectas estabilidad y confiabilidad. Los demás te perciben como alguien organizado, práctico y en quien se puede confiar.",
+            firstImpression: "Confiable, organizado, estable y muy trabajador",
+            socialMask: "Te presentas como alguien metódico, responsable y con los pies en la tierra",
+            strengths: "Confiabilidad evidente, organización natural, practicidad, persistencia",
+            style: "Clásico, funcional, bien estructurado, calidad sobre cantidad",
+            magnetism: "Atraes a personas que buscan estabilidad, seguridad y confianza",
+            advice: "Tu imagen de solidez tranquiliza a otros. Permítete mostrar también tu lado más flexible."
         },
         5: {
-            title: "The Adventurer Personality",
-            description: "You radiate freedom and dynamism. Others see you as someone versatile, adventurous, and full of energy.",
-            firstImpression: "Dynamic, free, adventurous, and full of interesting stories",
-            socialMask: "You present yourself as someone independent, curious, and with diverse experiences",
-            strengths: "Evident versatility, contagious energy, adaptability, varied experiences",
-            style: "Casual but sophisticated, comfortable for movement, with international touches",
-            magnetism: "You attract people who seek adventure, freedom, and new experiences",
-            advice: "Your energy is stimulating. Share your experiences to inspire others to expand their horizons."
+            title: "Personalidad del Aventurero",
+            description: "Irradias libertad y dinamismo. Los demás te ven como alguien versátil, aventurero y lleno de energía.",
+            firstImpression: "Dinámico, libre, aventurero y lleno de historias interesantes",
+            socialMask: "Te presentas como alguien independiente, curioso y con experiencias diversas",
+            strengths: "Versatilidad evidente, energía contagiosa, adaptabilidad, experiencias variadas",
+            style: "Casual pero sofisticado, cómodo para el movimiento, con toques internacionales",
+            magnetism: "Atraes a personas que buscan aventura, libertad y nuevas experiencias",
+            advice: "Tu energía es estimulante. Comparte tus experiencias para inspirar a otros a expandir sus horizontes."
         },
         6: {
-            title: "The Caregiver Personality",
-            description: "You project warmth and responsibility. Others perceive you as someone caring, reliable, and protective.",
-            firstImpression: "Warm, protective, responsible, and with maternal/paternal instinct",
-            socialMask: "You present yourself as someone who can be trusted to care and support",
-            strengths: "Natural warmth, protective instinct, evident responsibility, compassion",
-            style: "Warm, welcoming, familial, with homey and comfortable touches",
-            magnetism: "You attract people who seek care, support, and a safe environment",
-            advice: "Your caring nature is comforting. Remember to take care of yourself too."
+            title: "Personalidad del Cuidador",
+            description: "Proyectas calidez y responsabilidad. Los demás te perciben como alguien cariñoso, confiable y protector.",
+            firstImpression: "Cálido, protector, responsable y con instinto maternal/paternal",
+            socialMask: "Te presentas como alguien en quien se puede confiar para cuidar y apoyar",
+            strengths: "Calidez natural, instinto protector, responsabilidad evidente, compasión",
+            style: "Cálido, acogedor, familiar, con toques hogareños y confortables",
+            magnetism: "Atraes a personas que buscan cuidado, apoyo y un ambiente seguro",
+            advice: "Tu naturaleza cuidadora es reconfortante. Recuerda también cuidar de ti mismo."
         },
         7: {
-            title: "The Mystic Personality",
-            description: "You project mystery and depth. Others perceive you as someone intellectual, reserved, and with inner wisdom.",
-            firstImpression: "Mysterious, intellectual, deep, and with an air of wisdom",
-            socialMask: "You present yourself as someone reflective, analytical, and with deep knowledge",
-            strengths: "Aura of wisdom, evident depth, visible intuition, intellectual originality",
-            style: "Elegant but unique, with mystical or intellectual touches, refined quality",
-            magnetism: "You attract people who seek depth, wisdom, and meaningful conversations",
-            advice: "Your aura of mystery intrigues others. Gradually share your inner wisdom."
+            title: "Personalidad del Místico",
+            description: "Proyectas misterio y profundidad. Los demás te perciben como alguien intelectual, reservado y con sabiduría interior.",
+            firstImpression: "Misterioso, intelectual, profundo y con aire de sabiduría",
+            socialMask: "Te presentas como alguien reflexivo, analítico y con conocimientos profundos",
+            strengths: "Aura de sabiduría, profundidad evidente, intuición visible, originalidad intelectual",
+            style: "Elegante pero único, con toques místicos o intelectuales, calidad refinada",
+            magnetism: "Atraes a personas que buscan profundidad, sabiduría y conversaciones significativas",
+            advice: "Tu aura de misterio intriga a otros. Comparte gradualmente tu sabiduría interior."
         },
         8: {
-            title: "The Executive Personality",
-            description: "You radiate success and authority. Others see you as someone powerful, ambitious, and materially successful.",
-            firstImpression: "Successful, powerful, ambitious, and with executive presence",
-            socialMask: "You present yourself as someone who has achieved success and handles power well",
-            strengths: "Authoritative presence, evident success, visible ambition, organizational capacity",
-            style: "Executive elegance, prestige brands, image of success and professionalism",
-            magnetism: "You attract people who seek success, power, and material opportunities",
-            advice: "Your image of success inspires respect. Use your authority to elevate others too."
+            title: "Personalidad del Ejecutivo",
+            description: "Irradias éxito y autoridad. Los demás te ven como alguien poderoso, ambicioso y materialmente exitoso.",
+            firstImpression: "Exitoso, poderoso, ambicioso y con presencia ejecutiva",
+            socialMask: "Te presentas como alguien que ha logrado el éxito y maneja bien el poder",
+            strengths: "Presencia de autoridad, éxito evidente, ambición visible, capacidad organizativa",
+            style: "Ejecutivo elegante, marcas de prestigio, imagen de éxito y profesionalismo",
+            magnetism: "Atraes a personas que buscan éxito, poder y oportunidades materiales",
+            advice: "Tu imagen de éxito inspira respeto. Úsa tu autoridad para elevar a otros también."
         },
         9: {
-            title: "The Humanitarian Personality",
-            description: "You project compassion and universal wisdom. Others perceive you as someone generous, wise, and with broad vision.",
-            firstImpression: "Compassionate, wise, generous, and with universal perspective",
-            socialMask: "You present yourself as someone who cares about the common good and has broad vision",
-            strengths: "Evident compassion, natural wisdom, visible generosity, global perspective",
-            style: "Elegant but accessible, with ethnic or universal touches, conscious quality",
-            magnetism: "You attract people who seek wisdom, compassion, and higher purpose",
-            advice: "Your compassion touches hearts. Channel your generosity in ways that also nourish you."
+            title: "Personalidad del Humanitario",
+            description: "Proyectas compasión y sabiduría universal. Los demás te perciben como alguien generoso, sabio y con visión amplia.",
+            firstImpression: "Compasivo, sabio, generoso y con perspectiva universal",
+            socialMask: "Te presentas como alguien que se preocupa por el bien común y tiene visión amplia",
+            strengths: "Compasión evidente, sabiduría natural, generosidad visible, perspectiva global",
+            style: "Elegante pero accesible, con toques étnicos o universales, calidad consciente",
+            magnetism: "Atraes a personas que buscan sabiduría, compasión y propósito superior",
+            advice: "Tu compasión toca corazones. Canaliza tu generosidad de manera que también te nutra."
         },
         11: {
-            title: "The Master Inspirer Personality",
-            description: "Master personality! You radiate special and inspiring energy. Others feel your extraordinary sensitivity and visionary capacity.",
-            firstImpression: "Inspiring, sensitive, visionary, and with elevated spiritual energy",
-            socialMask: "You present yourself as someone with exceptional intuition and ability to inspire",
-            strengths: "Natural inspiration, extreme sensitivity, evident intuition, spiritual charisma",
-            style: "Unique and visionary, with artistic or spiritual touches, inspiring elegance",
-            magnetism: "You attract people who seek spiritual inspiration and consciousness awakening",
-            advice: "Your inspiring energy is a gift. Learn to protect your sensitivity while sharing your light."
+            title: "Personalidad del Maestro Inspirador",
+            description: "¡Personalidad maestra! Irradias una energía especial e inspiradora. Los demás sienten tu sensibilidad extraordinaria y capacidad visionaria.",
+            firstImpression: "Inspirador, sensible, visionario y con energía espiritual elevada",
+            socialMask: "Te presentas como alguien con intuición excepcional y capacidad de inspirar",
+            strengths: "Inspiración natural, sensibilidad extrema, intuición evidente, carisma espiritual",
+            style: "Único y visionario, con toques artísticos o espirituales, elegancia inspiradora",
+            magnetism: "Atraes a personas que buscan inspiración espiritual y despertar de conciencia",
+            advice: "Tu energía inspiradora es un regalo. Aprende a proteger tu sensibilidad mientras compartes tu luz."
         },
         22: {
-            title: "The Master Builder Personality",
-            description: "Master personality! You project a unique combination of vision and practicality. Others perceive your ability to materialize great dreams.",
-            firstImpression: "Practical visionary, builder of great projects, material-spiritual leader",
-            socialMask: "You present yourself as someone capable of making grandiose visions reality",
-            strengths: "Practical vision, manifestation capacity, inspired leadership, lasting construction",
-            style: "Visionary but practical elegance, exceptional quality, builder style",
-            magnetism: "You attract people who seek to make great visions and lasting projects reality",
-            advice: "Your ability to materialize visions impresses. Use this gift to create something that endures."
+            title: "Personalidad del Maestro Constructor",
+            description: "¡Personalidad maestra! Proyectas una combinación única de visión y practicidad. Los demás perciben tu capacidad de materializar grandes sueños.",
+            firstImpression: "Visionario práctico, constructor de grandes proyectos, líder material-espiritual",
+            socialMask: "Te presentas como alguien capaz de hacer realidad visiones grandiosas",
+            strengths: "Visión práctica, capacidad de manifestación, liderazgo inspirado, construcción duradera",
+            style: "Elegancia visionaria pero práctica, calidad excepcional, estilo constructor",
+            magnetism: "Atraes a personas que buscan hacer realidad grandes visiones y proyectos duraderos",
+            advice: "Tu capacidad de materializar visiones impresiona. Úsa este don para crear algo que perdure."
         },
         33: {
-            title: "The Master Healer Personality",
-            description: "Master personality! You radiate unconditional love and healing capacity. Others immediately feel your transformative compassion.",
-            firstImpression: "Natural healer, unconditionally loving, compassionate transformer",
-            socialMask: "You present yourself as someone with the ability to heal and transform through love",
-            strengths: "Radiating love, transformative compassion, evident healing capacity, natural service",
-            style: "Healing elegance, soft but powerful colors, comforting presence",
-            magnetism: "You attract people who need healing, unconditional love, and deep transformation",
-            advice: "Your healing presence is a balm for others. Care for your own energy while healing the world."
+            title: "Personalidad del Maestro Sanador",
+            description: "¡Personalidad maestra! Irradias amor incondicional y capacidad sanadora. Los demás sienten inmediatamente tu compasión transformadora.",
+            firstImpression: "Sanador natural, amoroso incondicional, transformador compasivo",
+            socialMask: "Te presentas como alguien con capacidad de sanar y transformar através del amor",
+            strengths: "Amor irradiante, compasión transformadora, capacidad sanadora evidente, servicio natural",
+            style: "Elegancia sanadora, colores suaves pero poderosos, presencia reconfortante",
+            magnetism: "Atraes a personas que necesitan sanación, amor incondicional y transformación profunda",
+            advice: "Tu presencia sanadora es un bálsamo para otros. Cuida tu propia energía mientras sanas al mundo."
         }
     };
 
@@ -229,68 +230,48 @@ function getPersonalityMeaning(number, consonants) {
     
     let html = `
         <h3>${meaning.title}</h3>
-        <p><strong>Description:</strong> ${meaning.description}</p>
+        <p><strong>Descripción:</strong> ${meaning.description}</p>
         
         <div style="background: #f8fafc; padding: 20px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #667eea;">
-            <h4 style="color: #2d3748; margin-bottom: 15px;">Consonants used: ${consonants.join(', ')}</h4>
+            <h4 style="color: #2d3748; margin-bottom: 15px;">Consonantes usadas: ${consonants.join(', ')}</h4>
         </div>
         
         <div style="background: #f0f4f8; padding: 20px; border-radius: 8px; margin: 20px 0;">
-            <h4 style="color: #2d3748; margin-bottom: 15px;">Your Outer Image:</h4>
+            <h4 style="color: #2d3748; margin-bottom: 15px;">Tu Imagen Exterior:</h4>
             
-            <p style="margin-bottom: 10px;"><strong style="color: #667eea;">👁️ First impression:</strong> ${meaning.firstImpression}</p>
+            <p style="margin-bottom: 10px;"><strong style="color: #667eea;">👁️ Primera impresión:</strong> ${meaning.firstImpression}</p>
             
-            <p style="margin-bottom: 10px;"><strong style="color: #805ad5;">🎭 Social mask:</strong> ${meaning.socialMask}</p>
+            <p style="margin-bottom: 10px;"><strong style="color: #805ad5;">🎭 Máscara social:</strong> ${meaning.socialMask}</p>
             
-            <p style="margin-bottom: 10px;"><strong style="color: #38a169;">💪 Apparent strengths:</strong> ${meaning.strengths}</p>
+            <p style="margin-bottom: 10px;"><strong style="color: #38a169;">💪 Fortalezas aparentes:</strong> ${meaning.strengths}</p>
             
-            <p style="margin-bottom: 10px;"><strong style="color: #d69e2e;">👔 Personal style:</strong> ${meaning.style}</p>
+            <p style="margin-bottom: 10px;"><strong style="color: #d69e2e;">👔 Estilo personal:</strong> ${meaning.style}</p>
             
-            <p style="margin-bottom: 10px;"><strong style="color: #e53e3e;">🧲 Magnetism:</strong> ${meaning.magnetism}</p>
+            <p style="margin-bottom: 10px;"><strong style="color: #e53e3e;">🧲 Magnetismo:</strong> ${meaning.magnetism}</p>
         </div>
         
         <p style="margin-top: 20px; font-style: italic; color: #667eea; background: #edf2f7; padding: 15px; border-radius: 8px;">
-            <strong>Advice for your image:</strong> ${meaning.advice}
+            <strong>Consejo para tu imagen:</strong> ${meaning.advice}
         </p>
     `;
     
     return html;
 }
 
-// Allow calculating with Enter in both fields
-document.addEventListener('DOMContentLoaded', function() {
-    //console.log('🔧 Configurando listeners de Enter para número de personalidad...');
-    
-    const firstNameInput = document.getElementById('personalityFirstName');
-    const lastNameInput = document.getElementById('personalityLastName');
-    
-    if (firstNameInput) {
-        firstNameInput.addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') {
-                //console.log('⌨️ Enter presionado en personalityFirstName, calculando...');
-                calculatePersonalityNumber();
-            }
-        });
-        //console.log('✅ Listener de Enter configurado para personalityFirstName');
-    } else {
-        //console.log('⚠️ Input personalityFirstName no encontrado');
+// Permitir calcular con Enter en ambos campos
+document.getElementById('personalityFirstName').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+        calculatePersonalityNumber();
     }
-    
-    if (lastNameInput) {
-        lastNameInput.addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') {
-                //console.log('⌨️ Enter presionado en personalityLastName, calculando...');
-                calculatePersonalityNumber();
-            }
-        });
-        //console.log('✅ Listener de Enter configurado para personalityLastName');
-    } else {
-        //console.log('⚠️ Input personalityLastName no encontrado');
+});
+
+document.getElementById('personalityLastName').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+        calculatePersonalityNumber();
     }
 });
 
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-
 
 
 function getSessionValue() {

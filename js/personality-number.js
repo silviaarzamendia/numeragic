@@ -80,12 +80,14 @@ function calculatePersonalityNumber() {
         });
         
         // Evento específico
-        gtag('event', 'calculator_used', {
-            
-            'user_engagement': getUserEngagementLevel(),
-            'adsense_value': calculateAdsenseValue(),
-            'calculation_successful': true
-        });
+        if (typeof gtag !== 'undefined') {
+            gtag('event', 'calculator_used', {
+
+                'user_engagement': getUserEngagementLevel(),
+                'adsense_value': calculateAdsenseValue(),
+                'calculation_successful': true
+            });
+        }
         
         //console.log('📊 Tracking de número de personalidad enviado');
         
