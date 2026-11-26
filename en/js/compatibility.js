@@ -6,7 +6,7 @@ function letterToNumber(letter) {
     };
     return values[letter.toUpperCase()] || 0;
 }
- 
+
 function isConsonant(letter) {
     const vowels = ['A', 'E', 'I', 'O', 'U'];
     return !vowels.includes(letter.toUpperCase()) && letter.match(/[A-Za-z]/);
@@ -21,7 +21,7 @@ function reduceToSingleDigit(number) {
 
 function calculateNumberByType(name, type, day, month, year) {
     switch(type) {
-        case 'destiny':
+        case 'destino':
             let sum = 0;
             for (let char of name) {
                 if (char.match(/[A-Za-z]/)) {
@@ -30,7 +30,7 @@ function calculateNumberByType(name, type, day, month, year) {
             }
             return reduceToSingleDigit(sum);
             
-        case 'life':
+        case 'vida':
             if (!day || !month || !year) return null;
             const reducedDay = reduceToSingleDigit(day);
             const reducedMonth = reduceToSingleDigit(month);
@@ -38,7 +38,7 @@ function calculateNumberByType(name, type, day, month, year) {
             const totalSum = reducedDay + reducedMonth + reducedYear;
             return reduceToSingleDigit(totalSum);
             
-        case 'personality':
+        case 'personalidad':
             let consonantSum = 0;
             for (let char of name) {
                 if (isConsonant(char)) {
@@ -53,7 +53,7 @@ function calculateNumberByType(name, type, day, month, year) {
 }
 
 function calculateCompatibility() {
-    //console.log('🎯 calculateCompatibility starting...');
+    //console.log('🎯 calculateCompatibility iniciando...');
     
     const person1Name = document.getElementById('person1Name').value.trim();
     const person1Type = document.getElementById('person1Type').value;
@@ -61,22 +61,22 @@ function calculateCompatibility() {
     const person2Type = document.getElementById('person2Type').value;
     const startTime = Date.now();
     
-    /*console.log('📝 Data entered:', {
-        person1: person1Name.length > 0 ? 'YES' : 'NO',
-        person2: person2Name.length > 0 ? 'YES' : 'NO',
+    /*console.log('📝 Datos ingresados:', {
+        person1: person1Name.length > 0 ? 'SÍ' : 'NO',
+        person2: person2Name.length > 0 ? 'SÍ' : 'NO',
         type1: person1Type,
         type2: person2Type
     });*/
     
-    // 🚨 TRACKING: Errors
+    // 🚨 TRACKING: Errores
     if (!person1Name || !person2Name) {
-        //console.log('🚨 Error: Missing names');
+        //console.log('🚨 Error: Faltan nombres');
         trackCalculatorError('compatibility', 'calculation_failed');
-        alert('Please enter both names');
+        alert('Por favor, ingresa ambos nombres');
         return;
     }
     
-    // Get additional data if necessary
+    // Obtener datos adicionales si es necesario
     const person1Day = parseInt(document.getElementById('person1Day').value);
     const person1Month = parseInt(document.getElementById('person1Month').value);
     const person1Year = parseInt(document.getElementById('person1Year').value);
@@ -86,59 +86,58 @@ function calculateCompatibility() {
     const person2Year = parseInt(document.getElementById('person2Year').value);
     
     try {
-        //console.log('🔢 Calculating compatibility...');
+        //console.log('🔢 Calculando compatibilidad...');
         
-        // Calculate numbers
+        // Calcular números (tu código original)
         const number1 = calculateNumberByType(person1Name, person1Type, person1Day, person1Month, person1Year);
         const number2 = calculateNumberByType(person2Name, person2Type, person2Day, person2Month, person2Year);
         
         if (number1 === null || number2 === null) {
             trackCalculatorError('compatibility', 'calculation_failed');
-            alert('Please complete all required fields');
+            alert('Por favor, completa todos los campos requeridos');
             return;
         }
         
-        // Show result
-        document.getElementById('compatibilityNames').textContent = `${person1Name} and ${person2Name}`;
+        // Mostrar resultado (tu código original)
+        document.getElementById('compatibilityNames').textContent = `${person1Name} y ${person2Name}`;
         document.getElementById('number1Display').textContent = number1;
         document.getElementById('number2Display').textContent = number2;
         
         const typeNames = {
-            'destiny': 'Destiny Number',
-            'life': 'Life Path Number', 
-            'personality': 'Personality Number'
+            'destino': 'Número de Destino',
+            'vida': 'Número de Vida', 
+            'personalidad': 'Número de Personalidad'
         };
         
-        document.getElementById('person1Info').textContent = `${person1Name} - ${typeNames[person1Type]}`;
-        document.getElementById('person2Info').textContent = `${person2Name} - ${typeNames[person2Type]}`;
         
-        document.getElementById('compatibilityMeaningContent').innerHTML = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
+        
+        document.getElementById('compatibilityMeaning').innerHTML = getCompatibilityMeaning(number1, number2, person1Name, person2Name);
         document.getElementById('compatibilityResult').style.display = 'block';
         
-        //console.log('✅ Compatibility calculation completed');
+        //console.log('✅ Cálculo de compatibilidad completado');
         
-        // 🚀 COMPLETE COMMERCIAL TRACKING
+        // 🚀 TRACKING COMERCIAL COMPLETO
         const calculationTime = Date.now() - startTime;
         
-        //console.log('📊 Sending commercial tracking...');
+        //console.log('📊 Enviando tracking comercial...');
         
-       
         
-       
         
-        //console.log('📊 Compatibility tracking sent');
+      
         
-        // Scroll to result
+        //console.log('📊 Tracking de compatibilidad enviado');
+        
+        // Scroll al resultado
         document.getElementById('compatibilityResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        //console.log('🚨 Error in calculation:', error);
+        //console.log('🚨 Error en cálculo:', error);
         console.error('Error:', error);
-        alert('Calculation error. Please try again.');
+        alert('Error en el cálculo. Intenta nuevamente.');
     }
 }
 
-// ADDITIONAL HELPER FUNCTIONS
+// FUNCIONES AUXILIARES ADICIONALES
 function getCompatibilityLevel(num1, num2) {
     const diff = Math.abs(num1 - num2);
     if (diff === 0) return 'perfect';
@@ -153,80 +152,80 @@ function isMasterNumber(number) {
 
 function getCompatibilityMeaning(num1, num2, name1, name2) {
     const compatibilityData = {
-        // Number 1 compatibilities
-        "1-1": { score: 85, level: "Very good", description: "Two natural leaders who understand each other perfectly", challenges: "May compete for leadership", strengths: "Shared ambition, mutual independence, respect for initiative" },
-        "1-2": { score: 70, level: "Good", description: "The leader and the cooperator complement each other well", challenges: "Differences in decision-making styles", strengths: "One leads, the other supports diplomatically" },
-        "1-3": { score: 88, level: "Very good", description: "Leadership + creativity = powerful combination", challenges: "The 3 may get distracted from the 1's goals", strengths: "Practical innovation, effective communication" },
-        "1-4": { score: 65, level: "Good", description: "Vision + structure = potential for success", challenges: "Different rhythms: fast vs. methodical", strengths: "The 1 inspires, the 4 builds systematically" },
-        "1-5": { score: 82, level: "Very good", description: "Adventure and leadership in perfect harmony", challenges: "Both may be impatient with routine", strengths: "Dynamism, adaptability, pioneering spirit" },
-        "1-6": { score: 58, level: "Moderate", description: "The independent leader vs. the responsible caregiver", challenges: "Conflict between freedom and responsibility", strengths: "Balance between ambition and care" },
-        "1-7": { score: 72, level: "Good", description: "Practical leadership + deep wisdom", challenges: "Different ways of approaching problems", strengths: "Informed decisions, strategic vision" },
-        "1-8": { score: 90, level: "Excellent", description: "Two power numbers that enhance each other", challenges: "May be too competitive", strengths: "Material ambition, shared executive leadership" },
-        "1-9": { score: 76, level: "Very good", description: "Personal leadership + humanitarian vision", challenges: "Different priorities: personal vs. universal", strengths: "Amplified positive impact" },
+        // Número 1 compatibilidades
+        "1-1": { score: 85, level: "Muy buena", description: "Dos líderes naturales que se entienden perfectamente", challenges: "Pueden competir por el liderazgo", strengths: "Ambición compartida, independencia mutua, respeto por la iniciativa" },
+        "1-2": { score: 70, level: "Buena", description: "El líder y el cooperador se complementan bien", challenges: "Diferencias en estilos de toma de decisiones", strengths: "Uno lidera, el otro apoya diplomáticamente" },
+        "1-3": { score: 88, level: "Muy buena", description: "Liderazgo + creatividad = combinación poderosa", challenges: "El 3 puede distraerse de los objetivos del 1", strengths: "Innovación práctica, comunicación efectiva" },
+        "1-4": { score: 65, level: "Buena", description: "Visión + estructura = potencial de éxito", challenges: "Ritmos diferentes: rápido vs. metódico", strengths: "El 1 inspira, el 4 construye sistemáticamente" },
+        "1-5": { score: 82, level: "Muy buena", description: "Aventura y liderazgo en perfecta sintonía", challenges: "Ambos pueden ser impacientes con la rutina", strengths: "Dinamismo, adaptabilidad, espíritu pionero" },
+        "1-6": { score: 58, level: "Moderada", description: "El líder independiente vs. el cuidador responsable", challenges: "Conflicto entre libertad y responsabilidad", strengths: "Balance entre ambición y cuidado" },
+        "1-7": { score: 72, level: "Buena", description: "Liderazgo práctico + sabiduría profunda", challenges: "Diferentes formas de abordar los problemas", strengths: "Decisiones informadas, visión estratégica" },
+        "1-8": { score: 90, level: "Excelente", description: "Dos números de poder que se potencian", challenges: "Pueden ser demasiado competitivos", strengths: "Ambición material, liderazgo ejecutivo compartido" },
+        "1-9": { score: 76, level: "Muy buena", description: "Liderazgo personal + visión humanitaria", challenges: "Prioridades diferentes: personal vs. universal", strengths: "Impacto positivo amplificado" },
         
-        // Number 2 compatibilities
-        "2-2": { score: 92, level: "Excellent", description: "Perfect harmony between two cooperative souls", challenges: "May avoid necessary confrontations", strengths: "Mutual understanding, peace, natural diplomacy" },
-        "2-3": { score: 85, level: "Very good", description: "Sensitivity + creativity = pure beauty", challenges: "Both may be emotionally variable", strengths: "Artistic inspiration, empathetic communication" },
-        "2-4": { score: 88, level: "Very good", description: "Cooperation + stability = solid foundation", challenges: "The 2 may feel limited by the 4's rigidity", strengths: "Harmonious construction, effective teamwork" },
-        "2-5": { score: 62, level: "Good", description: "Emotional stability vs. adventurous freedom", challenges: "Different needs for security vs. change", strengths: "The 2 calms, the 5 adventures" },
-        "2-6": { score: 95, level: "Excellent", description: "Two caring hearts in perfect harmony", challenges: "May neglect their own needs", strengths: "Unconditional love, mutual service, ideal family" },
-        "2-7": { score: 78, level: "Very good", description: "Emotional intuition + spiritual wisdom", challenges: "The 7 may be too reserved for the 2", strengths: "Deep connection, intuitive understanding" },
-        "2-8": { score: 70, level: "Good", description: "Sensitivity + executive power", challenges: "Different values: emotional vs. material", strengths: "The 2 humanizes the 8, the 8 gives structure to the 2" },
-        "2-9": { score: 87, level: "Very good", description: "Cooperation + universal humanitarianism", challenges: "The 9 may be too globally focused", strengths: "Joint service, amplified compassion" },
+        // Número 2 compatibilidades
+        "2-2": { score: 92, level: "Excelente", description: "Armonía perfecta entre dos almas cooperativas", challenges: "Pueden evitar confrontaciones necesarias", strengths: "Comprensión mutua, paz, diplomacia natural" },
+        "2-3": { score: 85, level: "Muy buena", description: "Sensibilidad + creatividad = belleza pura", challenges: "Ambos pueden ser emocionalmente variables", strengths: "Inspiración artística, comunicación empática" },
+        "2-4": { score: 88, level: "Muy buena", description: "Cooperación + estabilidad = base sólida", challenges: "El 2 puede sentirse limitado por la rigidez del 4", strengths: "Construcción armoniosa, trabajo en equipo eficaz" },
+        "2-5": { score: 62, level: "Buena", description: "Estabilidad emocional vs. libertad aventurera", challenges: "Necesidades diferentes de seguridad vs. cambio", strengths: "El 2 tranquiliza, el 5 aventura" },
+        "2-6": { score: 95, level: "Excelente", description: "Dos corazones cuidadores en perfecta sintonía", challenges: "Pueden descuidar sus propias necesidades", strengths: "Amor incondicional, servicio mutuo, familia ideal" },
+        "2-7": { score: 78, level: "Muy buena", description: "Intuición emocional + sabiduría espiritual", challenges: "El 7 puede ser demasiado reservado para el 2", strengths: "Conexión profunda, comprensión intuitiva" },
+        "2-8": { score: 70, level: "Buena", description: "Sensibilidad + poder ejecutivo", challenges: "Diferentes valores: emocionales vs. materiales", strengths: "El 2 humaniza al 8, el 8 da estructura al 2" },
+        "2-9": { score: 87, level: "Muy buena", description: "Cooperación + humanitarismo universal", challenges: "El 9 puede estar demasiado enfocado globalmente", strengths: "Servicio conjunto, compasión amplificada" },
         
-        // More compatibilities
-        "3-3": { score: 83, level: "Very good", description: "Double creativity and overflowing joy", challenges: "May scatter and not complete projects", strengths: "Mutual inspiration, guaranteed fun" },
-        "3-4": { score: 65, level: "Good", description: "Creativity vs. structure", challenges: "Different rhythms", strengths: "The 3 inspires, the 4 materializes" },
-        "3-5": { score: 91, level: "Excellent", description: "Creativity + adventure = exciting life", challenges: "May avoid responsibilities", strengths: "Versatility and rich experiences" },
-        "3-6": { score: 80, level: "Very good", description: "Expression + care", challenges: "The 6 may be protective", strengths: "Art with purpose" },
-        "3-7": { score: 74, level: "Good", description: "Expression + reflection", challenges: "Different social needs", strengths: "Deep communication" },
-        "3-8": { score: 77, level: "Very good", description: "Creativity + success", challenges: "Different values", strengths: "Successful commercial art" },
-        "3-9": { score: 86, level: "Very good", description: "Expression + universal message", challenges: "Depth vs. lightness", strengths: "Art that inspires" },
+        // Más compatibilidades
+        "3-3": { score: 83, level: "Muy buena", description: "Doble creatividad y alegría desbordante", challenges: "Pueden dispersarse y no concretar proyectos", strengths: "Inspiración mutua, diversión garantizada" },
+        "3-4": { score: 65, level: "Buena", description: "Creatividad vs. estructura", challenges: "Ritmos diferentes", strengths: "El 3 inspira, el 4 materializa" },
+        "3-5": { score: 91, level: "Excelente", description: "Creatividad + aventura = vida emocionante", challenges: "Pueden evitar responsabilidades", strengths: "Versatilidad y experiencias ricas" },
+        "3-6": { score: 80, level: "Muy buena", description: "Expresión + cuidado", challenges: "El 6 puede ser protector", strengths: "Arte con propósito" },
+        "3-7": { score: 74, level: "Buena", description: "Expresión + reflexión", challenges: "Necesidades sociales diferentes", strengths: "Comunicación profunda" },
+        "3-8": { score: 77, level: "Muy buena", description: "Creatividad + éxito", challenges: "Valores diferentes", strengths: "Arte comercial exitoso" },
+        "3-9": { score: 86, level: "Muy buena", description: "Expresión + mensaje universal", challenges: "Profundidad vs. ligereza", strengths: "Arte que inspira" },
         
-        "4-4": { score: 89, level: "Very good", description: "Double stability and solid construction", challenges: "May be too rigid", strengths: "Absolute reliability, methodical construction" },
-        "4-5": { score: 55, level: "Moderate", description: "Stability vs. change", challenges: "Opposite philosophies", strengths: "Balance between foundation and flexibility" },
-        "4-6": { score: 93, level: "Excellent", description: "Stability + responsibility = perfect family", challenges: "May be conservative", strengths: "Solid home" },
-        "4-7": { score: 81, level: "Very good", description: "Structure + wisdom", challenges: "Practical vs. theoretical", strengths: "Well-founded decisions" },
-        "4-8": { score: 87, level: "Very good", description: "Construction + success = empire", challenges: "Excessive materialism", strengths: "Sustainable success" },
-        "4-9": { score: 68, level: "Good", description: "Practicality + idealism", challenges: "Concrete vs. abstract", strengths: "Organized service" },
+        "4-4": { score: 89, level: "Muy buena", description: "Doble estabilidad y construcción sólida", challenges: "Pueden ser demasiado rígidos", strengths: "Confiabilidad absoluta, construcción metódica" },
+        "4-5": { score: 55, level: "Moderada", description: "Estabilidad vs. cambio", challenges: "Filosofías opuestas", strengths: "Balance entre base y flexibilidad" },
+        "4-6": { score: 93, level: "Excelente", description: "Estabilidad + responsabilidad = familia perfecta", challenges: "Pueden ser conservadores", strengths: "Hogar sólido" },
+        "4-7": { score: 81, level: "Muy buena", description: "Estructura + sabiduría", challenges: "Práctico vs. teórico", strengths: "Decisiones fundamentadas" },
+        "4-8": { score: 87, level: "Muy buena", description: "Construcción + éxito = imperio", challenges: "Materialismo excesivo", strengths: "Éxito sostenible" },
+        "4-9": { score: 68, level: "Buena", description: "Practicidad + idealismo", challenges: "Concreto vs. abstracto", strengths: "Servicio organizado" },
         
-        "5-5": { score: 88, level: "Very good", description: "Double freedom and adventure", challenges: "Avoid commitments", strengths: "Rich experiences" },
-        "5-6": { score: 63, level: "Good", description: "Freedom vs. responsibility", challenges: "Flying vs. nesting", strengths: "Adventure-home balance" },
-        "5-7": { score: 79, level: "Very good", description: "Exploration + search", challenges: "Active vs. contemplative", strengths: "Experiential wisdom" },
-        "5-8": { score: 72, level: "Good", description: "Versatility + ambition", challenges: "Resistance to structure", strengths: "Dynamic success" },
-        "5-9": { score: 84, level: "Very good", description: "Experience + universal vision", challenges: "Personal vs. universal", strengths: "Global impact" },
+        "5-5": { score: 88, level: "Muy buena", description: "Doble libertad y aventura", challenges: "Evitan compromisos", strengths: "Experiencias ricas" },
+        "5-6": { score: 63, level: "Buena", description: "Libertad vs. responsabilidad", challenges: "Volar vs. anidar", strengths: "Balance aventura-hogar" },
+        "5-7": { score: 79, level: "Muy buena", description: "Exploración + búsqueda", challenges: "Activa vs. contemplativa", strengths: "Sabiduría experiencial" },
+        "5-8": { score: 72, level: "Buena", description: "Versatilidad + ambición", challenges: "Resistencia a estructura", strengths: "Éxito dinámico" },
+        "5-9": { score: 84, level: "Muy buena", description: "Experiencia + visión universal", challenges: "Personal vs. universal", strengths: "Impacto global" },
         
-        "6-6": { score: 91, level: "Excellent", description: "Double love and care", challenges: "Neglect other aspects", strengths: "Perfect home" },
-        "6-7": { score: 75, level: "Very good", description: "Care + wisdom", challenges: "The 7 needs space", strengths: "Conscious love" },
-        "6-8": { score: 78, level: "Very good", description: "Responsibility + success", challenges: "Family vs. career", strengths: "Prosperous stability" },
-        "6-9": { score: 89, level: "Very good", description: "Care + universal service", challenges: "Family vs. world", strengths: "Amplified service" },
+        "6-6": { score: 91, level: "Excelente", description: "Doble amor y cuidado", challenges: "Descuidan otros aspectos", strengths: "Hogar perfecto" },
+        "6-7": { score: 75, level: "Muy buena", description: "Cuidado + sabiduría", challenges: "El 7 necesita espacio", strengths: "Amor consciente" },
+        "6-8": { score: 78, level: "Muy buena", description: "Responsabilidad + éxito", challenges: "Familia vs. carrera", strengths: "Estabilidad próspera" },
+        "6-9": { score: 89, level: "Muy buena", description: "Cuidado + servicio universal", challenges: "Familia vs. mundo", strengths: "Servicio amplificado" },
         
-        "7-7": { score: 86, level: "Very good", description: "Double spiritual search", challenges: "Excessive isolation", strengths: "Deep understanding" },
-        "7-8": { score: 67, level: "Good", description: "Wisdom vs. material success", challenges: "Different values", strengths: "Conscious success" },
-        "7-9": { score: 92, level: "Excellent", description: "Wisdom + universal compassion", challenges: "Too idealistic", strengths: "Compassionate wisdom" },
+        "7-7": { score: 86, level: "Muy buena", description: "Doble búsqueda espiritual", challenges: "Aislamiento excesivo", strengths: "Comprensión profunda" },
+        "7-8": { score: 67, level: "Buena", description: "Sabiduría vs. éxito material", challenges: "Valores diferentes", strengths: "Éxito consciente" },
+        "7-9": { score: 92, level: "Excelente", description: "Sabiduría + compasión universal", challenges: "Demasiado idealistas", strengths: "Sabiduría compasiva" },
         
-        "8-8": { score: 84, level: "Very good", description: "Double power and ambition", challenges: "Excessive competition", strengths: "Amplified success" },
-        "8-9": { score: 71, level: "Good", description: "Success + humanitarian service", challenges: "Personal vs. universal", strengths: "Effective philanthropy" },
+        "8-8": { score: 84, level: "Muy buena", description: "Doble poder y ambición", challenges: "Competencia excesiva", strengths: "Éxito amplificado" },
+        "8-9": { score: 71, level: "Buena", description: "Éxito + servicio humanitario", challenges: "Personal vs. universal", strengths: "Filantropía efectiva" },
         
-        "9-9": { score: 88, level: "Very good", description: "Double universal service", challenges: "Neglect the personal", strengths: "World impact" },
+        "9-9": { score: 88, level: "Muy buena", description: "Doble servicio universal", challenges: "Descuidan lo personal", strengths: "Impacto mundial" },
         
-        // Master numbers
-        "1-11": { score: 85, level: "Very good", description: "Leadership + inspiration", challenges: "Different sensitivity", strengths: "Inspired leadership" },
-        "2-11": { score: 94, level: "Excellent", description: "Cooperation + inspiration", challenges: "Hypersensitivity", strengths: "Amplified intuition" },
-        "11-11": { score: 87, level: "Very good", description: "Double inspiration", challenges: "Energy overload", strengths: "Telepathic connection" },
-        "1-22": { score: 88, level: "Very good", description: "Leadership + manifestation", challenges: "High expectations", strengths: "Practical vision" },
-        "4-22": { score: 95, level: "Excellent", description: "Structure + master vision", challenges: "Pressure for perfection", strengths: "Visionary construction" },
-        "6-33": { score: 92, level: "Excellent", description: "Care + universal love", challenges: "Exhaustion from giving", strengths: "Healing love" },
-        "9-33": { score: 96, level: "Excellent", description: "Service + universal love", challenges: "Emotional intensity", strengths: "World transformation" }
+        // Números maestros
+        "1-11": { score: 85, level: "Muy buena", description: "Liderazgo + inspiración", challenges: "Sensibilidad diferente", strengths: "Liderazgo inspirado" },
+        "2-11": { score: 94, level: "Excelente", description: "Cooperación + inspiración", challenges: "Hipersensibilidad", strengths: "Intuición amplificada" },
+        "11-11": { score: 87, level: "Muy buena", description: "Doble inspiración", challenges: "Sobrecarga energética", strengths: "Conexión telepática" },
+        "1-22": { score: 88, level: "Muy buena", description: "Liderazgo + manifestación", challenges: "Expectativas altas", strengths: "Visión práctica" },
+        "4-22": { score: 95, level: "Excelente", description: "Estructura + visión maestra", challenges: "Presión por perfección", strengths: "Construcción visionaria" },
+        "6-33": { score: 92, level: "Excelente", description: "Cuidado + amor universal", challenges: "Agotamiento por dar", strengths: "Amor sanador" },
+        "9-33": { score: 96, level: "Excelente", description: "Servicio + amor universal", challenges: "Intensidad emocional", strengths: "Transformación mundial" }
     };
 
-    // Create key to search compatibility (order doesn't matter)
+    // Crear clave para buscar compatibilidad (orden no importa)
     const key1 = `${num1}-${num2}`;
     const key2 = `${num2}-${num1}`;
     
     let compatibility = compatibilityData[key1] || compatibilityData[key2];
     
-    // If no specific data, calculate basic compatibility
+    // Si no hay datos específicos, calcular compatibilidad básica
     if (!compatibility) {
         const score = calculateBasicCompatibility(num1, num2);
         compatibility = getBasicCompatibility(score);
@@ -237,12 +236,12 @@ function getCompatibilityMeaning(num1, num2, name1, name2) {
     let html = `
         <div style="text-align: center; margin-bottom: 25px;">
             <div style="background: ${scoreColor}; color: white; padding: 15px 30px; border-radius: 25px; display: inline-block; font-size: 1.2em; font-weight: bold; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
-                ${compatibility.score}% - ${compatibility.level} Compatibility
+                ${compatibility.score}% - Compatibilidad ${compatibility.level}
             </div>
         </div>
         
         <div style="background: #f0f4f8; padding: 20px; border-radius: 12px; margin: 20px 0;">
-            <h4 style="color: #2d3748; margin-bottom: 15px; text-align: center;">Compatibility Analysis</h4>
+            <h4 style="color: #2d3748; margin-bottom: 15px; text-align: center;">Análisis de Compatibilidad</h4>
             <p style="font-size: 1.1em; color: #4a5568; margin-bottom: 15px; text-align: center;">
                 <strong>${compatibility.description}</strong>
             </p>
@@ -250,18 +249,18 @@ function getCompatibilityMeaning(num1, num2, name1, name2) {
         
          <div class="compatibility-results-grid">
             <div style="background: #e6fffa; padding: 20px; border-radius: 10px; border-left: 4px solid #38a169;">
-                <h5 style="color: #38a169; margin-bottom: 10px; font-size: 1.1em;">💪 Relationship Strengths</h5>
+                <h5 style="color: #38a169; margin-bottom: 10px; font-size: 1.1em;">💪 Fortalezas de la Relación</h5>
                 <p style="color: #2d3748; line-height: 1.5;">${compatibility.strengths}</p>
             </div>
             
             <div style="background: #fff5f5; padding: 20px; border-radius: 10px; border-left: 4px solid #e53e3e;">
-                <h5 style="color: #e53e3e; margin-bottom: 10px; font-size: 1.1em;">⚠️ Challenges to Work On</h5>
+                <h5 style="color: #e53e3e; margin-bottom: 10px; font-size: 1.1em;">⚠️ Desafíos a Trabajar</h5>
                 <p style="color: #2d3748; line-height: 1.5;">${compatibility.challenges}</p>
             </div>
         </div>
         
         <div style="background: #edf2f7; padding: 20px; border-radius: 10px; margin: 20px 0;">
-            <h5 style="color: #667eea; margin-bottom: 15px; text-align: center;">💡 Tips to Improve the Relationship</h5>
+            <h5 style="color: #667eea; margin-bottom: 15px; text-align: center;">💡 Consejos para Mejorar la Relación</h5>
             <div style="color: #4a5568; line-height: 1.6;">
                 ${getCompatibilityAdvice(num1, num2, compatibility.level)}
             </div>
@@ -280,9 +279,9 @@ function calculateBasicCompatibility(num1, num2) {
 }
 
 function getBasicCompatibility(score) {
-    if (score >= 80) return { score, level: "Very good", description: "Numbers with good natural affinity", challenges: "Small differences in approach", strengths: "Mutual understanding and similar goals" };
-    if (score >= 65) return { score, level: "Good", description: "Compatibility that requires mutual work", challenges: "Different ways of seeing life", strengths: "Mutual growth and learning" };
-    return { score, level: "Moderate", description: "Relationship that needs conscious effort", challenges: "Significant differences in perspective", strengths: "Opportunity for growth and balance" };
+    if (score >= 80) return { score, level: "Muy buena", description: "Números con buena afinidad natural", challenges: "Pequeñas diferencias en enfoque", strengths: "Comprensión mutua y objetivos similares" };
+    if (score >= 65) return { score, level: "Buena", description: "Compatibilidad que requiere trabajo mutuo", challenges: "Diferentes formas de ver la vida", strengths: "Crecimiento mutuo y aprendizaje" };
+    return { score, level: "Moderada", description: "Relación que necesita esfuerzo consciente", challenges: "Diferencias significativas de perspectiva", strengths: "Oportunidad de crecimiento y balance" };
 }
 
 function getScoreColor(score) {
@@ -296,43 +295,43 @@ function getScoreColor(score) {
 
 function getCompatibilityAdvice(num1, num2, level) {
     const advice = {
-        "Excellent": `
-            <p>• <strong>Celebrate your natural connection:</strong> You have exceptional compatibility that is a rare gift.</p>
-            <p>• <strong>Maintain individuality:</strong> Although you understand each other well, each should preserve their unique identity.</p>
-            <p>• <strong>Grow together:</strong> Use this harmony as a foundation to achieve greater goals.</p>
+        "Excelente": `
+            <p>• <strong>Celebren su conexión natural:</strong> Tienen una compatibilidad excepcional que es un regalo raro.</p>
+            <p>• <strong>Mantengan la individualidad:</strong> Aunque se entiendan bien, cada uno debe conservar su identidad única.</p>
+            <p>• <strong>Crezcan juntos:</strong> Usen esta armonía como base para alcanzar metas mayores.</p>
         `,
-        "Very good": `
-            <p>• <strong>Work on small differences:</strong> Your compatibility is high, you just need minor adjustments.</p>
-            <p>• <strong>Communicate openly:</strong> Talk about each other's expectations and needs.</p>
-            <p>• <strong>Support each other's dreams:</strong> You're a great team when you consciously support each other.</p>
+        "Muy buena": `
+            <p>• <strong>Trabajen las pequeñas diferencias:</strong> Su compatibilidad es alta, solo necesitan ajustes menores.</p>
+            <p>• <strong>Comuniquen abiertamente:</strong> Hablen sobre las expectativas y necesidades de cada uno.</p>
+            <p>• <strong>Apoyen los sueños mutuos:</strong> Son un gran equipo cuando se apoyan conscientemente.</p>
         `,
-        "Good": `
-            <p>• <strong>Invest in mutual understanding:</strong> Dedicate time to understanding each other's perspectives.</p>
-            <p>• <strong>Celebrate differences:</strong> What makes you different can be your greatest strength.</p>
-            <p>• <strong>Develop patience:</strong> The best relationships require time and dedication to flourish.</p>
+        "Buena": `
+            <p>• <strong>Inviertan en comprensión mutua:</strong> Dediquen tiempo a entender las perspectivas del otro.</p>
+            <p>• <strong>Celebren las diferencias:</strong> Lo que los hace diferentes puede ser su mayor fortaleza.</p>
+            <p>• <strong>Desarrollen paciencia:</strong> Las mejores relaciones requieren tiempo y dedicación para florecer.</p>
         `,
-        "Moderate": `
-            <p>• <strong>Work consciously:</strong> This relationship needs intentional effort from both parties.</p>
-            <p>• <strong>Find common ground:</strong> Focus on the values and goals you share.</p>
-            <p>• <strong>Practice empathy:</strong> Take time to truly understand the other's perspective.</p>
+        "Moderada": `
+            <p>• <strong>Trabajen conscientemente:</strong> Esta relación necesita esfuerzo intencional de ambas partes.</p>
+            <p>• <strong>Busquen puntos en común:</strong> Enfóquense en los valores y metas que comparten.</p>
+            <p>• <strong>Practiquen la empatía:</strong> Tomen tiempo para entender realmente la perspectiva del otro.</p>
         `
     };
     
-    return advice[level] || advice["Moderate"];
+    return advice[level] || advice["Moderada"];
 }
 
-// Event listeners to show/hide date fields
+// Event listeners para mostrar/ocultar campos de fecha
 document.getElementById('person1Type').addEventListener('change', function() {
     const dateFields = document.getElementById('person1DateFields');
-    dateFields.style.display = this.value === 'life' ? 'block' : 'none';
+    dateFields.style.display = this.value === 'vida' ? 'block' : 'none';
 });
 
 document.getElementById('person2Type').addEventListener('change', function() {
     const dateFields = document.getElementById('person2DateFields');
-    dateFields.style.display = this.value === 'life' ? 'block' : 'none';
+    dateFields.style.display = this.value === 'vida' ? 'block' : 'none';
 });
 
-// Additional styles for input fields
+// Estilos adicionales para los campos de entrada
 document.addEventListener('DOMContentLoaded', function() {
     const inputs = document.querySelectorAll('input[type="text"], input[type="number"], select');
     inputs.forEach(input => {
@@ -347,7 +346,10 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-// HELPER FUNCTIONS FOR BUSINESS INTELLIGENCE
+
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+
+
 function getSessionValue() {
     const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
     const timeOnSite = getTimeOnPage();
@@ -381,30 +383,13 @@ function calculateAdsenseValue() {
     if (score >= 2) return 'high';
     return 'standard';
 }
-
-// ADDITIONAL FUNCTIONS (need to be defined if missing from gtm-events-v3.js)
-function getTimeOnPage() {
-    // This should be defined in gtm-events-v3.js - if not available, add fallback
-    if (typeof window.pageStartTime !== 'undefined') {
-        return Math.floor((Date.now() - window.pageStartTime) / 1000);
-    }
-    return 0;
-}
-
-function getScrollPercentage() {
-    // This should be defined in gtm-events-v3.js - if not available, add fallback
-    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-    return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
-}
-
-// AGREGAR AL FINAL DE en/js/compatibility.js:
+// AGREGAR AL FINAL DEL ARCHIVO:
 function trackCalculatorUsage(calculatorType, data) {
     if (typeof gtag !== 'undefined') {
         gtag('event', 'calculator_used', {
             'calculator_type': calculatorType,
             'page_location': data.page_location || window.location.href,
-            'language': data.language || 'en',
+            'language': data.language || 'es',
             'session_calculator_count': data.session_calculator_count || 1,
             'user_type': data.user_type || 'visitor',
             'device_category': data.device_category || 'desktop'
@@ -418,7 +403,7 @@ function trackCalculatorError(calculatorType, errorType) {
             'calculator_type': calculatorType,
             'error_type': errorType,
             'page_location': window.location.href,
-            'language': 'en'
+            'language': 'es'
         });
     }
 }
@@ -442,4 +427,16 @@ function getDeviceCategory() {
     if (width <= 768) return 'mobile';
     if (width <= 1024) return 'tablet';
     return 'desktop';
+}
+function getTimeOnPage() {
+    if (typeof window.pageLoadTime === 'undefined') {
+        window.pageLoadTime = Date.now();
+    }
+    return Math.floor((Date.now() - window.pageLoadTime) / 1000);
+}
+
+function getScrollPercentage() {
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
 }

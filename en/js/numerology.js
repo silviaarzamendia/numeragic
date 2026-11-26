@@ -26,7 +26,7 @@ function calculateNumerology() {
     if (!name) {
         //console.log('🚨 Error: Campo vacío');
         trackBusinessError('empty_input_business', 'medium');
-        alert('Please enter your company name');
+        alert('Por favor, ingresa el nombre de tu empresa');
         return;
     }
 
@@ -34,14 +34,14 @@ function calculateNumerology() {
     if (name.length < 2) {
         //console.log('🚨 Error: Nombre muy corto');
         trackBusinessError('input_too_short_business', 'low');
-        alert('The name must have at least 2 characters');
+        alert('El nombre debe tener al menos 2 caracteres');
         return;
     }
 
     try {
         //console.log('🔢 Iniciando cálculo numerológico...');
         
-        // Calculate the sum of all letters
+        // Calcular la suma de todas las letras
         let sum = 0;
         for (let char of name) {
             if (char.match(/[A-Za-z]/)) {
@@ -49,12 +49,12 @@ function calculateNumerology() {
             }
         }
 
-        // Reduce to a single digit (except master numbers)
+        // Reducir a un solo dígito (excepto números maestros)
         const finalNumber = reduceToSingleDigit(sum);
         
         //console.log('✅ Cálculo completado. Resultado:', finalNumber);
 
-        // Show result
+        // Mostrar resultado
         document.getElementById('resultName').textContent = name;
         document.getElementById('numerologyNumber').textContent = finalNumber;
         document.getElementById('meaningContent').innerHTML = getMeaning(finalNumber);
@@ -68,7 +68,7 @@ function calculateNumerology() {
         // Evento principal de conversión
         trackCalculatorUsage('business', {
             'page_location': window.location.href,
-            'language': 'en',
+            'language': 'es',
             'session_calculator_count': getSessionCalculatorCount(),
             'user_type': getUserType(),
             'device_category': getDeviceCategory()
@@ -76,7 +76,6 @@ function calculateNumerology() {
         
         // Evento específico para resultado
         gtag('event', 'business_numerology_calculated', {
-           
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true
@@ -86,162 +85,193 @@ function calculateNumerology() {
         
         //console.log('📊 Tracking comercial enviado correctamente');
         
-        // Scroll to result
+        // Scroll al resultado
         document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
         //console.log('🚨 Error en cálculo:', error);
         trackCalculatorError('business', 'calculation_failed');
         console.error('Error en cálculo:', error);
-        alert('Calculation error. Please try again.');
+        alert('Error en el cálculo. Por favor, intenta nuevamente.');
     }
+}
+
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+
+
+
+
+
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
 }
 
 function getMeaning(number) {
     const meanings = {
         1: {
-            title: "The Innovative Leader",
-            description: "Your company has the energy of leadership and innovation. It's perfect for being a pioneer in its industry.",
+            title: "El Líder Pionero",
+            description: "Tu empresa tiene una energía de liderazgo excepcional. Es perfecta para ser pionera en su industria.",
             characteristics: [
-                { label: "Strengths", value: "Leadership, innovation, independence" },
-                { label: "Business type", value: "Startups, technology, consulting" },
-                { label: "Energy", value: "Dynamic and entrepreneurial" },
-                { label: "Potential", value: "Very high for market leadership" },
-                { label: "Colors for your brand", value: getColorsForNumber(1) }
+                { label: "Fortalezas", value: "Liderazgo, innovación, independencia" },
+                { label: "Tipo de negocio", value: "Startups, tecnología, consultoría, emprendimientos innovadores" },
+                { label: "Energía", value: "Dinámica y emprendedora" },
+                { label: "Potencial", value: "Muy alto para liderar mercados" },
+                { label: "Colores para tu marca", value: getColorsForNumber(1) }
             ],
-            advice: "This company is destined to be number one in its field. Focus on innovation and don't be afraid to take calculated risks."
+            advice: "Tu empresa o emprendimiento está destinado a ser número uno en su campo. Enfócate en la innovación y no temas tomar riesgos calculados."
         },
         2: {
-            title: "The Diplomatic Collaborator",
-            description: "Your company vibrates with energy of cooperation and diplomacy. Excellent for businesses that require teamwork.",
+            title: "El Colaborador Diplomático",
+            description: "Tu empresa vibra con energía de cooperación y diplomacia. Excelente para negocios que requieren trabajo en equipo.",
             characteristics: [
-                { label: "Strengths", value: "Cooperation, diplomacy, sensitivity" },
-                { label: "Business type", value: "Services, mediation, partnerships" },
-                { label: "Energy", value: "Harmonious and collaborative" },
-                { label: "Potential", value: "Excellent for strategic alliances" },
-                { label: "Colors for your brand", value: getColorsForNumber(2) }
+                { label: "Fortalezas", value: "Cooperación, diplomacia, sensibilidad" },
+                { label: "Tipo de negocio", value: "Servicios, relaciones públicas, mediación" },
+                { label: "Energía", value: "Colaborativa y armoniosa" },
+                { label: "Potencial", value: "Excelente para sociedades y alianzas" },
+                { label: "Colores para tu marca", value: getColorsForNumber(2) }
             ],
-            advice: "Leverage the collaborative energy. Partnerships and joint ventures will be key to your success."
+            advice: "El éxito llegará través de la colaboración. Busca socios estratégicos y enfócate en las relaciones humanas."
         },
         3: {
-            title: "The Creative Communicator",
-            description: "Your company has extraordinary creative and communicative energy. Perfect for creative industries.",
+            title: "El Comunicador Creativo",
+            description: "Tu empresa está llena de creatividad y capacidad comunicativa. Perfecta para industrias creativas y de comunicación.",
             characteristics: [
-                { label: "Strengths", value: "Creativity, communication, optimism" },
-                { label: "Business type", value: "Marketing, arts, entertainment" },
-                { label: "Energy", value: "Joyful and expressive" },
-                { label: "Potential", value: "High in creative industries" },
-                { label: "Colors for your brand", value: getColorsForNumber(3) }
+                { label: "Fortalezas", value: "Creatividad, comunicación, optimismo" },
+                { label: "Tipo de negocio", value: "Medios, arte, entretenimiento, marketing" },
+                { label: "Energía", value: "Creativa y expresiva" },
+                { label: "Potencial", value: "Alto para inspirar y entretener" },
+                { label: "Colores para tu marca", value: getColorsForNumber(3) }
             ],
-            advice: "Your company will shine in marketing and communication. Creativity will be your key differentiator."
+            advice: "Usa tu creatividad para destacar. La comunicación efectiva será tu ventaja competitiva principal."
         },
         4: {
-            title: "The Stable Builder",
-            description: "Your company emanates stability and reliability. Ideal for businesses that require solidity and trust.",
+            title: "El Constructor Sistemático",
+            description: "Tu empresa tiene energía de estabilidad y construcción sólida. Ideal para negocios que requieren estructura y paciencia.",
             characteristics: [
-                { label: "Strengths", value: "Stability, organization, reliability" },
-                { label: "Business type", value: "Construction, finance, manufacturing" },
-                { label: "Energy", value: "Solid and trustworthy" },
-                { label: "Potential", value: "Excellent for sustained growth" },
-                { label: "Colors for your brand", value: getColorsForNumber(4) }
+                { label: "Fortalezas", value: "Estabilidad, metodología, perseverancia" },
+                { label: "Tipo de negocio", value: "Construcción, manufactura, finanzas" },
+                { label: "Energía", value: "Estable y confiable" },
+                { label: "Potencial", value: "Excelente para crecimiento sostenido" },
+                { label: "Colores para tu marca", value: getColorsForNumber(4) }
             ],
-            advice: "Build on solid foundations. Trust and quality will be your best marketing tools."
+            advice: "La constancia será tu éxito. Construye bases sólidas y mantén la disciplina en tus procesos."
         },
         5: {
-            title: "The Dynamic Adventurer",
-            description: "Your company vibrates with energy of freedom and change. Perfect for dynamic and evolving industries.",
+            title: "El Aventurero Dinámico",
+            description: "Tu empresa vibra con energía de libertad y cambio. Perfecta para emprendimientos dinámicos y en constante evolución.",
             characteristics: [
-                { label: "Strengths", value: "Adaptability, freedom, dynamism" },
-                { label: "Business type", value: "Travel, technology, commerce" },
-                { label: "Energy", value: "Versatile and adaptable" },
-                { label: "Potential", value: "High in changing markets" },
-                { label: "Colors for your brand", value: getColorsForNumber(5) }
+                { label: "Fortalezas", value: "Adaptabilidad, libertad, innovación" },
+                { label: "Tipo de negocio", value: "Tecnología, viajes, emprendimientos digitales, startups disruptivas" },
+                { label: "Energía", value: "Libre y adaptable" },
+                { label: "Potencial", value: "Excelente para mercados cambiantes" },
+                { label: "Colores para tu marca", value: getColorsForNumber(5) }
             ],
-            advice: "Stay flexible and adaptable. Market changes will be opportunities for you."
+            advice: "Tu emprendimiento prosperará con la versatilidad. Mantente flexible y aprovecha las nuevas oportunidades del mercado."
         },
         6: {
-            title: "The Responsible Caregiver",
-            description: "Your company has energy of service and responsibility. Excellent for businesses focused on wellbeing.",
+            title: "El Cuidador Responsable",
+            description: "Tu empresa tiene energía de servicio y responsabilidad. Excelente para negocios centrados en el cuidado y la familia.",
             characteristics: [
-                { label: "Strengths", value: "Responsibility, care, service" },
-                { label: "Business type", value: "Health, education, family" },
-                { label: "Energy", value: "Nurturing and protective" },
-                { label: "Potential", value: "Very high in human services" },
-                { label: "Colors for your brand", value: getColorsForNumber(6) }
+                { label: "Fortalezas", value: "Responsabilidad, cuidado, armonía" },
+                { label: "Tipo de negocio", value: "Salud, educación, servicios familiares" },
+                { label: "Energía", value: "Nutritiva y protectora" },
+                { label: "Potencial", value: "Alto para generar confianza y lealtad" },
+                { label: "Colores para tu marca", value: getColorsForNumber(6) }
             ],
-            advice: "Focus on customer service and social responsibility. Your company can make a real difference."
+            advice: "El servicio genuino será tu éxito. Enfócate en cuidar y nutrir a tus clientes como familia."
         },
         7: {
-            title: "The Specialized Analyst",
-            description: "Your company vibrates with energy of analysis and specialization. Ideal for specific niches and technical expertise.",
+            title: "El Investigador Sabio",
+            description: "Tu empresa vibra con energía de sabiduría y análisis profundo. Perfecta para investigación y especialización.",
             characteristics: [
-                { label: "Strengths", value: "Analysis, specialization, precision" },
-                { label: "Business type", value: "Research, technology, consulting" },
-                { label: "Energy", value: "Analytical and specialized" },
-                { label: "Potential", value: "Excellent in specific niches" },
-                { label: "Colors for your brand", value: getColorsForNumber(7) }
+                { label: "Fortalezas", value: "Sabiduría, análisis, especialización" },
+                { label: "Tipo de negocio", value: "Investigación, consultoría, tecnología" },
+                { label: "Energía", value: "Analítica y especializada" },
+                { label: "Potencial", value: "Excelente para nichos especializados" },
+                { label: "Colores para tu marca", value: getColorsForNumber(7) }
             ],
-            advice: "Become the expert in your industry. Deep specialization will be your competitive advantage."
+            advice: "La especialización será tu ventaja. Enfócate en ser el experto en tu campo específico."
         },
         8: {
-            title: "The Success Magnate",
-            description: "Your company has energy of material success and achievements. Perfect for generating abundance and recognition.",
+            title: "El Magnate del Éxito",
+            description: "Tu empresa tiene energía de poder y éxito material. Perfecta para grandes logros financieros y empresariales.",
             characteristics: [
-                { label: "Strengths", value: "Material success, authority, achievements" },
-                { label: "Business type", value: "Finance, real estate, corporate" },
-                { label: "Energy", value: "Powerful and ambitious" },
-                { label: "Potential", value: "Very high for great achievements" },
-                { label: "Colors for your brand", value: getColorsForNumber(8) }
+                { label: "Fortalezas", value: "Poder, éxito material, organización" },
+                { label: "Tipo de negocio", value: "Finanzas, bienes raíces, corporaciones" },
+                { label: "Energía", value: "Poderosa y ambiciosa" },
+                { label: "Potencial", value: "Muy alto para éxito financiero" },
+                { label: "Colores para tu marca", value: getColorsForNumber(8) }
             ],
-            advice: "Think big. Your company has potential for significant material achievements and recognition."
+            advice: "El éxito material está en tu destino. Mantén la integridad mientras construyes tu imperio."
         },
         9: {
-            title: "The Humanitarian Visionary",
-            description: "Your company vibrates with energy of universal service and broad vision. Ideal for positive social impact.",
+            title: "El Humanitario Visionario",
+            description: "Tu empresa vibra con energía humanitaria y visión global. Perfecta para causar impacto positivo en el mundo.",
             characteristics: [
-                { label: "Strengths", value: "Universal vision, service, compassion" },
-                { label: "Business type", value: "NGOs, social impact, global" },
-                { label: "Energy", value: "Inspiring and universal" },
-                { label: "Potential", value: "High for global impact" },
-                { label: "Colors for your brand", value: getColorsForNumber(9) }
+                { label: "Fortalezas", value: "Humanitarismo, visión global, generosidad" },
+                { label: "Tipo de negocio", value: "ONGs, educación global, sostenibilidad" },
+                { label: "Energía", value: "Humanitaria y visionaria" },
+                { label: "Potencial", value: "Alto para impacto social positivo" },
+                { label: "Colores para tu marca", value: getColorsForNumber(9) }
             ],
-            advice: "Your company can have a positive impact on the world. Focus on long-term vision and common good."
+            advice: "Tu misión trasciende el dinero. Enfócate en cómo tu empresa puede mejorar el mundo."
         },
         11: {
-            title: "The Inspiring Master (Master Number)",
-            description: "Master number! Your company has energy of inspiration and spiritual mastery. Potential for visionary leadership.",
+            title: "El Visionario Iluminado (Número Maestro)",
+            description: "Tu empresa tiene energía de iluminación e inspiración. Potencial para liderar transformaciones importantes.",
             characteristics: [
-                { label: "Strengths", value: "Inspiration, intuition, spiritual leadership" },
-                { label: "Business type", value: "Coaching, spirituality, innovation" },
-                { label: "Energy", value: "Inspirational and visionary" },
-                { label: "Potential", value: "Extraordinary for inspiring changes" },
-                { label: "Colors for your brand", value: getColorsForNumber(11) }
+                { label: "Fortalezas", value: "Iluminación, inspiración, intuición" },
+                { label: "Tipo de negocio", value: "Innovación, espiritualidad, liderazgo" },
+                { label: "Energía", value: "Inspiradora e intuitiva" },
+                { label: "Potencial", value: "Extraordinario para transformar industrias" },
+                { label: "Colores para tu marca", value: getColorsForNumber(11) }
             ],
-            advice: "Your company can inspire and transform entire industries. Trust your intuition and unique vision."
+            advice: "Tu empresa puede iluminar nuevos caminos. Confía en tu intuición y lidera con el ejemplo."
         },
         22: {
-            title: "The Master Builder (Master Number)",
-            description: "Master number! Your company combines vision with materialization ability. Potential to build something lasting.",
+            title: "El Constructor Maestro (Número Maestro)",
+            description: "Tu empresa combina visión con capacidad práctica. Potencial para construir algo duradero y significativo.",
             characteristics: [
-                { label: "Strengths", value: "Practical vision, construction, materialization" },
-                { label: "Business type", value: "Large projects, infrastructure" },
-                { label: "Energy", value: "Visionary and practical" },
-                { label: "Potential", value: "Extraordinary for great achievements" },
-                { label: "Colors for your brand", value: getColorsForNumber(22) }
+                { label: "Fortalezas", value: "Visión práctica, construcción masiva, liderazgo" },
+                { label: "Tipo de negocio", value: "Grandes proyectos, infraestructura, tecnología" },
+                { label: "Energía", value: "Visionaria y práctica" },
+                { label: "Potencial", value: "Extraordinario para proyectos masivos" },
+                { label: "Colores para tu marca", value: getColorsForNumber(22) }
             ],
-            advice: "Your company can build something that endures over time. Combine your vision with practical action."
+            advice: "Puedes construir algo que perdure generaciones. Piensa en grande pero mantén los pies en la tierra."
         },
         33: {
-            title: "The Master Healer (Master Number)",
-            description: "Master number! Your company has energy of healing and universal service. Potential for transformative impact.",
+            title: "El Maestro Sanador (Número Maestro)",
+            description: "Tu empresa tiene energía de sanación y servicio universal. Potencial de impacto transformador.",
             characteristics: [
-                { label: "Strengths", value: "Healing, universal service, compassion" },
-                { label: "Business type", value: "Health, wellness, transformation" },
-                { label: "Energy", value: "Healing and transformative" },
-                { label: "Potential", value: "Extraordinary for positive change" },
-                { label: "Colors for your brand", value: getColorsForNumber(33) }
+                { label: "Fortalezas", value: "Sanación, servicio universal, compasión" },
+                { label: "Tipo de negocio", value: "Salud, bienestar, transformación" },
+                { label: "Energía", value: "Sanadora y transformadora" },
+                { label: "Potencial", value: "Extraordinario para cambio positivo" },
+                { label: "Colores para tu marca", value: getColorsForNumber(33) }
             ],
-            advice: "Your company can heal and transform lives. Selfless service will be your path to success."
+            advice: "Tu empresa puede sanar y transformar vidas. El servicio desinteresado será tu camino al éxito."
         }
     };
 
@@ -249,12 +279,12 @@ function getMeaning(number) {
     
     let html = `
         <h3>${meaning.title}</h3>
-        <p><strong>Description:</strong> ${meaning.description}</p>
+        <p><strong>Descripción:</strong> ${meaning.description}</p>
         <div class="characteristics">
     `;
     
 meaning.characteristics.forEach(char => {
-    if (char.label === "Colors for your brand") {
+    if (char.label === "Colores para tu marca") {
         html += `
             <div class="char-item colors-wide" style="display: block;">
                 <strong>${char.label}</strong>
@@ -273,13 +303,14 @@ meaning.characteristics.forEach(char => {
     
     html += `
         </div>
-        <p style="margin-top: 20px; font-style: italic; color: #667eea;"><strong>Advice:</strong> ${meaning.advice}</p>
+       
+        <p style="margin-top: 20px; font-style: italic; color: #667eea;"><strong>Consejo:</strong> ${meaning.advice}</p>
     `;
     
     return html;
 }
 
-// Allow calculating with Enter
+// Permitir calcular con Enter
 document.addEventListener('DOMContentLoaded', function() {
     //console.log('🔧 Configurando listener de Enter para numerología...');
     
@@ -296,23 +327,7 @@ document.addEventListener('DOMContentLoaded', function() {
         //console.log('⚠️ Input companyName no encontrado');
     }
 });
-
-// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-
-
-
-
-
-function getSessionValue() {
-    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
-    const timeOnSite = getTimeOnPage();
-    
-    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
-    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
-    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
-    return 'low';
-}
-
+// FUNCIONES FALTANTES
 function getUserEngagementLevel() {
     const timeOnPage = getTimeOnPage();
     const scrollPercent = getScrollPercentage();
@@ -320,21 +335,6 @@ function getUserEngagementLevel() {
     if (timeOnPage > 120 && scrollPercent > 50) return 'high';
     if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
     return 'low';
-}
-
-function calculateAdsenseValue() {
-    const factors = {
-        timeOnPage: getTimeOnPage() > 120,
-        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
-        deepScroll: getScrollPercentage() > 50,
-        highEngagement: getUserEngagementLevel() === 'high'
-    };
-    
-    const score = Object.values(factors).filter(Boolean).length;
-    
-    if (score >= 3) return 'premium';
-    if (score >= 2) return 'high';
-    return 'standard';
 }
 
 // AGREGAR AL FINAL DEL ARCHIVO:
@@ -386,48 +386,48 @@ function getColorsForNumber(number) {
     const colorData = {
         1: {
             colors: ['#FF4444', '#2E86AB', '#A23B72'],
-            names: ['Leader red', 'Trust blue', 'Innovative magenta'],
-            explanation: 'Colors that reflect your natural leadership and pioneering energy.'
+            names: ['Rojo líder', 'Azul confianza', 'Magenta innovador'],
+            explanation: 'Colores que reflejan tu liderazgo natural y energía pionera.'
         },
         2: {
             colors: ['#67B7DC', '#E8F4FD', '#45B7D1'],
-            names: ['Harmony blue', 'Soft sky', 'Balance turquoise'], 
-            explanation: 'Tones that convey collaboration and diplomacy.'
+            names: ['Azul armonía', 'Celeste suave', 'Turquesa equilibrio'], 
+            explanation: 'Tonos que transmiten colaboración y diplomacia.'
         },
         3: {
             colors: ['#FFB800', '#FF6B35', '#F7931E'],
-            names: ['Creative yellow', 'Expressive orange', 'Communicative gold'],
-            explanation: 'Vibrant colors that stimulate creativity and communication.'
+            names: ['Amarillo creativo', 'Naranja expresivo', 'Dorado comunicativo'],
+            explanation: 'Colores vibrantes que estimulan la creatividad y comunicación.'
         },
         4: {
             colors: ['#2F4858', '#8B4513', '#556B2F'],
-            names: ['Solid blue', 'Earth brown', 'Stable green'],
-            explanation: 'Colors that project stability and trust.'
+            names: ['Azul sólido', 'Marrón tierra', 'Verde estable'],
+            explanation: 'Colores que proyectan estabilidad y confianza.'
         },
         5: {
             colors: ['#FF6B35', '#17A2B8', '#FFC107'],
-            names: ['Dynamic orange', 'Adventure teal', 'Energy yellow'],
-            explanation: 'Colors that reflect your dynamic and adaptable energy.'
+            names: ['Naranja dinámico', 'Turquesa aventura', 'Amarillo energía'],
+            explanation: 'Colores que reflejan tu energía dinámica y adaptable.'
         },
         6: {
             colors: ['#28A745', '#FF69B4', '#CD853F'],
-            names: ['Caring green', 'Service pink', 'Warmth beige'],
-            explanation: 'Colors that convey care and responsibility.'
+            names: ['Verde cuidado', 'Rosa servicio', 'Beige calidez'],
+            explanation: 'Colores que transmiten cuidado y responsabilidad.'
         },
         7: {
             colors: ['#6F42C1', '#4A90E2', '#708090'],
-            names: ['Mystic violet', 'Wisdom blue', 'Silver gray'],
-            explanation: 'Tones that reflect depth and knowledge.'
+            names: ['Violeta místico', 'Azul sabiduría', 'Gris plateado'],
+            explanation: 'Tonos que reflejan profundidad y conocimiento.'
         },
         8: {
             colors: ['#1C1C1C', '#FFD700', '#B8860B'],
-            names: ['Power black', 'Success gold', 'Authority bronze'],
-            explanation: 'Colors that project authority and material success.'
+            names: ['Negro poder', 'Dorado éxito', 'Bronce autoridad'],
+            explanation: 'Colores que proyectan autoridad y éxito material.'
         },
         9: {
             colors: ['#DC3545', '#8A2BE2', '#4B0082'],
-            names: ['Passion red', 'Vision violet', 'Wisdom indigo'],
-            explanation: 'Colors that express idealism and global vision.'
+            names: ['Rojo pasión', 'Violeta visión', 'Índigo sabiduría'],
+            explanation: 'Colores que expresan idealismo y visión global.'
         }
     };
     
@@ -445,4 +445,16 @@ function getColorsForNumber(number) {
         </div>
         <p style="font-size: 0.9em; color: #555; font-style: italic; margin-top: 10px; text-align: center;">${data.explanation}</p>
     `;
+}
+function getTimeOnPage() {
+    if (typeof window.pageLoadTime === 'undefined') {
+        window.pageLoadTime = Date.now();
+    }
+    return Math.floor((Date.now() - window.pageLoadTime) / 1000);
+}
+
+function getScrollPercentage() {
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
 }

@@ -13,42 +13,42 @@ function calculateLifePath() {
     const year = parseInt(document.getElementById('birthYear').value);
     const startTime = Date.now();
     
-    /*console.log('📝 Dados digitados:', {
-        day: day || 'NÃO',
-        month: month || 'NÃO',
-        year: year || 'NÃO'
+    /*console.log('📝 Datos ingresados:', {
+        day: day || 'NO',
+        month: month || 'NO',
+        year: year || 'NO'
     });*/
     
-    // 🚨 TRACKING: Erros
+    // 🚨 TRACKING: Errores
     if (!day || !month || !year) {
-        //console.log('🚨 Erro: Data incompleta');
+        //console.log('🚨 Error: Fecha incompleta');
         trackBusinessError('incomplete_date_life_path', 'medium');
-        alert('Por favor, complete toda sua data de nascimento');
+        alert('Por favor, completa toda tu fecha de nacimiento');
         return;
     }
 
     if (day < 1 || day > 31 || month < 1 || month > 12 || year < 1900 || year > 2025) {
-        //console.log('🚨 Erro: Data inválida');
+        //console.log('🚨 Error: Fecha inválida');
         trackBusinessError('invalid_date_life_path', 'low');
-        alert('Por favor, digite uma data válida');
+        alert('Por favor, ingresa una fecha válida');
         return;
     }
 
     try {
-        //console.log('🔢 Calculando número do caminho de vida...');
+        //console.log('🔢 Calculando número de vida...');
         
-        // Reduzir cada componente separadamente
+        // Reducir cada componente por separado
         const reducedDay = reduceToSingleDigit(day);
         const reducedMonth = reduceToSingleDigit(month);
         const reducedYear = reduceToSingleDigit(year);
         
-        // Somar os componentes reduzidos
+        // Sumar los componentes reducidos
         const sum = reducedDay + reducedMonth + reducedYear;
         const finalNumber = reduceToSingleDigit(sum);
 
-        // Formatar data para exibir
-        const monthNames = ["", "Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho",
-                           "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];
+        // Formatear fecha para mostrar
+        const monthNames = ["", "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio",
+                           "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"];
         const formattedDate = `${day} de ${monthNames[month]} de ${year}`;
 
         // Mostrar resultado
@@ -57,7 +57,7 @@ function calculateLifePath() {
         document.getElementById('lifePathMeaningContent').innerHTML = getLifePathMeaning(finalNumber);
         document.getElementById('lifePathResult').style.display = 'block';
         
-        //console.log('✅ Cálculo do número do caminho de vida completado');
+        //console.log('✅ Cálculo de número de vida completado');
         
         // 🚀 TRACKING COMERCIAL COMPLETO
         const calculationTime = Date.now() - startTime;
@@ -67,7 +67,7 @@ function calculateLifePath() {
         // Evento principal
         trackCalculatorUsage('life_path', {
             'page_location': window.location.href,
-            'language': 'pt-BR',
+            'language': 'es',
             'session_calculator_count': getSessionCalculatorCount(),
             'user_type': getUserType(),
             'device_category': getDeviceCategory()
@@ -80,128 +80,128 @@ function calculateLifePath() {
             'calculation_successful': true
         });
         
-        //console.log('📊 Tracking do número do caminho de vida enviado');
+        //console.log('📊 Tracking de número de vida enviado');
         
-        // Scroll ao resultado
+        // Scroll al resultado
         document.getElementById('lifePathResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        //console.log('🚨 Erro no cálculo:', error);
-        trackCalculatorError(calculatorType, 'calculation_failed');
-        console.error('Erro:', error);
-        alert('Erro no cálculo. Tente novamente.');
+        //console.log('🚨 Error en cálculo:', error);
+        trackCalculatorError('life_path', 'calculation_failed');
+        console.error('Error:', error);
+        alert('Error en el cálculo. Intenta nuevamente.');
     }
 }
 
 function getLifePathMeaning(number) {
     const meanings = {
         1: {
-            title: "O Caminho do Pioneiro",
-            description: "Seu caminho de vida é marcado pela liderança e inovação. Você veio aprender a ser independente e liderar com confiança.",
-            lessons: "Desenvolver independência, liderança natural e capacidade de iniciar projetos",
-            challenges: "Superar o egoísmo, impaciência e tendência a ser muito dominante",
-            opportunities: "Empreendedorismo, liderança, inovação e abrir novos caminhos",
-            evolution: "De dependente a líder, de seguidor a pioneiro",
-            advice: "Confie nos seus instintos e não tenha medo de tomar a iniciativa. Seu propósito é liderar e inspirar outros através do exemplo."
+            title: "El Camino del Pionero",
+            description: "Tu camino de vida está marcado por el liderazgo y la innovación. Viniste a aprender a ser independiente y a liderar con confianza.",
+            lessons: "Desarrollar independencia, liderazgo natural, y la capacidad de iniciar proyectos",
+            challenges: "Superar el egoísmo, la impaciencia, y la tendencia a ser demasiado dominante",
+            opportunities: "Emprendimiento, liderazgo, innovación, y abrir nuevos caminos",
+            evolution: "De dependiente a líder, de seguidor a pionero",
+            advice: "Confía en tus instintos y no temas tomar la iniciativa. Tu propósito es liderar e inspirar a otros a través del ejemplo."
         },
         2: {
-            title: "O Caminho do Cooperador",
-            description: "Seu caminho se centra na cooperação e diplomacia. Você veio aprender o valor de trabalhar em equipe e criar harmonia.",
-            lessons: "Desenvolver cooperação, diplomacia e sensibilidade em relação aos outros",
-            challenges: "Superar a indecisão, dependência excessiva e falta de confiança",
-            opportunities: "Mediação, trabalho em equipe, colaborações e criar paz",
-            evolution: "De conflituoso a pacificador, de individualista a colaborador",
-            advice: "Sua força está na união com outros. Desenvolva sua intuição e aprenda a mediar conflitos."
+            title: "El Camino del Cooperador",
+            description: "Tu camino se centra en la cooperación y la diplomacia. Viniste a aprender el valor de trabajar en equipo y crear armonía.",
+            lessons: "Desarrollar cooperación, diplomacia, y sensibilidad hacia otros",
+            challenges: "Superar la indecisión, la dependencia excesiva, y la falta de confianza",
+            opportunities: "Mediación, trabajo en equipo, colaboraciones, y crear paz",
+            evolution: "De conflictivo a pacificador, de individualista a colaborador",
+            advice: "Tu fuerza está en la unión con otros. Desarrolla tu intuición y aprende a mediar conflictos."
         },
         3: {
-            title: "O Caminho do Comunicador",
-            description: "Seu caminho está cheio de criatividade e expressão. Você veio aprender a se comunicar com alegria e inspirar outros.",
-            lessons: "Desenvolver criatividade, comunicação efetiva e capacidade de inspirar",
-            challenges: "Superar a dispersão, superficialidade e falta de foco",
-            opportunities: "Arte, comunicação, entretenimento e inspirar alegria nos outros",
-            evolution: "De tímido a expressivo, de sério a alegre",
-            advice: "Use sua criatividade para iluminar o mundo. Sua missão é trazer alegria e beleza para a vida das pessoas."
+            title: "El Camino del Comunicador",
+            description: "Tu camino está lleno de creatividad y expresión. Viniste a aprender a comunicarte con alegría y inspirar a otros.",
+            lessons: "Desarrollar creatividad, comunicación efectiva, y expresión personal auténtica",
+            challenges: "Superar la dispersión, la superficialidad, y la tendencia a la crítica",
+            opportunities: "Arte, comunicación, entretenimiento, y inspirar alegría en otros",
+            evolution: "De callado a expresivo, de pesimista a optimista",
+            advice: "Usa tu creatividad para inspirar. Tu don es traer alegría y belleza al mundo a través de la expresión."
         },
         4: {
-            title: "O Caminho do Construtor",
-            description: "Seu caminho envolve construir bases sólidas e sistemas duradouros. Você veio aprender paciência e determinação.",
-            lessons: "Desenvolver disciplina, organização e capacidade de construir com paciência",
-            challenges: "Superar a rigidez, teimosia e resistência a mudanças",
-            opportunities: "Construção, organização, criação de sistemas duradouros",
-            evolution: "De desorganizado a metódico, de impaciente a perseverante",
-            advice: "Seu valor está na capacidade de criar coisas que durem. Seja o alicerce sobre o qual outros podem construir."
+            title: "El Camino del Constructor",
+            description: "Tu camino requiere disciplina y trabajo duro. Viniste a aprender a construir bases sólidas para el futuro.",
+            lessons: "Desarrollar disciplina, organización, y la capacidad de construir algo duradero",
+            challenges: "Superar la rigidez, el pesimismo, y la resistencia al cambio",
+            opportunities: "Construcción, administración, y crear sistemas estables",
+            evolution: "De caótico a organizado, de impaciente a perseverante",
+            advice: "Tu éxito viene del trabajo constante y metódico. Construye paso a paso hacia tus metas."
         },
         5: {
-            title: "O Caminho do Aventureiro",
-            description: "Seu caminho está cheio de mudanças e aventuras. Você veio aprender sobre liberdade e explorar novos horizontes.",
-            lessons: "Desenvolver adaptabilidade, coragem para mudanças e espírito aventureiro",
-            challenges: "Superar a inquietude, impulsividade e dificuldade com compromissos",
-            opportunities: "Viagens, mudanças, exploração e trazer progresso",
-            evolution: "De restrito a livre, de temeroso a corajoso",
-            advice: "Abrace as mudanças como oportunidades de crescimento. Sua missão é mostrar aos outros que a liberdade é possível."
+            title: "El Camino del Explorador",
+            description: "Tu camino está lleno de aventuras y cambios. Viniste a aprender sobre la libertad y la experiencia diversa.",
+            lessons: "Desarrollar adaptabilidad, libertad responsable, y amplitud de experiencias",
+            challenges: "Superar la inquietud, la impulsividad, y la tendencia a escapar",
+            opportunities: "Viajes, ventas, comunicación, y traer cambios positivos",
+            evolution: "De restringido a libre, de temeroso a aventurero",
+            advice: "Abraza el cambio como tu aliado. Tu misión es experimentar la vida en toda su diversidad."
         },
         6: {
-            title: "O Caminho do Cuidador",
-            description: "Seu caminho é dedicado ao cuidado e responsabilidade pelos outros. Você veio aprender sobre amor incondicional e serviço.",
-            lessons: "Desenvolver compaixão, responsabilidade e capacidade de cuidar",
-            challenges: "Superar a superproteção, sacrifício excessivo e preocupação constante",
-            opportunities: "Cuidado, ensino, cura e criar ambientes harmoniosos",
-            evolution: "De egoísta a altruísta, de indiferente a compassivo",
-            advice: "Seu coração é sua maior força. Use sua capacidade de amar para curar e nutrir o mundo ao seu redor."
+            title: "El Camino del Cuidador",
+            description: "Tu camino se centra en el servicio y la responsabilidad. Viniste a aprender sobre el amor incondicional y el cuidado.",
+            lessons: "Desarrollar responsabilidad, servicio amoroso, y cuidado por la familia y comunidad",
+            challenges: "Superar el control excesivo, el martirismo, y la tendencia a sacrificarse demasiado",
+            opportunities: "Cuidado de otros, sanación, educación, y crear armonía familiar",
+            evolution: "De egoísta a servicial, de indiferente a amoroso",
+            advice: "Tu propósito es nutrir y cuidar. Aprende a dar amor sin perder tu propia identidad."
         },
         7: {
-            title: "O Caminho do Buscador",
-            description: "Seu caminho envolve a busca pela verdade e sabedoria profunda. Você veio aprender sobre espiritualidade e conhecimento.",
-            lessons: "Desenvolver intuição, sabedoria e capacidade de análise profunda",
-            challenges: "Superar o isolamento, perfeccionismo e tendência ao ceticismo excessivo",
-            opportunities: "Pesquisa, espiritualidade, análise e compartilhar sabedoria",
-            evolution: "De superficial a profundo, de ignorante a sábio",
-            advice: "Confie na sua intuição e busque sempre a verdade mais profunda. Sua missão é iluminar outros com sua sabedoria."
+            title: "El Camino del Buscador",
+            description: "Tu camino es de introspección y búsqueda espiritual. Viniste a aprender sobre la sabiduría interior y la verdad.",
+            lessons: "Desarrollar intuición, análisis profundo, y conexión espiritual",
+            challenges: "Superar el aislamiento, el escepticismo excesivo, y la tendencia a la soledad",
+            opportunities: "Investigación, enseñanza espiritual, análisis, y búsqueda de la verdad",
+            evolution: "De superficial a profundo, de materialista a espiritual",
+            advice: "Confía en tu intuición y busca la verdad interior. Tu sabiduría puede iluminar a muchos."
         },
         8: {
-            title: "O Caminho do Executivo",
-            description: "Seu caminho está focado no sucesso material e poder. Você veio aprender sobre liderança executiva e manifestação material.",
-            lessons: "Desenvolver habilidades executivas, ambição equilibrada e senso de justiça",
-            challenges: "Superar a ganância, autoritarismo e obsessão pelo poder",
-            opportunities: "Liderança empresarial, sucesso financeiro e criação de abundância",
-            evolution: "De pobre a próspero, de seguidor a líder executivo",
-            advice: "Use seu poder para o bem maior. Sua missão é criar abundância que beneficie a todos."
+            title: "El Camino del Ejecutivo",
+            description: "Tu camino se centra en el logro material y el poder. Viniste a aprender sobre el éxito responsable y la autoridad.",
+            lessons: "Desarrollar liderazgo ejecutivo, manejo del poder, y éxito material ético",
+            challenges: "Superar la avaricia, el materialismo excesivo, y el abuso de poder",
+            opportunities: "Negocios, finanzas, liderazgo organizacional, y crear abundancia",
+            evolution: "De pobre a próspero, de subordinado a líder",
+            advice: "Usa tu poder para el bien común. El éxito verdadero incluye elevar a otros contigo."
         },
         9: {
-            title: "O Caminho do Humanitário",
-            description: "Seu caminho é dedicado ao serviço humanitário e transformação global. Você veio aprender sobre amor universal e compaixão.",
-            lessons: "Desenvolver compaixão universal, generosidade e visão global",
-            challenges: "Superar o idealismo excessivo, amargura e tendência ao sacrifício extremo",
-            opportunities: "Serviço humanitário, transformação social e inspirar mudanças globais",
-            evolution: "De egoísta a altruísta, de local a universal",
-            advice: "Seu coração abrange toda a humanidade. Use sua compaixão para transformar o mundo."
+            title: "El Camino del Humanitario",
+            description: "Tu camino se centra en el servicio universal. Viniste a aprender sobre la compasión y el servicio desinteresado.",
+            lessons: "Desarrollar compasión universal, servicio desinteresado, y sabiduría espiritual",
+            challenges: "Superar el martyrismo, la dispersión de energía, y las desilusiones",
+            opportunities: "Servicio humanitario, arte universal, sanación, y liderazgo espiritual",
+            evolution: "De egoísta a altruista, de local a universal",
+            advice: "Tu misión es servir al bien mayor. Tu generosidad puede transformar el mundo."
         },
         11: {
-            title: "O Caminho do Inspirador (Mestre)",
-            description: "Seu caminho envolve inspirar e iluminar outros através da intuição elevada. Você veio para ser um canal de luz.",
-            lessons: "Desenvolver intuição extraordinária, inspiração e liderança espiritual",
-            challenges: "Superar a hipersensibilidade, ansiedade e pressão da responsabilidade espiritual",
-            opportunities: "Liderança inspiradora, cura espiritual e despertar consciências",
-            evolution: "De comum a extraordinário, de seguidor a inspirador",
-            advice: "Confie na sua intuição divina. Sua missão é ser um farol de luz para a humanidade."
+            title: "El Camino del Maestro Inspirador",
+            description: "¡Camino maestro! Tu sendero es de inspiración espiritual y liderazgo visionario. Viniste a elevar la conciencia colectiva.",
+            lessons: "Desarrollar intuición extrema, liderazgo espiritual, e inspiración para otros",
+            challenges: "Manejar la hipersensibilidad, las altas expectativas, y la presión espiritual",
+            opportunities: "Enseñanza espiritual, sanación, arte visionario, y guía intuitiva",
+            evolution: "De sensible a visionario, de confundido a iluminado",
+            advice: "Tu sensibilidad es tu don. Canaliza tu intuición para inspirar y guiar a otros hacia la luz."
         },
         22: {
-            title: "O Caminho do Construtor Mestre",
-            description: "Seu caminho envolve manifestar grandes visões no mundo material. Você veio para construir algo duradouro e transformador.",
-            lessons: "Desenvolver visão prática, capacidade de manifestação e liderança construtiva",
-            challenges: "Superar a pressão extrema, perfeccionismo paralisante e medo do fracasso",
-            opportunities: "Grandes projetos, transformação estrutural e legado duradouro",
-            evolution: "De sonhador a realizador, de pequeno a grandioso",
-            advice: "Suas visões podem transformar o mundo. Tenha coragem de manifestar seus sonhos mais ambiciosos."
+            title: "El Camino del Maestro Constructor",
+            description: "¡Camino maestro! Tu sendero combina visión espiritual con capacidad práctica. Viniste a materializar grandes sueños.",
+            lessons: "Desarrollar la capacidad de manifestar visiones, liderazgo práctico-espiritual",
+            challenges: "Manejar la presión de las grandes expectativas y responsabilidades",
+            opportunities: "Grandes proyectos, liderazgo visionario, construcción de legados duraderos",
+            evolution: "De soñador a realizador, de visionario a constructor",
+            advice: "Tienes el poder de hacer realidad grandes visiones. Combina tu intuición con acción práctica."
         },
         33: {
-            title: "O Caminho do Mestre Curador",
-            description: "Seu caminho é dedicado à cura e elevação da consciência humana. Você veio para ser um canal de amor incondicional.",
-            lessons: "Desenvolver amor incondicional, capacidade de cura e elevação espiritual",
-            challenges: "Superar o autossacrifício extremo, sobrecarga emocional e expectativas irreais",
-            opportunities: "Cura profunda, transformação espiritual e elevação da consciência coletiva",
-            evolution: "De ferido a curador, de comum a extraordinário",
-            advice: "Seu amor pode curar o mundo. Use sua energia para elevar a consciência da humanidade."
+            title: "El Camino del Maestro Sanador",
+            description: "¡Camino maestro! Tu sendero es de sanación universal y amor incondicional. Viniste a sanar el mundo a través del amor.",
+            lessons: "Desarrollar amor universal, capacidad de sanación, y servicio compasivo",
+            challenges: "Evitar el agotamiento por dar demasiado y manejar el dolor del mundo",
+            opportunities: "Sanación holística, transformación através del amor, liderazgo compasivo",
+            evolution: "De herido a sanador, de temeroso a amoroso",
+            advice: "Tu amor tiene poder sanador. Aprende a cuidarte mientras sanas a otros con tu compasión infinita."
         }
     };
 
@@ -209,49 +209,77 @@ function getLifePathMeaning(number) {
     
     let html = `
         <h3>${meaning.title}</h3>
-        <p><strong>Descrição:</strong> ${meaning.description}</p>
-        <div class="life-path-details">
-            <div class="detail-section">
-                <h4>📚 Lições a Aprender</h4>
-                <p>${meaning.lessons}</p>
-            </div>
-            <div class="detail-section">
-                <h4>⚠️ Desafios a Superar</h4>
-                <p>${meaning.challenges}</p>
-            </div>
-            <div class="detail-section">
-                <h4>🚀 Oportunidades</h4>
-                <p>${meaning.opportunities}</p>
-            </div>
-            <div class="detail-section">
-                <h4>🌱 Evolução Esperada</h4>
-                <p>${meaning.evolution}</p>
-            </div>
-            <div class="detail-section">
-                <h4>💡 Conselho Principal</h4>
-                <p style="font-style: italic; color: #667eea;">${meaning.advice}</p>
-            </div>
+        <p><strong>Descripción:</strong> ${meaning.description}</p>
+        
+        <div style="background: #f0f4f8; padding: 20px; border-radius: 8px; margin: 20px 0;">
+            <h4 style="color: #2d3748; margin-bottom: 15px;">Tu Camino de Vida en Detalle:</h4>
+            
+            <p style="margin-bottom: 10px;"><strong style="color: #667eea;">🎯 Lecciones principales:</strong> ${meaning.lessons}</p>
+            
+            <p style="margin-bottom: 10px;"><strong style="color: #e53e3e;">⚡ Desafíos a superar:</strong> ${meaning.challenges}</p>
+            
+            <p style="margin-bottom: 10px;"><strong style="color: #38a169;">🌟 Oportunidades:</strong> ${meaning.opportunities}</p>
+            
+            <p style="margin-bottom: 10px;"><strong style="color: #805ad5;">🚀 Evolución espiritual:</strong> ${meaning.evolution}</p>
         </div>
+        
+        <p style="margin-top: 20px; font-style: italic; color: #667eea; background: #edf2f7; padding: 15px; border-radius: 8px;">
+            <strong>Mensaje para tu camino:</strong> ${meaning.advice}
+        </p>
     `;
     
     return html;
 }
 
-// Permitir calcular com Enter
-document.addEventListener('DOMContentLoaded', function() {
-    const inputs = document.querySelectorAll('#birthDay, #birthMonth, #birthYear');
-    inputs.forEach(input => {
-        if (input) {
-            input.addEventListener('keypress', function(e) {
-                if (e.key === 'Enter') {
-                    calculateLifePath();
-                }
-            });
-        }
-    });
+// Permitir calcular con Enter en los campos
+document.getElementById('birthDay').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+        calculateLifePath();
+    }
 });
 
-// FUNÇÕES AUXILIARES PARA BUSINESS INTELLIGENCE
+document.getElementById('birthYear').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+        calculateLifePath();
+    }
+});
+
+// Estilo para el select
+document.getElementById('birthMonth').style.cssText = `
+    width: 100%;
+    max-width: 400px;
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1.1em;
+    background: white;
+    color: #2d3748;
+`;
+
+// Estilo para los inputs de número
+document.getElementById('birthDay').style.cssText = `
+    width: 100%;
+    max-width: 400px;
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1.1em;
+    text-align: center;
+`;
+
+document.getElementById('birthYear').style.cssText = `
+    width: 100%;
+    max-width: 400px;
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1.1em;
+    text-align: center;
+`;
+
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+
+
 function getSessionValue() {
     const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
     const timeOnSite = getTimeOnPage();
@@ -330,4 +358,16 @@ function getDeviceCategory() {
     if (width <= 768) return 'mobile';
     if (width <= 1024) return 'tablet';
     return 'desktop';
+}
+function getTimeOnPage() {
+    if (typeof window.pageLoadTime === 'undefined') {
+        window.pageLoadTime = Date.now();
+    }
+    return Math.floor((Date.now() - window.pageLoadTime) / 1000);
+}
+
+function getScrollPercentage() {
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
 }

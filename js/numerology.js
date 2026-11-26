@@ -446,3 +446,15 @@ function getColorsForNumber(number) {
         <p style="font-size: 0.9em; color: #555; font-style: italic; margin-top: 10px; text-align: center;">${data.explanation}</p>
     `;
 }
+function getTimeOnPage() {
+    if (typeof window.pageLoadTime === 'undefined') {
+        window.pageLoadTime = Date.now();
+    }
+    return Math.floor((Date.now() - window.pageLoadTime) / 1000);
+}
+
+function getScrollPercentage() {
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
+}

@@ -30,7 +30,7 @@ function calculatePersonalNumerology() {
     if (!firstName || !lastName) {
         //console.log('🚨 Error: Faltan nombres');
         trackBusinessError('missing_names_personal', 'medium');
-        alert('Please enter your complete first and last name');
+        alert('Por favor, ingresa tu nombre y apellido completos');
         return;
     }
 
@@ -39,7 +39,7 @@ function calculatePersonalNumerology() {
     try {
         //console.log('🔢 Calculando numerología personal...');
         
-        // Calculate the sum of all letters
+        // Calcular la suma de todas las letras
         let sum = 0;
         for (let char of fullName) {
             if (char.match(/[A-Za-z]/)) {
@@ -47,10 +47,10 @@ function calculatePersonalNumerology() {
             }
         }
 
-        // Reduce to a single digit (except master numbers)
+        // Reducir a un solo dígito (excepto números maestros)
         const finalNumber = reduceToSingleDigit(sum);
 
-        // Show result
+        // Mostrar resultado
         document.getElementById('personalResultName').textContent = fullName;
         document.getElementById('personalNumerologyNumber').textContent = finalNumber;
         document.getElementById('personalMeaningContent').innerHTML = getPersonalMeaning(finalNumber);
@@ -73,184 +73,182 @@ function calculatePersonalNumerology() {
         });
         
         // Evento específico
-        gtag('event', 'personal_numerology_calculated', {
+        gtag('event', 'calculator_used', {
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true
         });
         
-        
-        
         //console.log('📊 Tracking de numerología personal enviado');
         
-        // Scroll to result
+        // Scroll al resultado
         document.getElementById('personalResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
         //console.log('🚨 Error en cálculo:', error);
         trackCalculatorError('personal_names', 'calculation_failed');
         console.error('Error:', error);
-        alert('Calculation error. Please try again.');
+        alert('Error en el cálculo. Intenta nuevamente.');
     }
 }
 
 function getPersonalMeaning(number) {
     const meanings = {
         1: {
-            title: "The Natural Leader",
-            description: "You are an independent and pioneering person. Your destiny is to lead and innovate, opening new paths for others.",
+            title: "El Líder Natural",
+            description: "Eres una persona independiente y pionera. Tu destino es liderar e innovar, abriendo nuevos caminos para otros.",
             characteristics: [
-                { label: "Personality", value: "Independent, ambitious, innovative" },
-                { label: "Strengths", value: "Leadership, initiative, originality" },
-                { label: "Ideal career", value: "Entrepreneurship, management, innovation" },
-                { label: "Challenges", value: "Avoid selfishness and impatience" }
+                { label: "Personalidad", value: "Independiente, ambicioso, innovador" },
+                { label: "Fortalezas", value: "Liderazgo, iniciativa, originalidad" },
+                { label: "Carrera ideal", value: "Emprendimiento, dirección, innovación" },
+                { label: "Desafíos", value: "Evitar el egoísmo y la impaciencia" }
             ],
-            advice: "Your mission is to be a pioneer and leader. Don't be afraid to take initiative and trust your instincts to open new paths.",
-            compatibility: "Compatible with numbers 3, 5, and 9. Challenges with 2 and 6.",
-            career: "CEO, entrepreneur, inventor, team leader, independent consultant."
+            advice: "Tu misión es ser pionero y líder. No temas tomar la iniciativa y confía en tus instintos para abrir nuevos caminos.",
+            compatibility: "Compatible con números 3, 5 y 9. Retos con 2 y 6.",
+            career: "CEO, emprendedor, inventor, líder de equipo, consultor independiente."
         },
         2: {
-            title: "The Cooperative Diplomat",
-            description: "Your destiny is to create harmony and cooperation. You are the natural mediator who brings people together and facilitates collaboration.",
+            title: "El Diplomático Cooperativo",
+            description: "Tu destino es crear armonía y cooperación. Eres el mediador natural que une a las personas y facilita la colaboración.",
             characteristics: [
-                { label: "Personality", value: "Cooperative, sensitive, diplomatic" },
-                { label: "Strengths", value: "Mediation, teamwork, intuition" },
-                { label: "Ideal career", value: "Human resources, mediation, services" },
-                { label: "Challenges", value: "Avoid indecision and dependence" }
+                { label: "Personalidad", value: "Cooperativo, sensible, diplomático" },
+                { label: "Fortalezas", value: "Mediación, trabajo en equipo, intuición" },
+                { label: "Carrera ideal", value: "Recursos humanos, mediación, servicios" },
+                { label: "Desafíos", value: "Evitar la indecisión y dependencia" }
             ],
-            advice: "Your gift lies in bringing people together and creating harmony. Develop your mediation skills and trust your intuition.",
-            compatibility: "Compatible with numbers 4, 6, and 8. Challenges with 1 and 5.",
-            career: "Mediator, counselor, human resources, social work, psychologist."
+            advice: "Tu don está en unir personas y crear armonía. Desarrolla tu capacidad de mediación y confía en tu intuición.",
+            compatibility: "Compatible con números 4, 6 y 8. Retos con 1 y 5.",
+            career: "Mediador, consejero, recursos humanos, trabajo social, psicólogo."
         },
         3: {
-            title: "The Creative Communicator",
-            description: "Your destiny is to inspire and communicate. You possess a natural talent for creative expression and effective communication.",
+            title: "El Comunicador Creativo",
+            description: "Tu destino es inspirar y comunicar. Posees un talento natural para la expresión creativa y la comunicación efectiva.",
             characteristics: [
-                { label: "Personality", value: "Creative, expressive, optimistic" },
-                { label: "Strengths", value: "Communication, art, inspiration" },
-                { label: "Ideal career", value: "Arts, communication, entertainment" },
-                { label: "Challenges", value: "Avoid scattering and superficiality" }
+                { label: "Personalidad", value: "Creativo, expresivo, optimista" },
+                { label: "Fortalezas", value: "Comunicación, arte, inspiración" },
+                { label: "Carrera ideal", value: "Arte, comunicación, entretenimiento" },
+                { label: "Desafíos", value: "Evitar la dispersión y superficialidad" }
             ],
-            advice: "Your mission is to inspire others through your creativity. Develop your artistic and communicative talents.",
-            compatibility: "Compatible with numbers 1, 5, and 7. Challenges with 4 and 8.",
-            career: "Artist, writer, communicator, actor, designer, creative marketing."
+            advice: "Tu misión es inspirar a otros a través de tu creatividad. Desarrolla tus talentos artísticos y comunicativos.",
+            compatibility: "Compatible con números 1, 5 y 7. Retos con 4 y 8.",
+            career: "Artista, escritor, comunicador, actor, diseñador, marketing creativo."
         },
         4: {
-            title: "The Systematic Builder",
-            description: "Your destiny is to build solid and lasting structures. You are the foundation upon which others can build their dreams.",
+            title: "El Constructor Sistemático",
+            description: "Tu destino es construir estructuras sólidas y duraderas. Eres el fundamento sobre el cual otros pueden edificar sus sueños.",
             characteristics: [
-                { label: "Personality", value: "Organized, practical, reliable" },
-                { label: "Strengths", value: "Planning, stability, discipline" },
-                { label: "Ideal career", value: "Administration, construction, finance" },
-                { label: "Challenges", value: "Avoid rigidity and pessimism" }
+                { label: "Personalidad", value: "Organizado, práctico, confiable" },
+                { label: "Fortalezas", value: "Planificación, estabilidad, disciplina" },
+                { label: "Carrera ideal", value: "Administración, construcción, finanzas" },
+                { label: "Desafíos", value: "Evitar la rigidez y el pesimismo" }
             ],
-            advice: "Your mission is to create solid foundations for the future. Your dedication and hard work are your best tools.",
-            compatibility: "Compatible with numbers 2, 6, and 8. Challenges with 3 and 5.",
-            career: "Architect, administrator, accountant, engineer, operations manager."
+            advice: "Tu misión es crear bases sólidas para el futuro. Tu dedicación y trabajo duro son tus mejores herramientas.",
+            compatibility: "Compatible con números 2, 6 y 8. Retos con 3 y 5.",
+            career: "Arquitecto, administrador, contador, ingeniero, gerente de operaciones."
         },
         5: {
-            title: "The Versatile Adventurer",
-            description: "Your destiny is to explore and experiment. You are the free spirit who brings change and new perspectives to the world.",
+            title: "El Aventurero Versátil",
+            description: "Tu destino es explorar y experimentar. Eres el espíritu libre que trae cambio y nuevas perspectivas al mundo.",
             characteristics: [
-                { label: "Personality", value: "Adventurous, versatile, curious" },
-                { label: "Strengths", value: "Adaptability, freedom, experience" },
-                { label: "Ideal career", value: "Travel, sales, research" },
-                { label: "Challenges", value: "Avoid inconsistency and impulsiveness" }
+                { label: "Personalidad", value: "Aventurero, versátil, curioso" },
+                { label: "Fortalezas", value: "Adaptabilidad, libertad, experiencia" },
+                { label: "Carrera ideal", value: "Viajes, ventas, investigación" },
+                { label: "Desafíos", value: "Evitar la inconsistencia y la impulsividad" }
             ],
-            advice: "Your mission is to explore and bring new experiences. Embrace change and use your versatility as a strength.",
-            compatibility: "Compatible with numbers 1, 3, and 7. Challenges with 2 and 4.",
-            career: "Salesperson, traveler, researcher, journalist, international consultant."
+            advice: "Tu misión es explorar y traer nuevas experiencias. Abraza el cambio y usa tu versatilidad como fortaleza.",
+            compatibility: "Compatible con números 1, 3 y 7. Retos con 2 y 4.",
+            career: "Vendedor, viajero, investigador, periodista, consultor internacional."
         },
         6: {
-            title: "The Responsible Caregiver",
-            description: "Your destiny is to nurture and care. You are the heart that unites families and communities with love and responsibility.",
+            title: "El Cuidador Responsable",
+            description: "Tu destino es nutrir y cuidar. Eres el corazón que une a las familias y comunidades con amor y responsabilidad.",
             characteristics: [
-                { label: "Personality", value: "Caring, responsible, loving" },
-                { label: "Strengths", value: "Service, family, compassion" },
-                { label: "Ideal career", value: "Health, education, social services" },
-                { label: "Challenges", value: "Avoid excessive control and sacrifice" }
+                { label: "Personalidad", value: "Cuidador, responsable, amoroso" },
+                { label: "Fortalezas", value: "Servicio, familia, compasión" },
+                { label: "Carrera ideal", value: "Salud, educación, servicios sociales" },
+                { label: "Desafíos", value: "Evitar el control excesivo y el sacrificio" }
             ],
-            advice: "Your mission is to care for and nurture others. Your capacity to love and serve is your greatest gift to the world.",
-            compatibility: "Compatible with numbers 2, 4, and 9. Challenges with 1 and 5.",
-            career: "Doctor, teacher, nurse, social worker, family therapist."
+            advice: "Tu misión es cuidar y nutrir a otros. Tu capacidad de amar y servir es tu mayor regalo al mundo.",
+            compatibility: "Compatible con números 2, 4 y 9. Retos con 1 y 5.",
+            career: "Médico, maestro, enfermero, trabajador social, terapeuta familiar."
         },
         7: {
-            title: "The Spiritual Seeker",
-            description: "Your destiny is to seek truth and wisdom. You are the deep researcher who unravels the mysteries of life.",
+            title: "El Buscador Espiritual",
+            description: "Tu destino es buscar la verdad y la sabiduría. Eres el investigador profundo que desentraña los misterios de la vida.",
             characteristics: [
-                { label: "Personality", value: "Analytical, spiritual, investigative" },
-                { label: "Strengths", value: "Analysis, intuition, wisdom" },
-                { label: "Ideal career", value: "Research, spirituality, analysis" },
-                { label: "Challenges", value: "Avoid isolation and pessimism" }
+                { label: "Personalidad", value: "Analítico, espiritual, investigador" },
+                { label: "Fortalezas", value: "Análisis, intuición, sabiduría" },
+                { label: "Carrera ideal", value: "Investigación, espiritualidad, análisis" },
+                { label: "Desafíos", value: "Evitar el aislamiento y el pesimismo" }
             ],
-            advice: "Your mission is to seek deep truth. Trust your intuition and develop your inner wisdom.",
-            compatibility: "Compatible with numbers 3, 5, and 9. Challenges with 2 and 8.",
-            career: "Researcher, philosopher, analyst, therapist, scientist, mystic."
+            advice: "Tu misión es buscar la verdad profunda. Confía en tu intuición y desarrolla tu sabiduría interior.",
+            compatibility: "Compatible con números 3, 5 y 9. Retos con 2 y 8.",
+            career: "Investigador, filósofo, analista, terapeuta, científico, místico."
         },
         8: {
-            title: "The Ambitious Executive",
-            description: "Your destiny is to achieve material success and lead organizations. You are the strategist who transforms visions into tangible realities.",
+            title: "El Ejecutivo Ambicioso",
+            description: "Tu destino es lograr el éxito material y liderar organizaciones. Eres el estratega que transforma visiones en realidades tangibles.",
             characteristics: [
-                { label: "Personality", value: "Ambitious, executive, material" },
-                { label: "Strengths", value: "Leadership, organization, success" },
-                { label: "Ideal career", value: "Business, finance, administration" },
-                { label: "Challenges", value: "Avoid greed and excessive materialism" }
+                { label: "Personalidad", value: "Ambicioso, ejecutivo, material" },
+                { label: "Fortalezas", value: "Liderazgo, organización, éxito" },
+                { label: "Carrera ideal", value: "Negocios, finanzas, administración" },
+                { label: "Desafíos", value: "Evitar la avaricia y el materialismo excesivo" }
             ],
-            advice: "Your mission is to achieve material success and lead organizations. Use your power to create shared abundance.",
-            compatibility: "Compatible with numbers 2, 4, and 6. Challenges with 3 and 7.",
-            career: "CEO, financial director, entrepreneur, banker, high-level executive."
+            advice: "Tu misión es lograr el éxito material y liderar organizaciones. Usa tu poder para crear abundancia compartida.",
+            compatibility: "Compatible con números 2, 4 y 6. Retos con 3 y 7.",
+            career: "CEO, director financiero, empresario, banquero, ejecutivo de alto nivel."
         },
         9: {
-            title: "The Universal Humanitarian",
-            description: "Your destiny is to serve humanity. You are the generous soul who works for the common good and the elevation of consciousness.",
+            title: "El Humanitario Universal",
+            description: "Tu destino es servir a la humanidad. Eres el alma generosa que trabaja por el bien común y la elevación de la conciencia.",
             characteristics: [
-                { label: "Personality", value: "Humanitarian, generous, universal" },
-                { label: "Strengths", value: "Compassion, service, broad vision" },
-                { label: "Ideal career", value: "Social service, arts, spirituality" },
-                { label: "Challenges", value: "Avoid martyrdom and dispersion" }
+                { label: "Personalidad", value: "Humanitario, generoso, universal" },
+                { label: "Fortalezas", value: "Compasión, servicio, visión amplia" },
+                { label: "Carrera ideal", value: "Servicio social, arte, espiritualidad" },
+                { label: "Desafíos", value: "Evitar el martirismo y la dispersión" }
             ],
-            advice: "Your mission is to serve the common good. Your generosity and broad vision can transform the world.",
-            compatibility: "Compatible with numbers 6, 7, and other 9s. Challenges with 4 and 8.",
-            career: "Social activist, humanitarian artist, healer, spiritual leader, philanthropist."
+            advice: "Tu misión es servir al bien común. Tu generosidad y visión amplia pueden transformar el mundo.",
+            compatibility: "Compatible con números 6, 7 y otros 9. Retos con 4 y 8.",
+            career: "Activista social, artista humanitario, sanador, líder espiritual, filántropo."
         },
         11: {
-            title: "The Inspiring Master (Master Number)",
-            description: "Master number! Your destiny is to inspire and illuminate. You possess special sensitivity and the ability to elevate collective consciousness.",
+            title: "El Maestro Inspirador (Número Maestro)",
+            description: "¡Número maestro! Tu destino es inspirar e iluminar. Posees una sensibilidad especial y la capacidad de elevar la conciencia colectiva.",
             characteristics: [
-                { label: "Personality", value: "Inspiring, intuitive, visionary" },
-                { label: "Strengths", value: "Intuition, inspiration, spiritual leadership" },
-                { label: "Ideal career", value: "Spiritual teaching, arts, healing" },
-                { label: "Challenges", value: "Managing extreme sensitivity" }
+                { label: "Personalidad", value: "Inspirador, intuitivo, visionario" },
+                { label: "Fortalezas", value: "Intuición, inspiración, liderazgo espiritual" },
+                { label: "Carrera ideal", value: "Enseñanza espiritual, arte, sanación" },
+                { label: "Desafíos", value: "Manejar la sensibilidad extrema" }
             ],
-            advice: "Your mission is to be a beacon of light for others. Develop your intuition and share your inner wisdom.",
-            compatibility: "Compatible with other master numbers and 2. Special intensity.",
-            career: "Spiritual teacher, healer, visionary artist, life coach, medium."
+            advice: "Tu misión es ser un faro de luz para otros. Desarrolla tu intuición y comparte tu sabiduría interior.",
+            compatibility: "Compatible con otros números maestros y el 2. Intensidad especial.",
+            career: "Maestro espiritual, sanador, artista visionario, coach de vida, medium."
         },
         22: {
-            title: "The Master Builder (Master Number)",
-            description: "Master number! Your destiny is to materialize great visions. You combine spiritual intuition with the practical ability to build.",
+            title: "El Maestro Constructor (Número Maestro)",
+            description: "¡Número maestro! Tu destino es materializar grandes visiones. Combinas la intuición espiritual con la capacidad práctica de construir.",
             characteristics: [
-                { label: "Personality", value: "Practical visionary, builder, master" },
-                { label: "Strengths", value: "Manifestation, construction, leadership" },
-                { label: "Ideal career", value: "Large projects, architecture, leadership" },
-                { label: "Challenges", value: "Managing pressure of high expectations" }
+                { label: "Personalidad", value: "Visionario práctico, constructor, maestro" },
+                { label: "Fortalezas", value: "Manifestación, construcción, liderazgo" },
+                { label: "Carrera ideal", value: "Grandes proyectos, arquitectura, liderazgo" },
+                { label: "Desafíos", value: "Manejar la presión de las grandes expectativas" }
             ],
-            advice: "Your mission is to build something lasting that benefits many. Combine your vision with practical action.",
-            compatibility: "Compatible with numbers 4, 8, and other masters. Intense relationships.",
-            career: "Visionary architect, large project leader, empire builder, social innovator."
+            advice: "Tu misión es construir algo duradero que beneficie a muchos. Combina tu visión con acción práctica.",
+            compatibility: "Compatible con números 4, 8 y otros maestros. Relaciones intensas.",
+            career: "Arquitecto visionario, líder de grandes proyectos, constructor de imperios, innovador social."
         },
         33: {
-            title: "The Master Healer (Master Number)",
-            description: "Master number! Your destiny is to heal and elevate. You possess extraordinary compassion and the ability to transform lives through love.",
+            title: "El Maestro Sanador (Número Maestro)",
+            description: "¡Número maestro! Tu destino es sanar y elevar. Posees una compasión extraordinaria y la capacidad de transformar vidas a través del amor.",
             characteristics: [
-                { label: "Personality", value: "Healer, compassionate, transformer" },
-                { label: "Strengths", value: "Healing, universal love, transformation" },
-                { label: "Ideal career", value: "Healing, transformative arts, service" },
-                { label: "Challenges", value: "Avoid exhaustion from giving too much" }
+                { label: "Personalidad", value: "Sanador, compasivo, transformador" },
+                { label: "Fortalezas", value: "Sanación, amor universal, transformación" },
+                { label: "Carrera ideal", value: "Sanación, arte transformador, servicio" },
+                { label: "Desafíos", value: "Evitar el agotamiento por dar demasiado" }
             ],
-            advice: "Your mission is to heal and transform through love. Care for your own energy while serving others.",
-            compatibility: "Compatible with 6, 9, and other masters. Deep and healing connections.",
-            career: "Holistic healer, transformational therapist, healing artist, compassionate spiritual leader."
+            advice: "Tu misión es sanar y transformar a través del amor. Cuida tu propia energía mientras sirves a otros.",
+            compatibility: "Compatible con 6, 9 y otros maestros. Conexiones profundas y sanadoras.",
+            career: "Sanador holístico, terapeuta transformacional, artista sanador, líder espiritual compasivo."
         }
     };
 
@@ -258,7 +256,7 @@ function getPersonalMeaning(number) {
     
     let html = `
         <h3>${meaning.title}</h3>
-        <p><strong>Description:</strong> ${meaning.description}</p>
+        <p><strong>Descripción:</strong> ${meaning.description}</p>
         <div class="characteristics">
     `;
     
@@ -273,49 +271,28 @@ function getPersonalMeaning(number) {
     
     html += `
         </div>
-        <p style="margin-top: 15px; color: #4a5568;"><strong>Compatibility:</strong> ${meaning.compatibility}</p>
-        <p style="margin-top: 10px; color: #4a5568;"><strong>Ideal careers:</strong> ${meaning.career}</p>
-        <p style="margin-top: 20px; font-style: italic; color: #667eea;"><strong>Your mission:</strong> ${meaning.advice}</p>
+        <p style="margin-top: 15px; color: #4a5568;"><strong>Compatibilidad:</strong> ${meaning.compatibility}</p>
+        <p style="margin-top: 10px; color: #4a5568;"><strong>Carreras ideales:</strong> ${meaning.career}</p>
+        <p style="margin-top: 20px; font-style: italic; color: #667eea;"><strong>Tu misión:</strong> ${meaning.advice}</p>
     `;
     
     return html;
 }
 
-// Allow calculating with Enter in both fields
-document.addEventListener('DOMContentLoaded', function() {
-    //console.log('🔧 Configurando listeners de Enter para numerología personal...');
-    
-    const firstNameInput = document.getElementById('firstName');
-    const lastNameInput = document.getElementById('lastName');
-    
-    if (firstNameInput) {
-        firstNameInput.addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') {
-                //console.log('⌨️ Enter presionado en firstName, calculando...');
-                calculatePersonalNumerology();
-            }
-        });
-        //console.log('✅ Listener de Enter configurado para firstName');
-    } else {
-        //console.log('⚠️ Input firstName no encontrado');
+// Permitir calcular con Enter en ambos campos
+document.getElementById('firstName').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+        calculatePersonalNumerology();
     }
-    
-    if (lastNameInput) {
-        lastNameInput.addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') {
-                //console.log('⌨️ Enter presionado en lastName, calculando...');
-                calculatePersonalNumerology();
-            }
-        });
-        //console.log('✅ Listener de Enter configurado para lastName');
-    } else {
-        //console.log('⚠️ Input lastName no encontrado');
+});
+
+document.getElementById('lastName').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+        calculatePersonalNumerology();
     }
 });
 
 // FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
-
-
 
 
 function getSessionValue() {
@@ -352,7 +329,6 @@ function calculateAdsenseValue() {
     return 'standard';
 }
 
-// AGREGAR AL FINAL DEL ARCHIVO:
 function trackCalculatorUsage(calculatorType, data) {
     if (typeof gtag !== 'undefined') {
         gtag('event', 'calculator_used', {
@@ -396,4 +372,16 @@ function getDeviceCategory() {
     if (width <= 768) return 'mobile';
     if (width <= 1024) return 'tablet';
     return 'desktop';
+}
+function getTimeOnPage() {
+    if (typeof window.pageLoadTime === 'undefined') {
+        window.pageLoadTime = Date.now();
+    }
+    return Math.floor((Date.now() - window.pageLoadTime) / 1000);
+}
+
+function getScrollPercentage() {
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
 }

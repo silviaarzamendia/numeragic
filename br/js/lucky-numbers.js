@@ -1,67 +1,103 @@
-// Mapeamento de letras para números
 function letterToNumber(letter) {
-    const mapping = {
+    const values = {
         'A': 1, 'B': 2, 'C': 3, 'D': 4, 'E': 5, 'F': 6, 'G': 7, 'H': 8, 'I': 9,
         'J': 1, 'K': 2, 'L': 3, 'M': 4, 'N': 5, 'O': 6, 'P': 7, 'Q': 8, 'R': 9,
         'S': 1, 'T': 2, 'U': 3, 'V': 4, 'W': 5, 'X': 6, 'Y': 7, 'Z': 8
     };
-    return mapping[letter.toUpperCase()] || 0;
+    return values[letter.toUpperCase()] || 0;
 }
 
 function isConsonant(letter) {
-    const vowels = 'AEIOU';
-    return letter.match(/[A-Za-z]/) && !vowels.includes(letter.toUpperCase());
+    const vowels = ['A', 'E', 'I', 'O', 'U'];
+    return !vowels.includes(letter.toUpperCase()) && letter.match(/[A-Za-z]/);
 }
-
-function reduceToSingleDigit(num) {
-    // Mantém números mestres 11, 22, 33
-    if (num === 11 || num === 22 || num === 33) return num;
-    
-    while (num > 9) {
-        num = num.toString().split('').reduce((sum, digit) => sum + parseInt(digit), 0);
-        if (num === 11 || num === 22 || num === 33) break;
+ 
+function reduceToSingleDigit(number) {
+    while (number > 9 && number !== 11 && number !== 22 && number !== 33) {
+        number = number.toString().split('').reduce((sum, digit) => sum + parseInt(digit), 0);
     }
-    return num;
+    return number;
 }
 
 function calculateLuckyNumbers() {
+    //console.log('🎯 calculateLuckyNumbers iniciando...');
+    
     const name = document.getElementById('luckyName').value.trim();
     const day = parseInt(document.getElementById('luckyDay').value);
     const month = parseInt(document.getElementById('luckyMonth').value);
     const year = parseInt(document.getElementById('luckyYear').value);
-
-    // Validações
+    const startTime = Date.now();
+    
+    /*console.log('📝 Datos ingresados:', {
+        name: name.length > 0 ? 'SÍ' : 'NO',
+        day: day || 'NO',
+        month: month || 'NO', 
+        year: year || 'NO'
+    });*/
+    
+    // 🚨 TRACKING: Errores
     if (!name || !day || !month || !year) {
-        alert('Por favor, complete todos os campos');
+        //console.log('🚨 Error: Campos incompletos');
+        trackBusinessError('incomplete_lucky_numbers_form', 'medium');
+        alert('Por favor, completa todos los campos');
         return;
     }
 
     if (day < 1 || day > 31 || month < 1 || month > 12 || year < 1900 || year > 2025) {
-        alert('Por favor, digite uma data válida');
+        //console.log('🚨 Error: Fecha inválida');
+        trackBusinessError('invalid_date_lucky_numbers', 'low');
+        alert('Por favor, ingresa una fecha válida');
         return;
     }
 
     try {
-        // Calcular números base
+        //console.log('🔢 Calculando números de la suerte...');
+        
+        // Tu código original de cálculo...
         const destinyNumber = calculateDestinyNumber(name);
         const lifePathNumber = calculateLifePathNumber(day, month, year);
         const personalityNumber = calculatePersonalityNumber(name);
-        
-        // Gerar números da sorte
         const luckyNumbers = generateLuckyNumbers(destinyNumber, lifePathNumber, personalityNumber, day, month, year);
         
-        // Mostrar resultado
+        // Mostrar resultado original...
         document.getElementById('luckyResultName').textContent = name;
         document.getElementById('mainLuckyNumbers').textContent = luckyNumbers.main.join(' - ');
         document.getElementById('luckyMeaningContent').innerHTML = getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber);
         document.getElementById('luckyResult').style.display = 'block';
         
-        // Scroll para o resultado
+        //console.log('✅ Cálculo completado');
+        
+        // 🚀 TRACKING COMERCIAL COMPLETO
+        const calculationTime = Date.now() - startTime;
+        
+        //console.log('📊 Enviando tracking comercial...');
+        
+        // Evento principal
+        trackCalculatorUsage('lucky_numbers', {
+            'page_location': window.location.href,
+            'language': 'es',
+            'session_calculator_count': getSessionCalculatorCount(),
+            'user_type': getUserType(),
+            'device_category': getDeviceCategory()
+        });
+        
+        // Evento específico
+        gtag('event', 'lucky_numbers_calculated', {
+            'user_engagement': getUserEngagementLevel(),
+            'adsense_value': calculateAdsenseValue(),
+            'calculation_successful': true
+        });
+        
+        //console.log('📊 Tracking enviado correctamente');
+        
+        // Scroll al resultado
         document.getElementById('luckyResult').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        console.error('Erro:', error);
-        alert('Erro no cálculo. Tente novamente.');
+        //console.log('🚨 Error en cálculo:', error);
+        trackCalculatorError('lucky_numbers', 'calculation_failed');
+        console.error('Error:', error);
+        alert('Error en el cálculo. Intenta nuevamente.');
     }
 }
 
@@ -103,7 +139,7 @@ function generateLuckyNumbers(destiny, lifePath, personality, day, month, year) 
         favorableDays: []
     };
     
-    // Números principais (5 números mais importantes)
+    // Números principales (5 números más importantes)
     numbers.main = [
         destiny,
         lifePath,
@@ -112,10 +148,10 @@ function generateLuckyNumbers(destiny, lifePath, personality, day, month, year) 
         reduceToSingleDigit(destiny + lifePath)
     ];
     
-    // Eliminar duplicados e ordenar
+    // Eliminar duplicados y ordenar
     numbers.main = [...new Set(numbers.main)].sort((a, b) => a - b);
     
-    // Se tivermos menos de 5, adicionar mais baseados em combinações
+    // Si tenemos menos de 5, agregar más basados en combinaciones
     while (numbers.main.length < 5) {
         const newNum = reduceToSingleDigit(numbers.main[0] + numbers.main[numbers.main.length - 1] + numbers.main.length);
         if (!numbers.main.includes(newNum)) {
@@ -127,133 +163,132 @@ function generateLuckyNumbers(destiny, lifePath, personality, day, month, year) 
     
     numbers.main = numbers.main.slice(0, 5).sort((a, b) => a - b);
     
-    // Números de abundância (para dinheiro e sucesso material)
+    // Números de abundancia (para dinero y éxito material)
     numbers.abundance = [
         reduceToSingleDigit(destiny * 2),
-        reduceToSingleDigit(lifePath + 8), // 8 é o número do sucesso material
-        reduceToSingleDigit(day + month + 1), // 1 é o número da liderança
+        reduceToSingleDigit(lifePath + 8), // 8 es el número del éxito material
+        reduceToSingleDigit(day + month + 1), // 1 es el número del liderazgo
         reduceToSingleDigit(destiny + lifePath + personality)
     ];
-    numbers.abundance = [...new Set(numbers.abundance)].sort((a, b) => a - b);
+    numbers.abundance = [...new Set(numbers.abundance)].slice(0, 3);
     
-    // Números de harmonia (para relacionamentos e amor)
+    // Números de armonía (para relaciones y amor)
     numbers.harmony = [
-        reduceToSingleDigit(personality + 2), // 2 é o número da cooperação
-        reduceToSingleDigit(lifePath + 6), // 6 é o número do amor
-        reduceToSingleDigit(day + 9), // 9 é o número da compaixão
-        reduceToSingleDigit(destiny + personality)
+        reduceToSingleDigit(personality + 2), // 2 es el número de la cooperación
+        reduceToSingleDigit(destiny + 6), // 6 es el número del amor
+        reduceToSingleDigit(month + 9) // 9 es el número universal
     ];
-    numbers.harmony = [...new Set(numbers.harmony)].sort((a, b) => a - b);
+    numbers.harmony = [...new Set(numbers.harmony)].slice(0, 3);
     
-    // Números de ação (para novos começos e iniciativas)
+    // Números de acción (para nuevos comienzos)
     numbers.action = [
-        reduceToSingleDigit(destiny + 1), // 1 é o número da ação
-        reduceToSingleDigit(lifePath + 5), // 5 é o número da mudança
-        reduceToSingleDigit(month + year % 100),
-        reduceToSingleDigit(personality + 3) // 3 é o número da criatividade
+        reduceToSingleDigit(lifePath + 1), // 1 es el número de nuevos comienzos
+        reduceToSingleDigit(destiny + 3), // 3 es el número de la creatividad
+        reduceToSingleDigit(day + 5) // 5 es el número del cambio
     ];
-    numbers.action = [...new Set(numbers.action)].sort((a, b) => a - b);
+    numbers.action = [...new Set(numbers.action)].slice(0, 3);
     
-    // Dias favoráveis do mês
+    // Días favorables del mes
     numbers.favorableDays = [
-        destiny,
-        lifePath,
-        personality,
-        reduceToSingleDigit(day),
-        reduceToSingleDigit(destiny + lifePath),
-        reduceToSingleDigit(day + month)
+        day,
+        reduceToSingleDigit(destiny),
+        reduceToSingleDigit(lifePath),
+        reduceToSingleDigit(day + destiny),
+        reduceToSingleDigit(month + lifePath)
     ];
-    numbers.favorableDays = [...new Set(numbers.favorableDays)].filter(day => day <= 31).sort((a, b) => a - b);
+    numbers.favorableDays = [...new Set(numbers.favorableDays)].filter(d => d <= 31).slice(0, 5);
     
     return numbers;
 }
 
-function getLuckyNumbersMeaning(luckyNumbers, destinyNumber, lifePathNumber) {
-    const html = `
-       <div class="lucky-numbers-first-row">
-            <div style="background: #fff5f5; padding: 20px; border-radius: 12px; border-left: 4px solid #e53e3e;">
-                <h4 style="color: #e53e3e; margin-bottom: 10px; display: flex; align-items: center;">
-                    <span style="margin-right: 8px;">🎯</span> Número de Poder
-                </h4>
-                <div style="font-size: 2em; font-weight: bold; color: #e53e3e; text-align: center; margin: 10px 0;">
-                    ${luckyNumbers.power}
-                </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">${getPowerNumberMeaning(luckyNumbers.power)}</p>
-            </div>
-            
-            <div style="background: #f0fff4; padding: 20px; border-radius: 12px; border-left: 4px solid #38a169;">
-                <h4 style="color: #38a169; margin-bottom: 10px; display: flex; align-items: center;">
-                    <span style="margin-right: 8px;">💰</span> Números de Abundância
-                </h4>
-                <div style="font-size: 1.5em; font-weight: bold; color: #38a169; text-align: center; margin: 10px 0;">
-                     ${luckyNumbers.abundance.join(' - ')}
-                </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para sucesso material</p>
-            </div>
-        </div>
-        
-        <div class="lucky-numbers-grid">
-            <div style="background: #fef5e7; padding: 20px; border-radius: 12px; border-left: 4px solid #d69e2e;">
-                <h4 style="color: #d69e2e; margin-bottom: 10px; display: flex; align-items: center;">
-                    <span style="margin-right: 8px;">❤️</span> Números de Harmonia
-                </h4>
-                <div style="font-size: 1.5em; font-weight: bold; color: #d69e2e; text-align: center; margin: 10px 0;">
-                    ${luckyNumbers.harmony.join(' - ')}
-                </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para amor, relacionamentos e assuntos do coração</p>
-            </div>
-            
-            <div style="background: #e6fffa; padding: 20px; border-radius: 12px; border-left: 4px solid #319795;">
-                <h4 style="color: #319795; margin-bottom: 10px; display: flex; align-items: center;">
-                    <span style="margin-right: 8px;">🚀</span> Números de Ação
-                </h4>
-                <div style="font-size: 1.5em; font-weight: bold; color: #319795; text-align: center; margin: 10px 0;">
-                    ${luckyNumbers.action.join(' - ')}
-                </div>
-                <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para novos começos e projetos</p>
-            </div>
-        </div>
-        
-        <div class="">
-            <h4 style="color: #667eea; margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
-                <span style="margin-right: 8px;">📅</span> Dias Favoráveis do Mês
+function getLuckyNumbersMeaning(luckyNumbers, destiny, lifePath) {
+    const powerMeaning = getPowerNumberMeaning(luckyNumbers.power);
+    
+    // Parte del código que necesitas cambiar en getLuckyNumbersMeaning():
+
+let html = `
+    <div class="lucky-numbers-first-row">
+        <div style="background: #fff5f5; padding: 20px; border-radius: 12px; border-left: 4px solid #e53e3e;">
+            <h4 style="color: #e53e3e; margin-bottom: 10px; display: flex; align-items: center;">
+                <span style="margin-right: 8px;">🎯</span> Número de Poder
             </h4>
-            <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-                ${luckyNumbers.favorableDays.map(day => 
-                    `<div style="background: #667eea; color: white; padding: 8px 12px; border-radius: 8px; font-weight: bold;">${day}</div>`
-                ).join('')}
+            <div style="font-size: 2em; font-weight: bold; color: #e53e3e; text-align: center; margin: 10px 0;">
+                ${luckyNumbers.power}
             </div>
-            <p style="color: #4a5568; margin-top: 15px; text-align: center; font-size: 0.9em;">
-                Estes dias do mês são especialmente favoráveis para você
-            </p>
+            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">${powerMeaning}</p>
         </div>
         
-       
-    `;
+        <div style="background: #f0fff4; padding: 20px; border-radius: 12px; border-left: 4px solid #38a169;">
+            <h4 style="color: #38a169; margin-bottom: 10px; display: flex; align-items: center;">
+                <span style="margin-right: 8px;">💰</span> Números de Abundancia
+            </h4>
+            <div style="font-size: 1.5em; font-weight: bold; color: #38a169; text-align: center; margin: 10px 0;">
+                ${luckyNumbers.abundance.join(' - ')}
+            </div>
+            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para éxito material</p>
+        </div>
+    </div>
+    
+    <div class="lucky-numbers-grid">
+        <div style="background: #fef5e7; padding: 20px; border-radius: 12px; border-left: 4px solid #d69e2e;">
+            <h4 style="color: #d69e2e; margin-bottom: 10px; display: flex; align-items: center;">
+                <span style="margin-right: 8px;">❤️</span> Números de Armonía
+            </h4>
+            <div style="font-size: 1.5em; font-weight: bold; color: #d69e2e; text-align: center; margin: 10px 0;">
+                ${luckyNumbers.harmony.join(' - ')}
+            </div>
+            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para amor, relaciones y asuntos del corazón</p>
+        </div>
+        
+        <div style="background: #e6fffa; padding: 20px; border-radius: 12px; border-left: 4px solid #319795;">
+            <h4 style="color: #319795; margin-bottom: 10px; display: flex; align-items: center;">
+                <span style="margin-right: 8px;">🚀</span> Números de Acción
+            </h4>
+            <div style="font-size: 1.5em; font-weight: bold; color: #319795; text-align: center; margin: 10px 0;">
+                ${luckyNumbers.action.join(' - ')}
+            </div>
+            <p style="color: #2d3748; font-size: 0.9em; text-align: center;">Para nuevos comienzos y proyectos</p>
+        </div>
+    </div>
+    
+<div class="">
+    <h4 style="color: #667eea; margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+        <span style="margin-right: 8px;">📅</span> Días Favorables del Mes
+    </h4>
+    <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+        ${luckyNumbers.favorableDays.map(day => 
+            `<div style="background: #667eea; color: white; padding: 8px 12px; border-radius: 8px; font-weight: bold;">${day}</div>`
+        ).join('')}
+    </div>
+    <p style="color: #4a5568; margin-top: 15px; text-align: center; font-size: 0.9em;">
+        Estos días del mes son especialmente favorables para ti
+    </p>
+</div>
+`;
     
     return html;
 }
 
 function getPowerNumberMeaning(number) {
     const meanings = {
-        1: "Liderança e novos começos. Use-o para iniciar novos projetos.",
-        2: "Cooperação e diplomacia. Perfeito para parcerias e trabalhos em equipe.",
-        3: "Criatividade e comunicação. Ideal para expressão artística e social.",
-        4: "Estabilidade e construção. Excelente para inícios e bases sólidas.",
-        5: "Liberdade e aventura. Use-o para mudanças e novas experiências.",
-        6: "Amor e responsabilidade. Perfeito para família, lar e cuidado com outros.",
-        7: "Sabedoria e intuição. Ideal para busca espiritual.",
-        8: "Sucesso material e poder. Excelente para conquistas materiais.",
-        9: "Serviço universal e sabedoria. Perfeito para causas humanitárias e ajuda.",
-        11: "Inspiração e intuição elevada. Use-o para projetos visionários.",
-        22: "Manifestação de grandes visões. Ideal para projetos duradouros.",
-        33: "Amor universal e cura. Perfeito para serviço desinteressado e transformação."
+        1: "Liderazgo y nuevos comienzos. Úsalo para iniciar nuevos proyectos.",
+        2: "Cooperación y diplomacia. Perfecto para asociaciones y trabajos en equipo.",
+        3: "Creatividad y comunicación. Ideal para expresión artística y social.",
+        4: "Estabilidad y construcción. Excelente para inicios y bases sólidas.",
+        5: "Libertad y aventura. Úsalo para cambios y nuevas experiencias.",
+        6: "Amor y responsabilidad. Perfecto para familia, hogar y cuidado de otros.",
+        7: "Sabiduría e intuición. Ideal para búsqueda espiritual.",
+        8: "Éxito material y poder. Excelente para logros materiales.",
+        9: "Servicio universal y sabiduría. Perfecto para causas humanitarias y ayuda.",
+        11: "Inspiración e intuición elevada. Úsalo para proyectos visionarios.",
+        22: "Manifestación de grandes visiones. Ideal para proyectos duraderos.",
+        33: "Amor universal y sanación. Perfecto para servicio desinteresado y transformación."
     };
     
-    return meanings[number] || "Número especial com energia única para seu crescimento pessoal.";
+    return meanings[number] || "Número especial con energía única para tu crecimiento personal.";
 }
 
-// Estilos adicionais para formulário
+// Estilos adicionales para formulario
 document.addEventListener('DOMContentLoaded', function() {
     const inputs = document.querySelectorAll('#luckyName, #luckyDay, #luckyMonth, #luckyYear');
     inputs.forEach(input => {
@@ -267,3 +302,97 @@ document.addEventListener('DOMContentLoaded', function() {
         `;
     });
 });
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+
+
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function getUserEngagementLevel() {
+    const timeOnPage = getTimeOnPage();
+    const scrollPercent = getScrollPercentage();
+    
+    if (timeOnPage > 120 && scrollPercent > 50) return 'high';
+    if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
+}
+
+// AGREGAR AL FINAL DEL ARCHIVO:
+function trackCalculatorUsage(calculatorType, data) {
+    if (typeof gtag !== 'undefined') {
+        gtag('event', 'calculator_used', {
+            'calculator_type': calculatorType,
+            'page_location': data.page_location || window.location.href,
+            'language': data.language || 'es',
+            'session_calculator_count': data.session_calculator_count || 1,
+            'user_type': data.user_type || 'visitor',
+            'device_category': data.device_category || 'desktop'
+        });
+    }
+}
+
+function trackCalculatorError(calculatorType, errorType) {
+    if (typeof gtag !== 'undefined') {
+        gtag('event', 'calculator_error', {
+            'calculator_type': calculatorType,
+            'error_type': errorType,
+            'page_location': window.location.href,
+            'language': 'es'
+        });
+    }
+}
+
+function getSessionCalculatorCount() {
+    let count = sessionStorage.getItem('calculator_count') || 0;
+    count = parseInt(count) + 1;
+    sessionStorage.setItem('calculator_count', count);
+    return count;
+}
+
+function getUserType() {
+    const calculatorCount = sessionStorage.getItem('calculator_count') || 0;
+    if (calculatorCount > 3) return 'engaged';
+    if (calculatorCount > 1) return 'returning';
+    return 'new';
+}
+
+function getDeviceCategory() {
+    const width = window.innerWidth;
+    if (width <= 768) return 'mobile';
+    if (width <= 1024) return 'tablet';
+    return 'desktop';
+}
+function getTimeOnPage() {
+    if (typeof window.pageLoadTime === 'undefined') {
+        window.pageLoadTime = Date.now();
+    }
+    return Math.floor((Date.now() - window.pageLoadTime) / 1000);
+}
+
+function getScrollPercentage() {
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
+}

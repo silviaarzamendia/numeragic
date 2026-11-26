@@ -20,28 +20,28 @@ function calculateNumerology() {
     const name = document.getElementById('companyName').value.trim();
     const startTime = Date.now();
     
-    //console.log('📝 Nome digitado:', name.length > 0 ? 'SIM' : 'NÃO');
+    //console.log('📝 Nombre ingresado:', name.length > 0 ? 'SÍ' : 'NO');
     
-    // 🚨 TRACKING: Erro - Campo vazio
+    // 🚨 TRACKING: Error - Campo vacío
     if (!name) {
-        //console.log('🚨 Erro: Campo vazio');
+        //console.log('🚨 Error: Campo vacío');
         trackBusinessError('empty_input_business', 'medium');
-        alert('Por favor, digite o nome da sua empresa');
+        alert('Por favor, ingresa el nombre de tu empresa');
         return;
     }
 
-    // 🚨 TRACKING: Erro - Muito curto
+    // 🚨 TRACKING: Error - Muy corto
     if (name.length < 2) {
-        //console.log('🚨 Erro: Nome muito curto');
+        //console.log('🚨 Error: Nombre muy corto');
         trackBusinessError('input_too_short_business', 'low');
-        alert('O nome deve ter pelo menos 2 caracteres');
+        alert('El nombre debe tener al menos 2 caracteres');
         return;
     }
 
     try {
         //console.log('🔢 Iniciando cálculo numerológico...');
         
-        // Calcular a soma de todas as letras
+        // Calcular la suma de todas las letras
         let sum = 0;
         for (let char of name) {
             if (char.match(/[A-Za-z]/)) {
@@ -49,7 +49,7 @@ function calculateNumerology() {
             }
         }
 
-        // Reduzir a um único dígito (exceto números mestres)
+        // Reducir a un solo dígito (excepto números maestros)
         const finalNumber = reduceToSingleDigit(sum);
         
         //console.log('✅ Cálculo completado. Resultado:', finalNumber);
@@ -65,180 +65,213 @@ function calculateNumerology() {
         
         //console.log('📊 Enviando tracking comercial...');
         
-        // Evento principal de conversão
+        // Evento principal de conversión
         trackCalculatorUsage('business', {
             'page_location': window.location.href,
-            'language': 'pt-BR',
+            'language': 'es',
             'session_calculator_count': getSessionCalculatorCount(),
             'user_type': getUserType(),
             'device_category': getDeviceCategory()
         });
         
-        // Evento específico para business
+        // Evento específico para resultado
         gtag('event', 'business_numerology_calculated', {
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true
         });
         
-        //console.log('📊 Tracking enviado correctamente');
+        
+        
+        //console.log('📊 Tracking comercial enviado correctamente');
         
         // Scroll al resultado
         document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
         
     } catch (error) {
-        //console.log('🚨 Erro no cálculo:', error);
+        //console.log('🚨 Error en cálculo:', error);
         trackCalculatorError('business', 'calculation_failed');
-        console.error('Erro:', error);
-        alert('Erro no cálculo. Tente novamente.');
+        console.error('Error en cálculo:', error);
+        alert('Error en el cálculo. Por favor, intenta nuevamente.');
     }
+}
+
+// FUNCIONES AUXILIARES PARA BUSINESS INTELLIGENCE
+
+
+
+
+
+function getSessionValue() {
+    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
+    const timeOnSite = getTimeOnPage();
+    
+    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
+    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
+    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
+    return 'low';
+}
+
+function calculateAdsenseValue() {
+    const factors = {
+        timeOnPage: getTimeOnPage() > 120,
+        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
+        deepScroll: getScrollPercentage() > 50,
+        highEngagement: getUserEngagementLevel() === 'high'
+    };
+    
+    const score = Object.values(factors).filter(Boolean).length;
+    
+    if (score >= 3) return 'premium';
+    if (score >= 2) return 'high';
+    return 'standard';
 }
 
 function getMeaning(number) {
     const meanings = {
         1: {
-            title: "Número 1 - Liderança e Inovação",
-            description: "Sua empresa possui energia de liderança natural e inovação constante. Potencial para ser pioneira em seu setor.",
+            title: "El Líder Pionero",
+            description: "Tu empresa tiene una energía de liderazgo excepcional. Es perfecta para ser pionera en su industria.",
             characteristics: [
-                { label: "Pontos fortes", value: "Liderança, iniciativa, independência, coragem" },
-                { label: "Tipo de negócio", value: "Startups, consultoria, tecnologia, franquias" },
-                { label: "Energia", value: "Dinâmica e empreendedora" },
-                { label: "Potencial", value: "Alto para ser líder de mercado" },
-                { label: "Cores para sua marca", value: getColorsForNumber(1) }
+                { label: "Fortalezas", value: "Liderazgo, innovación, independencia" },
+                { label: "Tipo de negocio", value: "Startups, tecnología, consultoría, emprendimientos innovadores" },
+                { label: "Energía", value: "Dinámica y emprendedora" },
+                { label: "Potencial", value: "Muy alto para liderar mercados" },
+                { label: "Colores para tu marca", value: getColorsForNumber(1) }
             ],
-            advice: "Sua empresa tem potencial para liderar. Invista em inovação e seja o primeiro a explorar novos mercados."
+            advice: "Tu empresa o emprendimiento está destinado a ser número uno en su campo. Enfócate en la innovación y no temas tomar riesgos calculados."
         },
         2: {
-            title: "Número 2 - Cooperação e Parceria",
-            description: "Sua empresa vibra com energia de colaboração e trabalho em equipe. Ideal para negócios baseados em relacionamentos e parcerias.",
+            title: "El Colaborador Diplomático",
+            description: "Tu empresa vibra con energía de cooperación y diplomacia. Excelente para negocios que requieren trabajo en equipo.",
             characteristics: [
-                { label: "Pontos fortes", value: "Cooperação, diplomacia, sensibilidade, equilíbrio" },
-                { label: "Tipo de negócio", value: "RH, mediação, hospitalidade, serviços ao cliente" },
-                { label: "Energia", value: "Harmoniosa e colaborativa" },
-                { label: "Potencial", value: "Excelente para parcerias estratégicas" },
-                { label: "Cores para sua marca", value: getColorsForNumber(2) }
+                { label: "Fortalezas", value: "Cooperación, diplomacia, sensibilidad" },
+                { label: "Tipo de negocio", value: "Servicios, relaciones públicas, mediación" },
+                { label: "Energía", value: "Colaborativa y armoniosa" },
+                { label: "Potencial", value: "Excelente para sociedades y alianzas" },
+                { label: "Colores para tu marca", value: getColorsForNumber(2) }
             ],
-            advice: "Foque na construção de relacionamentos sólidos. Sua força está na capacidade de unir pessoas e criar parcerias."
+            advice: "El éxito llegará través de la colaboración. Busca socios estratégicos y enfócate en las relaciones humanas."
         },
         3: {
-            title: "Número 3 - Criatividade e Comunicação",
-            description: "Sua empresa tem energia criativa e comunicativa excepcional. Perfeita para negócios que envolvem arte, mídia e expressão.",
+            title: "El Comunicador Creativo",
+            description: "Tu empresa está llena de creatividad y capacidad comunicativa. Perfecta para industrias creativas y de comunicación.",
             characteristics: [
-                { label: "Pontos fortes", value: "Criatividade, comunicação, otimismo, inspiração" },
-                { label: "Tipo de negócio", value: "Marketing, design, mídia, entretenimento, moda" },
-                { label: "Energia", value: "Criativa e inspiradora" },
-                { label: "Potencial", value: "Alto para inovação e expressão artística" },
-                { label: "Cores para sua marca", value: getColorsForNumber(3) }
+                { label: "Fortalezas", value: "Creatividad, comunicación, optimismo" },
+                { label: "Tipo de negocio", value: "Medios, arte, entretenimiento, marketing" },
+                { label: "Energía", value: "Creativa y expresiva" },
+                { label: "Potencial", value: "Alto para inspirar y entretener" },
+                { label: "Colores para tu marca", value: getColorsForNumber(3) }
             ],
-            advice: "Use a criatividade como seu principal diferencial. Invista em comunicação visual impactante e marketing inovador."
+            advice: "Usa tu creatividad para destacar. La comunicación efectiva será tu ventaja competitiva principal."
         },
         4: {
-            title: "Número 4 - Estabilidade e Organização",
-            description: "Sua empresa possui energia de estabilidade e organização. Ideal para negócios que precisam de estrutura sólida e crescimento consistente.",
+            title: "El Constructor Sistemático",
+            description: "Tu empresa tiene energía de estabilidad y construcción sólida. Ideal para negocios que requieren estructura y paciencia.",
             characteristics: [
-                { label: "Pontos fortes", value: "Estabilidade, organização, praticidade, confiabilidade" },
-                { label: "Tipo de negócio", value: "Construção, engenharia, contabilidade, logística" },
-                { label: "Energia", value: "Sólida e confiável" },
-                { label: "Potencial", value: "Excelente para crescimento sustentável" },
-                { label: "Cores para sua marca", value: getColorsForNumber(4) }
+                { label: "Fortalezas", value: "Estabilidad, metodología, perseverancia" },
+                { label: "Tipo de negocio", value: "Construcción, manufactura, finanzas" },
+                { label: "Energía", value: "Estable y confiable" },
+                { label: "Potencial", value: "Excelente para crecimiento sostenido" },
+                { label: "Colores para tu marca", value: getColorsForNumber(4) }
             ],
-            advice: "Construa uma base sólida para seu negócio. Foque em processos eficientes e crescimento gradual mas consistente."
+            advice: "La constancia será tu éxito. Construye bases sólidas y mantén la disciplina en tus procesos."
         },
         5: {
-            title: "Número 5 - Liberdade e Aventura",
-            description: "Sua empresa vibra com energia de mudança e aventura. Perfeita para negócios dinâmicos que se adaptam rapidamente às mudanças do mercado.",
+            title: "El Aventurero Dinámico",
+            description: "Tu empresa vibra con energía de libertad y cambio. Perfecta para emprendimientos dinámicos y en constante evolución.",
             characteristics: [
-                { label: "Pontos fortes", value: "Versatilidade, liberdade, aventura, dinamismo" },
-                { label: "Tipo de negócio", value: "Turismo, vendas, importação, eventos, tecnologia" },
-                { label: "Energia", value: "Dinâmica e adaptável" },
-                { label: "Potencial", value: "Alto para exploração de novos mercados" },
-                { label: "Cores para sua marca", value: getColorsForNumber(5) }
+                { label: "Fortalezas", value: "Adaptabilidad, libertad, innovación" },
+                { label: "Tipo de negocio", value: "Tecnología, viajes, emprendimientos digitales, startups disruptivas" },
+                { label: "Energía", value: "Libre y adaptable" },
+                { label: "Potencial", value: "Excelente para mercados cambiantes" },
+                { label: "Colores para tu marca", value: getColorsForNumber(5) }
             ],
-            advice: "Mantenha-se flexível e aberto a mudanças. Explore constantemente novos mercados e oportunidades."
+            advice: "Tu emprendimiento prosperará con la versatilidad. Mantente flexible y aprovecha las nuevas oportunidades del mercado."
         },
         6: {
-            title: "Número 6 - Cuidado e Responsabilidade",
-            description: "Sua empresa tem energia de cuidado e responsabilidade social. Ideal para negócios focados no bem-estar e impacto positivo na comunidade.",
+            title: "El Cuidador Responsable",
+            description: "Tu empresa tiene energía de servicio y responsabilidad. Excelente para negocios centrados en el cuidado y la familia.",
             characteristics: [
-                { label: "Pontos fortes", value: "Responsabilidade, cuidado, harmonia, serviço" },
-                { label: "Tipo de negócio", value: "Saúde, educação, família, sustentabilidade, ONGs" },
-                { label: "Energia", value: "Carinhosa e responsável" },
-                { label: "Potencial", value: "Excelente para impacto social positivo" },
-                { label: "Cores para sua marca", value: getColorsForNumber(6) }
+                { label: "Fortalezas", value: "Responsabilidad, cuidado, armonía" },
+                { label: "Tipo de negocio", value: "Salud, educación, servicios familiares" },
+                { label: "Energía", value: "Nutritiva y protectora" },
+                { label: "Potencial", value: "Alto para generar confianza y lealtad" },
+                { label: "Colores para tu marca", value: getColorsForNumber(6) }
             ],
-            advice: "Foque no impacto social positivo. Construa uma marca que as pessoas confiem e admirem pela sua responsabilidade."
+            advice: "El servicio genuino será tu éxito. Enfócate en cuidar y nutrir a tus clientes como familia."
         },
         7: {
-            title: "Número 7 - Conhecimento e Espiritualidade",
-            description: "Sua empresa possui energia de sabedoria e busca pelo conhecimento. Perfeita para negócios que envolvem pesquisa, análise e expertise técnica.",
+            title: "El Investigador Sabio",
+            description: "Tu empresa vibra con energía de sabiduría y análisis profundo. Perfecta para investigación y especialización.",
             characteristics: [
-                { label: "Pontos fortes", value: "Sabedoria, análise, intuição, especialização" },
-                { label: "Tipo de negócio", value: "Pesquisa, consultoria, tecnologia, espiritualidade" },
-                { label: "Energia", value: "Sábia e analítica" },
-                { label: "Potencial", value: "Alto para se tornar referência técnica" },
-                { label: "Cores para sua marca", value: getColorsForNumber(7) }
+                { label: "Fortalezas", value: "Sabiduría, análisis, especialización" },
+                { label: "Tipo de negocio", value: "Investigación, consultoría, tecnología" },
+                { label: "Energía", value: "Analítica y especializada" },
+                { label: "Potencial", value: "Excelente para nichos especializados" },
+                { label: "Colores para tu marca", value: getColorsForNumber(7) }
             ],
-            advice: "Posicione-se como especialista no seu campo. Invista em conhecimento e diferenciação técnica."
+            advice: "La especialización será tu ventaja. Enfócate en ser el experto en tu campo específico."
         },
         8: {
-            title: "Número 8 - Poder e Sucesso Material",
-            description: "Sua empresa vibra com energia de poder e sucesso financeiro. Ideal para negócios focados em crescimento, lucro e posições de liderança no mercado.",
+            title: "El Magnate del Éxito",
+            description: "Tu empresa tiene energía de poder y éxito material. Perfecta para grandes logros financieros y empresariales.",
             characteristics: [
-                { label: "Pontos fortes", value: "Ambição, poder, sucesso material, organização" },
-                { label: "Tipo de negócio", value: "Finanças, investimentos, corporações, luxo" },
-                { label: "Energia", value: "Poderosa e ambiciosa" },
-                { label: "Potencial", value: "Muito alto para sucesso financeiro" },
-                { label: "Cores para sua marca", value: getColorsForNumber(8) }
+                { label: "Fortalezas", value: "Poder, éxito material, organización" },
+                { label: "Tipo de negocio", value: "Finanzas, bienes raíces, corporaciones" },
+                { label: "Energía", value: "Poderosa y ambiciosa" },
+                { label: "Potencial", value: "Muy alto para éxito financiero" },
+                { label: "Colores para tu marca", value: getColorsForNumber(8) }
             ],
-            advice: "Pense grande e aja com autoridade. Foque em crescimento e resultados financeiros sólidos."
+            advice: "El éxito material está en tu destino. Mantén la integridad mientras construyes tu imperio."
         },
         9: {
-            title: "Número 9 - Humanitarismo e Visão Global",
-            description: "Sua empresa tem energia humanitária e visão global. Perfeita para negócios que buscam impacto social, transformação e benefício coletivo.",
+            title: "El Humanitario Visionario",
+            description: "Tu empresa vibra con energía humanitaria y visión global. Perfecta para causar impacto positivo en el mundo.",
             characteristics: [
-                { label: "Pontos fortes", value: "Humanitarismo, generosidade, visão global, compaixão" },
-                { label: "Tipo de negócio", value: "ONGs, impacto social, educação, sustentabilidade" },
-                { label: "Energia", value: "Humanitária e transformadora" },
-                { label: "Potencial", value: "Excelente para impacto global positivo" },
-                { label: "Cores para sua marca", value: getColorsForNumber(9) }
+                { label: "Fortalezas", value: "Humanitarismo, visión global, generosidad" },
+                { label: "Tipo de negocio", value: "ONGs, educación global, sostenibilidad" },
+                { label: "Energía", value: "Humanitaria y visionaria" },
+                { label: "Potencial", value: "Alto para impacto social positivo" },
+                { label: "Colores para tu marca", value: getColorsForNumber(9) }
             ],
-            advice: "Foque no impacto positivo no mundo. Construa uma missão que inspire e transforme comunidades."
+            advice: "Tu misión trasciende el dinero. Enfócate en cómo tu empresa puede mejorar el mundo."
         },
         11: {
-            title: "Número 11 - Inspiração e Intuição (Mestre)",
-            description: "Sua empresa possui energia de inspiração e intuição elevada. Potencial para liderar através de visão inovadora e inspiração.",
+            title: "El Visionario Iluminado (Número Maestro)",
+            description: "Tu empresa tiene energía de iluminación e inspiración. Potencial para liderar transformaciones importantes.",
             characteristics: [
-                { label: "Pontos fortes", value: "Inspiração, intuição, inovação, liderança visionária" },
-                { label: "Tipo de negócio", value: "Tecnologia inovadora, coaching, arte inspiradora" },
-                { label: "Energia", value: "Inspiradora e visionária" },
-                { label: "Potencial", value: "Extraordinário para mudança paradigmática" },
-                { label: "Cores para sua marca", value: getColorsForNumber(11) }
+                { label: "Fortalezas", value: "Iluminación, inspiración, intuición" },
+                { label: "Tipo de negocio", value: "Innovación, espiritualidad, liderazgo" },
+                { label: "Energía", value: "Inspiradora e intuitiva" },
+                { label: "Potencial", value: "Extraordinario para transformar industrias" },
+                { label: "Colores para tu marca", value: getColorsForNumber(11) }
             ],
-            advice: "Sua empresa pode inspirar mudanças significativas. Confie na sua intuição e visão inovadora."
+            advice: "Tu empresa puede iluminar nuevos caminos. Confía en tu intuición y lidera con el ejemplo."
         },
         22: {
-            title: "Número 22 - Construtor Mestre",
-            description: "Sua empresa tem energia de manifestação de grandes visões. Potencial para construir algo duradouro e impactante em grande escala.",
+            title: "El Constructor Maestro (Número Maestro)",
+            description: "Tu empresa combina visión con capacidad práctica. Potencial para construir algo duradero y significativo.",
             characteristics: [
-                { label: "Pontos fortes", value: "Manifestação, construção, visão prática, impacto" },
-                { label: "Tipo de negócio", value: "Grandes projetos, infraestrutura, transformação" },
-                { label: "Energia", value: "Construtora e manifestadora" },
-                { label: "Potencial", value: "Extraordinário para projetos de grande escala" },
-                { label: "Cores para sua marca", value: getColorsForNumber(22) }
+                { label: "Fortalezas", value: "Visión práctica, construcción masiva, liderazgo" },
+                { label: "Tipo de negocio", value: "Grandes proyectos, infraestructura, tecnología" },
+                { label: "Energía", value: "Visionaria y práctica" },
+                { label: "Potencial", value: "Extraordinario para proyectos masivos" },
+                { label: "Colores para tu marca", value: getColorsForNumber(22) }
             ],
-            advice: "Sua empresa pode manifestar grandes visões. Foque em projetos ambiciosos com impacto duradouro."
+            advice: "Puedes construir algo que perdure generaciones. Piensa en grande pero mantén los pies en la tierra."
         },
         33: {
-            title: "Número 33 - Mestre Curador",
-            description: "Sua empresa possui energia de cura e serviço universal. Potencial para impacto transformador através do amor e compaixão.",
+            title: "El Maestro Sanador (Número Maestro)",
+            description: "Tu empresa tiene energía de sanación y servicio universal. Potencial de impacto transformador.",
             characteristics: [
-                { label: "Pontos fortes", value: "Cura, serviço universal, compaixão, transformação" },
-                { label: "Tipo de negócio", value: "Saúde, bem-estar, transformação pessoal" },
-                { label: "Energia", value: "Curadora e transformadora" },
-                { label: "Potencial", value: "Extraordinário para mudança positiva" },
-                { label: "Cores para sua marca", value: getColorsForNumber(33) }
+                { label: "Fortalezas", value: "Sanación, servicio universal, compasión" },
+                { label: "Tipo de negocio", value: "Salud, bienestar, transformación" },
+                { label: "Energía", value: "Sanadora y transformadora" },
+                { label: "Potencial", value: "Extraordinario para cambio positivo" },
+                { label: "Colores para tu marca", value: getColorsForNumber(33) }
             ],
-            advice: "Sua empresa pode curar e transformar vidas. O serviço desinteressado será seu caminho para o sucesso."
+            advice: "Tu empresa puede sanar y transformar vidas. El servicio desinteresado será tu camino al éxito."
         }
     };
 
@@ -246,12 +279,12 @@ function getMeaning(number) {
     
     let html = `
         <h3>${meaning.title}</h3>
-        <p><strong>Descrição:</strong> ${meaning.description}</p>
+        <p><strong>Descripción:</strong> ${meaning.description}</p>
         <div class="characteristics">
     `;
     
 meaning.characteristics.forEach(char => {
-    if (char.label === "Cores para sua marca") {
+    if (char.label === "Colores para tu marca") {
         html += `
             <div class="char-item colors-wide" style="display: block;">
                 <strong>${char.label}</strong>
@@ -270,41 +303,31 @@ meaning.characteristics.forEach(char => {
     
     html += `
         </div>
-        <p style="margin-top: 20px; font-style: italic; color: #667eea;"><strong>Conselho:</strong> ${meaning.advice}</p>
+       
+        <p style="margin-top: 20px; font-style: italic; color: #667eea;"><strong>Consejo:</strong> ${meaning.advice}</p>
     `;
     
     return html;
 }
 
-// Permitir calcular com Enter
+// Permitir calcular con Enter
 document.addEventListener('DOMContentLoaded', function() {
-    //console.log('🔧 Configurando listener de Enter para numerologia...');
+    //console.log('🔧 Configurando listener de Enter para numerología...');
     
     const input = document.getElementById('companyName');
     if (input) {
         input.addEventListener('keypress', function(e) {
             if (e.key === 'Enter') {
-                //console.log('⌨️ Enter pressionado, calculando...');
+                //console.log('⌨️ Enter presionado, calculando...');
                 calculateNumerology();
             }
         });
         //console.log('✅ Listener de Enter configurado');
     } else {
-        //console.log('⚠️ Input companyName não encontrado');
+        //console.log('⚠️ Input companyName no encontrado');
     }
 });
-
-// FUNÇÕES AUXILIARES PARA BUSINESS INTELLIGENCE
-function getSessionValue() {
-    const calculatorsUsed = parseInt(sessionStorage.getItem('calculators_used') || '0');
-    const timeOnSite = getTimeOnPage();
-    
-    if (calculatorsUsed >= 3 && timeOnSite > 300) return 'premium';
-    if (calculatorsUsed >= 2 && timeOnSite > 180) return 'high';
-    if (calculatorsUsed >= 1 && timeOnSite > 60) return 'medium';
-    return 'low';
-}
-
+// FUNCIONES FALTANTES
 function getUserEngagementLevel() {
     const timeOnPage = getTimeOnPage();
     const scrollPercent = getScrollPercentage();
@@ -312,21 +335,6 @@ function getUserEngagementLevel() {
     if (timeOnPage > 120 && scrollPercent > 50) return 'high';
     if (timeOnPage > 60 && scrollPercent > 25) return 'medium';
     return 'low';
-}
-
-function calculateAdsenseValue() {
-    const factors = {
-        timeOnPage: getTimeOnPage() > 120,
-        multipleCalculations: parseInt(sessionStorage.getItem('calculators_used') || '0') > 1,
-        deepScroll: getScrollPercentage() > 50,
-        highEngagement: getUserEngagementLevel() === 'high'
-    };
-    
-    const score = Object.values(factors).filter(Boolean).length;
-    
-    if (score >= 3) return 'premium';
-    if (score >= 2) return 'high';
-    return 'standard';
 }
 
 // AGREGAR AL FINAL DEL ARCHIVO:
@@ -378,48 +386,48 @@ function getColorsForNumber(number) {
     const colorData = {
         1: {
             colors: ['#FF4444', '#2E86AB', '#A23B72'],
-            names: ['Vermelho líder', 'Azul confiança', 'Magenta inovador'],
-            explanation: 'Cores que refletem sua liderança natural e energia pioneira.'
+            names: ['Rojo líder', 'Azul confianza', 'Magenta innovador'],
+            explanation: 'Colores que reflejan tu liderazgo natural y energía pionera.'
         },
         2: {
             colors: ['#67B7DC', '#E8F4FD', '#45B7D1'],
-            names: ['Azul harmonia', 'Celeste suave', 'Turquesa equilíbrio'], 
-            explanation: 'Tons que transmitem colaboração e diplomacia.'
+            names: ['Azul armonía', 'Celeste suave', 'Turquesa equilibrio'], 
+            explanation: 'Tonos que transmiten colaboración y diplomacia.'
         },
         3: {
             colors: ['#FFB800', '#FF6B35', '#F7931E'],
-            names: ['Amarelo criativo', 'Laranja expressivo', 'Dourado comunicativo'],
-            explanation: 'Cores vibrantes que estimulam criatividade e comunicação.'
+            names: ['Amarillo creativo', 'Naranja expresivo', 'Dorado comunicativo'],
+            explanation: 'Colores vibrantes que estimulan la creatividad y comunicación.'
         },
         4: {
             colors: ['#2F4858', '#8B4513', '#556B2F'],
-            names: ['Azul sólido', 'Marrom terra', 'Verde estável'],
-            explanation: 'Cores que projetam estabilidade e confiança.'
+            names: ['Azul sólido', 'Marrón tierra', 'Verde estable'],
+            explanation: 'Colores que proyectan estabilidad y confianza.'
         },
         5: {
             colors: ['#FF6B35', '#17A2B8', '#FFC107'],
-            names: ['Laranja dinâmico', 'Turquesa aventura', 'Amarelo energia'],
-            explanation: 'Cores que refletem sua energia dinâmica e adaptável.'
+            names: ['Naranja dinámico', 'Turquesa aventura', 'Amarillo energía'],
+            explanation: 'Colores que reflejan tu energía dinámica y adaptable.'
         },
         6: {
             colors: ['#28A745', '#FF69B4', '#CD853F'],
-            names: ['Verde cuidado', 'Rosa serviço', 'Bege acolhedor'],
-            explanation: 'Cores que transmitem cuidado e responsabilidade.'
+            names: ['Verde cuidado', 'Rosa servicio', 'Beige calidez'],
+            explanation: 'Colores que transmiten cuidado y responsabilidad.'
         },
         7: {
             colors: ['#6F42C1', '#4A90E2', '#708090'],
-            names: ['Violeta místico', 'Azul sabedoria', 'Cinza prateado'],
-            explanation: 'Tons que refletem profundidade e conhecimento.'
+            names: ['Violeta místico', 'Azul sabiduría', 'Gris plateado'],
+            explanation: 'Tonos que reflejan profundidad y conocimiento.'
         },
         8: {
             colors: ['#1C1C1C', '#FFD700', '#B8860B'],
-            names: ['Preto poder', 'Dourado sucesso', 'Bronze autoridade'],
-            explanation: 'Cores que projetam autoridade e sucesso material.'
+            names: ['Negro poder', 'Dorado éxito', 'Bronce autoridad'],
+            explanation: 'Colores que proyectan autoridad y éxito material.'
         },
         9: {
             colors: ['#DC3545', '#8A2BE2', '#4B0082'],
-            names: ['Vermelho paixão', 'Violeta visão', 'Índigo sabedoria'],
-            explanation: 'Cores que expressam idealismo e visão global.'
+            names: ['Rojo pasión', 'Violeta visión', 'Índigo sabiduría'],
+            explanation: 'Colores que expresan idealismo y visión global.'
         }
     };
     
@@ -437,4 +445,16 @@ function getColorsForNumber(number) {
         </div>
         <p style="font-size: 0.9em; color: #555; font-style: italic; margin-top: 10px; text-align: center;">${data.explanation}</p>
     `;
+}
+function getTimeOnPage() {
+    if (typeof window.pageLoadTime === 'undefined') {
+        window.pageLoadTime = Date.now();
+    }
+    return Math.floor((Date.now() - window.pageLoadTime) / 1000);
+}
+
+function getScrollPercentage() {
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    return scrollHeight > 0 ? Math.round((scrollTop / scrollHeight) * 100) : 0;
 }
