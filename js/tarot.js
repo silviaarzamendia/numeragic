@@ -18,14 +18,15 @@ class TarotCalculator {
             // Determinar idioma basado en la URL
             const path = window.location.pathname;
             let lang = 'es'; // default
-            
+
             if (path.includes('/br/')) {
                 lang = 'pt';
             } else if (path.includes('/en/')) {
                 lang = 'en';
             }
 
-            const response = await fetch(`/data/tarot/${lang}.json`);
+            const basePath = window.BASE_PATH || '';
+            const response = await fetch(`${basePath}/data/tarot/${lang}.json`);
             if (!response.ok) {
                 throw new Error(`HTTP error! status: ${response.status}`);
             }

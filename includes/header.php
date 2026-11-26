@@ -115,6 +115,11 @@ require_once __DIR__ . '/functions.php';
     <!-- CSS -->
     <link rel="stylesheet" href="<?php echo asset('css/styles.css?v=4.11'); ?>">
     <link rel="stylesheet" href="<?php echo asset('css/blog-nuevo.css?v=1.9'); ?>">
+
+    <!-- BASE_PATH for JavaScript -->
+    <script>
+        window.BASE_PATH = '<?php echo BASE_PATH; ?>';
+    </script>
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->

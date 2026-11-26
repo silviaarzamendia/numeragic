@@ -25,7 +25,8 @@ class TarotCalculator {
                 lang = 'en';
             }
 
-            const response = await fetch(`/data/tarot/${lang}.json`);
+            const basePath = window.BASE_PATH || '';
+            const response = await fetch(`${basePath}/data/tarot/${lang}.json`);
             if (!response.ok) {
                 throw new Error(`HTTP error! status: ${response.status}`);
             }

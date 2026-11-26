@@ -124,6 +124,11 @@ if (!isset($current_page)) $current_page = "";
     <!-- CSS -->
     <link rel="stylesheet" href="/css/styles.css?v=4.11">
     <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.7">
+    
+    <!-- BASE_PATH for JavaScript -->
+    <script>
+        window.BASE_PATH = '<?php echo BASE_PATH; ?>';
+    </script>
 </head>
 <body class="<?php echo $current_page; ?>">
     <!-- Google Tag Manager (noscript) -->
