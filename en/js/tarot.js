@@ -18,7 +18,7 @@ class TarotCalculator {
             // Determinar idioma basado en la URL
             const path = window.location.pathname;
             let lang = 'es'; // default
-            
+
             if (path.includes('/br/')) {
                 lang = 'pt';
             } else if (path.includes('/en/')) {
@@ -32,8 +32,8 @@ class TarotCalculator {
             }
             this.cards = await response.json();
         } catch (error) {
-            console.error('No cards found to display:', error);
-            this.showError('Error loading cards. Please reload the page.');
+            console.error('Error loading cards:', error);
+            this.showError('Error cargando las cartas. Por favor recarga la página.');
         }
     }
 
@@ -153,10 +153,10 @@ class TarotCalculator {
 
     getSuitName(suit) {
         const suitNames = {
-            'wands': 'wands rods',
-            'cups': 'cups',
-            'swords': 'swords',
-            'pentacles': 'pentacles coins'
+            'wands': 'bastos varas',
+            'cups': 'copas',
+            'swords': 'espadas',
+            'pentacles': 'oros pentaculos'
         };
         return suitNames[suit] || '';
     }
@@ -167,10 +167,10 @@ class TarotCalculator {
 
     getCourtName(key) {
         const courtNames = {
-            'page': 'page',
-            'knight': 'knight',
-            'queen': 'queen',
-            'king': 'king'
+            'page': 'paje sota',
+            'knight': 'caballero',
+            'queen': 'reina',
+            'king': 'rey'
         };
         return courtNames[key] || '';
     }
@@ -208,10 +208,10 @@ class TarotCalculator {
 
     getSuitDisplayName(suit) {
         const displayNames = {
-            'wands': 'Wands',
-            'cups': 'Cups', 
-            'swords': 'Swords',
-            'pentacles': 'Pentacles'
+            'wands': 'Bastos',
+            'cups': 'Copas', 
+            'swords': 'Espadas',
+            'pentacles': 'Oros'
         };
         return displayNames[suit] || suit;
     }
@@ -325,9 +325,9 @@ class TarotCalculator {
         cardImage.alt = card.name;
         cardName.textContent = card.name;
         cardType.textContent = this.getCardTypeText(card);
-        cardKeywords.innerHTML = `<strong>Keywords:</strong> <span>${card.keywords || 'Not available'}</span>`;
-        uprightMeaning.textContent = card.upright || 'Meaning not available';
-        reversedMeaning.textContent = card.reversed || 'Reversed meaning not available';
+        cardKeywords.innerHTML = `<strong>Palabras clave:</strong> <span>${card.keywords || 'No disponible'}</span>`;
+        uprightMeaning.textContent = card.upright || 'Significado no disponible';
+        reversedMeaning.textContent = card.reversed || 'Significado invertido no disponible';
 
         // Mostrar resultado y botón limpiar
         resultCard.style.display = 'block';
@@ -345,10 +345,11 @@ class TarotCalculator {
     }
 
     getImagePath(card) {
+        const basePath = window.BASE_PATH || '';
         if (card.type === 'major') {
-            return `/images/tarot/majors/${card.number}-${card.image || this.getSlugFromName(card.name)}.jpg`;
+            return `${basePath}/images/tarot/majors/${card.number}-${card.image || this.getSlugFromName(card.name)}.jpg`;
         } else {
-            return `/images/tarot/minors/${card.suit}/${card.number}-${card.suit}.jpg`;
+            return `${basePath}/images/tarot/minors/${card.suit}/${card.number}-${card.suit}.jpg`;
         }
     }
 
@@ -366,10 +367,10 @@ class TarotCalculator {
 
     getCardTypeText(card) {
         if (card.type === 'major') {
-            return 'Major Arcana';
+            return 'Arcano Mayor';
         } else {
             const suitName = this.getSuitDisplayName(card.suit);
-            return `Minor Arcana - ${suitName}`;
+            return `Arcano Menor - ${suitName}`;
         }
     }
 
@@ -400,7 +401,7 @@ class TarotCalculator {
                     <button onclick="this.closest('div').remove()" 
                             style="background: #667eea; color: white; border: none; 
                                    padding: 8px 16px; border-radius: 4px; cursor: pointer;">
-                        Close
+                        Cerrar
                     </button>
                 </div>
             </div>

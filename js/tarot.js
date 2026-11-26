@@ -345,10 +345,11 @@ class TarotCalculator {
     }
 
     getImagePath(card) {
+        const basePath = window.BASE_PATH || '';
         if (card.type === 'major') {
-            return `/images/tarot/majors/${card.number}-${card.image || this.getSlugFromName(card.name)}.jpg`;
+            return `${basePath}/images/tarot/majors/${card.number}-${card.image || this.getSlugFromName(card.name)}.jpg`;
         } else {
-            return `/images/tarot/minors/${card.suit}/${card.number}-${card.suit}.jpg`;
+            return `${basePath}/images/tarot/minors/${card.suit}/${card.number}-${card.suit}.jpg`;
         }
     }
 

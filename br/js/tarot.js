@@ -18,9 +18,9 @@ class TarotCalculator {
             // Determinar idioma basado en la URL
             const path = window.location.pathname;
             let lang = 'es'; // default
-            
+
             if (path.includes('/br/')) {
-                lang = 'br';
+                lang = 'pt';
             } else if (path.includes('/en/')) {
                 lang = 'en';
             }
@@ -32,8 +32,8 @@ class TarotCalculator {
             }
             this.cards = await response.json();
         } catch (error) {
-            console.error('Erro ao carregar cartas:', error);
-            this.showError('Erro carregando as cartas. Por favor recarregue a página.');
+            console.error('Error loading cards:', error);
+            this.showError('Error cargando las cartas. Por favor recarga la página.');
         }
     }
 
@@ -143,21 +143,20 @@ class TarotCalculator {
 
     normalizeText(text) {
         return text.toLowerCase()
-            .replace(/[áàäâã]/g, 'a')
+            .replace(/[áàäâ]/g, 'a')
             .replace(/[éèëê]/g, 'e')
             .replace(/[íìïî]/g, 'i')
-            .replace(/[óòöôõ]/g, 'o')
+            .replace(/[óòöô]/g, 'o')
             .replace(/[úùüû]/g, 'u')
-            .replace(/[ç]/g, 'c')
             .replace(/[ñ]/g, 'n');
     }
 
     getSuitName(suit) {
         const suitNames = {
-            'wands': 'paus varas bastos',
+            'wands': 'bastos varas',
             'cups': 'copas',
             'swords': 'espadas',
-            'pentacles': 'ouros pentaculos moedas'
+            'pentacles': 'oros pentaculos'
         };
         return suitNames[suit] || '';
     }
@@ -168,10 +167,10 @@ class TarotCalculator {
 
     getCourtName(key) {
         const courtNames = {
-            'page': 'paje valete',
-            'knight': 'cavaleiro',
-            'queen': 'rainha',
-            'king': 'rei'
+            'page': 'paje sota',
+            'knight': 'caballero',
+            'queen': 'reina',
+            'king': 'rey'
         };
         return courtNames[key] || '';
     }
@@ -209,10 +208,10 @@ class TarotCalculator {
 
     getSuitDisplayName(suit) {
         const displayNames = {
-            'wands': 'Paus',
+            'wands': 'Bastos',
             'cups': 'Copas', 
             'swords': 'Espadas',
-            'pentacles': 'Ouros'
+            'pentacles': 'Oros'
         };
         return displayNames[suit] || suit;
     }
@@ -295,14 +294,15 @@ class TarotCalculator {
         }
 
         if (allCards.length === 0) {
-            this.showError('Nenhuma carta encontrada para mostrar.');
+            this.showError('No se encontraron cartas para mostrar.');
             return;
         }
 
         const randomIndex = Math.floor(Math.random() * allCards.length);
         const randomCard = allCards[randomIndex];
         
-        // Limpar input
+        // Actualizar input con nombre de la carta
+        //document.getElementById('cardSearch').value = randomCard.name;
         document.getElementById('cardSearch').value = '';
         
         this.displayCard(randomCard);
@@ -325,9 +325,9 @@ class TarotCalculator {
         cardImage.alt = card.name;
         cardName.textContent = card.name;
         cardType.textContent = this.getCardTypeText(card);
-        cardKeywords.innerHTML = `<strong>Palavras-chave:</strong> <span>${card.keywords || 'Não disponível'}</span>`;
-        uprightMeaning.textContent = card.upright || 'Significado não disponível';
-        reversedMeaning.textContent = card.reversed || 'Significado invertido não disponível';
+        cardKeywords.innerHTML = `<strong>Palabras clave:</strong> <span>${card.keywords || 'No disponible'}</span>`;
+        uprightMeaning.textContent = card.upright || 'Significado no disponible';
+        reversedMeaning.textContent = card.reversed || 'Significado invertido no disponible';
 
         // Mostrar resultado y botón limpiar
         resultCard.style.display = 'block';
@@ -345,21 +345,21 @@ class TarotCalculator {
     }
 
     getImagePath(card) {
+        const basePath = window.BASE_PATH || '';
         if (card.type === 'major') {
-            return `/images/tarot/majors/${card.number}-${card.image || this.getSlugFromName(card.name)}.jpg`;
+            return `${basePath}/images/tarot/majors/${card.number}-${card.image || this.getSlugFromName(card.name)}.jpg`;
         } else {
-            return `/images/tarot/minors/${card.suit}/${card.number}-${card.suit}.jpg`;
+            return `${basePath}/images/tarot/minors/${card.suit}/${card.number}-${card.suit}.jpg`;
         }
     }
 
     getSlugFromName(name) {
         return name.toLowerCase()
-            .replace(/[áàäâã]/g, 'a')
+            .replace(/[áàäâ]/g, 'a')
             .replace(/[éèëê]/g, 'e')
             .replace(/[íìïî]/g, 'i')
-            .replace(/[óòöôõ]/g, 'o')
+            .replace(/[óòöô]/g, 'o')
             .replace(/[úùüû]/g, 'u')
-            .replace(/[ç]/g, 'c')
             .replace(/[ñ]/g, 'n')
             .replace(/\s+/g, '-')
             .replace(/[^a-z0-9-]/g, '');
@@ -367,7 +367,7 @@ class TarotCalculator {
 
     getCardTypeText(card) {
         if (card.type === 'major') {
-            return 'Arcano Maior';
+            return 'Arcano Mayor';
         } else {
             const suitName = this.getSuitDisplayName(card.suit);
             return `Arcano Menor - ${suitName}`;
@@ -399,9 +399,9 @@ class TarotCalculator {
                            max-width: 400px; margin: 20px; text-align: center;">
                     <p style="color: #e53e3e; margin-bottom: 15px;">${message}</p>
                     <button onclick="this.closest('div').remove()" 
-                            style="background: #2E86AB; color: white; border: none; 
+                            style="background: #667eea; color: white; border: none; 
                                    padding: 8px 16px; border-radius: 4px; cursor: pointer;">
-                        Fechar
+                        Cerrar
                     </button>
                 </div>
             </div>
@@ -410,7 +410,7 @@ class TarotCalculator {
     }
 }
 
-// Inicializar quando el DOM esté listo
+// Inicializar cuando el DOM esté listo
 document.addEventListener('DOMContentLoaded', () => {
     new TarotCalculator();
 });
