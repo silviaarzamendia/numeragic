@@ -98,11 +98,11 @@ include '../includes/header.php';
         <!-- Compartir en redes sociales -->
         <div class="social-share">
             <h4>Compartilhar este artigo:</h4>
-            <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://numeragic.com/br/blog/' . $post['slug_br']); ?>" 
+            <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode(site_url('/br/blog/' . $post['slug_br'])); ?>"
                target="_blank" rel="noopener"><img src="<?php echo image_url('facebook-f.svg'); ?>" style="width: 24px; margin-right: 3px"> Facebook</a>
-            <a href="https://twitter.com/intent/tweet?url=<?php echo urlencode('https://numeragic.com/br/blog/' . $post['slug_br']); ?>&text=<?php echo urlencode($post['title_br']); ?>" 
+            <a href="https://twitter.com/intent/tweet?url=<?php echo urlencode(site_url('/br/blog/' . $post['slug_br'])); ?>&text=<?php echo urlencode($post['title_br']); ?>"
                target="_blank" rel="noopener"><img src="<?php echo image_url('twitter-x.svg'); ?>" style="width: 24px; margin-right: 3px"> Twitter</a>
-            <a href="https://wa.me/?text=<?php echo urlencode($post['title_br'] . ' https://numeragic.com/br/blog/' . $post['slug_br']); ?>" 
+            <a href="https://wa.me/?text=<?php echo urlencode($post['title_br'] . ' ' . site_url('/br/blog/' . $post['slug_br'])); ?>"
                target="_blank" rel="noopener"><img src="<?php echo image_url('whatsapp.svg'); ?>" style="width: 24px; margin-right: 3px"> WhatsApp</a>
         </div>
     </article>

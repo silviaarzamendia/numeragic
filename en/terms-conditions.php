@@ -18,7 +18,7 @@ include 'includes/header.php';
             <h3>1.1 Website Owner:</h3>
             <ul>
                 <li><strong>Name:</strong> Numeragic Team</li>
-                <li><strong>Website:</strong> <a href="https://numeragic.com">numeragic.com</a></li>
+                <li><strong>Website:</strong> <a href="<?php echo base_url('/en/'); ?>">numeragic.com</a></li>
                 <li><strong>Email:</strong> silvia.arzamendia@gmail.com</li>
                 <li><strong>Service:</strong> Free numerology calculators and educational content</li>
             </ul>

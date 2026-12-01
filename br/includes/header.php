@@ -62,25 +62,25 @@ if (!isset($current_page)) $current_page = "";
     <meta property="og:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerologia para nomes, empresas e compatibilidade de casal. Descubra sua energia numerológica instantaneamente.'; ?>">
     <meta property="og:url" content="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
     <meta property="og:site_name" content="Numeragic">
-    <meta property="og:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image2.jpg'; ?>">
+    <meta property="og:image" content="<?php echo isset($og_image) ? $og_image : site_url('/images/og-image2.jpg'); ?>">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:locale" content="pt_BR">
-    
+
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?php echo isset($page_title) ? $page_title : 'Calculadora de Numerologia Grátis | Nome, Empresa, Casal - Numeragic'; ?>">
     <meta name="twitter:description" content="<?php echo isset($page_description) ? $page_description : 'Calculadora gratuita de numerologia para nomes, empresas e compatibilidade de casal. Descubra sua energia numerológica instantaneamente.'; ?>">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="es_ES">
-    <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : 'https://numeragic.com/images/og-image2.jpg'; ?>">
-    
+    <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : site_url('/images/og-image2.jpg'); ?>">
+
     <!-- Alternate language versions -->
-    <link rel="alternate" hreflang="es" href="<?php echo 'https://numeragic.com' . strtok(getCurrentPageSpanishUrl(), '?'); ?>">
-    <link rel="alternate" hreflang="en" href="<?php echo 'https://numeragic.com' . strtok(getCurrentPageEnglishUrl(), '?'); ?>">
+    <link rel="alternate" hreflang="es" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok(getCurrentPageSpanishUrl(), '?'); ?>">
+    <link rel="alternate" hreflang="en" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok(getCurrentPageEnglishUrl(), '?'); ?>">
     <link rel="alternate" hreflang="pt-BR" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
-    <link rel="alternate" hreflang="x-default" href="<?php echo 'https://numeragic.com' . strtok(getCurrentPageSpanishUrl(), '?'); ?>">
+    <link rel="alternate" hreflang="x-default" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok(getCurrentPageSpanishUrl(), '?'); ?>">
     
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -241,13 +241,19 @@ function getCurrentPageEnglishUrl() {
     $pathOnly = $parts[0];
     $queryString = isset($parts[1]) ? '?' . $parts[1] : '';
 
+    // Quitar BASE_PATH (ej: /numeragic) para poder mapear las rutas
+    if (defined('BASE_PATH') && BASE_PATH !== '' && strpos($pathOnly, BASE_PATH) === 0) {
+        $pathOnly = substr($pathOnly, strlen(BASE_PATH));
+        if ($pathOnly === '') $pathOnly = '/';
+    }
+
     // Si estamos en un post de blog PORTUGUÉS, buscar en BD
     if (preg_match('/\/br\/blog\/([^\/]+)$/', $pathOnly, $matches)) {
         $current_slug = $matches[1];
         $db = getDB();
         $post = $db->fetch("SELECT slug_en FROM posts WHERE slug_br = ? AND status = 'published'", [$current_slug]);
         if ($post) {
-            return "/en/blog/" . $post['slug_en'];
+            return base_url("/en/blog/" . $post['slug_en']);
         }
     }
 
@@ -276,11 +282,11 @@ function getCurrentPageEnglishUrl() {
 
     // Si existe mapeo directo, usarlo
     if (isset($pageMapping[$pathOnly])) {
-        return $pageMapping[$pathOnly] . $queryString;
+        return base_url($pageMapping[$pathOnly] . $queryString);
     }
 
     // Default: reemplazar /br/ con /en/
-    return str_replace('/br/', '/en/', $pathOnly) . $queryString;
+    return base_url(str_replace('/br/', '/en/', $pathOnly) . $queryString);
 }
 
 // Función para obtener la URL en español de la página actual  
@@ -291,13 +297,19 @@ function getCurrentPageSpanishUrl() {
     $pathOnly = $parts[0];
     $queryString = isset($parts[1]) ? '?' . $parts[1] : '';
 
+    // Quitar BASE_PATH (ej: /numeragic) para poder mapear las rutas
+    if (defined('BASE_PATH') && BASE_PATH !== '' && strpos($pathOnly, BASE_PATH) === 0) {
+        $pathOnly = substr($pathOnly, strlen(BASE_PATH));
+        if ($pathOnly === '') $pathOnly = '/';
+    }
+
     // Si estamos en un post de blog PORTUGUÉS, buscar en BD
     if (preg_match('/\/br\/blog\/([^\/]+)$/', $pathOnly, $matches)) {
         $current_slug = $matches[1];
         $db = getDB();
         $post = $db->fetch("SELECT slug_es FROM posts WHERE slug_br = ? AND status = 'published'", [$current_slug]);
         if ($post) {
-            return "/blog/" . $post['slug_es'];
+            return base_url("/blog/" . $post['slug_es']);
         }
     }
 
@@ -325,11 +337,11 @@ function getCurrentPageSpanishUrl() {
 
     // Si existe mapeo directo, usarlo
     if (isset($pageMapping[$pathOnly])) {
-        return $pageMapping[$pathOnly] . $queryString;
+        return base_url($pageMapping[$pathOnly] . $queryString);
     }
 
     // Default: quitar /br/ del inicio
-    return str_replace('/br/', '/', $pathOnly) . $queryString;
+    return base_url(str_replace('/br/', '/', $pathOnly) . $queryString);
 }
 
 // Función para obtener la URL en portugués brasileño de la página actual
@@ -340,14 +352,20 @@ function getCurrentPageBrazilianUrl() {
     $pathOnly = $parts[0];
     $queryString = isset($parts[1]) ? '?' . $parts[1] : '';
 
+    // Quitar BASE_PATH (ej: /numeragic) para poder mapear las rutas
+    if (defined('BASE_PATH') && BASE_PATH !== '' && strpos($pathOnly, BASE_PATH) === 0) {
+        $pathOnly = substr($pathOnly, strlen(BASE_PATH));
+        if ($pathOnly === '') $pathOnly = '/';
+    }
+
     // Si ya estamos en brasileño, devolver la misma URL
     if (strpos($pathOnly, '/br/') === 0) {
-        return $currentPath;
+        return base_url($pathOnly . $queryString);
     }
 
     // Esta función se usa principalmente para los otros headers (ES/EN)
     // cuando necesiten linkear a la versión brasileña
-    return '/br' . $pathOnly . $queryString;
+    return base_url('/br' . $pathOnly . $queryString);
 }
 ?>
 

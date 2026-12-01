@@ -46,9 +46,9 @@ $current_page = "blog-post";
 
 // Configurar imagen para Open Graph
 if ($post && $post['image_list']) {
-    $og_image = 'https://numeragic.com/images/blog/' . $post['image_list'];
+    $og_image = site_url('/images/blog/' . $post['image_list']);
 } else {
-    $og_image = 'https://numeragic.com/images/numeragic-default-share.jpg';
+    $og_image = site_url('/images/numeragic-default-share.jpg');
 }
 
 include '../includes/header.php';
@@ -111,11 +111,11 @@ include '../includes/header.php';
         <!-- Compartir en redes sociales -->
         <div class="social-share">
             <h4>Compartir este artículo:</h4>
-            <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://numeragic.com/blog/' . $post['slug_es']); ?>" 
+            <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode(site_url('/blog/' . $post['slug_es'])); ?>"
                target="_blank" rel="noopener"><img src="<?php echo image_url('facebook-f.svg'); ?>" style="width: 24px; margin-right: 3px"> Facebook</a>
-            <a href="https://twitter.com/intent/tweet?url=<?php echo urlencode('https://numeragic.com/blog/' . $post['slug_es']); ?>&text=<?php echo urlencode($post['title_es']); ?>" 
+            <a href="https://twitter.com/intent/tweet?url=<?php echo urlencode(site_url('/blog/' . $post['slug_es'])); ?>&text=<?php echo urlencode($post['title_es']); ?>"
                target="_blank" rel="noopener"><img src="<?php echo image_url('twitter-x.svg'); ?>" style="width: 24px; margin-right: 3px"> Twitter</a>
-            <a href="https://wa.me/?text=<?php echo urlencode($post['title_es'] . ' https://numeragic.com/blog/' . $post['slug_es']); ?>" 
+            <a href="https://wa.me/?text=<?php echo urlencode($post['title_es'] . ' ' . site_url('/blog/' . $post['slug_es'])); ?>"
                target="_blank" rel="noopener"><img src="<?php echo image_url('whatsapp.svg'); ?>" style="width: 24px; margin-right: 3px"> WhatsApp</a>
         </div>
     </article>

@@ -68,10 +68,10 @@ require_once __DIR__ . '/functions.php';
     <meta name="twitter:image" content="<?php echo isset($og_image) ? $og_image : site_url('/images/og-image2.jpg'); ?>">
     
     <!-- Alternate language versions - CORREGIDO -->
-    <link rel="alternate" hreflang="es" href="<?php echo SITE_URL . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
-    <link rel="alternate" hreflang="en" href="<?php echo SITE_URL . strtok(getCurrentPageEnglishUrl(), '?'); ?>">
-    <link rel="alternate" hreflang="pt-BR" href="<?php echo SITE_URL . strtok(getCurrentPageBrazilianUrl(), '?'); ?>">
-    <link rel="alternate" hreflang="x-default" href="<?php echo SITE_URL . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
+    <link rel="alternate" hreflang="es" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
+    <link rel="alternate" hreflang="en" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok(getCurrentPageEnglishUrl(), '?'); ?>">
+    <link rel="alternate" hreflang="pt-BR" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok(getCurrentPageBrazilianUrl(), '?'); ?>">
+    <link rel="alternate" hreflang="x-default" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . strtok($_SERVER['REQUEST_URI'], '?'); ?>">
     
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -236,13 +236,19 @@ function getCurrentPageEnglishUrl() {
     $pathOnly = $parts[0];
     $queryString = isset($parts[1]) ? '?' . $parts[1] : '';
 
+    // Quitar BASE_PATH (ej: /numeragic) para poder mapear las rutas
+    if (defined('BASE_PATH') && BASE_PATH !== '' && strpos($pathOnly, BASE_PATH) === 0) {
+        $pathOnly = substr($pathOnly, strlen(BASE_PATH));
+        if ($pathOnly === '') $pathOnly = '/';
+    }
+
     // Si estamos en un post de blog ESPAÑOL, buscar en BD
     if (preg_match('/\/blog\/([^\/]+)$/', $pathOnly, $matches)) {
         $current_slug = $matches[1];
         $db = getDB();
         $post = $db->fetch("SELECT slug_en FROM posts WHERE slug_es = ? AND status = 'published'", [$current_slug]);
         if ($post) {
-            return "/en/blog/" . $post['slug_en'];
+            return base_url("/en/blog/" . $post['slug_en']);
         }
     }
 
@@ -252,7 +258,7 @@ function getCurrentPageEnglishUrl() {
         $db = getDB();
         $post = $db->fetch("SELECT slug_en FROM posts WHERE slug_br = ? AND status = 'published'", [$current_slug]);
         if ($post) {
-            return "/en/blog/" . $post['slug_en'];
+            return base_url("/en/blog/" . $post['slug_en']);
         }
     }
 
@@ -281,16 +287,16 @@ function getCurrentPageEnglishUrl() {
 
     // Si existe mapeo directo, usarlo
     if (isset($pageMapping[$pathOnly])) {
-        return $pageMapping[$pathOnly] . $queryString;
+        return base_url($pageMapping[$pathOnly] . $queryString);
     }
 
     // Si no existe mapeo, asumir que ya está en inglés o crear mapeo básico
     if (strpos($pathOnly, '/en/') === 0) {
-        return $currentPath; // Ya está en inglés
+        return base_url($pathOnly . $queryString); // Ya está en inglés
     }
 
     // Default: agregar /en/ al inicio
-    return '/en' . $pathOnly . $queryString;
+    return base_url('/en' . $pathOnly . $queryString);
 }
 
 // Función para obtener la URL en español de la página actual
@@ -301,9 +307,15 @@ function getCurrentPageSpanishUrl() {
     $pathOnly = $parts[0];
     $queryString = isset($parts[1]) ? '?' . $parts[1] : '';
 
+    // Quitar BASE_PATH (ej: /numeragic) para poder mapear las rutas
+    if (defined('BASE_PATH') && BASE_PATH !== '' && strpos($pathOnly, BASE_PATH) === 0) {
+        $pathOnly = substr($pathOnly, strlen(BASE_PATH));
+        if ($pathOnly === '') $pathOnly = '/';
+    }
+
     // Si ya estamos en español (sin /en/), devolver la misma URL
     if (strpos($pathOnly, '/en/') !== 0) {
-        return $currentPath;
+        return base_url($pathOnly . $queryString);
     }
 
     // Mapeo de páginas inglés -> español
@@ -336,11 +348,11 @@ function getCurrentPageSpanishUrl() {
 
     // Si existe mapeo directo, usarlo
     if (isset($pageMapping[$pathOnly])) {
-        return $pageMapping[$pathOnly] . $queryString;
+        return base_url($pageMapping[$pathOnly] . $queryString);
     }
 
     // Default: quitar /en/ del inicio
-    return str_replace('/en/', '/', $pathOnly) . $queryString;
+    return base_url(str_replace('/en/', '/', $pathOnly) . $queryString);
 }
 
 // Función para obtener la URL en portugués brasileño de la página actual
@@ -351,13 +363,19 @@ function getCurrentPageBrazilianUrl() {
     $pathOnly = $parts[0];
     $queryString = isset($parts[1]) ? '?' . $parts[1] : '';
 
+    // Quitar BASE_PATH (ej: /numeragic) para poder mapear las rutas
+    if (defined('BASE_PATH') && BASE_PATH !== '' && strpos($pathOnly, BASE_PATH) === 0) {
+        $pathOnly = substr($pathOnly, strlen(BASE_PATH));
+        if ($pathOnly === '') $pathOnly = '/';
+    }
+
     if (preg_match('/\/blog\/([^\/]+)$/', $pathOnly, $matches)) {
         $current_slug = $matches[1];
         // Consultar BD para obtener el slug en portugués
         $db = getDB();
         $post = $db->fetch("SELECT slug_br FROM posts WHERE slug_es = ? AND status = 'published'", [$current_slug]);
         if ($post) {
-            return "/br/blog/" . $post['slug_br'];
+            return base_url("/br/blog/" . $post['slug_br']);
         }
     }
 
@@ -386,11 +404,11 @@ function getCurrentPageBrazilianUrl() {
 
     // Si existe mapeo directo, usarlo
     if (isset($pageMapping[$pathOnly])) {
-        return $pageMapping[$pathOnly] . $queryString;
+        return base_url($pageMapping[$pathOnly] . $queryString);
     }
 
     // Default: agregar /br/ al inicio
-    return '/br' . $pathOnly . $queryString;
+    return base_url('/br' . $pathOnly . $queryString);
 }
 ?>
 <script>
