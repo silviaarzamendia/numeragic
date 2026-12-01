@@ -191,7 +191,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </a>
                 
                 
-                <a href="<?php echo base_url("/blog"); ?>" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
+                <a href="<?php echo base_url("/blog/"); ?>" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="<?php echo image_url("blog.svg"); ?>"</span>
                     <span class="nav-text">Blog</span>
                 </a>
