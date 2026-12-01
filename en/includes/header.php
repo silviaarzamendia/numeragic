@@ -42,12 +42,12 @@ require_once __DIR__ . '/../../includes/functions.php';
     <meta name="author" content="Numeragic">
     <meta name="robots" content="index, follow">
     
-    <link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
-    <link rel="shortcut icon" href="/images/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="<?php echo image_url("favicon-96x96.png"); ?>" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="<?php echo image_url("favicon.svg"); ?>" />
+    <link rel="shortcut icon" href="<?php echo image_url("favicon.ico"); ?>" />
+    <link rel="apple-touch-icon" sizes="180x180" href="<?php echo image_url("apple-touch-icon.png"); ?>" />
     <meta name="apple-mobile-web-app-title" content="Numeragic" />
-    <link rel="manifest" href="/images/site.webmanifest" />
+    <link rel="manifest" href="<?php echo image_url('site.webmanifest'); ?>" />
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -113,9 +113,9 @@ require_once __DIR__ . '/../../includes/functions.php';
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=4.11">
-    <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.7">
-    
+    <link rel="stylesheet" href="<?php echo asset('css/styles.css?v=4.11'); ?>">
+    <link rel="stylesheet" href="<?php echo asset('css/blog-nuevo.css?v=1.7'); ?>">
+
     <!-- BASE_PATH for JavaScript -->
     <script>
         window.BASE_PATH = '<?php echo BASE_PATH; ?>';
@@ -147,7 +147,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <nav class="main-nav">
         <div class="nav-container">
             <div class="nav-logo">
-                <a href="/en/" title="Go to Numeragic homepage - Numerology calculator">
+                <a href="<?php echo base_url("/en/"); ?>" title="Go to Numeragic homepage - Numerology calculator">
                     <img src="<?php echo image_url('logo-numeragic.svg'); ?>" 
                          alt="Numeragic - Numerology calculator for business names and lucky numbers" 
                          class="logo">

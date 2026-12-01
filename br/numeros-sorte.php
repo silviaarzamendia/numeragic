@@ -229,7 +229,7 @@ include 'includes/header.php';
 </script>
 
 <!-- JavaScript para a calculadora -->
-<script src="/br/js/lucky-numbers.js"></script>
+<script src="<?php echo asset("br/js/lucky-numbers.js"); ?>"></script>
 
 <p style="font-size: 0.78em; color: rgba(255,255,255,0.7); margin: 16px 0 4px; text-align: center;">Última atualização: março de 2026</p>
 

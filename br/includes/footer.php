@@ -3,12 +3,12 @@
     <footer class="footer" style="padding-bottom: 20px">
         <p>© <?php echo date('Y'); ?> - Numeragic | Calculadora gratuita</p>
         <p><small>Ferramenta de entretenimento e autoconhecimento baseada em numerologia tradicional.<br>Os resultados não constituem aconselhamento profissional nem garantem resultados específicos. Para decisões importantes, consulte profissionais qualificados.</small></p>
-        <a href="/br/politica-privacidade">Política de Privacidade</a>
-        <a href="/br/politica-cookies">Cookies</a>  
-        <a href="/br/termos-uso">Termos de Uso</a>
-        <a href="/br/aviso-legal">Aviso Legal</a>
-        <a href="/br/sobre">Sobre</a>
-        <a href="/br/contato">Contato</a>
+        <a href="<?php echo base_url('/br/politica-privacidade'); ?>">Política de Privacidade</a>
+        <a href="<?php echo base_url('/br/politica-cookies'); ?>">Cookies</a>
+        <a href="<?php echo base_url('/br/termos-uso'); ?>">Termos de Uso</a>
+        <a href="<?php echo base_url('/br/aviso-legal'); ?>">Aviso Legal</a>
+        <a href="<?php echo base_url('/br/sobre'); ?>">Sobre</a>
+        <a href="<?php echo base_url('/br/contato'); ?>">Contato</a>
         <a href="https://forms.gle/9ci6nFRgAumb4Kf79" target="_blank">🎯 Enquete</a>
     </footer>
 
@@ -43,7 +43,7 @@
             }
         });
     </script>
-    <script src="/js/cookie-banner.js"></script>
-    <script src="/br/js/gtm-events-v3.js?v=<?php echo time(); ?>"></script>
+    <script src="<?php echo asset('js/cookie-banner.js'); ?>"></script>
+    <script src="<?php echo asset('br/js/gtm-events-v3.js?v=' . time()); ?>"></script>
 </body>
 </html>

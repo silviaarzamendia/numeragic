@@ -51,12 +51,12 @@ if (!isset($current_page)) $current_page = "";
     <meta name="author" content="Numeragic">
     <meta name="robots" content="index, follow">
     
-    <link rel="icon" type="image/png" href="/br/images/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/br/images/favicon.svg" />
-    <link rel="shortcut icon" href="/br/images/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/br/images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="<?php echo asset("br/images/favicon-96x96.png"); ?>" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="<?php echo asset("br/images/favicon.svg"); ?>" />
+    <link rel="shortcut icon" href="<?php echo asset("br/images/favicon.ico"); ?>" />
+    <link rel="apple-touch-icon" sizes="180x180" href="<?php echo asset("br/images/apple-touch-icon.png"); ?>" />
     <meta name="apple-mobile-web-app-title" content="Numeragic" />
-    <link rel="manifest" href="/br/images/site.webmanifest" />
+    <link rel="manifest" href="<?php echo asset('br/images/site.webmanifest'); ?>" />
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -124,9 +124,9 @@ if (!isset($current_page)) $current_page = "";
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="/css/styles.css?v=4.11">
-    <link rel="stylesheet" href="/css/blog-nuevo.css?v=1.7">
-    
+    <link rel="stylesheet" href="<?php echo asset('css/styles.css?v=4.11'); ?>">
+    <link rel="stylesheet" href="<?php echo asset('css/blog-nuevo.css?v=1.7'); ?>">
+
     <!-- BASE_PATH for JavaScript -->
     <script>
         window.BASE_PATH = '<?php echo BASE_PATH; ?>';
@@ -157,7 +157,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <nav class="main-nav">
         <div class="nav-container">
             <div class="nav-logo">
-                <a href="/br/" title="Ir para a página principal do Numeragic - Calculadora de numerologia">
+                <a href="<?php echo base_url("/br/"); ?>" title="Ir para a página principal do Numeragic - Calculadora de numerologia">
                     <img src="<?php echo image_url('logo-numeragic.svg'); ?>" 
                          alt="Numeragic - Números da Sorte e Calculadoras de Numerologia" 
                          class="logo">

@@ -39,7 +39,7 @@ include 'includes/header.php';
         
         <div class="oracle-crystal-container" id="crystalContainer">
             <div class="oracle-crystal-ball" id="crystalBall">
-                <img src="/en/images/magic-ball.webp" alt="Mystical crystal ball">
+                <img src="<?php echo asset("en/images/magic-ball.webp"); ?>" alt="Mystical crystal ball">
                 <div class="oracle-number-reveal" id="numberReveal"></div>
             </div>
         </div>

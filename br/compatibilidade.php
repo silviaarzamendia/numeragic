@@ -302,6 +302,6 @@ include 'includes/header.php';
 
 <?php include 'includes/footer.php'; ?>
 
-<script src="/br/js/compatibility.js"></script>
+<script src="<?php echo asset("br/js/compatibility.js"); ?>"></script>
 </body>
 </html>
