@@ -25,7 +25,7 @@ function calculateNumerology() {
     // 🚨 TRACKING: Error - Campo vacío
     if (!name) {
         //console.log('🚨 Error: Campo vacío');
-        trackBusinessError('empty_input_business', 'medium');
+        if (typeof trackBusinessError !== 'undefined') trackBusinessError('empty_input_business', 'medium');
         alert('Por favor, ingresa el nombre de tu empresa');
         return;
     }
@@ -33,7 +33,7 @@ function calculateNumerology() {
     // 🚨 TRACKING: Error - Muy corto
     if (name.length < 2) {
         //console.log('🚨 Error: Nombre muy corto');
-        trackBusinessError('input_too_short_business', 'low');
+        if (typeof trackBusinessError !== 'undefined') trackBusinessError('input_too_short_business', 'low');
         alert('El nombre debe tener al menos 2 caracteres');
         return;
     }
@@ -75,7 +75,7 @@ function calculateNumerology() {
         });
         
         // Evento específico para resultado
-        gtag('event', 'business_numerology_calculated', {
+        if (typeof gtag !== 'undefined') gtag('event', 'business_numerology_calculated', {
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true
@@ -340,7 +340,7 @@ function getUserEngagementLevel() {
 // AGREGAR AL FINAL DEL ARCHIVO:
 function trackCalculatorUsage(calculatorType, data) {
     if (typeof gtag !== 'undefined') {
-        gtag('event', 'calculator_used', {
+        if (typeof gtag !== 'undefined') gtag('event', 'calculator_used', {
             'calculator_type': calculatorType,
             'page_location': data.page_location || window.location.href,
             'language': data.language || 'es',
@@ -353,7 +353,7 @@ function trackCalculatorUsage(calculatorType, data) {
 
 function trackCalculatorError(calculatorType, errorType) {
     if (typeof gtag !== 'undefined') {
-        gtag('event', 'calculator_error', {
+        if (typeof gtag !== 'undefined') gtag('event', 'calculator_error', {
             'calculator_type': calculatorType,
             'error_type': errorType,
             'page_location': window.location.href,

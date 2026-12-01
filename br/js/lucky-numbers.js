@@ -38,14 +38,14 @@ function calculateLuckyNumbers() {
     // 🚨 TRACKING: Errores
     if (!name || !day || !month || !year) {
         //console.log('🚨 Error: Campos incompletos');
-        trackBusinessError('incomplete_lucky_numbers_form', 'medium');
+        if (typeof trackBusinessError !== 'undefined') trackBusinessError('incomplete_lucky_numbers_form', 'medium');
         alert('Por favor, completa todos los campos');
         return;
     }
 
     if (day < 1 || day > 31 || month < 1 || month > 12 || year < 1900 || year > 2025) {
         //console.log('🚨 Error: Fecha inválida');
-        trackBusinessError('invalid_date_lucky_numbers', 'low');
+        if (typeof trackBusinessError !== 'undefined') trackBusinessError('invalid_date_lucky_numbers', 'low');
         alert('Por favor, ingresa una fecha válida');
         return;
     }
@@ -82,7 +82,7 @@ function calculateLuckyNumbers() {
         });
         
         // Evento específico
-        gtag('event', 'lucky_numbers_calculated', {
+        if (typeof gtag !== 'undefined') gtag('event', 'lucky_numbers_calculated', {
             'user_engagement': getUserEngagementLevel(),
             'adsense_value': calculateAdsenseValue(),
             'calculation_successful': true
@@ -342,7 +342,7 @@ function calculateAdsenseValue() {
 // AGREGAR AL FINAL DEL ARCHIVO:
 function trackCalculatorUsage(calculatorType, data) {
     if (typeof gtag !== 'undefined') {
-        gtag('event', 'calculator_used', {
+        if (typeof gtag !== 'undefined') gtag('event', 'calculator_used', {
             'calculator_type': calculatorType,
             'page_location': data.page_location || window.location.href,
             'language': data.language || 'es',
@@ -355,7 +355,7 @@ function trackCalculatorUsage(calculatorType, data) {
 
 function trackCalculatorError(calculatorType, errorType) {
     if (typeof gtag !== 'undefined') {
-        gtag('event', 'calculator_error', {
+        if (typeof gtag !== 'undefined') gtag('event', 'calculator_error', {
             'calculator_type': calculatorType,
             'error_type': errorType,
             'page_location': window.location.href,
