@@ -218,9 +218,9 @@ include 'includes/header.php';
                         <a href="<?php echo base_url('/en/blog/' . $post['slug']); ?>" class="blog-article">
                             <div class="blog-image" style="background-image: url('<?php 
                                 if ($post['image_list']) {
-                                    echo '/images/blog/' . $post['image_list'];
+                                    echo image_url('blog/' . $post['image_list']);
                                 } else {
-                                    echo '/images/blog/default-thumbnail.jpg';
+                                    echo image_url('blog/default-thumbnail.jpg');
                                 }
                             ?>');"></div>
                             <div class="blog-content">

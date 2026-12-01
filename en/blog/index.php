@@ -95,9 +95,9 @@ include '../includes/header.php';
                     <a href="<?php echo $post['slug']; ?>" style="display: block; text-decoration: none;">
                         <div class="article-image" style="background-image: url('<?php
                             if ($post['image_list']) {
-                                echo '/images/blog/' . $post['image_list'];
+                                echo image_url('blog/' . $post['image_list']);
                             } else {
-                                echo '/images/blog/default-thumbnail.jpg';
+                                echo image_url('blog/default-thumbnail.jpg');
                             }
                         ?>');">
                         </div>

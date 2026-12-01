@@ -1,6 +1,8 @@
 <?php
+// Cargar funciones helper (base_url, asset, image_url, site_url)
+require_once __DIR__ . '/../../includes/functions.php';
+
 // Configuración de idiomas y URLs para Brasil
-$site_url = 'https://numeragic.com';
 $current_lang = 'br';
 
 // Meta tags por defecto para Brasil

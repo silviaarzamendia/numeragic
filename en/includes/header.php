@@ -1,3 +1,7 @@
+<?php
+// Cargar funciones helper (base_url, asset, image_url, site_url)
+require_once __DIR__ . '/../../includes/functions.php';
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
