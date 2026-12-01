@@ -156,41 +156,41 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             
             
             <div class="nav-menu" id="navMenu">
-                <a href="/en/" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
+                <a href="<?php echo base_url('/en/'); ?>" class="nav-link <?php echo ($current_page == 'home') ? 'active' : ''; ?>">
                <span class="nav-icon"><img src="<?php echo image_url('inicio.svg'); ?>" /></span>
                 <span class="nav-text">Home</span>
             </a>
-                 <a href="/en/business" class="nav-link <?php echo ($current_page == 'business') ? 'active' : ''; ?>">
+                 <a href="<?php echo base_url('/en/business'); ?>" class="nav-link <?php echo ($current_page == 'business') ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="<?php echo image_url('empresas.svg'); ?>" /></span>
                     <span class="nav-text">Business</span>
                 </a>
-                <a href="/en/lucky-numbers" class="nav-link <?php echo ($current_page == 'lucky-numbers') ? 'active' : ''; ?>">
+                <a href="<?php echo base_url('/en/lucky-numbers'); ?>" class="nav-link <?php echo ($current_page == 'lucky-numbers') ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="<?php echo image_url('suerte.svg'); ?>" /></span>
                     <span class="nav-text">Luck</span>
                 </a>
                
-                <a href="/en/personal-names" class="nav-link <?php echo ($current_page == 'personal-names') ? 'active' : ''; ?>">
+                <a href="<?php echo base_url('/en/personal-names'); ?>" class="nav-link <?php echo ($current_page == 'personal-names') ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="<?php echo image_url('nombres.svg'); ?>" /></span>
                     <span class="nav-text">Names</span>
                 </a>
-                <a href="/en/life-path" class="nav-link <?php echo ($current_page == 'life-path') ? 'active' : ''; ?>">
+                <a href="<?php echo base_url('/en/life-path'); ?>" class="nav-link <?php echo ($current_page == 'life-path') ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="<?php echo image_url('camino.svg'); ?>" /></span>
                     <span class="nav-text">Life Path</span>
                 </a>
-                <a href="/en/personality-number" class="nav-link <?php echo ($current_page == 'personality-number') ? 'active' : ''; ?>">
+                <a href="<?php echo base_url('/en/personality-number'); ?>" class="nav-link <?php echo ($current_page == 'personality-number') ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="<?php echo image_url('personalidad.svg'); ?>" /></span>
                     <span class="nav-text">Personality</span>
                 </a>
-                <a href="/en/compatibility" class="nav-link <?php echo ($current_page == 'compatibility') ? 'active' : ''; ?>">
+                <a href="<?php echo base_url('/en/compatibility'); ?>" class="nav-link <?php echo ($current_page == 'compatibility') ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="<?php echo image_url('compatibilidad.svg'); ?>" /></span>
                     <span class="nav-text">Compatibility</span>
                 </a>
-                <a href="/en/tarot" class="nav-link <?php echo ($current_page == 'tarot') ? 'active' : ''; ?>">
+                <a href="<?php echo base_url('/en/tarot'); ?>" class="nav-link <?php echo ($current_page == 'tarot') ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="<?php echo image_url('tarot.svg'); ?>" /></span>
                     <span class="nav-text">Tarot</span>
                 </a>
                 
-                <a href="/en/blog" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
+                <a href="<?php echo base_url('/en/blog'); ?>" class="nav-link <?php echo (strpos($current_page, 'blog') === 0) ? 'active' : ''; ?>">
                     <span class="nav-icon"><img src="<?php echo image_url('blog.svg'); ?>" /></span>
                     <span class="nav-text">Blog</span>
                 </a>
