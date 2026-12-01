@@ -4,9 +4,19 @@
  * Sistema dinámico que obtiene el post por slug
  */
 
+// Incluir sistema de blog (carga BASE_PATH y las funciones helper)
+require_once '../blog-system/config/database.php';
+require_once '../includes/functions.php';
+require_once '../blog-system/classes/BlogManager.php';
+
 // Capturar el slug de la URL
 $request_uri = $_SERVER['REQUEST_URI'];
 $path = parse_url($request_uri, PHP_URL_PATH);
+
+// Quitar BASE_PATH (ej: /numeragic) antes de extraer el slug
+if (defined('BASE_PATH') && BASE_PATH !== '' && strpos($path, BASE_PATH) === 0) {
+    $path = substr($path, strlen(BASE_PATH));
+}
 
 // Extraer slug del path /blog/slug-aqui
 $slug = '';
@@ -16,13 +26,9 @@ if (preg_match('#^/blog/([^/]+)/?$#', $path, $matches)) {
 
 // Si no hay slug, redireccionar al índice del blog
 if (empty($slug)) {
-    header('Location: /blog/');
+    header('Location: ' . base_url('/blog/'));
     exit;
 }
-
-// Incluir sistema de blog
-require_once '../blog-system/config/database.php';
-require_once '../blog-system/classes/BlogManager.php';
 
 $blog_manager = new BlogManager();
 $post = $blog_manager->getPostBySlug($slug, 'es');
